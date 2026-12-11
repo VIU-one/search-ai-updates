@@ -1,0 +1,86 @@
+{
+  "id": "2015-10-26-rankbrain",
+  "kind": "official_update",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "official",
+  "name": "RankBrain",
+  "summary": {
+    "en": "Google disclosed RankBrain, a machine-learning system that helps interpret queries, especially ones it has not seen before, by relating words to concepts. It had been live for several months before Bloomberg reported it on 26 October 2015, where Google called it the third most important ranking signal. Google later described it as its first deep-learning system in Search.",
+    "de": "Google machte RankBrain öffentlich, ein Machine-Learning-System, das Suchanfragen – vor allem bisher unbekannte – besser interpretiert, indem es Wörter mit Konzepten verknüpft. Es war bereits einige Monate aktiv, bevor Bloomberg am 26. Oktober 2015 darüber berichtete; Google nannte es dort das drittwichtigste Ranking-Signal. Später bezeichnete Google es als sein erstes Deep-Learning-System in der Suche."
+  },
+  "update_types": [
+    "query_understanding"
+  ],
+  "systems": [
+    "rankbrain"
+  ],
+  "start": "2015-10-26",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "share_of_queries": null
+  },
+  "impact": {
+    "score": 1,
+    "confidence": "low",
+    "basis": "ranking_volatility",
+    "notes": {
+      "en": "Announcement of a system already running for months; no distinct volatility event is tied to the disclosure.",
+      "de": "Bekanntgabe eines bereits seit Monaten laufenden Systems; mit der Ankündigung ist kein eigenes Volatilitätsereignis verbunden."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://blog.google/products/search/how-ai-powers-great-search-results/",
+      "publisher": "Google Blog (The Keyword)",
+      "title": "How AI powers great search results",
+      "type": "official",
+      "published": null,
+      "accessed": "2026-10-08",
+      "quote": "When we launched RankBrain in 2015, it was the first deep learning system deployed in Search."
+    },
+    {
+      "url": "https://twitter.com/methode/status/658725002313908224",
+      "publisher": "Gary Illyes (Google) on Twitter",
+      "type": "operator_rep",
+      "published": "2015-10-26",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://www.bloomberg.com/news/articles/2015-10-26/google-turning-its-lucrative-web-search-over-to-ai-machines",
+      "publisher": "Bloomberg",
+      "title": "Google Turning Its Lucrative Web Search Over to AI Machines",
+      "type": "news",
+      "published": "2015-10-26",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://www.seroundtable.com/google-rankbrain-21095.html",
+      "publisher": "Search Engine Roundtable",
+      "type": "news",
+      "published": "2015-10-27",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "related": [
+    "2013-08-01-hummingbird"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

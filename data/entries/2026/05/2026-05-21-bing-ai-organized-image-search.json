@@ -1,0 +1,73 @@
+{
+  "id": "2026-05-21-bing-ai-organized-image-search",
+  "kind": "official_update",
+  "engines": [
+    "bing"
+  ],
+  "confirmation": "official",
+  "name": "Bing AI-organized image search",
+  "summary": {
+    "en": "After a test spotted in March 2026, Bing launched an AI-guided image search for US desktop users that groups results into labelled categories with short summaries and visible sources. It was opt-in via a 'New Version' toggle, with mobile and other markets to follow.",
+    "de": "Nach einem im März 2026 entdeckten Test startete Bing für US-Desktop-Nutzer eine KI-gestützte Bildersuche, die Ergebnisse in beschriftete Kategorien mit kurzen Zusammenfassungen und sichtbaren Quellen gruppiert. Sie war per Schalter „New Version“ optional, Mobilgeräte und weitere Märkte sollten folgen."
+  },
+  "update_types": [
+    "images_video",
+    "ai_search",
+    "serp_features"
+  ],
+  "start": "2026-05-21",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "rolling_out",
+  "scope": {
+    "surfaces": [
+      "images"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": [
+      "US"
+    ]
+  },
+  "impact": {
+    "score": 1,
+    "confidence": "low",
+    "basis": "editorial",
+    "notes": {
+      "en": "Opt-in and US-only at launch; may change which images get clicks.",
+      "de": "Zum Start optional und nur in den USA; kann verändern, welche Bilder Klicks erhalten."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://blogs.bing.com/search/2026/5/A-Smarter-Way-to-Explore-Images-Has-Come-to-Bing/",
+      "publisher": "Microsoft Bing Blogs",
+      "title": "A Smarter Way to Explore Images Has Come to Bing",
+      "type": "official",
+      "published": "2026-05-21",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://www.seroundtable.com/bing-new-ai-image-search-41094.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Microsoft Bing Tests New AI Image Search",
+      "type": "news",
+      "published": "2026-03-23",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "tags": [
+    "image-search"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

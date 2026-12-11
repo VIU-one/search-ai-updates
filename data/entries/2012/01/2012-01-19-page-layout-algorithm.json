@@ -1,0 +1,70 @@
+{
+  "id": "2012-01-19-page-layout-algorithm",
+  "kind": "official_update",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "official",
+  "name": "Page layout algorithm",
+  "aka": [
+    "Top heavy update",
+    "Page layout update"
+  ],
+  "summary": {
+    "en": "Algorithm change that lowers the rankings of pages with little visible content above the fold, for example when the top of the page is dominated by ads. Google said normal ad placement was not affected and that the change noticeably affected less than 1% of searches globally.",
+    "de": "Algorithmus-Änderung, die Seiten mit wenig sichtbarem Inhalt im sofort sichtbaren Bereich abwertet, etwa wenn Werbung den oberen Seitenbereich dominiert. Normale Anzeigenplatzierung war laut Google nicht betroffen; spürbar betroffen waren weniger als 1 % der Suchanfragen weltweit."
+  },
+  "update_types": [
+    "page_experience",
+    "content_quality"
+  ],
+  "systems": [
+    "page-layout"
+  ],
+  "start": "2012-01-19",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global",
+    "share_of_queries": "<1% of searches globally"
+  },
+  "impact": {
+    "score": 2,
+    "confidence": "low",
+    "basis": "ranking_volatility",
+    "notes": {
+      "en": "Small reach by Google's numbers, but clear losses for ad-heavy sites.",
+      "de": "Laut Google geringe Reichweite, aber klare Verluste für werbelastige Websites."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://developers.google.com/search/blog/2012/01/page-layout-algorithm-improvement",
+      "publisher": "Google Search Central Blog",
+      "title": "Page layout algorithm improvement",
+      "type": "official",
+      "published": "2012-01-19",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "related": [
+    "2012-10-09-page-layout-update-2"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

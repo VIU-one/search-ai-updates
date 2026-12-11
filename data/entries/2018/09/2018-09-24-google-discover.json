@@ -1,0 +1,76 @@
+{
+  "id": "2018-09-24-google-discover",
+  "kind": "official_update",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "official",
+  "name": "Google Feed relaunched as Google Discover",
+  "aka": [
+    "Google Feed"
+  ],
+  "summary": {
+    "en": "Google renamed its personalised content feed (introduced in 2017 and used by over 800 million people a month) to Google Discover, gave it a new design with topic headers and more controls, and announced it for the mobile google.com homepage. It became a separate traffic source for publishers.",
+    "de": "Google benannte seinen personalisierten Content-Feed (2017 eingeführt, monatlich von über 800 Millionen Menschen genutzt) in Google Discover um, gab ihm ein neues Design mit Themen-Überschriften und mehr Steuerungsmöglichkeiten und kündigte ihn für die mobile google.com-Startseite an. Er wurde zu einer eigenen Traffic-Quelle für Publisher."
+  },
+  "update_types": [
+    "discover",
+    "product_launch"
+  ],
+  "start": "2018-09-24",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "discover"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 2,
+    "confidence": "medium",
+    "basis": "editorial",
+    "affected_verticals": [
+      "news_publishing"
+    ],
+    "notes": {
+      "en": "Created a large, query-less traffic channel that became important for news and lifestyle publishers.",
+      "de": "Schuf einen großen Traffic-Kanal ohne Suchanfrage, der für News- und Lifestyle-Publisher wichtig wurde."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://blog.google/products/search/introducing-google-discover/",
+      "publisher": "Google Blog",
+      "title": "Introducing Google Discover",
+      "type": "official",
+      "published": "2018-09-24",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://blog.google/products/search/improving-search-next-20-years/",
+      "publisher": "Google Blog",
+      "title": "Improving Search for the next 20 years",
+      "type": "official",
+      "published": "2018-09-24",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "related": [
+    "2018-09-24-google-images-ranking-update"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

@@ -1,0 +1,79 @@
+{
+  "id": "2011-05-09-panda-2-1",
+  "kind": "official_update",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "confirmed_later",
+  "name": "Panda update 2.1",
+  "aka": [
+    "Panda 2.1",
+    "Panda #3"
+  ],
+  "summary": {
+    "en": "Minor update to the Panda algorithm around 9–10 May 2011. Webmasters first suspected a 'Panda 3.0', but Google said it was only a small change, far smaller than Panda 2.0, and did not give a share of affected queries.",
+    "de": "Kleines Update des Panda-Algorithmus um den 9./10. Mai 2011. Webmaster vermuteten zunächst ein „Panda 3.0“, Google sprach aber von einer kleinen Änderung, deutlich kleiner als Panda 2.0, ohne Anteil betroffener Suchanfragen zu nennen."
+  },
+  "update_types": [
+    "content_quality"
+  ],
+  "systems": [
+    "panda"
+  ],
+  "start": "2011-05-09",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": [
+      "en"
+    ],
+    "share_of_queries": null
+  },
+  "impact": {
+    "score": 2,
+    "confidence": "low",
+    "basis": "ranking_volatility",
+    "notes": {
+      "en": "Forum reports of renewed movement; Google called it minor.",
+      "de": "Forenberichte über erneute Bewegung; Google nannte es klein."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://searchengineland.com/its-panda-update-2-not-3-google-says-76508",
+      "publisher": "Search Engine Land (Google statement)",
+      "title": "It's Panda Update 2.1, Not Panda 3.0, Google Says",
+      "type": "operator_rep",
+      "published": "2011-05-10",
+      "accessed": "2026-10-09"
+    },
+    {
+      "url": "https://www.seroundtable.com/google-panda-3-13379.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Google Panda Undergoing Another Update? 3.0",
+      "type": "news",
+      "published": null,
+      "accessed": "2026-10-08"
+    }
+  ],
+  "related": [
+    "2011-04-11-panda-2-0",
+    "2011-06-16-panda-2-2"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-09"
+  }
+}

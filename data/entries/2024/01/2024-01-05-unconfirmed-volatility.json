@@ -1,0 +1,80 @@
+{
+  "id": "2024-01-05-unconfirmed-volatility",
+  "kind": "unconfirmed_update",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "unconfirmed",
+  "name": "Unconfirmed ranking volatility (January 2024)",
+  "summary": {
+    "en": "January 2024 saw several unannounced ranking swings in Google Search: on 5–6 January, on 9–10 January and around 23–24 January. The late-January wave brought very heavy forum chatter about traffic drops, while among the trackers mainly Semrush and later Mozcast rose. Google did not confirm an update.",
+    "de": "Im Januar 2024 gab es mehrere unangekündigte Ranking-Schwankungen in der Google-Suche: am 5./6. Januar, am 9./10. Januar und um den 23./24. Januar. Die Welle Ende Januar brachte sehr viele Forenberichte über Traffic-Verluste, während bei den Trackern vor allem Semrush und später Mozcast anstiegen. Google bestätigte kein Update."
+  },
+  "update_types": [
+    "other"
+  ],
+  "start": "2024-01-05",
+  "end": "2024-01-24",
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 2,
+    "confidence": "medium",
+    "basis": "ranking_volatility",
+    "notes": {
+      "en": "Repeated tracker spikes and strong community reports, but the trackers did not agree uniformly on the late-January wave.",
+      "de": "Wiederholte Tracker-Ausschläge und viele Community-Berichte, die Tracker stimmten bei der Welle Ende Januar aber nicht einheitlich überein."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.seroundtable.com/google-search-volatility-friday-january-5th-36676.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Google Search Algorithmic Volatility Friday On January 5th & Saturday 6th",
+      "type": "news",
+      "published": "2024-01-08",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://www.seroundtable.com/google-search-algorithm-ranking-volatility-36698.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Mid-Week Google Search Algorithm Ranking Volatility January 9th & 10th",
+      "type": "news",
+      "published": "2024-01-10",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://www.seroundtable.com/google-search-ranking-update-brewing-36779.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "A Google Search Ranking Update Brewing Around January 23rd & 24th?",
+      "type": "news",
+      "published": "2024-01-24",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "related": [
+    "2024-02-14-unconfirmed-volatility"
+  ],
+  "tags": [
+    "seroundtable"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

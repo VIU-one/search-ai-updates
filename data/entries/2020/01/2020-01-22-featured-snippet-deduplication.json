@@ -1,0 +1,86 @@
+{
+  "id": "2020-01-22-featured-snippet-deduplication",
+  "kind": "official_update",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "official",
+  "name": "Featured snippet deduplication",
+  "aka": [
+    "Featured snippet dedup"
+  ],
+  "summary": {
+    "en": "From 22 January 2020 a URL shown in the featured snippet was no longer repeated as a regular result on the first page, so the snippet counts as one of the ten web listings. The change applied globally; Top Stories and similar features were not deduplicated.",
+    "de": "Seit dem 22. Januar 2020 wird eine URL, die im Featured Snippet erscheint, nicht mehr zusätzlich als normales Ergebnis auf Seite eins angezeigt; das Snippet zählt damit als eines der zehn Web-Ergebnisse. Die Änderung galt weltweit; Top Stories und ähnliche Features wurden nicht dedupliziert."
+  },
+  "update_types": [
+    "serp_features"
+  ],
+  "start": "2020-01-22",
+  "end": "2020-01-22",
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 2,
+    "confidence": "medium",
+    "basis": "ranking_volatility",
+    "notes": {
+      "en": "Rankings of featured URLs shifted visibly in rank trackers and many sites reassessed whether featured snippets were worth keeping.",
+      "de": "Die Positionen von Featured-Snippet-URLs verschoben sich in Rank-Trackern sichtbar, und viele Websites prüften neu, ob sich Featured Snippets lohnen."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://twitter.com/dannysullivan/status/1220094125480919040",
+      "publisher": "Danny Sullivan, Google (X)",
+      "title": "Danny Sullivan on featured snippet deduplication",
+      "type": "operator_rep",
+      "published": "2020-01-22",
+      "accessed": "2026-10-08",
+      "quote": "If a web page listing is elevated into the featured snippet position, we no longer repeat the listing in the search results."
+    },
+    {
+      "url": "https://twitter.com/searchliaison/status/1220403697173221376",
+      "publisher": "Google SearchLiaison (X)",
+      "title": "Google SearchLiaison on deduplication",
+      "type": "official",
+      "published": "2020-01-23",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://www.seroundtable.com/google-featured-snippet-deduplication-change-summary-28921.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Google Featured Snippet Deduplication Change Summary",
+      "type": "news",
+      "published": null,
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://searchengineland.com/listings-that-earn-featured-snippets-will-not-repeat-on-the-first-page-of-google-search-328089",
+      "publisher": "Search Engine Land",
+      "title": "Listings that earn featured snippets will not repeat on the first page of Google search",
+      "type": "news",
+      "published": "2020-01-22",
+      "accessed": "2026-10-09"
+    }
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-09"
+  }
+}

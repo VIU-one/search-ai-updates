@@ -1,0 +1,70 @@
+{
+  "id": "2026-07-14-chatgpt-crawler-user-agent-docs",
+  "kind": "announcement",
+  "engines": [
+    "chatgpt"
+  ],
+  "confirmation": "official",
+  "name": "OpenAI crawler documentation update (user agent versions)",
+  "summary": {
+    "en": "OpenAI clarified in its crawler documentation that the version number in its bots' user-agent strings may change and that robots.txt may be fetched with a user-agent string carrying an additional robots.txt marker.",
+    "de": "OpenAI stellte in der Crawler-Dokumentation klar, dass sich die Versionsnummer in den User-Agent-Strings seiner Bots ändern kann und robots.txt mit einem User-Agent-String mit zusätzlichem robots.txt-Kennzeichen abgerufen werden kann."
+  },
+  "update_types": [
+    "crawler_bots"
+  ],
+  "start": "2026-07-14",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "ai_answers"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 0,
+    "confidence": "medium",
+    "basis": "editorial",
+    "notes": {
+      "en": "Relevant for bot detection and log analysis, not for visibility.",
+      "de": "Relevant für Bot-Erkennung und Logfile-Analyse, nicht für die Sichtbarkeit."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://developers.openai.com/api/docs/bots",
+      "publisher": "OpenAI",
+      "title": "Overview of OpenAI Crawlers",
+      "type": "official",
+      "published": null,
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://www.seroundtable.com/openai-crawlers-user-agent-string-41649.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "OpenAI Clarifies Its Crawlers Can Update Its User Agent String",
+      "type": "news",
+      "published": "2026-07-14",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "tags": [
+    "crawler",
+    "user-agent"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

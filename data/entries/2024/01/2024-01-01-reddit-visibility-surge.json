@@ -1,0 +1,78 @@
+{
+  "id": "2024-01-01-reddit-visibility-surge",
+  "kind": "observation",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "unconfirmed",
+  "name": "Reddit's visibility surge in Google Search (2024)",
+  "summary": {
+    "en": "Throughout 2024 Reddit became one of the most visible domains in Google's US results, continuing a rise that began in 2023 and drawing complaints that forum threads displaced specialist publishers. SISTRIX data later showed the domain's visibility peaking in October 2025 and trending down in 2026.",
+    "de": "Im Laufe des Jahres 2024 wurde Reddit zu einer der sichtbarsten Domains in Googles US-Ergebnissen – Fortsetzung eines Anstiegs aus 2023, begleitet von Kritik, dass Forenthreads spezialisierte Publisher verdrängten. SISTRIX-Daten zeigten später einen Höhepunkt der Sichtbarkeit im Oktober 2025 und einen Abwärtstrend 2026."
+  },
+  "update_types": [
+    "other"
+  ],
+  "start": "2024-01-01",
+  "end": "2024-12-31",
+  "date_precision": "year",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "forums_ugc"
+    ],
+    "languages": [
+      "en"
+    ],
+    "regions": [
+      "US"
+    ]
+  },
+  "impact": {
+    "score": null,
+    "confidence": "medium",
+    "basis": "editorial",
+    "notes": {
+      "en": "A gradual, year-long shift rather than a volatility event, so no score; matters for queries where forum results compete with publishers.",
+      "de": "Eine allmähliche, ganzjährige Verschiebung statt eines Volatilitätsereignisses, daher kein Score; relevant für Suchanfragen, bei denen Foren mit Publishern konkurrieren."
+    },
+    "affected_verticals": [
+      "forums_ugc",
+      "small_publishers"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.sistrix.com/blog/reddit-domain-analysis/",
+      "publisher": "SISTRIX",
+      "title": "Reddit Domain Performance Analysis – Growth, AI Exposure, Competitors, and Stability",
+      "type": "tool",
+      "published": "2024-02-19",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://www.searchenginejournal.com/does-google-favor-ugc-reddit-leads-in-search-growth-study/538145/",
+      "publisher": "Search Engine Journal",
+      "title": "Does Google Favor UGC? Reddit Leads In Search Growth [STUDY]",
+      "type": "news",
+      "published": null,
+      "accessed": "2026-10-08"
+    }
+  ],
+  "tags": [
+    "reddit",
+    "ugc"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

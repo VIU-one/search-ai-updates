@@ -1,0 +1,72 @@
+{
+  "id": "2025-06-16-ai-mode-in-search-console",
+  "kind": "announcement",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "official",
+  "name": "AI Mode data counted in Search Console",
+  "summary": {
+    "en": "Google documented that clicks, impressions and positions from AI Mode count towards the totals of the Search Console Performance report (search type 'Web'), without a separate filter at the time.",
+    "de": "Google dokumentierte, dass Klicks, Impressionen und Positionen aus AI Mode in die Gesamtwerte des Search-Console-Leistungsberichts (Suchtyp „Web“) einfließen – damals ohne eigenen Filter."
+  },
+  "update_types": [
+    "search_console",
+    "ai_search"
+  ],
+  "start": "2025-06-16",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "search_console",
+      "ai_mode"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": null,
+    "confidence": "medium",
+    "basis": "editorial",
+    "notes": {
+      "en": "Reporting change: AI Mode traffic is mixed into existing Performance totals, which can shift impressions, CTR and position.",
+      "de": "Reporting-Änderung: AI-Mode-Traffic fließt in bestehende Leistungs-Summen ein, was Impressionen, CTR und Position verschieben kann."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://developers.google.com/search/updates",
+      "publisher": "Google Search Central",
+      "title": "Latest Google Search Documentation Updates",
+      "type": "official",
+      "published": "2025-06-16",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://www.searchenginejournal.com/google-adds-ai-mode-traffic-to-search-console-reports/549089/",
+      "publisher": "Search Engine Journal",
+      "title": "Google Adds AI Mode Traffic To Search Console Reports",
+      "type": "news",
+      "published": "2025-06-16",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "tags": [
+    "ai-mode",
+    "performance-report"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

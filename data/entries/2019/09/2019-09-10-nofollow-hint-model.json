@@ -1,0 +1,58 @@
+{
+  "id": "2019-09-10-nofollow-hint-model",
+  "kind": "announcement",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "official",
+  "name": "nofollow becomes a hint; sponsored and ugc attributes introduced",
+  "summary": {
+    "en": "Google introduced the rel=\"sponsored\" and rel=\"ugc\" link attributes and announced that nofollow, sponsored and ugc would be treated as hints rather than directives for ranking. For crawling and indexing the hint model took effect on 1 March 2020.",
+    "de": "Google führte die Link-Attribute rel=\"sponsored\" und rel=\"ugc\" ein und kündigte an, nofollow, sponsored und ugc beim Ranking als Hinweise statt als verbindliche Anweisungen zu behandeln. Für Crawling und Indexierung galt das Hint-Modell ab dem 1. März 2020."
+  },
+  "update_types": [
+    "webspam_links"
+  ],
+  "start": "2019-09-10",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "announced",
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": null,
+    "confidence": "low",
+    "basis": "editorial"
+  },
+  "sources": [
+    {
+      "url": "https://developers.google.com/search/blog/2019/09/evolving-nofollow-new-ways-to-identify",
+      "publisher": "Google Search Central Blog",
+      "title": "Evolving \"nofollow\" – new ways to identify the nature of links",
+      "type": "official",
+      "published": "2019-09-10",
+      "accessed": "2026-10-08",
+      "quote": "All the link attributes— sponsored , ugc , and nofollow —are treated as hints about which links to consider or exclude within Search."
+    }
+  ],
+  "tags": [
+    "nofollow"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

@@ -1,0 +1,106 @@
+{
+  "id": "2022-12-05-december-2022-helpful-content-update",
+  "kind": "official_update",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "official",
+  "name": "December 2022 helpful content update",
+  "aka": [
+    "HCU"
+  ],
+  "summary": {
+    "en": "Second helpful content update, rolled out December 5, 2022 to January 12, 2023. It improved the classifier and extended the helpful content system from English to content in all languages globally.",
+    "de": "Zweites Helpful Content Update, ausgerollt vom 5. Dezember 2022 bis 12. Januar 2023. Es verbesserte den Klassifikator und weitete das Helpful-Content-System von Englisch auf Inhalte in allen Sprachen aus."
+  },
+  "update_types": [
+    "helpful_content"
+  ],
+  "systems": [
+    "helpful-content-system"
+  ],
+  "start": "2022-12-05",
+  "end": "2023-01-12",
+  "start_time": "2022-12-05T08:00:00Z",
+  "end_time": "2023-01-12T08:00:00Z",
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global",
+    "share_of_queries": null
+  },
+  "impact": {
+    "score": 1,
+    "confidence": "low",
+    "basis": "ranking_volatility",
+    "affected_verticals": [
+      "all"
+    ],
+    "notes": {
+      "en": "RankRanger saw less volatility than in the first helpful content update and Semrush later rated it clearly less impactful than the September 2023 update; it overlapped with the link spam update and the holidays.",
+      "de": "RankRanger sah weniger Volatilität als beim ersten Helpful Content Update, Semrush stufte es später als deutlich schwächer ein als das Update vom September 2023; es überschnitt sich mit dem Link Spam Update und den Feiertagen."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://status.search.google.com/incidents/XMdX5PmbMvKW4fv3CRvn",
+      "publisher": "Google Search Status Dashboard",
+      "title": "December 2022 helpful content update",
+      "type": "official",
+      "published": "2022-12-05",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://developers.google.com/search/updates/helpful-content-update",
+      "publisher": "Google Search Central",
+      "title": "Google Search's helpful content system and your website",
+      "type": "official",
+      "published": null,
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://searchengineland.com/ranking-data-during-the-december-2022-google-helpful-content-update-and-link-spam-update-390620",
+      "publisher": "Search Engine Land",
+      "title": "Ranking data during the December 2022 Google helpful content update and link spam update",
+      "type": "news",
+      "published": "2022-12-20",
+      "accessed": "2026-10-09"
+    }
+  ],
+  "status_incident": {
+    "provider": "google_search_status",
+    "id": "XMdX5PmbMvKW4fv3CRvn",
+    "url": "https://status.search.google.com/incidents/XMdX5PmbMvKW4fv3CRvn"
+  },
+  "status_updates": [
+    {
+      "time": "2023-03-22T13:48:00Z",
+      "status": "Informational",
+      "text": "Released the December 2022 helpful content update <https://developers.google.com/search/updates/helpful-content-update>, which improves our classifier and works across content globally in all languages."
+    },
+    {
+      "time": "2023-03-22T13:49:00Z",
+      "status": "Informational",
+      "text": "The rollout was complete as of January 12, 2023"
+    }
+  ],
+  "related": [
+    "2022-12-14-december-2022-link-spam-update"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-09"
+  }
+}

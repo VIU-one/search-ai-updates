@@ -1,0 +1,69 @@
+{
+  "id": "2026-07-24-claude-opus-5",
+  "kind": "official_update",
+  "engines": [
+    "claude"
+  ],
+  "confirmation": "official",
+  "name": "Claude Opus 5",
+  "summary": {
+    "en": "Anthropic released Claude Opus 5, which it says comes close to Claude Fable 5 at half the price. It became the default model on the Max plan and is available in claude.ai, Claude Code and Cowork, with flagged cyber requests falling back to Opus 4.8.",
+    "de": "Anthropic veröffentlichte Claude Opus 5, das laut Anthropic nahe an Claude Fable 5 heranreicht, zum halben Preis. Es wurde Standardmodell im Max-Tarif und ist in claude.ai, Claude Code und Cowork verfügbar; markierte Cyber-Anfragen fallen auf Opus 4.8 zurück."
+  },
+  "update_types": [
+    "model_release"
+  ],
+  "start": "2026-07-24",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "ai_answers"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": null,
+    "confidence": "low",
+    "basis": "editorial",
+    "notes": {
+      "en": "Model mainly for paid plans; no public data on changed answers or citations, so no score.",
+      "de": "Modell vor allem für zahlende Tarife; keine öffentlichen Daten zu veränderten Antworten oder Quellenangaben, daher kein Score."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.anthropic.com/news/claude-opus-5",
+      "publisher": "Anthropic",
+      "title": "Introducing Claude Opus 5",
+      "type": "official",
+      "published": "2026-07-24",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://support.claude.com/en/articles/12138966-release-notes",
+      "publisher": "Claude Help Center (Anthropic)",
+      "title": "Release notes",
+      "type": "official",
+      "published": "2026-07-24",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "tags": [
+    "claude-opus-5"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

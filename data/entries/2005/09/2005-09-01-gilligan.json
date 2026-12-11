@@ -1,0 +1,72 @@
+{
+  "id": "2005-09-01-gilligan",
+  "kind": "observation",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "denied",
+  "name": "'Gilligan' update (false alarm)",
+  "aka": [
+    "Gilligan"
+  ],
+  "summary": {
+    "en": "In early September 2005 WebmasterWorld members declared an update named 'Gilligan'. Matt Cutts replied that there had been no substantial algorithm change and that only backlink and PageRank data had become visible again; the forum later called it a false alarm.",
+    "de": "Anfang September 2005 riefen WebmasterWorld-Mitglieder ein Update namens „Gilligan“ aus. Matt Cutts entgegnete, es habe keine wesentliche Algorithmus-Änderung gegeben, lediglich Backlink- und PageRank-Daten seien wieder sichtbar geworden; das Forum sprach später von einem Fehlalarm."
+  },
+  "update_types": [
+    "other"
+  ],
+  "start": "2005-09-01",
+  "end": null,
+  "date_precision": "month",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "share_of_queries": null
+  },
+  "impact": {
+    "score": 0,
+    "confidence": "low",
+    "basis": "editorial",
+    "notes": {
+      "en": "Google denied an algorithm change; visible PageRank/backlink data was updated.",
+      "de": "Google bestritt eine Algorithmus-Änderung; aktualisiert wurden sichtbare PageRank- und Backlink-Daten."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.mattcutts.com/blog/whats-an-update/",
+      "publisher": "Matt Cutts (Google), mattcutts.com",
+      "title": "What's an update?",
+      "type": "operator_rep",
+      "published": "2005-09-08",
+      "accessed": "2026-10-08",
+      "quote": "Technically Update Gilligan is just backlink/PageRank data becoming visible once more, not a real update."
+    },
+    {
+      "url": "https://www.toprankmarketing.com/blog/google-update-gilligan-or-not/",
+      "publisher": "TopRank Marketing",
+      "title": "Google Update Gilligan – Or Not",
+      "type": "news",
+      "published": null,
+      "accessed": "2026-10-08"
+    }
+  ],
+  "tags": [
+    "historic"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

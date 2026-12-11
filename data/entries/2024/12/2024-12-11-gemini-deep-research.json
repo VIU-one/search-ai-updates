@@ -1,0 +1,67 @@
+{
+  "id": "2024-12-11-gemini-deep-research",
+  "kind": "official_update",
+  "engines": [
+    "gemini"
+  ],
+  "confirmation": "official",
+  "name": "Gemini Deep Research launches",
+  "summary": {
+    "en": "Google launched Deep Research for Gemini Advanced subscribers (English, desktop and mobile web): Gemini drafts a research plan, runs many web searches, browses pages and writes a report with links to the original sources. It later came to free users and more languages.",
+    "de": "Google startete Deep Research für Gemini-Advanced-Abonnenten (Englisch, Desktop und mobiles Web): Gemini erstellt einen Rechercheplan, führt viele Websuchen aus, ruft Seiten auf und schreibt einen Bericht mit Links zu den Originalquellen. Später kam die Funktion zu kostenlosen Nutzern und weiteren Sprachen."
+  },
+  "update_types": [
+    "product_launch",
+    "retrieval_source",
+    "citation_behavior"
+  ],
+  "start": "2024-12-11",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "ai_answers",
+      "ai_browser"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": [
+      "en"
+    ],
+    "regions": "global"
+  },
+  "impact": {
+    "score": 1,
+    "confidence": "low",
+    "basis": "editorial",
+    "notes": {
+      "en": "Reports cite many sources, but users rarely click through; mainly increases page fetches by Google for user-triggered research.",
+      "de": "Berichte zitieren viele Quellen, Nutzer klicken aber selten durch; vor allem mehr Seitenabrufe durch Google für nutzerausgelöste Recherchen."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://blog.google/products/gemini/google-gemini-deep-research/",
+      "publisher": "The Keyword (Google blog)",
+      "title": "Try Deep Research and our new experimental model in Gemini, your AI assistant",
+      "type": "official",
+      "published": "2024-12-11",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "tags": [
+    "deep-research",
+    "agentic"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

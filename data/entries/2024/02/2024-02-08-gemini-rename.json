@@ -1,0 +1,79 @@
+{
+  "id": "2024-02-08-gemini-rename",
+  "kind": "official_update",
+  "engines": [
+    "gemini"
+  ],
+  "confirmation": "official",
+  "name": "Bard is now Gemini",
+  "aka": [
+    "Bard rebrand"
+  ],
+  "summary": {
+    "en": "Google renamed Bard to Gemini, launched the paid tier Gemini Advanced with Gemini Ultra 1.0 and released a Gemini app for Android (and Gemini inside the Google app on iOS). bard.google.com redirects to gemini.google.com, which matters for referral attribution in analytics.",
+    "de": "Google benannte Bard in Gemini um, startete das kostenpflichtige Gemini Advanced mit Gemini Ultra 1.0 und veröffentlichte eine Gemini-App für Android (und Gemini in der Google-App für iOS). bard.google.com leitet auf gemini.google.com weiter, was für die Referral-Zuordnung in Analytics relevant ist."
+  },
+  "update_types": [
+    "product_launch",
+    "model_release"
+  ],
+  "start": "2024-02-08",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "ai_answers"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 1,
+    "confidence": "medium",
+    "basis": "editorial",
+    "notes": {
+      "en": "Mainly a rebrand; analytics referrers change from bard.google.com to gemini.google.com.",
+      "de": "Vor allem ein Rebranding; der Referrer in Analytics wechselt von bard.google.com zu gemini.google.com."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://blog.google/products-and-platforms/products/gemini/bard-gemini-advanced-app/",
+      "publisher": "The Keyword (Google blog)",
+      "title": "Bard is now Gemini: Try Ultra 1.0 and a new mobile app today",
+      "type": "official",
+      "published": "2024-02-08",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://blog.google/intl/de-de/unternehmen/technologie/bard-gemini-advanced-app/",
+      "publisher": "The Keyword (Google blog, Deutschland)",
+      "title": "Bard heißt jetzt Gemini: Freut euch auf Ultra 1.0 und die neue App",
+      "type": "official",
+      "published": "2024-02-08",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "related": [
+    "2023-12-06-gemini-bard-gemini-pro"
+  ],
+  "tags": [
+    "bard",
+    "gemini-advanced",
+    "rebrand",
+    "referrer"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

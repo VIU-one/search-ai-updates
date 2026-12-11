@@ -1,0 +1,71 @@
+{
+  "id": "2024-05-13-chatgpt-gpt-4o-default",
+  "kind": "official_update",
+  "engines": [
+    "chatgpt"
+  ],
+  "confirmation": "official",
+  "name": "GPT-4o in ChatGPT",
+  "summary": {
+    "en": "OpenAI introduced GPT-4o and made it the default model in ChatGPT, including for free users, who thereby also gained access to web browsing, file uploads and GPTs with usage limits.",
+    "de": "OpenAI stellte GPT-4o vor und machte es zum Standardmodell in ChatGPT, auch für kostenlose Nutzer, die damit (mit Nutzungslimits) auch Zugriff auf Web-Browsing, Datei-Uploads und GPTs erhielten."
+  },
+  "update_types": [
+    "model_release",
+    "retrieval_source"
+  ],
+  "start": "2024-05-13",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "ai_answers"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 2,
+    "confidence": "medium",
+    "basis": "editorial",
+    "notes": {
+      "en": "Brought web access with links to the free tier for the first time, broadening the audience that could click through to sources.",
+      "de": "Brachte Webzugriff mit Links erstmals in die Gratis-Version und vergrößerte so die Nutzergruppe, die auf Quellen klicken konnte."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://openai.com/index/hello-gpt-4o/",
+      "publisher": "OpenAI",
+      "title": "Hello GPT-4o",
+      "type": "official",
+      "published": "2024-05-13",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+      "publisher": "OpenAI Help Center",
+      "title": "ChatGPT release notes: Introducing GPT-4o",
+      "type": "official",
+      "published": "2024-05-13",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "tags": [
+    "gpt-4o",
+    "default-model"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

@@ -1,0 +1,108 @@
+{
+  "id": "2022-09-20-september-2022-product-reviews-update",
+  "kind": "official_update",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "official",
+  "name": "September 2022 product reviews update",
+  "summary": {
+    "en": "Fifth product reviews update, rolled out September 20–26, 2022, for English-language product reviews. It ran in parallel with the final week of the September 2022 core update.",
+    "de": "Fünftes Product Reviews Update, ausgerollt vom 20. bis 26. September 2022 für englischsprachige Produkttests. Es lief parallel zur letzten Woche des September 2022 Core Updates."
+  },
+  "update_types": [
+    "reviews"
+  ],
+  "systems": [
+    "product-reviews-system"
+  ],
+  "start": "2022-09-20",
+  "end": "2022-09-26",
+  "start_time": "2022-09-20T07:00:00Z",
+  "end_time": "2022-09-26T07:00:00Z",
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "product_reviews",
+      "affiliate"
+    ],
+    "languages": [
+      "en"
+    ],
+    "regions": "global",
+    "share_of_queries": null
+  },
+  "impact": {
+    "score": 2,
+    "confidence": "low",
+    "basis": "ranking_volatility",
+    "affected_verticals": [
+      "product_reviews",
+      "affiliate",
+      "ecommerce"
+    ],
+    "notes": {
+      "en": "Effects are hard to separate from the concurrent core update; analysts reported movement from September 20 even on sites without review content.",
+      "de": "Die Wirkung lässt sich kaum vom gleichzeitigen Core Update trennen; Analysten sahen ab dem 20. September Bewegungen auch bei Websites ohne Testberichte."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://status.search.google.com/incidents/ZYwuBXDhkwaoop2V5epM",
+      "publisher": "Google Search Status Dashboard",
+      "title": "September 2022 product reviews update",
+      "type": "official",
+      "published": "2022-09-20",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://www.gsqi.com/marketing-blog/google-september-2022-broad-core-product-reviews-update/",
+      "publisher": "GSQi (Glenn Gabe)",
+      "title": "Google's September 2022 broad core and product reviews updates",
+      "type": "study",
+      "published": null,
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://www.amsive.com/insights/seo/winners-losers-of-the-september-2022-core-update-product-reviews-update/",
+      "publisher": "Amsive",
+      "title": "Winners & losers of the September 2022 core update & product reviews update",
+      "type": "study",
+      "published": null,
+      "accessed": "2026-10-08"
+    }
+  ],
+  "status_incident": {
+    "provider": "google_search_status",
+    "id": "ZYwuBXDhkwaoop2V5epM",
+    "url": "https://status.search.google.com/incidents/ZYwuBXDhkwaoop2V5epM"
+  },
+  "status_updates": [
+    {
+      "time": "2023-03-22T13:45:00Z",
+      "status": "Informational",
+      "text": "The rollout was complete as of September 26, 2022."
+    },
+    {
+      "time": "2023-03-22T13:45:00Z",
+      "status": "Informational",
+      "text": "Released the September 2022 product reviews update <https://developers.google.com/search/updates/product-reviews-update>. This update applies to English-language product reviews."
+    }
+  ],
+  "related": [
+    "2022-09-12-september-2022-core-update"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

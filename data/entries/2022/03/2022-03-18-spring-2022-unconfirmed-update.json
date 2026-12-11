@@ -1,0 +1,67 @@
+{
+  "id": "2022-03-18-spring-2022-unconfirmed-update",
+  "kind": "unconfirmed_update",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "unconfirmed",
+  "name": "Unconfirmed ranking update (Spring 2022)",
+  "aka": [
+    "Spring 2022 update"
+  ],
+  "summary": {
+    "en": "From 18 to 20 March 2022 SEOs reported large traffic swings and several trackers picked up strong movement. Asked about it, Google's Danny Sullivan said Google makes updates all the time but nobody knew of any broad, major update that weekend.",
+    "de": "Vom 18. bis 20. März 2022 meldeten SEOs starke Traffic-Schwankungen, und mehrere Tracker zeigten deutliche Bewegungen. Auf Nachfrage sagte Danny Sullivan von Google, man aktualisiere ständig, ein breites, größeres Update an diesem Wochenende sei aber niemandem bekannt."
+  },
+  "update_types": [
+    "other"
+  ],
+  "start": "2022-03-18",
+  "end": "2022-03-20",
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 2,
+    "confidence": "low",
+    "basis": "ranking_volatility",
+    "notes": {
+      "en": "Several trackers spiked and forum reports were strong, but Google indicated no broad update.",
+      "de": "Mehrere Tracker schlugen aus und die Forenberichte waren deutlich, Google sprach aber von keinem breiten Update."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.seroundtable.com/google-search-ranking-algorithm-update-spring-2022-33112.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Spring 2022 Google Search Ranking Algorithm Update",
+      "type": "news",
+      "published": "2022-03-20",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "related": [
+    "2022-03-23-march-2022-product-reviews-update"
+  ],
+  "tags": [
+    "seroundtable"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "id": "2009-10-15-bing-index-updates",
+  "kind": "observation",
+  "engines": [
+    "bing"
+  ],
+  "confirmation": "unconfirmed",
+  "name": "Bing index updates (October 2009)",
+  "summary": {
+    "en": "In mid-October 2009 Microsoft attributed Bing Webmaster Tools glitches to an update of the search index, and forum members saw Bing results alternating between two different sets. About a week later a further shift pushed some gaining sites back to pages two or three.",
+    "de": "Mitte Oktober 2009 führte Microsoft Fehler in den Bing Webmaster Tools auf ein Update des Suchindex zurück, und Forenmitglieder sahen in Bing abwechselnd zwei verschiedene Ergebnissätze. Etwa eine Woche später warf eine weitere Verschiebung einige Gewinner auf Seite zwei oder drei zurück."
+  },
+  "update_types": [
+    "core"
+  ],
+  "start": "2009-10-15",
+  "end": "2009-10-27",
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 1,
+    "confidence": "low",
+    "basis": "ranking_volatility",
+    "notes": {
+      "en": "Index refresh mentioned by Microsoft in a tooling context; ranking effects documented only by forum reports.",
+      "de": "Index-Update von Microsoft nur im Tool-Kontext erwähnt; Ranking-Effekte nur durch Forenberichte belegt."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.seroundtable.com/archives/020984.html",
+      "publisher": "Search Engine Roundtable",
+      "type": "news",
+      "published": "2009-10-20",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://www.seroundtable.com/archives/021020.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Yet Another Bing October 2009 Update?",
+      "type": "news",
+      "published": "2009-10-27",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "tags": [
+    "bing-ranking"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

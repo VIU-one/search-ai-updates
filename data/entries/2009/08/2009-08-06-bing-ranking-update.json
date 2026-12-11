@@ -1,0 +1,60 @@
+{
+  "id": "2009-08-06-bing-ranking-update",
+  "kind": "observation",
+  "engines": [
+    "bing"
+  ],
+  "confirmation": "unconfirmed",
+  "name": "Bing ranking update (August 2009)",
+  "summary": {
+    "en": "Less than two weeks after the July shift, WebmasterWorld members reported another broad change in Bing results; keyword-rich domains reportedly lost relevance. Microsoft did not comment.",
+    "de": "Weniger als zwei Wochen nach der Juli-Verschiebung meldeten WebmasterWorld-Mitglieder erneut breite Änderungen in den Bing-Ergebnissen; Keyword-Domains verloren angeblich an Relevanz. Microsoft äußerte sich nicht."
+  },
+  "update_types": [
+    "core"
+  ],
+  "start": "2009-08-06",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 1,
+    "confidence": "low",
+    "basis": "ranking_volatility",
+    "notes": {
+      "en": "Only a few forum reports; impact on Bing traffic unclear.",
+      "de": "Nur wenige Forenberichte; Auswirkung auf Bing-Traffic unklar."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.seroundtable.com/archives/020549.html",
+      "publisher": "Search Engine Roundtable",
+      "type": "news",
+      "published": "2009-08-06",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "tags": [
+    "bing-ranking"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

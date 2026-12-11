@@ -1,0 +1,78 @@
+{
+  "id": "2026-10-15-google-universal-cart",
+  "kind": "official_update",
+  "engines": [
+    "google",
+    "gemini"
+  ],
+  "confirmation": "official",
+  "name": "Universal Cart in Google Search and the Gemini app (US)",
+  "summary": {
+    "en": "On October 15, 2026 Google began rolling out Universal Cart in the US across Search and the Gemini app: a shopping cart that collects items from several retailers, tracks price drops, looks for promo codes and lets users check out with Google Pay or on the merchant's site. Search Engine Roundtable reports that it builds on the Universal Commerce Protocol; launch merchants include Nike, Sephora, Target and Walmart.",
+    "de": "Am 15. Oktober 2026 begann Google in den USA mit dem Rollout von Universal Cart in der Suche und der Gemini App: ein Warenkorb, der Artikel mehrerer Händler sammelt, Preissenkungen verfolgt, nach Gutscheincodes sucht und den Kauf per Google Pay oder auf der Händlerseite ermöglicht. Laut Search Engine Roundtable basiert er auf dem Universal Commerce Protocol; zu den Starthändlern gehören Nike, Sephora, Target und Walmart."
+  },
+  "update_types": [
+    "product_launch"
+  ],
+  "start": "2026-10-15",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "unknown",
+  "scope": {
+    "surfaces": [
+      "shopping",
+      "ai_answers"
+    ],
+    "verticals": [
+      "ecommerce"
+    ],
+    "languages": [
+      "en"
+    ],
+    "regions": [
+      "US"
+    ]
+  },
+  "impact": {
+    "score": null,
+    "confidence": "low",
+    "basis": "editorial",
+    "notes": {
+      "en": "US only. Relevant for merchants because product selection and checkout can happen inside Google's own surfaces; no data on usage.",
+      "de": "Nur USA. Für Händler relevant, weil Produktauswahl und Kaufabschluss innerhalb von Googles eigenen Oberflächen stattfinden können; Nutzungsdaten gibt es nicht."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://blog.google/products-and-platforms/products/shopping/universal-cart-launch/",
+      "publisher": "The Keyword (Google blog)",
+      "title": "An intelligent new shopping cart",
+      "type": "official",
+      "published": "2026-10-15",
+      "accessed": "2026-12-08",
+      "quote": "Today, Universal Cart is rolling out in the U.S. across Google Search and in the Gemini app."
+    },
+    {
+      "url": "https://www.seroundtable.com/universal-cart-google-search-42312.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Universal Cart Launches In Google Search (U.S.)",
+      "type": "news",
+      "published": "2026-10-15",
+      "accessed": "2026-12-08"
+    }
+  ],
+  "tags": [
+    "shopping",
+    "agentic-commerce",
+    "ucp"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-12-08"
+  },
+  "meta": {
+    "created": "2026-12-08",
+    "updated": "2026-12-08"
+  }
+}

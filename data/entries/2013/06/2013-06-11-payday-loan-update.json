@@ -1,0 +1,78 @@
+{
+  "id": "2013-06-11-payday-loan-update",
+  "kind": "official_update",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "official",
+  "name": "Spammy queries algorithm (Payday Loan update)",
+  "aka": [
+    "Payday Loan update",
+    "Payday Loan 1.0"
+  ],
+  "summary": {
+    "en": "Ranking update aimed at particularly spam-heavy query spaces such as payday loans and some pornographic queries. Matt Cutts said it would roll out over one to two months and affected about 0.3% of US queries, but up to about 4% of Turkish queries.",
+    "de": "Ranking-Update für besonders spamlastige Suchbereiche wie Kurzzeitkredite (Payday Loans) und bestimmte Porno-Suchen. Laut Matt Cutts sollte der Rollout ein bis zwei Monate dauern; betroffen waren etwa 0,3 % der US-Suchanfragen, bei türkischen Suchanfragen bis zu rund 4 %."
+  },
+  "update_types": [
+    "spam"
+  ],
+  "systems": [
+    "payday-loan"
+  ],
+  "start": "2013-06-11",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "finance"
+    ],
+    "regions": "global",
+    "share_of_queries": "~0.3% of US queries; up to ~4% in Turkish"
+  },
+  "impact": {
+    "score": 2,
+    "confidence": "low",
+    "basis": "ranking_volatility",
+    "affected_verticals": [
+      "finance"
+    ],
+    "notes": {
+      "en": "Small overall share, but strong reshuffles within the targeted spammy niches.",
+      "de": "Insgesamt kleiner Anteil, aber starke Umwälzungen in den betroffenen Spam-Nischen."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://twitter.com/mattcutts/status/344574964365672448",
+      "publisher": "Matt Cutts (Google) on Twitter",
+      "type": "operator_rep",
+      "published": "2013-06-11",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://www.seroundtable.com/google-pay-day-loan-spam-algo-16917.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Google Spam Algorithm For Spammy Queries: Pay Day Loans+",
+      "type": "news",
+      "published": "2013-06-12",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "related": [
+    "2014-05-17-payday-loan-2-0"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

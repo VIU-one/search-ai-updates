@@ -1,0 +1,83 @@
+{
+  "id": "2012-08-10-search-quality-86-changes",
+  "kind": "official_update",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "official",
+  "name": "Search quality highlights: 86 changes for June and July 2012",
+  "aka": [
+    "86-pack"
+  ],
+  "summary": {
+    "en": "Google's largest monthly change list, covering June and July 2012, focused on page quality: several launches to surface trusted high-quality content, new data for Panda, Panda's launch in Japanese and Korean, more consistent clustering of results from the same site, and sitelink and snippet changes.",
+    "de": "Googles bis dahin größte Änderungsliste für Juni und Juli 2012 drehte sich vor allem um Seitenqualität: mehrere Launches zur Hervorhebung vertrauenswürdiger, hochwertiger Inhalte, neue Daten für Panda, Pandas Start auf Japanisch und Koreanisch, einheitlichere Gruppierung von Ergebnissen derselben Website sowie Änderungen an Sitelinks und Snippets."
+  },
+  "update_types": [
+    "content_quality",
+    "serp_features"
+  ],
+  "systems": [
+    "panda"
+  ],
+  "start": "2012-08-10",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "share_of_queries": null
+  },
+  "impact": {
+    "score": 1,
+    "confidence": "low",
+    "basis": "editorial",
+    "notes": {
+      "en": "Retrospective list of many changes; the notable Panda items have their own entries.",
+      "de": "Rückblickende Liste vieler Änderungen; die wichtigen Panda-Punkte haben eigene Einträge."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://search.googleblog.com/2012/08/search-quality-highlights-86-changes.html",
+      "publisher": "Google Inside Search blog",
+      "title": "Search quality highlights: 86 changes for June and July",
+      "type": "official",
+      "published": "2012-08-10",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://searchengineland.com/googles-june-july-updates-130392",
+      "publisher": "Search Engine Land",
+      "title": "Google's June-July Updates: Site Clustering, Sitelinks Changes & Focus On Page Quality",
+      "type": "news",
+      "published": "2012-08-13",
+      "accessed": "2026-10-09"
+    },
+    {
+      "url": "https://www.seroundtable.com/google-search-quality-update-returns-15557.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Google Search Quality Updates For June & July 2012",
+      "type": "news",
+      "published": null,
+      "accessed": "2026-10-08"
+    }
+  ],
+  "related": [
+    "2012-07-17-panda-japanese-korean"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-09"
+  }
+}

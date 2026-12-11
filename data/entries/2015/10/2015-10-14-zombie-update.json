@@ -1,0 +1,78 @@
+{
+  "id": "2015-10-14-zombie-update",
+  "kind": "unconfirmed_update",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "unconfirmed",
+  "name": "Unconfirmed ranking update (mid-October 2015, \"Zombie\")",
+  "aka": [
+    "Zombie update",
+    "Halloween Zombie update"
+  ],
+  "summary": {
+    "en": "Between about 14 and 21 October 2015 webmasters reported unusual traffic swings (dubbed \"Zombie\" traffic) and most rank trackers showed spikes. Gary Illyes said Google does not confirm core ranking updates and that this may have been one.",
+    "de": "Zwischen etwa 14. und 21. Oktober 2015 meldeten Webmaster ungewöhnliche Traffic-Schwankungen („Zombie“-Traffic), und die meisten Rank-Tracker zeigten Ausschläge. Gary Illyes sagte, Google bestätige keine Core-Ranking-Updates, und dies könne eines gewesen sein."
+  },
+  "update_types": [
+    "core"
+  ],
+  "start": "2015-10-14",
+  "end": "2015-10-21",
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 2,
+    "confidence": "low",
+    "basis": "ranking_volatility",
+    "notes": {
+      "en": "Most trackers spiked and community chatter was high, though the cause stayed unclear alongside the slow Panda 4.2 rollout.",
+      "de": "Die meisten Tracker schlugen aus und es gab viel Diskussion, die Ursache blieb neben dem langsamen Panda-4.2-Rollout aber unklar."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.seroundtable.com/google-update-21059.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Google Update October 14/15th: ZOMBIE Update Or Panda Rolling?",
+      "type": "news",
+      "published": "2015-10-20",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://www.seroundtable.com/halloween-zombie-google-update-21076.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "More Signs Of The Google Halloween Zombie Update",
+      "type": "news",
+      "published": "2015-10-22",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://twitter.com/methode/status/657273952436408320",
+      "publisher": "Gary Illyes, Google (X)",
+      "title": "Gary Illyes on unconfirmed core ranking updates",
+      "type": "operator_rep",
+      "published": "2015-10-22",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

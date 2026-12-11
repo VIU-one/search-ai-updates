@@ -1,0 +1,70 @@
+{
+  "id": "2021-10-18-bing-indexnow-launch",
+  "kind": "official_update",
+  "engines": [
+    "bing"
+  ],
+  "confirmation": "official",
+  "name": "IndexNow launch",
+  "summary": {
+    "en": "Microsoft Bing and Yandex introduced IndexNow, an open protocol that lets sites ping participating search engines when URLs are added, updated or deleted; a ping to one engine is shared with all participants. CMS and CDN providers such as WordPress plugins, Cloudflare and Akamai announced support.",
+    "de": "Microsoft Bing und Yandex stellten IndexNow vor, ein offenes Protokoll, mit dem Websites teilnehmende Suchmaschinen über neue, geänderte oder gelöschte URLs informieren; eine Meldung an eine Suchmaschine wird mit allen Teilnehmern geteilt. CMS- und CDN-Anbieter wie WordPress-Plugins, Cloudflare und Akamai kündigten Unterstützung an."
+  },
+  "update_types": [
+    "indexing",
+    "crawling"
+  ],
+  "start": "2021-10-18",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 1,
+    "confidence": "medium",
+    "basis": "editorial",
+    "notes": {
+      "en": "Faster discovery in Bing and partner engines for adopting sites; no ranking change. Google does not participate.",
+      "de": "Schnellere Erkennung in Bing und Partner-Suchmaschinen für teilnehmende Websites; keine Ranking-Änderung. Google nimmt nicht teil."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://blogs.bing.com/webmaster/october-2021/IndexNow-Instantly-Index-your-web-content-in-Search-Engines",
+      "publisher": "Bing Webmaster Blog",
+      "title": "IndexNow – Instantly Index your web content in Search Engines",
+      "type": "official",
+      "published": "2021-10-18",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://www.akamai.com/blog/news/what-microsoft-bings-indexnow-means-for-cdn-users",
+      "publisher": "Akamai",
+      "title": "What Microsoft Bing's IndexNow Means for CDN Users",
+      "type": "news",
+      "published": "2021-10-18",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "tags": [
+    "indexnow"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

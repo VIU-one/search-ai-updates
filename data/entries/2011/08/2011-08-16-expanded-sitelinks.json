@@ -1,0 +1,63 @@
+{
+  "id": "2011-08-16-expanded-sitelinks",
+  "kind": "official_update",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "official",
+  "name": "Expanded sitelinks",
+  "aka": [
+    "Mega sitelinks"
+  ],
+  "summary": {
+    "en": "Google revamped sitelinks: for navigational queries the top result could show up to 12 sitelinks in a larger two-column layout with snippets, and sitelinks and other results from the same site were grouped more consistently. Brand queries thus filled much more of the results page with one site.",
+    "de": "Google überarbeitete die Sitelinks: Bei navigationalen Suchanfragen konnte das erste Ergebnis bis zu 12 Sitelinks in einem größeren zweispaltigen Layout mit Snippets zeigen, und Sitelinks und weitere Ergebnisse derselben Website wurden einheitlicher gruppiert. Markensuchen wurden damit deutlich stärker von einer Website ausgefüllt."
+  },
+  "update_types": [
+    "serp_features"
+  ],
+  "start": "2011-08-16",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "share_of_queries": null
+  },
+  "impact": {
+    "score": 1,
+    "confidence": "low",
+    "basis": "editorial",
+    "affected_verticals": [
+      "large_brands"
+    ],
+    "notes": {
+      "en": "Took more space for navigational queries; small effect on other sites' brand-query visibility.",
+      "de": "Mehr Platz bei navigationalen Suchanfragen; geringer Effekt auf die Sichtbarkeit anderer Websites bei Markensuchen."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://search.googleblog.com/2011/08/evolution-of-sitelinks-expanded-and.html",
+      "publisher": "Google Inside Search blog",
+      "title": "The evolution of sitelinks: expanded and improved",
+      "type": "official",
+      "published": "2011-08-16",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

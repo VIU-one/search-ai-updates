@@ -1,0 +1,62 @@
+{
+  "id": "2025-02-24-claude-3-7-sonnet",
+  "kind": "official_update",
+  "engines": [
+    "claude"
+  ],
+  "confirmation": "official",
+  "name": "Claude 3.7 Sonnet",
+  "summary": {
+    "en": "Anthropic released Claude 3.7 Sonnet, its first hybrid reasoning model, which can answer directly or use an extended thinking mode. It became available on all Claude plans including Free, with extended thinking limited to paid plans; Claude Code launched alongside as a developer preview.",
+    "de": "Anthropic veröffentlichte Claude 3.7 Sonnet, sein erstes hybrides Reasoning-Modell, das direkt antworten oder einen erweiterten Denkmodus nutzen kann. Es kam in alle Claude-Tarife einschließlich Free, der erweiterte Denkmodus nur in zahlenden Tarifen; parallel startete Claude Code als Entwickler-Vorschau."
+  },
+  "update_types": [
+    "model_release"
+  ],
+  "start": "2025-02-24",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "ai_answers"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 1,
+    "confidence": "low",
+    "basis": "editorial",
+    "notes": {
+      "en": "New default model for free users of the consumer app; no public AI visibility or referral data on changed citation patterns.",
+      "de": "Neues Standardmodell für Free-Nutzer der Consumer-App; keine öffentlichen Daten zu veränderten Zitationsmustern oder Referral-Traffic."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.anthropic.com/news/claude-3-7-sonnet",
+      "publisher": "Anthropic",
+      "title": "Claude 3.7 Sonnet and Claude Code",
+      "type": "official",
+      "published": "2025-02-24",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "tags": [
+    "claude-3-7-sonnet",
+    "reasoning"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

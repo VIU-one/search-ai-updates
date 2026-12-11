@@ -1,0 +1,65 @@
+{
+  "id": "2019-11-14-image-click-data-dropped",
+  "kind": "reporting_issue",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "official",
+  "name": "Search Console: image click data dropped",
+  "summary": {
+    "en": "Some image click data was lost between November 14 and 19, 2019, so image clicks and CTR can look lower for this period. Only reporting was affected.",
+    "de": "Zwischen dem 14. und 19. November 2019 gingen einige Klickdaten aus der Bildersuche verloren, Bild-Klicks und CTR können in diesem Zeitraum daher niedriger erscheinen. Betroffen war nur das Reporting."
+  },
+  "update_types": [
+    "search_console"
+  ],
+  "start": "2019-11-14",
+  "end": "2019-11-19",
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "search_console",
+      "images"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 1,
+    "confidence": "high",
+    "basis": "reporting_only",
+    "notes": {
+      "en": "Affects reporting, not rankings. Visible as a step, dip or jump in a specific report, filter or search appearance; site-wide totals barely move.",
+      "de": "Betrifft das Reporting, nicht die Rankings. Sichtbar als Sprung oder Delle in einem bestimmten Bericht, Filter oder einer Darstellungsform; die Gesamtwerte der Website ändern sich kaum."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://support.google.com/webmasters/answer/6211453?hl=en",
+      "publisher": "Google Search Console Help",
+      "title": "Data anomalies in Search Console",
+      "type": "official",
+      "published": null,
+      "accessed": "2026-10-08",
+      "archive_url": "https://web.archive.org/web/20201202195217/https://support.google.com/webmasters/answer/6211453?hl=en"
+    }
+  ],
+  "tags": [
+    "performance-report",
+    "logging-error",
+    "data-anomaly"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

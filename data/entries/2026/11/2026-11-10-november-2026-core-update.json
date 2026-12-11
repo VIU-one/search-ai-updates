@@ -1,0 +1,163 @@
+{
+  "id": "2026-11-10-november-2026-core-update",
+  "kind": "official_update",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "official",
+  "name": "November 2026 core update",
+  "summary": {
+    "en": "Google's third core update of 2026 rolled out globally in all languages from November 10 to 24, 2026 (14 days). Google called it a regular update meant to better surface relevant, satisfying content from all types of sites. Visibility data shows the main shifts from November 13; in Germany, price comparison and community sites lost while dictionaries, health and test portals gained.",
+    "de": "Das dritte Core Update 2026 wurde vom 10. bis 24. November 2026 weltweit in allen Sprachen ausgerollt (14 Tage). Google sprach von einem regulären Update, das relevante, zufriedenstellende Inhalte von allen Arten von Websites besser sichtbar machen soll. Sichtbarkeitsdaten zeigen die größten Verschiebungen ab dem 13. November; in Deutschland verloren Preisvergleichs- und Community-Seiten, während Wörterbücher, Gesundheits- und Testportale zulegten."
+  },
+  "update_types": [
+    "core"
+  ],
+  "start": "2026-11-10",
+  "start_time": "2026-11-10T18:06:00Z",
+  "end_time": "2026-11-24T14:03:00Z",
+  "end": "2026-11-24",
+  "rollout_status": "completed",
+  "status_updates": [
+    {
+      "time": "2026-11-10T18:07:10Z",
+      "status": "SERVICE_INFORMATION",
+      "text": "Released the November 2026 core update <https://developers.google.com/search/docs/appearance/core-updates>, which applies globally and to all languages. The rollout may take up to 2 weeks to complete."
+    },
+    {
+      "time": "2026-11-24T14:03:26Z",
+      "status": "AVAILABLE",
+      "text": "The rollout was complete as of November 24, 2026."
+    }
+  ],
+  "date_precision": "day",
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 3,
+    "confidence": "medium",
+    "basis": "ranking_volatility",
+    "affected_verticals": [
+      "forums_ugc",
+      "ecommerce",
+      "product_reviews",
+      "health"
+    ],
+    "notes": {
+      "en": "SISTRIX and SEO Südwest report large visibility shifts for well-known German domains between November 9 and 29 (for example gutefrage.net −33%, idealo −15%, DeepL +52%), and SISTRIX saw losses for reference sites, publishers and apparel brands in the UK. Volatility trackers were muted and partly unreliable because of Google's anti-scraping measures, so the score rests mainly on visibility-index analyses.",
+      "de": "SISTRIX und SEO Südwest berichten für bekannte deutsche Domains von großen Sichtbarkeitsverschiebungen zwischen dem 9. und 29. November (zum Beispiel gutefrage.net −33 %, idealo −15 %, DeepL +52 %); im Vereinigten Königreich sah SISTRIX Verluste bei Nachschlagewerken, Publishern und Modemarken. Volatilitäts-Tracker schlugen nur verhalten aus und waren wegen Googles Anti-Scraping-Maßnahmen teils unzuverlässig; der Score stützt sich daher vor allem auf Sichtbarkeitsanalysen."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://status.search.google.com/incidents/WLxcJyC6jMWMfryxsKMc",
+      "publisher": "Google Search Status Dashboard",
+      "title": "November 2026 core update",
+      "type": "official",
+      "published": "2026-11-10",
+      "accessed": "2026-12-08"
+    },
+    {
+      "url": "https://www.seroundtable.com/google-november-2026-core-update-42504.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Google November 2026 Core Update Is Rolling Out",
+      "type": "news",
+      "published": "2026-11-10",
+      "accessed": "2026-12-08",
+      "quote": "This is a regular update designed to better surface relevant, satisfying content for searchers from all types of sites."
+    },
+    {
+      "url": "https://www.searchenginejournal.com/google-november-2026-core-update/596614/",
+      "publisher": "Search Engine Journal",
+      "title": "Google's November 2026 Core Update Starts Rolling Out",
+      "type": "news",
+      "published": "2026-11-10",
+      "accessed": "2026-12-08"
+    },
+    {
+      "url": "https://www.seroundtable.com/google-november-2026-core-update-ranking-volatility-42543.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Google November 2026 Core Update Ranking Flux - What We're Seeing",
+      "type": "news",
+      "published": "2026-11-16",
+      "accessed": "2026-12-08"
+    },
+    {
+      "url": "https://www.seo-suedwest.de/11038-google-november-2026-core-update-bisherige-gewinner-und-verlierer.html",
+      "publisher": "SEO Südwest",
+      "title": "Google November 2026 Core Update: bisherige Gewinner und Verlierer",
+      "type": "news",
+      "published": "2026-11-18",
+      "accessed": "2026-12-08"
+    },
+    {
+      "url": "https://www.seroundtable.com/google-november-2026-core-update-done-42571.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Google November 2026 Core Update Has Completed Rolling Out - What Happened?",
+      "type": "news",
+      "published": "2026-11-24",
+      "accessed": "2026-12-08"
+    },
+    {
+      "url": "https://www.searchenginejournal.com/google-november-2026-core-update-complete/598751/",
+      "publisher": "Search Engine Journal",
+      "title": "Google Confirms November 2026 Core Update Is Complete",
+      "type": "news",
+      "published": "2026-11-24",
+      "accessed": "2026-12-08"
+    },
+    {
+      "url": "https://www.seo-suedwest.de/11049-google-november-2026-core-update-die-bilanz-mit-gewinnern-und-verlierern.html",
+      "publisher": "SEO Südwest",
+      "title": "Google November 2026 Core Update: die Bilanz mit Gewinnern und Verlierern",
+      "type": "news",
+      "published": "2026-11-25",
+      "accessed": "2026-12-08"
+    },
+    {
+      "url": "https://www.sistrix.de/news/google-november-core-update-2026/",
+      "publisher": "SISTRIX",
+      "title": "Google Core Update November 2026: Gewinner und Verlierer",
+      "type": "tool",
+      "published": "2026-11-29",
+      "accessed": "2026-12-08"
+    },
+    {
+      "url": "https://www.sistrix.com/blog/november-2026-core-update-radar-visibility-analysis/",
+      "publisher": "SISTRIX",
+      "title": "Google November 2026 Core Update: Information and Analysis",
+      "type": "tool",
+      "published": "2026-11-11",
+      "accessed": "2026-12-08"
+    }
+  ],
+  "status_incident": {
+    "provider": "google_search_status",
+    "id": "WLxcJyC6jMWMfryxsKMc",
+    "url": "https://status.search.google.com/incidents/WLxcJyC6jMWMfryxsKMc"
+  },
+  "related": [
+    "2026-11-24-december-2026-core-update",
+    "2026-10-16-unconfirmed-volatility",
+    "2026-09-01-google-anti-scraping-rank-trackers",
+    "2026-11-12-gemini-4-hydrogen-search",
+    "2026-11-09-generative-ai-report-logging-error"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-12-08"
+  },
+  "meta": {
+    "created": "2026-12-08",
+    "updated": "2026-12-08"
+  }
+}

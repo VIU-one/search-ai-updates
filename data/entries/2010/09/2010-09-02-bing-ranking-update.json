@@ -1,0 +1,60 @@
+{
+  "id": "2010-09-02-bing-ranking-update",
+  "kind": "observation",
+  "engines": [
+    "bing"
+  ],
+  "confirmation": "unconfirmed",
+  "name": "Bing ranking update (September 2010)",
+  "summary": {
+    "en": "A single WebmasterWorld post suggested that a Bing update was under way. There was no further evidence and no comment from Microsoft.",
+    "de": "Ein einzelner WebmasterWorld-Beitrag deutete auf ein laufendes Bing-Update hin. Weitere Belege und einen Kommentar von Microsoft gab es nicht."
+  },
+  "update_types": [
+    "core"
+  ],
+  "start": "2010-09-02",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 1,
+    "confidence": "low",
+    "basis": "ranking_volatility",
+    "notes": {
+      "en": "Single forum post; weakest evidence.",
+      "de": "Einzelner Forenbeitrag; sehr schwache Beleglage."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.seroundtable.com/archives/022840.html",
+      "publisher": "Search Engine Roundtable",
+      "type": "news",
+      "published": "2010-09-02",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "tags": [
+    "bing-ranking"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

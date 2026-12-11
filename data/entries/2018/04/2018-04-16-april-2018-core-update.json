@@ -1,0 +1,78 @@
+{
+  "id": "2018-04-16-april-2018-core-update",
+  "kind": "official_update",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "confirmed_later",
+  "name": "April 2018 core update",
+  "summary": {
+    "en": "Google confirmed on 20 April 2018 that it had released a broad core algorithm update on Monday, 16 April, and referred to the guidance it had given for the March 2018 update.",
+    "de": "Google bestätigte am 20. April 2018, am Montag, dem 16. April, ein Broad Core Update ausgerollt zu haben, und verwies auf die Hinweise zum Core Update vom März 2018."
+  },
+  "update_types": [
+    "core"
+  ],
+  "start": "2018-04-16",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 2,
+    "confidence": "low",
+    "basis": "ranking_volatility",
+    "notes": {
+      "en": "Community reports described noticeable but not exceptional volatility.",
+      "de": "Community-Berichte beschrieben spürbare, aber nicht außergewöhnliche Volatilität."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://twitter.com/searchliaison/status/987397051997663232",
+      "publisher": "Google SearchLiaison (X)",
+      "title": "Google SearchLiaison confirms April core update",
+      "type": "official",
+      "published": "2018-04-20",
+      "accessed": "2026-10-08",
+      "quote": "On Monday, we released a broad core algorithm update, as we routinely do throughout the year."
+    },
+    {
+      "url": "https://www.seroundtable.com/google-confirmed-algorithm-update-broad-core-update-25612.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Google Confirmed Last Week Algorithm Update As Broad Core Update",
+      "type": "news",
+      "published": "2018-04-20",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://searchengineland.com/google-confirms-rolling-out-a-broad-core-search-algorithm-update-earlier-week-296600",
+      "publisher": "Search Engine Land",
+      "title": "Google confirms rolling out a broad core search algorithm update earlier this week",
+      "type": "news",
+      "published": "2018-04-20",
+      "accessed": "2026-10-09"
+    }
+  ],
+  "related": [
+    "2018-03-01-march-2018-core-update"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-09"
+  }
+}

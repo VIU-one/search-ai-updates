@@ -1,0 +1,72 @@
+{
+  "id": "2003-09-01-supplemental-index",
+  "kind": "announcement",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "official",
+  "name": "Supplemental index introduced",
+  "aka": [
+    "Supplemental Results"
+  ],
+  "summary": {
+    "en": "Google began showing results from a separate 'supplemental' index, labelled 'Supplemental Result', which it consulted mainly for obscure queries when the main index returned too few good matches. Pages in it were crawled less often, so being placed there meant little visibility for most queries.",
+    "de": "Google begann, Ergebnisse aus einem separaten „Supplemental“-Index anzuzeigen (gekennzeichnet als „Supplemental Result“), der vor allem bei seltenen Suchanfragen herangezogen wurde, wenn der Hauptindex zu wenige gute Treffer lieferte. Seiten darin wurden seltener gecrawlt und waren für die meisten Suchanfragen kaum sichtbar."
+  },
+  "update_types": [
+    "indexing",
+    "infrastructure"
+  ],
+  "start": "2003-09-01",
+  "end": null,
+  "date_precision": "month",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "share_of_queries": null
+  },
+  "impact": {
+    "score": 1,
+    "confidence": "low",
+    "basis": "editorial",
+    "notes": {
+      "en": "Mostly affected obscure or weakly linked pages; no broad ranking shift was reported.",
+      "de": "Betraf vor allem wenig verlinkte oder seltene Seiten; eine breite Ranking-Verschiebung wurde nicht berichtet."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.searchenginewatch.com/2003/09/02/search-engine-size-wars-googles-supplemental-results/",
+      "publisher": "Search Engine Watch",
+      "title": "Search Engine Size Wars & Google's Supplemental Results",
+      "type": "news",
+      "published": "2003-09-02",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://developers.google.com/search/blog/2007/12/ultimate-fate-of-supplemental-results",
+      "publisher": "Google Search Central Blog (Webmaster Central)",
+      "title": "The Ultimate Fate of Supplemental Results",
+      "type": "official",
+      "published": "2007-12-18",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "tags": [
+    "historic"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

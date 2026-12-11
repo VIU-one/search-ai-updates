@@ -1,0 +1,70 @@
+{
+  "id": "2014-06-25-authorship-photos-removed",
+  "kind": "official_update",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "official",
+  "name": "Authorship photos removed from search results",
+  "summary": {
+    "en": "John Mueller announced that Google would stop showing author profile photos and Google+ circle counts in authorship snippets on desktop and mobile, keeping only the byline. Google said tests showed similar click behaviour with the simpler design.",
+    "de": "John Mueller kündigte an, dass Google Autorenfotos und Google+-Kreiszahlen in Authorship-Snippets auf Desktop und Mobil nicht mehr zeigt und nur die Autorenzeile behält. Laut Google zeigten Tests ein ähnliches Klickverhalten mit dem schlichteren Design."
+  },
+  "update_types": [
+    "serp_features"
+  ],
+  "start": "2014-06-25",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 1,
+    "confidence": "medium",
+    "basis": "editorial",
+    "notes": {
+      "en": "No ranking change, but publishers feared lower click-through rates; Google said clicks were unaffected.",
+      "de": "Keine Ranking-Änderung, Publisher fürchteten aber niedrigere Klickraten; laut Google blieben die Klicks unverändert."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.seroundtable.com/google-author-images-gone-18763.html",
+      "publisher": "John Mueller, Google (Google+ post, quoted by Search Engine Roundtable)",
+      "title": "Google Kills Authorship Images & Circle Counts In Search Results",
+      "type": "operator_rep",
+      "published": "2014-06-26",
+      "accessed": "2026-10-08",
+      "quote": "we're simplifying the way authorship is shown in mobile and desktop search results, removing the profile photo and circle count."
+    },
+    {
+      "url": "https://searchengineland.com/goodbye-google-authorship-201975",
+      "publisher": "Search Engine Land",
+      "title": "It's Over: The Rise & Fall Of Google Authorship For Search Results",
+      "type": "news",
+      "published": "2014-08-28",
+      "accessed": "2026-10-09"
+    }
+  ],
+  "related": [
+    "2014-08-28-authorship-removed"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-09"
+  }
+}

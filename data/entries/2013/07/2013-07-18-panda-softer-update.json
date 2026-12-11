@@ -1,0 +1,87 @@
+{
+  "id": "2013-07-18-panda-softer-update",
+  "kind": "official_update",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "official",
+  "name": "Panda update with new signals (\"softer Panda\")",
+  "aka": [
+    "Panda 26",
+    "Panda recovery",
+    "Softer Panda"
+  ],
+  "summary": {
+    "en": "Google confirmed in mid-July 2013 that it had been rolling out a Panda update over several days that used new signals to target low-quality sites more precisely. Many sites hit by earlier Panda versions reported recoveries, so the industry saw it as the \"softer\" Panda Matt Cutts had announced in May.",
+    "de": "Google bestätigte Mitte Juli 2013, dass seit einigen Tagen ein Panda-Update mit neuen Signalen ausgerollt wurde, um minderwertige Sites gezielter zu treffen. Viele von früheren Panda-Versionen getroffene Sites meldeten Erholungen, daher galt es als der „sanftere“ Panda, den Matt Cutts im Mai angekündigt hatte."
+  },
+  "update_types": [
+    "content_quality"
+  ],
+  "systems": [
+    "panda"
+  ],
+  "start": "2013-07-18",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 2,
+    "confidence": "medium",
+    "basis": "ranking_volatility",
+    "notes": {
+      "en": "Mostly reported as recoveries for previously demoted sites; overall movement was moderate.",
+      "de": "Überwiegend als Erholung zuvor abgestrafter Sites berichtet; die Bewegung insgesamt war moderat."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://searchengineland.com/google-confirms-panda-update-is-rolling-out-this-one-is-more-finely-targeted-167219",
+      "publisher": "Google (statement to Search Engine Land)",
+      "title": "Google Confirms Panda Update Is Rolling Out: This One Is More \"Finely Targeted\"",
+      "type": "operator_rep",
+      "published": "2013-07-18",
+      "accessed": "2026-10-09",
+      "quote": "In the last few days we've been pushing out a new Panda update that incorporates new signals so it can be more finely targeted."
+    },
+    {
+      "url": "https://www.seroundtable.com/google-panda-update-17094.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Confirmed: Google Panda Update: The \"Softer\" Panda Algorithm",
+      "type": "news",
+      "published": "2013-07-18",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://www.seroundtable.com/google-panda-softer-16790.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Google To Soften The Panda Algorithm",
+      "type": "news",
+      "published": "2013-05-15",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "related": [
+    "2013-03-14-panda-25",
+    "2014-05-20-panda-4-0"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-09"
+  }
+}

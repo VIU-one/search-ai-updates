@@ -1,0 +1,63 @@
+{
+  "id": "2019-01-23-amp-crawl-issue-errors",
+  "kind": "reporting_issue",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "official",
+  "name": "Search Console: inflated AMP 'Crawl issue' errors",
+  "summary": {
+    "en": "A processing error on Google's side caused elevated counts of the 'Crawl issue' error type in the AMP report. Google fixed it and said error counts would return to normal within a few days.",
+    "de": "Ein Verarbeitungsfehler bei Google führte im AMP-Bericht zu erhöhten Zahlen beim Fehlertyp „Crawling-Problem“. Google behob den Fehler; die Werte sollten sich innerhalb weniger Tage normalisieren."
+  },
+  "update_types": [
+    "search_console"
+  ],
+  "start": "2019-01-23",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "search_console"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 0,
+    "confidence": "high",
+    "basis": "reporting_only",
+    "notes": {
+      "en": "Affects reporting, not rankings. Only issue counts, item counts or labels in a single Search Console report shift; performance charts are not affected.",
+      "de": "Betrifft das Reporting, nicht die Rankings. Es verschieben sich nur Problem- oder Elementzahlen bzw. Labels in einem einzelnen Search-Console-Bericht; Leistungsdiagramme sind nicht betroffen."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://support.google.com/webmasters/answer/6211453?hl=en",
+      "publisher": "Google Search Console Help",
+      "title": "Data anomalies in Search Console",
+      "type": "official",
+      "published": null,
+      "accessed": "2026-10-08",
+      "archive_url": "https://web.archive.org/web/20201202195217/https://support.google.com/webmasters/answer/6211453?hl=en"
+    }
+  ],
+  "tags": [
+    "amp-report",
+    "data-anomaly"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

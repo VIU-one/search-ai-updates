@@ -1,0 +1,110 @@
+{
+  "id": "2026-03-24-march-2026-spam-update",
+  "kind": "official_update",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "official",
+  "name": "March 2026 spam update",
+  "summary": {
+    "en": "A global spam update for all languages, enforcing existing spam policies without new rules. Announced as taking a few days, it completed in under a day, making it one of the fastest announced updates; the March 2026 core update followed two days later.",
+    "de": "Ein globales Spam Update für alle Sprachen, das bestehende Spam-Richtlinien ohne neue Regeln durchsetzte. Angekündigt mit einigen Tagen Dauer, war es in weniger als einem Tag abgeschlossen und damit eines der schnellsten angekündigten Updates; zwei Tage später folgte das March 2026 Core Update."
+  },
+  "update_types": [
+    "spam"
+  ],
+  "systems": [
+    "spambrain"
+  ],
+  "start": "2026-03-24",
+  "start_time": "2026-03-24T19:00:00Z",
+  "end": "2026-03-25",
+  "end_time": "2026-03-25T14:30:00Z",
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "status_updates": [
+    {
+      "time": "2026-03-24T19:18:08Z",
+      "status": "SERVICE_INFORMATION",
+      "text": "Released the March 2026 spam update <https://developers.google.com/search/docs/appearance/spam-updates>, which applies globally and to all languages. The rollout may take a few days to complete."
+    },
+    {
+      "time": "2026-03-25T14:39:33Z",
+      "status": "AVAILABLE",
+      "text": "The rollout was complete as of March 25, 2026."
+    }
+  ],
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 2,
+    "confidence": "low",
+    "basis": "ranking_volatility",
+    "affected_verticals": [
+      "ai_generated_content"
+    ],
+    "notes": {
+      "en": "SISTRIX found too little clean data to measure it and noted large background movement; SE Ranking saw many domains dropping out of the top 100 across the combined spam and core period.",
+      "de": "SISTRIX fand zu wenig belastbare Daten und verwies auf starke Hintergrundbewegungen; SE Ranking sah im kombinierten Zeitraum von Spam und Core Update viele Domains aus den Top 100 fallen."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://status.search.google.com/incidents/VbnSXAH4SmEcxPtx4YSD",
+      "publisher": "Google Search Status Dashboard",
+      "title": "March 2026 spam update",
+      "type": "official",
+      "published": "2026-03-24",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://developers.google.com/search/updates/spam-updates",
+      "publisher": "Google Search Central",
+      "title": "Google Search spam updates",
+      "type": "official",
+      "published": null,
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://www.sistrix.com/?p=177971",
+      "publisher": "SISTRIX",
+      "title": "March 2026 Spam Update: Visibility Data, Analysis, and Background",
+      "type": "tool",
+      "published": "2026-03-25",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://www.searchenginejournal.com/google-begins-rolling-out-the-march-2026-spam-update/570428",
+      "publisher": "Search Engine Journal",
+      "title": "Google begins rolling out the March 2026 spam update",
+      "type": "news",
+      "published": "2026-03-24",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "status_incident": {
+    "provider": "google_search_status",
+    "id": "VbnSXAH4SmEcxPtx4YSD",
+    "url": "https://status.search.google.com/incidents/VbnSXAH4SmEcxPtx4YSD"
+  },
+  "related": [
+    "2026-03-27-march-2026-core-update"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

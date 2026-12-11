@@ -1,0 +1,79 @@
+{
+  "id": "2025-07-28-ai-mode-uk",
+  "kind": "announcement",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "official",
+  "name": "AI Mode launches in the UK",
+  "summary": {
+    "en": "Google launched AI Mode in the United Kingdom for English queries, its first European market, as a tab on the results page and in the Google app without requiring a Search Labs sign-up.",
+    "de": "Google startete AI Mode im Vereinigten Königreich für englischsprachige Anfragen – der erste europäische Markt – als Tab auf der Ergebnisseite und in der Google-App, ohne Anmeldung bei Search Labs."
+  },
+  "update_types": [
+    "ai_search",
+    "market_launch"
+  ],
+  "start": "2025-07-28",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "ai_mode"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": [
+      "en"
+    ],
+    "regions": [
+      "GB"
+    ]
+  },
+  "impact": {
+    "score": null,
+    "confidence": "medium",
+    "basis": "editorial",
+    "notes": {
+      "en": "First European AI Mode market; matters for UK traffic patterns, not for rankings directly.",
+      "de": "Erster europäischer AI-Mode-Markt; relevant für Traffic-Muster in Großbritannien, nicht direkt für Rankings."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://blog.google/around-the-globe/google-europe/united-kingdom/ai-mode-search-uk/",
+      "publisher": "The Keyword (Google blog)",
+      "title": "Google Search: Introducing AI Mode in the UK",
+      "type": "official",
+      "published": "2025-07-28",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://searchengineland.com/google-releases-ai-mode-in-the-uk-459611",
+      "publisher": "Search Engine Land",
+      "title": "Google releases AI Mode in the UK",
+      "type": "news",
+      "published": "2025-07-29",
+      "accessed": "2026-10-09"
+    }
+  ],
+  "related": [
+    "2025-06-24-ai-mode-india",
+    "2025-10-07-ai-mode-expands-germany"
+  ],
+  "tags": [
+    "ai-mode",
+    "uk"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-09"
+  }
+}

@@ -1,0 +1,82 @@
+{
+  "id": "2020-11-01-subtopics-ranking",
+  "kind": "official_update",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "confirmed_later",
+  "name": "Subtopics ranking",
+  "summary": {
+    "en": "Google began using neural networks to identify subtopics of broad queries in mid-November 2020, so that results can cover a wider range of relevant content. It was previewed at Search On in October 2020, but Google only confirmed the launch in January 2021 and said it does not change how results look.",
+    "de": "Google begann Mitte November 2020, mit neuronalen Netzen Unterthemen breiter Suchanfragen zu erkennen, damit die Ergebnisse eine größere Bandbreite relevanter Inhalte abdecken. Vorgestellt wurde das bei Search On im Oktober 2020, den Start bestätigte Google aber erst im Januar 2021; die Darstellung der Ergebnisse ändere sich dadurch nicht."
+  },
+  "update_types": [
+    "query_understanding"
+  ],
+  "start": "2020-11-01",
+  "end": null,
+  "date_precision": "month",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": [
+      "en"
+    ],
+    "regions": "global"
+  },
+  "impact": {
+    "score": 1,
+    "confidence": "low",
+    "basis": "editorial",
+    "notes": {
+      "en": "No clear tracker signal could be attributed to it; Google described it as a diversity improvement for broad queries.",
+      "de": "Kein klares Tracker-Signal zuzuordnen; Google beschrieb es als Verbesserung der Vielfalt bei breiten Anfragen."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://twitter.com/dannysullivan/status/1347997378888953856",
+      "publisher": "Danny Sullivan (X)",
+      "title": "Danny Sullivan on the subtopics launch timing",
+      "type": "operator_rep",
+      "published": "2021-01-09",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://www.seroundtable.com/google-launched-subtopics-ranking-in-november-2020-30729.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Google Confirmed Launching Subtopics Ranking In Mid-November 2020",
+      "type": "news",
+      "published": "2021-01-11",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://searchengineland.com/google-launched-subtopics-ranking-in-mid-november-345297",
+      "publisher": "Search Engine Land",
+      "title": "Google launched subtopics ranking in mid-November",
+      "type": "news",
+      "published": "2021-01-10",
+      "accessed": "2026-10-09"
+    }
+  ],
+  "related": [
+    "2020-10-15-search-on-2020"
+  ],
+  "tags": [
+    "subtopics"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-09"
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "id": "2026-11-23-ai-mode-personal-intelligence-wallet",
+  "kind": "official_update",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "official",
+  "name": "Personal Intelligence in AI Mode: Wallet connection and more personal context",
+  "summary": {
+    "en": "On November 23, 2026 Google started letting users opt in to connect Google Wallet to Personal Intelligence in AI Mode, with Drive and the Gemini app to follow in the coming weeks. Google also said AI Overviews and AI Mode will give more personally relevant responses based on recent search context, which users manage in the Search personalization settings. Countries were not specified.",
+    "de": "Seit dem 23. November 2026 können Nutzer per Opt-in Google Wallet mit Personal Intelligence im AI Mode verbinden; Drive und die Gemini App sollen in den folgenden Wochen dazukommen. Google kündigte außerdem an, dass AI Overviews und AI Mode auf Basis des jüngsten Suchkontexts persönlich relevantere Antworten geben; verwaltet wird das in den Personalisierungseinstellungen der Suche. Länder nannte Google nicht."
+  },
+  "update_types": [
+    "ai_search"
+  ],
+  "start": "2026-11-23",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "rolling_out",
+  "scope": {
+    "surfaces": [
+      "ai_mode",
+      "ai_overviews"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all"
+  },
+  "impact": {
+    "score": null,
+    "confidence": "low",
+    "basis": "editorial",
+    "notes": {
+      "en": "Answers and cited sources in AI Mode and AI Overviews can differ more between users, which makes visibility harder to measure. The preannounced December 2026 core update is also meant to improve personalized results.",
+      "de": "Antworten und zitierte Quellen in AI Mode und AI Overviews können sich stärker von Nutzer zu Nutzer unterscheiden, was Sichtbarkeit schwerer messbar macht. Auch das vorab angekündigte December 2026 Core Update soll personalisierte Ergebnisse verbessern."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://blog.google/products-and-platforms/products/search/google-search-personal-intelligence-apps/",
+      "publisher": "The Keyword (Google blog)",
+      "title": "A more tailored Google Search that’s uniquely yours",
+      "type": "official",
+      "published": "2026-11-23",
+      "accessed": "2026-12-08",
+      "quote": "Starting to roll out today, you can opt in to securely connect Google Wallet to Personal Intelligence in AI Mode."
+    }
+  ],
+  "related": [
+    "2026-11-24-december-2026-core-update"
+  ],
+  "tags": [
+    "ai-mode",
+    "personalization"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-12-08"
+  },
+  "meta": {
+    "created": "2026-12-08",
+    "updated": "2026-12-08"
+  }
+}

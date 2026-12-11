@@ -1,0 +1,75 @@
+{
+  "id": "2025-01-15-javascript-required-rank-trackers",
+  "kind": "observation",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "official",
+  "name": "Google requires JavaScript for Search, disrupting rank trackers (January 2025)",
+  "summary": {
+    "en": "From the night of 15 January 2025 Google required JavaScript to show search results, citing protection against bots and spam. Several rank-tracking and SERP data tools were temporarily disrupted, so volatility charts from mid-January 2025 should be read with caution.",
+    "de": "Seit der Nacht des 15. Januar 2025 verlangt Google JavaScript für die Anzeige von Suchergebnissen und begründet das mit dem Schutz vor Bots und Spam. Mehrere Ranking-Tracker und SERP-Datentools waren vorübergehend gestört, weshalb Volatilitätsdaten von Mitte Januar 2025 mit Vorsicht zu lesen sind."
+  },
+  "update_types": [
+    "serving",
+    "other"
+  ],
+  "start": "2025-01-15",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "unknown",
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 1,
+    "confidence": "high",
+    "basis": "editorial",
+    "notes": {
+      "en": "No ranking change for users, but it distorted third-party volatility data for a few days.",
+      "de": "Keine Ranking-Änderung für Nutzer, verzerrte aber für einige Tage die Volatilitätsdaten externer Tools."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.seroundtable.com/google-blocking-seo-rank-checking-tools-volatility-continues-38759.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Is Google Blocking SEO Rank Checking Tools As Search Volatility Continues",
+      "type": "news",
+      "published": "2025-01-17",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://www.searchenginejournal.com/confirmed-google-is-requiring-javascript-to-block-seo-tools/537705/",
+      "publisher": "Search Engine Journal",
+      "title": "Confirmed: Google Is Requiring JavaScript To Block SEO Tools",
+      "type": "news",
+      "published": null,
+      "accessed": "2026-10-08",
+      "quote": "Enabling JavaScript allows us to better protect our services and users from bots and evolving forms of abuse and spam"
+    }
+  ],
+  "related": [
+    "2025-01-20-unconfirmed-volatility"
+  ],
+  "tags": [
+    "rank-tracking",
+    "scraping"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

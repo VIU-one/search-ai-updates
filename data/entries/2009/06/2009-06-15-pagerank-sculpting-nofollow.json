@@ -1,0 +1,60 @@
+{
+  "id": "2009-06-15-pagerank-sculpting-nofollow",
+  "kind": "announcement",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "official",
+  "name": "Nofollow no longer redistributes PageRank (PageRank sculpting)",
+  "summary": {
+    "en": "Matt Cutts explained that Google had changed, more than a year earlier, how nofollowed links are handled: PageRank allotted to them is no longer redistributed to a page's other links. Using nofollow on internal links to channel PageRank ('PageRank sculpting') therefore no longer works as intended.",
+    "de": "Matt Cutts erklärte, Google habe schon mehr als ein Jahr zuvor die Behandlung von nofollow-Links geändert: Der auf sie entfallende PageRank wird nicht mehr auf die übrigen Links einer Seite umverteilt. Interne nofollow-Links zur PageRank-Steuerung („PageRank Sculpting“) wirken daher nicht mehr wie gedacht."
+  },
+  "update_types": [
+    "webspam_links"
+  ],
+  "start": "2009-06-15",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "share_of_queries": null
+  },
+  "impact": {
+    "score": 1,
+    "confidence": "low",
+    "basis": "editorial",
+    "notes": {
+      "en": "Disclosure of an earlier change; it altered SEO practice more than visible rankings.",
+      "de": "Offenlegung einer früheren Änderung; sie veränderte eher die SEO-Praxis als sichtbare Rankings."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.mattcutts.com/blog/pagerank-sculpting/",
+      "publisher": "Matt Cutts (Google), mattcutts.com",
+      "title": "PageRank sculpting",
+      "type": "operator_rep",
+      "published": "2009-06-15",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "related": [
+    "2005-01-18-nofollow-attribute"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

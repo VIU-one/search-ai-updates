@@ -1,0 +1,72 @@
+{
+  "id": "2024-03-05-quality-rater-guidelines-update",
+  "kind": "announcement",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "official",
+  "name": "Search quality rater guidelines updated (March 2024)",
+  "summary": {
+    "en": "Google published a revised version of its search quality rater guidelines, the first since November 2023. The changes focused on the section on untrustworthy pages and websites, adding characteristics such as significant factual errors on informational pages and new illustrative examples. Rater scores do not directly change rankings.",
+    "de": "Google veröffentlichte eine überarbeitete Fassung seiner Search Quality Rater Guidelines, die erste seit November 2023. Die Änderungen betrafen vor allem den Abschnitt zu nicht vertrauenswürdigen Seiten und Websites, ergänzt um Merkmale wie gravierende sachliche Fehler auf Informationsseiten und neue Beispiele. Rater-Bewertungen verändern Rankings nicht direkt."
+  },
+  "update_types": [
+    "content_quality"
+  ],
+  "start": "2024-03-05",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 0,
+    "confidence": "medium",
+    "basis": "editorial",
+    "notes": {
+      "en": "Guideline document for human raters; it signals Google's quality goals but has no direct ranking effect.",
+      "de": "Leitfaden für menschliche Rater; er zeigt Googles Qualitätsziele, hat aber keinen direkten Ranking-Effekt."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.searchenginejournal.com/google-updates-search-quality-evaluator-guidelines/510521/",
+      "publisher": "Search Engine Journal",
+      "title": "Google Updates Search Quality Evaluator Guidelines",
+      "type": "news",
+      "published": "2024-03-06",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://www.seroundtable.com/video-03-08-2024-37027.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Search News Buzz Video Recap (March 8, 2024)",
+      "type": "news",
+      "published": "2024-03-08",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "related": [
+    "2024-03-05-march-2024-core-update"
+  ],
+  "tags": [
+    "quality-rater-guidelines"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "id": "2019-01-31-bing-url-submission-10000-per-day",
+  "kind": "official_update",
+  "engines": [
+    "bing"
+  ],
+  "confirmation": "official",
+  "name": "Bing Adaptive URL submission (up to 10,000 URLs per day)",
+  "summary": {
+    "en": "Bing raised the URL submission quota in Bing Webmaster Tools and its URL Submission API from 10 URLs per day (50 per month) to up to 10,000 URLs per day without a monthly cap. The per-site quota depends on signals such as verified site age and impressions; Bing presented the change as a way to get content indexed without relying on crawling alone.",
+    "de": "Bing erhöhte das Kontingent für URL-Einreichungen in den Bing Webmaster Tools und der URL Submission API von 10 URLs pro Tag (50 pro Monat) auf bis zu 10.000 URLs pro Tag ohne Monatslimit. Das Kontingent pro Website hängt u. a. vom Alter der Verifizierung und den Impressionen ab; Bing stellte die Änderung als Weg vor, Inhalte ohne reines Crawling indexieren zu lassen."
+  },
+  "update_types": [
+    "indexing",
+    "webmaster_tools"
+  ],
+  "start": "2019-01-31",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "web_search",
+      "webmaster_tools"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 1,
+    "confidence": "medium",
+    "basis": "editorial",
+    "notes": {
+      "en": "Important tooling change for faster indexing in Bing (and Bing-powered engines); no ranking effect.",
+      "de": "Wichtige Tool-Änderung für schnellere Indexierung in Bing (und Bing-basierten Suchmaschinen); kein Ranking-Effekt."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://blogs.bing.com/webmaster/january-2019/bingbot-Series-Get-your-content-indexed-fast-by-now-submitting-up-to-10,000-URLs-per-day-to-Bing",
+      "publisher": "Bing Webmaster Blog",
+      "title": "bingbot Series: Get your content indexed fast by now submitting up to 10,000 URLs per day to Bing",
+      "type": "official",
+      "published": "2019-01-31",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://www.searchenginejournal.com/bing-allows-site-owners-to-submit-up-to-10000-urls-per-day/290801/",
+      "publisher": "Search Engine Journal",
+      "title": "Bing Allows Site Owners to Submit Up to 10,000 URLs Per Day",
+      "type": "news",
+      "published": null,
+      "accessed": "2026-10-08"
+    }
+  ],
+  "tags": [
+    "url-submission",
+    "bing-webmaster-tools"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

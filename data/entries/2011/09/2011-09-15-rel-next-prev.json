@@ -1,0 +1,57 @@
+{
+  "id": "2011-09-15-rel-next-prev",
+  "kind": "announcement",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "official",
+  "name": "rel=\"next\" and rel=\"prev\" for paginated content",
+  "summary": {
+    "en": "Google announced support for rel=\"next\" and rel=\"prev\" link elements to mark up paginated series, so that it could consolidate signals of the component pages and usually send users to the first page. (Google said in 2019 that it had not used these hints for some time.)",
+    "de": "Google kündigte Unterstützung für die Link-Elemente rel=\"next\" und rel=\"prev\" zur Auszeichnung paginierter Serien an, um Signale der Einzelseiten zusammenzuführen und Nutzer meist auf die erste Seite zu leiten. (2019 sagte Google, diese Hinweise schon länger nicht mehr zu nutzen.)"
+  },
+  "update_types": [
+    "indexing"
+  ],
+  "start": "2011-09-15",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "share_of_queries": null
+  },
+  "impact": {
+    "score": 0,
+    "confidence": "low",
+    "basis": "editorial",
+    "notes": {
+      "en": "Technical indexing hint; no ranking change.",
+      "de": "Technischer Indexierungshinweis; keine Ranking-Änderung."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://developers.google.com/search/blog/2011/09/pagination-with-relnext-and-relprev",
+      "publisher": "Google Search Central Blog (Webmaster Central)",
+      "title": "Pagination with rel=\"next\" and rel=\"prev\"",
+      "type": "official",
+      "published": "2011-09-15",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

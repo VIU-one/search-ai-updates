@@ -1,0 +1,76 @@
+{
+  "id": "2025-04-16-chatgpt-o3-o4-mini",
+  "kind": "official_update",
+  "engines": [
+    "chatgpt"
+  ],
+  "confirmation": "official",
+  "name": "OpenAI o3 and o4-mini in ChatGPT",
+  "summary": {
+    "en": "OpenAI released the reasoning models o3 and o4-mini in ChatGPT, replacing o1 and o3-mini in the model picker for paid users. Both can use ChatGPT's tools, including web search, on their own during reasoning; free users could try o4-mini via the Think option.",
+    "de": "OpenAI führte die Reasoning-Modelle o3 und o4-mini in ChatGPT ein; sie ersetzten o1 und o3-mini in der Modellauswahl zahlender Nutzer. Beide können während des Reasonings selbstständig ChatGPT-Tools wie die Websuche nutzen; Gratisnutzer konnten o4-mini über die Option „Think“ testen."
+  },
+  "update_types": [
+    "model_release",
+    "retrieval_source"
+  ],
+  "start": "2025-04-16",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "ai_answers",
+      "web_search"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 1,
+    "confidence": "low",
+    "basis": "editorial",
+    "notes": {
+      "en": "Opt-in models mostly for paying users; multi-step searching changed which and how many sources were consulted, but no public measurement of referral effects.",
+      "de": "Überwiegend optional wählbare Modelle für zahlende Nutzer; die mehrstufige Suche veränderte Anzahl und Auswahl der abgerufenen Quellen, öffentliche Messungen zu Referrals fehlen."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://openai.com/index/introducing-o3-and-o4-mini/",
+      "publisher": "OpenAI",
+      "title": "Introducing OpenAI o3 and o4-mini",
+      "type": "official",
+      "published": "2025-04-16",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://help.openai.com/en/articles/9624314-model-release-notes",
+      "publisher": "OpenAI Help Center",
+      "title": "Model Release Notes",
+      "type": "official",
+      "published": "2025-04-16",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "related": [
+    "2025-02-27-chatgpt-gpt-4-5-preview"
+  ],
+  "tags": [
+    "o3",
+    "o4-mini",
+    "reasoning"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

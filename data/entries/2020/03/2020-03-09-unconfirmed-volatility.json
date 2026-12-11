@@ -1,0 +1,70 @@
+{
+  "id": "2020-03-09-unconfirmed-volatility",
+  "kind": "unconfirmed_update",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "unconfirmed",
+  "name": "Unconfirmed ranking volatility (March 2020)",
+  "summary": {
+    "en": "In March 2020, as search behaviour shifted sharply with the COVID-19 pandemic, trackers showed repeated volatility, including a reported update around 9–11 March. Google did not confirm any update; part of the movement likely reflected changing demand rather than algorithm changes.",
+    "de": "Im März 2020, als sich das Suchverhalten durch die COVID-19-Pandemie stark veränderte, zeigten Tracker wiederholt Volatilität, darunter ein gemeldetes Update um den 9.–11. März. Google bestätigte kein Update; ein Teil der Bewegung dürfte eher auf veränderte Nachfrage als auf Algorithmusänderungen zurückgehen."
+  },
+  "update_types": [
+    "other"
+  ],
+  "start": "2020-03-09",
+  "end": "2020-03-31",
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 2,
+    "confidence": "low",
+    "basis": "ranking_volatility",
+    "notes": {
+      "en": "Several trackers elevated on and off for weeks, but signals were hard to separate from pandemic-driven demand shifts.",
+      "de": "Mehrere Tracker über Wochen immer wieder erhöht; die Signale ließen sich aber schwer von pandemiebedingten Nachfrageverschiebungen trennen."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.seroundtable.com/march-10th-google-search-algorithm-update-29139.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Possible March 10th Google Search Algorithm Update",
+      "type": "news",
+      "published": "2020-03-11",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://www.seroundtable.com/april-2020-google-webmaster-report-29258.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "April 2020 Google Webmaster Report",
+      "type": "news",
+      "published": "2020-04-02",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "tags": [
+    "seroundtable",
+    "covid-19"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

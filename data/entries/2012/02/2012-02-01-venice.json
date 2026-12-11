@@ -1,0 +1,67 @@
+{
+  "id": "2012-02-01-venice",
+  "kind": "official_update",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "official",
+  "name": "Venice (local results triggering)",
+  "aka": [
+    "Venice"
+  ],
+  "summary": {
+    "en": "One of 40 search changes Google listed for February 2012: under the launch codename Venice, the triggering of local universal results began to rely more on the ranking of the main web results. In practice, organic results for many generic queries became localised to the searcher's location.",
+    "de": "Eine von 40 Suchänderungen, die Google für Februar 2012 auflistete: Unter dem Codenamen Venice orientierte sich das Einblenden lokaler Universal-Ergebnisse stärker am Ranking der normalen Websuche. In der Praxis wurden organische Ergebnisse vieler generischer Suchanfragen auf den Standort der Nutzer zugeschnitten."
+  },
+  "update_types": [
+    "local"
+  ],
+  "start": "2012-02-01",
+  "end": null,
+  "date_precision": "month",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "web_search",
+      "local_maps"
+    ],
+    "verticals": [
+      "local_business"
+    ],
+    "share_of_queries": null
+  },
+  "impact": {
+    "score": 3,
+    "confidence": "low",
+    "basis": "ranking_volatility",
+    "affected_verticals": [
+      "local_business"
+    ],
+    "notes": {
+      "en": "Lasting shift that made local businesses visible for non-local-intent queries; impact built up over time rather than as a single spike.",
+      "de": "Nachhaltige Verschiebung, durch die lokale Unternehmen auch bei Suchen ohne explizite Ortsangabe sichtbar wurden; die Wirkung baute sich eher allmählich auf."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://search.googleblog.com/2012/02/search-quality-highlights-40-changes.html",
+      "publisher": "Google Inside Search Blog",
+      "title": "Search quality highlights: 40 changes for February",
+      "type": "official",
+      "published": "2012-02-27",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "related": [
+    "2012-02-27-panda-3-3"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

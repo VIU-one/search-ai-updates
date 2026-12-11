@@ -1,0 +1,69 @@
+{
+  "id": "2012-07-24-index-status-report",
+  "kind": "announcement",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "official",
+  "name": "Index Status report in Webmaster Tools",
+  "aka": [
+    "Index Status"
+  ],
+  "summary": {
+    "en": "Google added an Index Status report to Webmaster Tools that showed how many pages of a site were indexed over the past year, with an advanced view for pages ever crawled, blocked by robots.txt and not selected.",
+    "de": "Google ergänzte die Webmaster Tools um den Bericht „Indexierungsstatus“, der zeigte, wie viele Seiten einer Website im vergangenen Jahr indexiert waren, mit einer erweiterten Ansicht für jemals gecrawlte, per robots.txt blockierte und nicht ausgewählte Seiten."
+  },
+  "update_types": [
+    "webmaster_tools",
+    "indexing"
+  ],
+  "start": "2012-07-24",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "webmaster_tools"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "share_of_queries": null
+  },
+  "impact": {
+    "score": 0,
+    "confidence": "low",
+    "basis": "reporting_only",
+    "notes": {
+      "en": "New reporting feature; no effect on rankings.",
+      "de": "Neue Berichtsfunktion; keine Auswirkung auf Rankings."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://developers.google.com/search/blog/2012/07/behold-google-index-secrets-revealed",
+      "publisher": "Google Search Central Blog (Webmaster Central)",
+      "title": "Behold Google index secrets, revealed!",
+      "type": "official",
+      "published": "2012-07-24",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://www.seroundtable.com/google-index-status-advanced-15479.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Google Webmaster Tools Expands Index Status With Advanced Options",
+      "type": "news",
+      "published": null,
+      "accessed": "2026-10-08"
+    }
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

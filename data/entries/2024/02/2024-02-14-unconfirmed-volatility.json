@@ -1,0 +1,70 @@
+{
+  "id": "2024-02-14-unconfirmed-volatility",
+  "kind": "unconfirmed_update",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "unconfirmed",
+  "name": "Unconfirmed ranking volatility (mid-February 2024)",
+  "summary": {
+    "en": "Several third-party rank trackers and SEO forum chatter showed a clear ranking shake-up on 14 and 15 February 2024, roughly a week after an earlier rumble on 7–8 February. Google did not confirm an update.",
+    "de": "Mehrere Ranking-Tracker und Diskussionen in SEO-Foren zeigten am 14. und 15. Februar 2024 deutliche Ranking-Verschiebungen, etwa eine Woche nach ersten Ausschlägen am 7./8. Februar. Google bestätigte kein Update."
+  },
+  "update_types": [
+    "other"
+  ],
+  "start": "2024-02-14",
+  "end": "2024-02-15",
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 2,
+    "confidence": "medium",
+    "basis": "ranking_volatility",
+    "notes": {
+      "en": "Most of the roughly ten trackers shown by Search Engine Roundtable swung at the same time, and forum reports backed this up; no Google statement.",
+      "de": "Die meisten der rund zehn von Search Engine Roundtable gezeigten Tracker schlugen gleichzeitig aus, Foren-Berichte stützen das; keine Aussage von Google."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.seroundtable.com/google-search-ranking-algorithm-update-36902.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Google Search Ranking Algorithm Update Hits On February 14 & 15 (Unconfirmed)",
+      "type": "news",
+      "published": "2024-02-15",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://www.seroundtable.com/google-algorithm-update-36862.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Google Search Ranking Algorithm Update Brewing February 7th and 8th",
+      "type": "news",
+      "published": "2024-02-08",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "tags": [
+    "semrush-sensor",
+    "seroundtable"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

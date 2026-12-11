@@ -1,0 +1,75 @@
+{
+  "id": "2015-08-06-local-3-pack",
+  "kind": "official_update",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "confirmed_later",
+  "name": "Local pack reduced from seven to three results",
+  "aka": [
+    "3-pack",
+    "Snack pack"
+  ],
+  "summary": {
+    "en": "Google replaced the seven-result local pack in web search with a three-result block for local-intent queries worldwide, with a link to more results and a design closer to mobile. Businesses ranked fourth to seventh lost their place in the main search results page.",
+    "de": "Google ersetzte das Local Pack mit sieben Einträgen in der Websuche weltweit durch einen Block mit drei Ergebnissen für Suchanfragen mit lokaler Absicht, mit Link zu weiteren Ergebnissen und einem an Mobil angelehnten Design. Unternehmen auf den Plätzen vier bis sieben verloren ihren Platz auf der Hauptergebnisseite."
+  },
+  "update_types": [
+    "local",
+    "serp_features"
+  ],
+  "start": "2015-08-06",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "local_maps",
+      "web_search"
+    ],
+    "verticals": [
+      "local_business"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 3,
+    "confidence": "medium",
+    "basis": "editorial",
+    "affected_verticals": [
+      "local_business"
+    ],
+    "notes": {
+      "en": "A major visibility change for local businesses: four of seven pack positions disappeared from the main results page.",
+      "de": "Eine große Sichtbarkeitsänderung für lokale Unternehmen: vier von sieben Pack-Plätzen verschwanden von der Hauptergebnisseite."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://searchengineland.com/google-updates-the-local-pack-showing-3-instead-of-7-local-results-227368",
+      "publisher": "Google (statement to Search Engine Land)",
+      "title": "Google Updates The \"Local Pack\" Showing 3 Results Instead Of 7",
+      "type": "operator_rep",
+      "published": "2015-08-07",
+      "accessed": "2026-10-09"
+    },
+    {
+      "url": "https://www.seroundtable.com/google-3-pack-20717.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Google Goes With Three-Pack For Local Results Versus Seven Local Results",
+      "type": "news",
+      "published": "2015-08-07",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-09"
+  }
+}

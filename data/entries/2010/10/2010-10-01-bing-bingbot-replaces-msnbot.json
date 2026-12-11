@@ -1,0 +1,79 @@
+{
+  "id": "2010-10-01-bing-bingbot-replaces-msnbot",
+  "kind": "announcement",
+  "engines": [
+    "bing"
+  ],
+  "confirmation": "official",
+  "name": "Bingbot replaces msnbot",
+  "summary": {
+    "en": "Microsoft renamed its crawler from msnbot to bingbot with a new user agent from 1 October 2010, rolled out in stages. Bing kept honouring existing msnbot rules in robots.txt, but bingbot-specific rules take precedence.",
+    "de": "Microsoft benannte seinen Crawler ab 1. Oktober 2010 von msnbot in bingbot um, mit neuem User-Agent und schrittweisem Rollout. Bestehende msnbot-Regeln in der robots.txt galten weiter, bingbot-spezifische Regeln haben aber Vorrang."
+  },
+  "update_types": [
+    "crawler_bots",
+    "crawling"
+  ],
+  "start": "2010-10-01",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 1,
+    "confidence": "medium",
+    "basis": "editorial",
+    "notes": {
+      "en": "Sites that whitelisted crawlers by user agent had to add bingbot; no ranking effect.",
+      "de": "Websites mit User-Agent-Whitelists mussten bingbot ergänzen; kein Ranking-Effekt."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://blogs.bing.com/webmaster/June-2010/Bing-crawler-bingbot-on-the-horizon",
+      "publisher": "Bing Webmaster Blog",
+      "title": "Bing crawler bingbot on the horizon",
+      "type": "official",
+      "published": "2010-06-28",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://blogs.bing.com/webmaster/2010/09/29/bingbot-the-sequel",
+      "publisher": "Bing Webmaster Blog",
+      "title": "bingbot the sequel",
+      "type": "official",
+      "published": "2010-09-29",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://searchengineland.com/microsoft-to-replace-msnbot-with-bingbot-october-1-2010-45255",
+      "publisher": "Search Engine Land",
+      "title": "Microsoft To Replace MSNBot With BingBot October 1, 2010",
+      "type": "news",
+      "published": "2010-06-28",
+      "accessed": "2026-10-09"
+    }
+  ],
+  "tags": [
+    "bingbot",
+    "robots-txt"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-09"
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "id": "2026-02-19-gemini-3-1-pro-app",
+  "kind": "official_update",
+  "engines": [
+    "gemini"
+  ],
+  "confirmation": "official",
+  "name": "Gemini 3.1 Pro rolls out in the Gemini app",
+  "summary": {
+    "en": "Google released Gemini 3.1 Pro and rolled it out globally in the Gemini app as the \"Pro\" option in the model picker, with higher usage limits for Google AI Pro and Ultra subscribers. The default model (Gemini 3 Flash) did not change.",
+    "de": "Google veröffentlichte Gemini 3.1 Pro und rollte es weltweit in der Gemini-App als Option „Pro“ in der Modellauswahl aus, mit höheren Nutzungslimits für Google-AI-Pro- und -Ultra-Abonnenten. Das Standardmodell (Gemini 3 Flash) blieb unverändert."
+  },
+  "update_types": [
+    "model_release"
+  ],
+  "start": "2026-02-19",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "ai_answers"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": null,
+    "confidence": "low",
+    "basis": "editorial",
+    "notes": {
+      "en": "Upgrade of the optional Pro model, not the default; effects on citations are not isolated in public data.",
+      "de": "Upgrade des optionalen Pro-Modells, nicht des Standardmodells; Effekte auf Quellenangaben sind in öffentlichen Daten nicht isoliert."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://gemini.google/release-notes/",
+      "publisher": "Gemini Apps release notes",
+      "title": "Gemini Apps' release updates & improvements",
+      "type": "official",
+      "published": "2026-02-19",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://blog.google/innovation-and-ai/products/gemini-app/gemini-drop-february-2026/",
+      "publisher": "The Keyword (Google blog)",
+      "title": "Find out what's new in the Gemini app in February's Gemini Drop",
+      "type": "official",
+      "published": "2026-02-27",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "related": [
+    "2025-11-18-gemini-3-app",
+    "2025-12-17-gemini-3-flash-default"
+  ],
+  "tags": [
+    "gemini-3-1",
+    "pro-model"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

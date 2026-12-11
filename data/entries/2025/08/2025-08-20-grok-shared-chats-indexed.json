@@ -1,0 +1,71 @@
+{
+  "id": "2025-08-20-grok-shared-chats-indexed",
+  "kind": "observation",
+  "engines": [
+    "grok"
+  ],
+  "confirmation": "unconfirmed",
+  "name": "Shared Grok conversations indexed by Google",
+  "summary": {
+    "en": "Hundreds of thousands of Grok conversations shared via the share button became findable in Google Search, because the share pages were public and not marked noindex. Some contained sensitive content.",
+    "de": "Hunderttausende über den Teilen-Button geteilte Grok-Unterhaltungen waren in der Google-Suche auffindbar, weil die Share-Seiten öffentlich und nicht mit noindex versehen waren. Einige enthielten sensible Inhalte."
+  },
+  "update_types": [
+    "indexing"
+  ],
+  "start": "2025-08-20",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "ai_answers"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 1,
+    "confidence": "medium",
+    "basis": "editorial",
+    "notes": {
+      "en": "Created a large set of grok.com pages in Google's index; relevant mostly for privacy and SERP spam, not for website visibility in Grok.",
+      "de": "Erzeugte eine große Zahl von grok.com-Seiten im Google-Index; vor allem relevant für Datenschutz und SERP-Spam, nicht für die Sichtbarkeit von Websites in Grok."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://techcrunch.com/2025/08/20/thousands-of-grok-chats-are-now-searchable-on-google/",
+      "publisher": "TechCrunch",
+      "title": "Thousands of Grok chats are now searchable on Google",
+      "type": "news",
+      "published": "2025-08-20",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://www.bbc.com/news/articles/cdrkmk00jy0o",
+      "publisher": "BBC News",
+      "title": "Hundreds of thousands of Grok chats exposed in Google results",
+      "type": "news",
+      "published": "2025-08-21",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "tags": [
+    "shared-chats",
+    "privacy",
+    "google-index"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

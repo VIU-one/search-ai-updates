@@ -1,0 +1,71 @@
+{
+  "id": "2011-08-12-panda-international",
+  "kind": "official_update",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "official",
+  "name": "High-quality sites algorithm launched in additional languages",
+  "aka": [
+    "Panda 2.4",
+    "Panda international rollout"
+  ],
+  "summary": {
+    "en": "Google extended the Panda algorithm to all languages except Chinese, Japanese and Korean. For most languages Google expected 6-9% of queries to change to a degree a user might notice. In Germany and other European markets this was the first Panda rollout.",
+    "de": "Google weitete den Panda-Algorithmus auf alle Sprachen außer Chinesisch, Japanisch und Koreanisch aus. Für die meisten Sprachen erwartete Google bei 6–9 % der Suchanfragen spürbare Veränderungen. In Deutschland und anderen europäischen Märkten war dies der erste Panda-Rollout."
+  },
+  "update_types": [
+    "content_quality"
+  ],
+  "systems": [
+    "panda"
+  ],
+  "start": "2011-08-12",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global",
+    "share_of_queries": "6-9% of queries in most languages"
+  },
+  "impact": {
+    "score": 4,
+    "confidence": "medium",
+    "basis": "ranking_volatility",
+    "notes": {
+      "en": "First Panda impact for non-English markets, with large visibility losses for many German, French and other European sites.",
+      "de": "Erster Panda-Effekt in nicht-englischen Märkten, mit großen Sichtbarkeitsverlusten für viele deutsche, französische und andere europäische Websites."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://developers.google.com/search/blog/2011/08/high-quality-sites-algorithm-launched",
+      "publisher": "Google Search Central Blog",
+      "title": "High-quality sites algorithm launched in additional languages",
+      "type": "official",
+      "published": "2011-08-12",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "related": [
+    "2011-04-11-panda-2-0",
+    "2011-07-23-panda-2-3",
+    "2012-07-17-panda-japanese-korean"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

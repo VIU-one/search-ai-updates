@@ -1,0 +1,71 @@
+{
+  "id": "2007-06-01-buffy-update",
+  "kind": "unconfirmed_update",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "unconfirmed",
+  "name": "Buffy update",
+  "aka": [
+    "Buffy"
+  ],
+  "summary": {
+    "en": "Ranking changes on Google.com in mid-June 2007, especially for single-word queries, which WebmasterWorld named 'Buffy' in honour of Vanessa Fox, who had just left Google. It was the first update the forum named in over a year; later accounts describe it as a bundle of smaller changes.",
+    "de": "Ranking-Veränderungen auf Google.com Mitte Juni 2007, vor allem bei Ein-Wort-Suchanfragen, die WebmasterWorld zu Ehren der gerade bei Google ausgeschiedenen Vanessa Fox „Buffy“ nannte. Es war das erste Update seit über einem Jahr, das das Forum benannte; spätere Darstellungen beschreiben es als Bündel kleinerer Änderungen."
+  },
+  "update_types": [
+    "core"
+  ],
+  "start": "2007-06-01",
+  "end": null,
+  "date_precision": "month",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "share_of_queries": null
+  },
+  "impact": {
+    "score": 1,
+    "confidence": "low",
+    "basis": "ranking_volatility",
+    "notes": {
+      "en": "Forum reports of changes for short-head queries; no indication of a broad impact.",
+      "de": "Forenberichte über Änderungen bei Short-Head-Suchanfragen; keine Hinweise auf breite Auswirkungen."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.seroundtable.com/archives/013882.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Google \"Buffy\" Update - June Google.com Update",
+      "type": "news",
+      "published": "2007-06-18",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://seroundtable.com/archives/013969.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Weekly Search Buzz Roundup - 06/22/07",
+      "type": "news",
+      "published": "2007-06-22",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "tags": [
+    "historic"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

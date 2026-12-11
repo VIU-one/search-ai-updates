@@ -1,0 +1,67 @@
+{
+  "id": "2024-03-28-amp-web-stories-images-logging",
+  "kind": "reporting_issue",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "official",
+  "name": "Search Console: AMP and Web Stories in Google Images not reported",
+  "summary": {
+    "en": "A logging error stopped Search Console from reporting AMP pages and Web Stories in Google Images from March 28 to April 2, 2024, so clicks and impressions for them can look lower.",
+    "de": "Ein Logging-Fehler verhinderte vom 28. März bis 2. April 2024, dass die Search Console AMP-Seiten und Web Stories in der Google-Bildersuche erfasste; Klicks und Impressionen dafür können niedriger erscheinen."
+  },
+  "update_types": [
+    "search_console"
+  ],
+  "start": "2024-03-28",
+  "end": "2024-04-02",
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "search_console",
+      "images"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 1,
+    "confidence": "high",
+    "basis": "reporting_only",
+    "notes": {
+      "en": "Affects reporting, not rankings. Visible as a step, dip or jump in a specific report, filter or search appearance; site-wide totals barely move.",
+      "de": "Betrifft das Reporting, nicht die Rankings. Sichtbar als Sprung oder Delle in einem bestimmten Bericht, Filter oder einer Darstellungsform; die Gesamtwerte der Website ändern sich kaum."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://support.google.com/webmasters/answer/6211453?hl=en",
+      "publisher": "Google Search Console Help",
+      "title": "Data anomalies in Search Console",
+      "type": "official",
+      "published": null,
+      "accessed": "2026-10-08",
+      "archive_url": "https://web.archive.org/web/20240602010539/https://support.google.com/webmasters/answer/6211453?hl=en"
+    }
+  ],
+  "tags": [
+    "performance-report",
+    "amp",
+    "web-stories",
+    "logging-error",
+    "data-anomaly"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

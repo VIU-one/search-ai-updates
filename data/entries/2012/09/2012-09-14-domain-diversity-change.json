@@ -1,0 +1,66 @@
+{
+  "id": "2012-09-14-domain-diversity-change",
+  "kind": "official_update",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "official",
+  "name": "Domain diversity change (September 2012)",
+  "aka": [
+    "Domain crowding update",
+    "Diversity update 2012"
+  ],
+  "summary": {
+    "en": "Matt Cutts said on 14 September 2012 that Google had rolled out a small algorithm change that week to improve the diversity of domains in search results. Webmasters had suspected a large Panda update; Google said it was not Panda.",
+    "de": "Matt Cutts sagte am 14. September 2012, Google habe in dieser Woche eine kleine Algorithmus-Änderung ausgerollt, die die Vielfalt der Domains in den Suchergebnissen verbessert. Webmaster hatten ein großes Panda-Update vermutet; laut Google war es kein Panda."
+  },
+  "update_types": [
+    "serp_features",
+    "core"
+  ],
+  "start": "2012-09-14",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "share_of_queries": null
+  },
+  "impact": {
+    "score": 1,
+    "confidence": "low",
+    "basis": "ranking_volatility",
+    "notes": {
+      "en": "Described by Google as small; it reduced domain crowding seen after earlier display changes.",
+      "de": "Von Google als klein bezeichnet; verringerte die Domain-Häufung nach früheren Darstellungsänderungen."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://seroundtable.com/google-panda-four-15705.html",
+      "publisher": "Search Engine Roundtable (quoting Matt Cutts)",
+      "title": "Google Panda 4.0 Update? A Diversification Update.",
+      "type": "operator_rep",
+      "published": "2012-09-14",
+      "accessed": "2026-10-08",
+      "quote": "Just fyi, we rolled out a small algo change this week that improves the diversity of search results in terms of different domains returned."
+    }
+  ],
+  "related": [
+    "2010-08-01-brand-update"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

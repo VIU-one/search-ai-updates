@@ -1,0 +1,62 @@
+{
+  "id": "2025-03-19-bing-webmaster-tools-outage",
+  "kind": "observation",
+  "engines": [
+    "bing"
+  ],
+  "confirmation": "unconfirmed",
+  "name": "Bing Webmaster Tools outage (March 2025)",
+  "summary": {
+    "en": "Bing Webmaster Tools was unavailable or intermittently failing for several hours on 19 March 2025, according to SEO reports. Microsoft did not publicly comment; search itself was not affected.",
+    "de": "Die Bing Webmaster Tools waren laut Berichten aus der SEO-Community am 19. März 2025 mehrere Stunden nicht oder nur zeitweise erreichbar. Microsoft äußerte sich nicht öffentlich; die Suche selbst war nicht betroffen."
+  },
+  "update_types": [
+    "webmaster_tools"
+  ],
+  "start": "2025-03-19",
+  "end": "2025-03-19",
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "webmaster_tools"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 0,
+    "confidence": "low",
+    "basis": "availability",
+    "notes": {
+      "en": "Tool outage only; no effect on crawling, indexing or rankings.",
+      "de": "Nur Ausfall des Tools; keine Auswirkungen auf Crawling, Indexierung oder Rankings."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.seroundtable.com/bing-webmaster-tools-down-for-hours-39097.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Bing Webmaster Tools Down Has Been Down Hours",
+      "type": "news",
+      "published": "2025-03-19",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "tags": [
+    "bing-webmaster-tools",
+    "outage"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

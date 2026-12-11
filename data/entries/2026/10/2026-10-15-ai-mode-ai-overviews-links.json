@@ -1,0 +1,101 @@
+{
+  "id": "2026-10-15-ai-mode-ai-overviews-links",
+  "kind": "official_update",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "official",
+  "name": "More prominent links in AI Mode and AI Overviews",
+  "summary": {
+    "en": "On October 15, 2026 Google announced link updates for AI Mode and AI Overviews: more inline links placed higher in responses, a tested section for official websites at the top, carousels of timely articles that highlight Preferred Sources in more countries and languages, and larger related-article links with thumbnails. Google shared no click data. Third-party data from Peec AI later showed the first inline link in AI Overviews moving further down between late September and late November.",
+    "de": "Am 15. Oktober 2026 kündigte Google Link-Änderungen für AI Mode und AI Overviews an: mehr Inline-Links weiter oben in den Antworten, ein getesteter Bereich für offizielle Websites am Anfang, Karussells mit aktuellen Artikeln, die bevorzugte Quellen hervorheben, in weiteren Ländern und Sprachen sowie größere Links zu verwandten Artikeln mit Vorschaubild. Klickdaten nannte Google nicht. Daten von Peec AI zeigten später, dass der erste Inline-Link in AI Overviews zwischen Ende September und Ende November weiter nach unten rückte."
+  },
+  "update_types": [
+    "citation_behavior",
+    "ai_search"
+  ],
+  "start": "2026-10-15",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "unknown",
+  "scope": {
+    "surfaces": [
+      "ai_mode",
+      "ai_overviews"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 1,
+    "confidence": "low",
+    "basis": "ai_visibility",
+    "notes": {
+      "en": "Google presents the changes as helping people click through to websites but gave no numbers. Peec AI data reported by Search Engine Roundtable points the other way: the share of AI Overviews with a first inline link in the first third of the answer fell from 76.8% (September 21) to 51.8% (November 20).",
+      "de": "Google stellt die Änderungen als Hilfe dar, um zu Websites weiterzuklicken, nannte aber keine Zahlen. Von Search Engine Roundtable berichtete Daten von Peec AI zeigen in die andere Richtung: Der Anteil der AI Overviews mit einem ersten Inline-Link im ersten Drittel der Antwort fiel von 76,8 % (21. September) auf 51,8 % (20. November)."
+    },
+    "tracker_readings": [
+      {
+        "tracker": "Peec AI",
+        "date": "2026-09-21",
+        "value": 76.8,
+        "scale": "% of AI Overviews with first inline link in the first third of the answer",
+        "source_url": "https://www.seroundtable.com/google-pushing-links-in-ai-overviews-down-42600.html"
+      },
+      {
+        "tracker": "Peec AI",
+        "date": "2026-11-20",
+        "value": 51.8,
+        "scale": "% of AI Overviews with first inline link in the first third of the answer",
+        "source_url": "https://www.seroundtable.com/google-pushing-links-in-ai-overviews-down-42600.html"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://blog.google/products-and-platforms/products/search/updates-ai-mode-overviews-explore-web/",
+      "publisher": "The Keyword (Google blog)",
+      "title": "More ways to connect with the web from Search",
+      "type": "official",
+      "published": "2026-10-15",
+      "accessed": "2026-12-08",
+      "quote": "We’re updating AI Mode and AI Overviews with clearer inline links, context about sources, timely articles and more"
+    },
+    {
+      "url": "https://www.seroundtable.com/google-updates-links-in-ai-mode-and-ai-overviews-again-42308.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Google Updates Links In AI Mode & AI Overviews Again, Won't Show Click Data",
+      "type": "news",
+      "published": "2026-10-15",
+      "accessed": "2026-12-08"
+    },
+    {
+      "url": "https://www.seroundtable.com/google-pushing-links-in-ai-overviews-down-42600.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Google Burying Links Deeper Down In AI Overviews",
+      "type": "news",
+      "published": "2026-11-24",
+      "accessed": "2026-12-08"
+    }
+  ],
+  "related": [
+    "2026-11-12-gemini-4-hydrogen-search"
+  ],
+  "tags": [
+    "ai-mode",
+    "ai-overviews",
+    "links"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-12-08"
+  },
+  "meta": {
+    "created": "2026-12-08",
+    "updated": "2026-12-08"
+  }
+}

@@ -1,0 +1,87 @@
+{
+  "id": "2026-10-07-chatgpt-gpt-6-intelligent-ui",
+  "kind": "official_update",
+  "engines": [
+    "chatgpt"
+  ],
+  "confirmation": "official",
+  "name": "GPT-6 and Intelligent UI in ChatGPT",
+  "summary": {
+    "en": "OpenAI made GPT-6 the model in ChatGPT's Chat tab (GPT-6 Sol for paid plans, GPT-6 Luna for Free and Go from October 8) together with Intelligent UI, which lets answers mix text with visuals, comparisons and interactive tools. GPT-6 can also start answering while it is still reasoning or using tools.",
+    "de": "OpenAI machte GPT-6 zum Modell im Chat-Tab von ChatGPT (GPT-6 Sol für zahlende Tarife, GPT-6 Luna für Free und Go ab dem 8. Oktober), zusammen mit „Intelligent UI“: Antworten können Text mit Grafiken, Vergleichen und interaktiven Tools kombinieren. GPT-6 kann außerdem schon antworten, während es noch nachdenkt oder Tools nutzt."
+  },
+  "update_types": [
+    "model_release",
+    "product_launch"
+  ],
+  "start": "2026-10-07",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "ai_answers",
+      "web_search"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 2,
+    "confidence": "medium",
+    "basis": "ai_visibility",
+    "notes": {
+      "en": "New default model for all plans with richer in-answer formats. SISTRIX saw the answer format change overnight on October 8–9 in six countries including Germany; tracking tags and source lists were disrupted for up to two weeks afterwards (see the related entry) and then returned. Lasting effects on clicks to sources have not been measured.",
+      "de": "Neues Standardmodell für alle Tarife mit reichhaltigeren Antwortformaten. SISTRIX sah in sechs Ländern einschließlich Deutschland in der Nacht vom 8. auf den 9. Oktober ein verändertes Antwortformat; Tracking-Parameter und Quellenlisten waren danach bis zu zwei Wochen gestört (siehe verknüpfter Eintrag) und kehrten dann zurück. Dauerhafte Effekte auf Klicks zu Quellen sind nicht gemessen."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+      "publisher": "OpenAI Help Center",
+      "title": "ChatGPT release notes: GPT-6 and Intelligent UI in ChatGPT",
+      "type": "official",
+      "published": "2026-10-07",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://openai.com/news/product-releases/",
+      "publisher": "OpenAI",
+      "title": "GPT-6 and Intelligent UI for everyone",
+      "type": "official",
+      "published": "2026-10-07",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://www.sistrix.com/blog/chatgpt-october-gpt-6-utm-sources/",
+      "publisher": "SISTRIX",
+      "title": "What changed in ChatGPT in October: GPT-6, UTM tracking and sources",
+      "type": "tool",
+      "published": "2026-10-30",
+      "accessed": "2026-12-08"
+    }
+  ],
+  "related": [
+    "2026-08-06-chatgpt-gpt-5-6-luna-sol-default",
+    "2026-02-03-chatgpt-visual-responses",
+    "2026-10-09-chatgpt-utm-source-list-anomalies",
+    "2026-11-23-chatgpt-gpt-6-2"
+  ],
+  "tags": [
+    "gpt-6",
+    "default-model",
+    "intelligent-ui"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-12-08"
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "id": "2026-08-13-generative-ai-report-logging-error",
+  "kind": "reporting_issue",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "official",
+  "name": "Search Console: Generative AI report impressions under-reported",
+  "summary": {
+    "en": "A logging error lowered impressions in the Search Generative AI performance report from August 13 to 17, 2026. On August 21 Google said the missing data had been restored.",
+    "de": "Ein Logging-Fehler verringerte vom 13. bis 17. August 2026 die Impressionen im Leistungsbericht zu generativer KI in der Suche. Am 21. August meldete Google, dass die fehlenden Daten wiederhergestellt wurden."
+  },
+  "update_types": [
+    "search_console",
+    "ai_search"
+  ],
+  "start": "2026-08-13",
+  "end": "2026-08-17",
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "search_console",
+      "ai_overviews",
+      "ai_mode"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 1,
+    "confidence": "high",
+    "basis": "reporting_only",
+    "notes": {
+      "en": "Affects reporting, not rankings. Temporary dip in the generative AI report only; data was backfilled afterwards.",
+      "de": "Betrifft das Reporting, nicht die Rankings. Vorübergehende Delle nur im Bericht zu generativer KI; die Daten wurden nachträglich ergänzt."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://support.google.com/webmasters/answer/6211453?hl=en",
+      "publisher": "Google Search Console Help",
+      "title": "Data anomalies in Search Console",
+      "type": "official",
+      "published": null,
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://www.relevantaudience.com/seo/search-console-logging-error-august-2026/",
+      "publisher": "Relevant Audience",
+      "title": "Search Console logging error hits AI and Discover data",
+      "type": "news",
+      "published": "2026-08-19",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "tags": [
+    "generative-ai-report",
+    "logging-error",
+    "data-anomaly"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

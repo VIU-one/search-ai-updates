@@ -1,0 +1,96 @@
+{
+  "id": "2019-10-09-bing-evergreen-bingbot",
+  "kind": "announcement",
+  "engines": [
+    "bing"
+  ],
+  "confirmation": "official",
+  "name": "Evergreen Bingbot (rendering with Microsoft Edge)",
+  "summary": {
+    "en": "Bing announced that Bingbot would render pages and run JavaScript with the Chromium-based Microsoft Edge engine and keep it updated to the latest stable version (\"evergreen\"). New desktop and mobile Bingbot user agents carrying the Edge/Chrome version were announced in December 2019, rescheduled in April 2022 and fully live by January 2023; robots.txt rules for bingbot kept working.",
+    "de": "Bing kündigte an, dass Bingbot Seiten künftig mit der Chromium-basierten Microsoft-Edge-Engine rendert und JavaScript ausführt und diese stets auf der aktuellen stabilen Version hält („evergreen“). Neue Desktop- und Mobile-User-Agents mit Edge-/Chrome-Version wurden im Dezember 2019 angekündigt, im April 2022 neu terminiert und waren ab Januar 2023 vollständig aktiv; robots.txt-Regeln für bingbot galten weiter."
+  },
+  "update_types": [
+    "crawling",
+    "crawler_bots"
+  ],
+  "start": "2019-10-09",
+  "end": "2023-01-31",
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 1,
+    "confidence": "medium",
+    "basis": "editorial",
+    "notes": {
+      "en": "Improved rendering of JavaScript-heavy sites in Bing; no broad ranking movement reported.",
+      "de": "Besseres Rendering JavaScript-lastiger Websites in Bing; keine breiten Ranking-Bewegungen berichtet."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://blogs.bing.com/webmaster/october-2019/The-new-evergreen-Bingbot-simplifying-SEO-by-leveraging-Microsoft-Edge",
+      "publisher": "Bing Webmaster Blog",
+      "title": "The new evergreen Bingbot simplifying SEO by leveraging Microsoft Edge",
+      "type": "official",
+      "published": "2019-10-09",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://www.seroundtable.com/bingbot-evergreen-28346.html",
+      "publisher": "Search Engine Roundtable",
+      "type": "news",
+      "published": null,
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://www.searchenginejournal.com/new-bingbot-user-agents/340683/",
+      "publisher": "Search Engine Journal",
+      "title": "New Bingbot user agents",
+      "type": "news",
+      "published": "2019-12-16",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://searchengineland.com/bingbot-user-agent-change-coming-in-the-fall-of-2022-383887",
+      "publisher": "Search Engine Land",
+      "title": "Bingbot user-agent change coming in the Fall of 2022",
+      "type": "news",
+      "published": "2022-04-28",
+      "accessed": "2026-10-09"
+    },
+    {
+      "url": "https://searchengineland.com/new-bingbot-user-agent-now-fully-live-392665",
+      "publisher": "Search Engine Land",
+      "title": "New Bingbot user-agent now fully live",
+      "type": "news",
+      "published": null,
+      "accessed": "2026-10-08"
+    }
+  ],
+  "tags": [
+    "bingbot",
+    "javascript",
+    "rendering",
+    "user-agent"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-09"
+  }
+}

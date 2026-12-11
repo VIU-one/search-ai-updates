@@ -1,0 +1,66 @@
+{
+  "id": "2018-09-20-bing-anonymous-url-submission-retired",
+  "kind": "announcement",
+  "engines": [
+    "bing"
+  ],
+  "confirmation": "official",
+  "name": "Bing retires anonymous URL submission tool",
+  "summary": {
+    "en": "Bing shut down its public, anonymous URL submission form, saying the submitted URLs were mostly too low quality to trust. Site owners had to verify their site in Bing Webmaster Tools to submit URLs.",
+    "de": "Bing schaltete sein öffentliches, anonymes URL-Einreichungsformular ab, da die eingereichten URLs überwiegend zu minderwertig seien. Website-Betreiber mussten ihre Website in den Bing Webmaster Tools verifizieren, um URLs einzureichen."
+  },
+  "update_types": [
+    "indexing",
+    "webmaster_tools"
+  ],
+  "start": "2018-09-20",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "webmaster_tools"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 0,
+    "confidence": "medium",
+    "basis": "editorial",
+    "notes": {
+      "en": "Process change for URL discovery; no ranking effect.",
+      "de": "Prozessänderung bei der URL-Entdeckung; kein Ranking-Effekt."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.seroundtable.com/bing-drops-public-url-submission-tool-26393.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Bing Also Drops Public URL Submit To Index Tool",
+      "type": "news",
+      "published": "2018-09-20",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "related": [
+    "2018-10-08-bing-url-submission-tool-bug",
+    "2022-05-13-bing-anonymous-sitemap-submission-removed"
+  ],
+  "tags": [
+    "url-submission"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

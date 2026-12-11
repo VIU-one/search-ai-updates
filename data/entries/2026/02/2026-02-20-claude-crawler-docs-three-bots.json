@@ -1,0 +1,72 @@
+{
+  "id": "2026-02-20-claude-crawler-docs-three-bots",
+  "kind": "announcement",
+  "engines": [
+    "claude"
+  ],
+  "confirmation": "official",
+  "name": "Anthropic documents ClaudeBot, Claude-User and Claude-SearchBot",
+  "summary": {
+    "en": "Anthropic updated its crawler help article to describe three separate user agents: ClaudeBot for training data, Claude-User for fetching pages when a user asks, and Claude-SearchBot for improving search results. Each can be blocked separately in robots.txt; Anthropic notes that blocking Claude-User or Claude-SearchBot may reduce visibility in Claude's answers.",
+    "de": "Anthropic überarbeitete seinen Hilfeartikel zu Crawlern und beschreibt nun drei getrennte User Agents: ClaudeBot für Trainingsdaten, Claude-User für Abrufe auf Nutzeranfrage und Claude-SearchBot zur Verbesserung der Suchergebnisse. Jeder lässt sich einzeln per robots.txt sperren; laut Anthropic kann eine Sperre von Claude-User oder Claude-SearchBot die Sichtbarkeit in Claude-Antworten verringern."
+  },
+  "update_types": [
+    "crawler_bots"
+  ],
+  "start": "2026-02-20",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "ai_answers"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 1,
+    "confidence": "medium",
+    "basis": "editorial",
+    "notes": {
+      "en": "Lets sites opt out of training while staying visible in Claude search; Claude-User/Claude-SearchBot may have been in use before the documentation change.",
+      "de": "Erlaubt den Ausschluss vom Training bei weiterer Sichtbarkeit in der Claude-Suche; Claude-User/Claude-SearchBot waren möglicherweise schon vor der Doku-Änderung aktiv."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://privacy.claude.com/en/articles/8896518-does-anthropic-crawl-data-from-the-web-and-how-can-site-owners-block-the-crawler",
+      "publisher": "Anthropic Privacy Center",
+      "title": "Does Anthropic crawl data from the web, and how can site owners block the crawler?",
+      "type": "official",
+      "published": null,
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://ppc.land/anthropic-clarifies-what-its-three-web-crawlers-do-and-how-to-block-them/",
+      "publisher": "PPC Land",
+      "title": "Anthropic clarifies what its three web crawlers do and how to block them",
+      "type": "news",
+      "published": "2026-02-25",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "tags": [
+    "robots-txt",
+    "claudebot",
+    "claude-searchbot",
+    "claude-user"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

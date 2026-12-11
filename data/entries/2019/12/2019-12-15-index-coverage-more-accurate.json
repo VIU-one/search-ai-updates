@@ -1,0 +1,63 @@
+{
+  "id": "2019-12-15-index-coverage-more-accurate",
+  "kind": "reporting_issue",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "official",
+  "name": "Search Console: Index Coverage counts indexed pages more accurately",
+  "summary": {
+    "en": "The Index Coverage report became better at detecting indexed pages. Some pages previously listed as 'Crawled – currently not indexed' moved from Excluded to Valid, without any change on the site.",
+    "de": "Der Bericht zur Indexabdeckung erkennt indexierte Seiten seitdem genauer. Einige Seiten, die zuvor als „Gecrawlt – zurzeit nicht indexiert“ galten, wechselten von „Ausgeschlossen“ zu „Gültig“, ohne Änderung an der Website."
+  },
+  "update_types": [
+    "search_console"
+  ],
+  "start": "2019-12-15",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "search_console"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 1,
+    "confidence": "high",
+    "basis": "reporting_only",
+    "notes": {
+      "en": "Affects reporting, not rankings. Visible as a step, dip or jump in a specific report, filter or search appearance; site-wide totals barely move.",
+      "de": "Betrifft das Reporting, nicht die Rankings. Sichtbar als Sprung oder Delle in einem bestimmten Bericht, Filter oder einer Darstellungsform; die Gesamtwerte der Website ändern sich kaum."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://support.google.com/webmasters/answer/6211453?hl=en",
+      "publisher": "Google Search Console Help",
+      "title": "Data anomalies in Search Console",
+      "type": "official",
+      "published": null,
+      "accessed": "2026-10-08",
+      "archive_url": "https://web.archive.org/web/20201202195217/https://support.google.com/webmasters/answer/6211453?hl=en"
+    }
+  ],
+  "tags": [
+    "index-coverage",
+    "data-anomaly"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

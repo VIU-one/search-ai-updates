@@ -1,0 +1,76 @@
+{
+  "id": "2026-12-01-googsrc-ai-uk-parameter",
+  "kind": "announcement",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "official",
+  "name": "googsrc=ai-uk parameter on clicks from Google's AI features in the UK",
+  "summary": {
+    "en": "On December 1, 2026 Google documented the URL parameter googsrc=ai-uk, which identifies visits from UK users who arrive from generative AI features in Search. Search Engine Roundtable reports that Google appends it to organic clicks from AI Overviews, AI Mode and Discover, links it to the UK CMA's requirements and quotes Google as saying that it does not affect crawling, indexing or ranking.",
+    "de": "Am 1. Dezember 2026 dokumentierte Google den URL-Parameter googsrc=ai-uk, mit dem sich Besuche britischer Nutzer aus generativen KI-Funktionen der Suche erkennen lassen. Laut Search Engine Roundtable hängt Google ihn an organische Klicks aus AI Overviews, AI Mode und Discover an; der Bericht bringt ihn mit den Auflagen der britischen CMA in Verbindung und zitiert Google damit, dass er Crawling, Indexierung und Ranking nicht beeinflusst."
+  },
+  "update_types": [
+    "ai_search",
+    "other"
+  ],
+  "start": "2026-12-01",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "ai_overviews",
+      "ai_mode",
+      "discover"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": [
+      "GB"
+    ]
+  },
+  "impact": {
+    "score": 0,
+    "confidence": "high",
+    "basis": "reporting_only",
+    "notes": {
+      "en": "Measurement change for UK traffic only; URLs with the parameter can show up in analytics and server logs.",
+      "de": "Änderung der Messbarkeit nur für Traffic aus dem Vereinigten Königreich; URLs mit dem Parameter können in Analytics und Server-Logs auftauchen."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://developers.google.com/search/updates",
+      "publisher": "Google Search Central",
+      "title": "Latest documentation updates: Added information about the googsrc=ai-uk URL parameter",
+      "type": "official",
+      "published": "2026-12-01",
+      "accessed": "2026-12-08"
+    },
+    {
+      "url": "https://www.seroundtable.com/googsrc-ai-uk-42686.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Google Added googsrc=ai-uk To UK Google Search AI Features On Dec 1",
+      "type": "news",
+      "published": "2026-12-07",
+      "accessed": "2026-12-08"
+    }
+  ],
+  "tags": [
+    "cma",
+    "uk",
+    "tracking-parameter"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-12-08"
+  },
+  "meta": {
+    "created": "2026-12-08",
+    "updated": "2026-12-08"
+  }
+}

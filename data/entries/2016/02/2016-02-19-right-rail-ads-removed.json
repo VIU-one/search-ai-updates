@@ -1,0 +1,73 @@
+{
+  "id": "2016-02-19-right-rail-ads-removed",
+  "kind": "official_update",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "official",
+  "name": "Text ads removed from the right side of desktop results",
+  "aka": [
+    "AdWords shake-up"
+  ],
+  "summary": {
+    "en": "Google stopped showing text ads in the right-hand column of desktop search results worldwide and began showing up to four ads above the organic results for highly commercial queries. Shopping ads and Knowledge Panel ads remained on the right; the maximum number of text ads per page fell from 11 to 7.",
+    "de": "Google zeigte weltweit keine Textanzeigen mehr in der rechten Spalte der Desktop-Suchergebnisse und blendete bei stark kommerziellen Suchanfragen bis zu vier Anzeigen über den organischen Ergebnissen ein. Shopping-Anzeigen und Anzeigen im Knowledge Panel blieben rechts; die maximale Zahl an Textanzeigen pro Seite sank von 11 auf 7."
+  },
+  "update_types": [
+    "ads_monetization",
+    "serp_features"
+  ],
+  "start": "2016-02-19",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "ecommerce"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 2,
+    "confidence": "medium",
+    "basis": "referral_traffic",
+    "affected_verticals": [
+      "ecommerce"
+    ],
+    "notes": {
+      "en": "The fourth top ad pushed organic results further down on commercial queries; studies showed click shifts towards top ad positions.",
+      "de": "Die vierte Top-Anzeige schob organische Ergebnisse bei kommerziellen Suchanfragen weiter nach unten; Studien zeigten Klickverschiebungen zu den oberen Anzeigenplätzen."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://searchengineland.com/google-no-ads-right-side-of-desktop-search-results-242997",
+      "publisher": "Google (statement to Search Engine Land)",
+      "title": "Confirmed: Google To Stop Showing Ads On Right Side Of Desktop Search Results Worldwide",
+      "type": "operator_rep",
+      "published": "2016-02-19",
+      "accessed": "2026-10-09"
+    },
+    {
+      "url": "https://www.seroundtable.com/google-four-ads-confirmed-21668.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Google Confirms Removing Right Side Ads & Placing Four Ads At The Top",
+      "type": "news",
+      "published": "2016-02-22",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-09"
+  }
+}

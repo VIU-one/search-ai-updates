@@ -1,0 +1,80 @@
+{
+  "id": "2015-11-19-phantom-3",
+  "kind": "unconfirmed_update",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "unconfirmed",
+  "name": "Unconfirmed quality update (November 2015, \"Phantom 3\")",
+  "aka": [
+    "Phantom 3"
+  ],
+  "summary": {
+    "en": "From 19 November 2015 many sites saw large gains or losses; analyses found strong overlap with sites affected by the May 2015 quality update and earlier quality-related movements. Google said it had no update to announce.",
+    "de": "Ab dem 19. November 2015 verzeichneten viele Sites große Gewinne oder Verluste; Analysen fanden starke Überschneidungen mit Sites, die vom Quality Update im Mai 2015 und früheren qualitätsbezogenen Bewegungen betroffen waren. Google erklärte, es gebe kein Update anzukündigen."
+  },
+  "update_types": [
+    "content_quality"
+  ],
+  "start": "2015-11-19",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "unknown",
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 3,
+    "confidence": "low",
+    "basis": "ranking_volatility",
+    "notes": {
+      "en": "Described by analysts as a big quality-related shift with clear winners and losers.",
+      "de": "Von Analysten als große qualitätsbezogene Verschiebung mit klaren Gewinnern und Verlierern beschrieben."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.gsqi.com/marketing-blog/november-19-google-algorithm-update/",
+      "publisher": "GSQI (Glenn Gabe)",
+      "title": "Analysis and Findings From the November 19, 2015 Google Algorithm Update",
+      "type": "community",
+      "published": "2015-12-02",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://searchengineland.com/evidence-of-an-unconfirmed-google-update-happening-on-november-19th-237452",
+      "publisher": "Search Engine Land",
+      "title": "Was \"Phantom 3\" A New Google \"Quality Update\" To Its Algorithm",
+      "type": "news",
+      "published": "2015-12-02",
+      "accessed": "2026-10-09"
+    },
+    {
+      "url": "https://www.seroundtable.com/google-update-no-21225.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Google: Despite Chatter, There Is No Update To Announce",
+      "type": "news",
+      "published": "2015-11-20",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "related": [
+    "2015-05-01-quality-update"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-09"
+  }
+}

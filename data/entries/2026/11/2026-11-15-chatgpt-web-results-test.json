@@ -1,0 +1,79 @@
+{
+  "id": "2026-11-15-chatgpt-web-results-test",
+  "kind": "observation",
+  "engines": [
+    "chatgpt"
+  ],
+  "confirmation": "unconfirmed",
+  "name": "ChatGPT tests classic web results above answers",
+  "summary": {
+    "en": "From mid-November 2026 users spotted ChatGPT tests that show classic web results ('blue links') above or instead of the AI answer, a 'See more' button and other result formats, in some cases for logged-out desktop users. OpenAI did not comment. Search Engine Roundtable and SEO Südwest could not reproduce the tests themselves; further sightings followed on November 27.",
+    "de": "Seit Mitte November 2026 sichteten Nutzer Tests in ChatGPT, die klassische Web-Ergebnisse („Blue Links“) über oder statt der KI-Antwort zeigen, dazu einen „See more“-Button und weitere Ergebnisformate – teils bei nicht angemeldeten Desktop-Nutzern. OpenAI äußerte sich nicht. Search Engine Roundtable und SEO Südwest konnten die Tests selbst nicht nachstellen; weitere Sichtungen folgten am 27. November."
+  },
+  "update_types": [
+    "citation_behavior",
+    "serp_features"
+  ],
+  "start": "2026-11-15",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "unknown",
+  "scope": {
+    "surfaces": [
+      "ai_answers",
+      "web_search"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all"
+  },
+  "impact": {
+    "score": 1,
+    "confidence": "low",
+    "basis": "editorial",
+    "notes": {
+      "en": "Limited test. If rolled out, link lists would give websites a more search-like placement in ChatGPT.",
+      "de": "Begrenzter Test. Bei einem Rollout bekämen Websites mit Linklisten eine suchmaschinenähnlichere Platzierung in ChatGPT."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.seo-suedwest.de/11034-chatgpt-testet-blue-links-ueber-den-antworten.html",
+      "publisher": "SEO Südwest",
+      "title": "ChatGPT testet Blue Links über den Antworten",
+      "type": "news",
+      "published": "2026-11-15",
+      "accessed": "2026-12-08"
+    },
+    {
+      "url": "https://www.seroundtable.com/chatgpt-search-result-tests-42537.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "ChatGPT Tests Web Results, See More & Other Search Results Formats",
+      "type": "news",
+      "published": "2026-11-16",
+      "accessed": "2026-12-08"
+    },
+    {
+      "url": "https://www.seo-suedwest.de/11050-weitere-sichtungen-von-blue-links-in-chatgpt-platzierung-von-ads-als-grund.html",
+      "publisher": "SEO Südwest",
+      "title": "Weitere Sichtungen von Blue Links in ChatGPT: Platzierung von Ads als Grund?",
+      "type": "news",
+      "published": "2026-11-27",
+      "accessed": "2026-12-08"
+    }
+  ],
+  "tags": [
+    "chatgpt-search",
+    "test"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-12-08"
+  },
+  "meta": {
+    "created": "2026-12-08",
+    "updated": "2026-12-08"
+  }
+}

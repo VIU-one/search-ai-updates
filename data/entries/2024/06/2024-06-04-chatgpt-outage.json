@@ -1,0 +1,74 @@
+{
+  "id": "2024-06-04-chatgpt-outage",
+  "kind": "official_incident",
+  "engines": [
+    "chatgpt"
+  ],
+  "confirmation": "official",
+  "name": "ChatGPT outage (June 4, 2024)",
+  "summary": {
+    "en": "ChatGPT was unavailable for many users on web and in the apps for several hours on June 4, 2024, with a second disruption after a first fix. OpenAI's status page listed it as a full outage; the API was not affected.",
+    "de": "ChatGPT war am 4. Juni 2024 für viele Nutzer im Web und in den Apps mehrere Stunden nicht erreichbar, nach einem ersten Fix folgte eine zweite Störung. OpenAIs Statusseite führte es als vollständigen Ausfall; die API war nicht betroffen."
+  },
+  "update_types": [
+    "serving"
+  ],
+  "start": "2024-06-04",
+  "end": "2024-06-04",
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "ai_answers"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 2,
+    "confidence": "medium",
+    "basis": "availability",
+    "notes": {
+      "en": "Global outage of several hours for the consumer product; no lasting effect on visibility.",
+      "de": "Globaler Ausfall des Endkundenprodukts über mehrere Stunden; kein dauerhafter Effekt auf Sichtbarkeit."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://status.openai.com/incidents/rs49lmsh6xxw",
+      "publisher": "OpenAI Status",
+      "title": "ChatGPT unavailable for users",
+      "type": "official",
+      "published": "2024-06-04",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://techcrunch.com/2024/06/04/chatgpt-is-down-for-several-users-openai-is-working-on-a-fix/",
+      "publisher": "TechCrunch",
+      "title": "ChatGPT is down for several users, OpenAI is working on a fix",
+      "type": "news",
+      "published": "2024-06-04",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "status_incident": {
+    "provider": "openai_status",
+    "id": "rs49lmsh6xxw",
+    "url": "https://status.openai.com/incidents/rs49lmsh6xxw"
+  },
+  "tags": [
+    "outage"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

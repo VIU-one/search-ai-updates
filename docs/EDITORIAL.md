@@ -1,0 +1,130 @@
+# Editorial guidelines
+
+These rules apply to everyone who adds or changes entries: maintainers, external contributors and Claude.
+The schema is in [`schema/entry.schema.json`](../schema/entry.schema.json), the allowed category values in [`schema/taxonomy.json`](../schema/taxonomy.json).
+
+## 1. One entry per event
+
+- One file per entry: `data/entries/YYYY/MM/<id>.json`, where `id` = `<start date>-<slug>`, e.g. `2024-03-05-march-2024-core-update`.
+- Slugs are lowercase, use hyphens, and are short (max ~6 words): `2024-01-31-indexing-issue`, not a full sentence.
+- An update and the volatility around it are **one** entry. A *separate* entry is only justified for a distinct event (e.g. a second spike two weeks after a core update finished, or a Google-confirmed bug during a rollout). Link the two via `related`.
+- Never delete entries. If an observation turns out to be wrong, set `confirmation: "denied"` (Google denied it) or lower the impact, and explain why in `impact.notes`.
+
+## 2. Engines
+
+`engines` lists the engine(s) **directly** affected, main one first. The allowed values are in `taxonomy.engine`:
+
+- **Search engines:** google, bing, ecosia, duckduckgo, yahoo, startpage, qwant, brave
+- **AI assistants and answer engines:** chatgpt, gemini, perplexity, copilot, claude, le_chat, meta_ai, grok, deepseek
+
+Rules:
+
+- Google AI Overviews and AI Mode are `google`, with the surface `ai_overviews`/`ai_mode`. The Gemini app is `gemini`.
+- Don't list engines that are only *powered by* the affected one (e.g. DuckDuckGo for a Bing change). The build derives them as `engines_indirect` from `taxonomy.engine.*.powered_by`. Only add a `powered_by` dependency with a source.
+- One event affecting several engines on its own (e.g. a model released in ChatGPT and Copilot at the same time) is **one** entry with several engines.
+- **New engine:** add it to `taxonomy.engine` with group, operator, `official_domains` and `official_accounts`.
+- **Relevance:** we cover engines that matter for visibility and traffic in Germany/Europe and globally. We don't cover regional engines without relevance there (e.g. Baidu, Naver).
+
+### What counts as an update for AI engines
+
+| Event | `kind` | typical `update_types` |
+|---|---|---|
+| New default model / model generally available in the consumer product | `official_update` | `model_release` |
+| Search/retrieval change (new index, new search partner, browsing on by default) | `official_update` | `retrieval_source` |
+| Changes in how sources are cited/linked | `official_update` or `observation` | `citation_behavior` |
+| New or changed crawler / user agent / robots.txt rules | `announcement` | `crawler_bots` |
+| Feature launch relevant for visibility (shopping, AI browser, search in free tier …) | `official_update` | `product_launch` |
+| Launch in Germany/EU (often months later) | `official_update` | `market_launch` (with `scope.regions`) |
+| Ads in answers | `announcement`/`official_update` | `ads_monetization` |
+| Major outage of the consumer product (several hours, global) | `official_incident` | `serving` |
+
+**Not relevant:** API-only changes, developer tools (Codex, Claude Code …), billing, login problems and short or partial outages. Model releases count only if they change the consumer product's answers.
+
+## 3. Classification
+
+| `kind` | Use when |
+|---|---|
+| `official_update` | Google announced/confirmed a named update (dashboard, Search Central blog, Search Liaison, docs). |
+| `official_incident` | Google acknowledged a crawling, indexing, ranking or serving problem. |
+| `reporting_issue` | Google acknowledged a Search Console data anomaly. Rankings may be fine, but the charts aren't. |
+| `unconfirmed_update` | **At least two independent** trackers or credible industry reports show clearly elevated volatility, and Google did not confirm it. |
+| `observation` | Anything smaller: a single tracker spike, a SERP feature change, a test, a bug in one surface, a statement by a Googler about ranking behaviour. |
+| `announcement` | A policy, guideline, documentation or product announcement that matters for rankings but is not a rollout in itself. |
+
+`confirmation`: `official` · `confirmed_later` (community saw it first, Google confirmed later) · `unconfirmed` · `denied`.
+
+`update_types`, `scope.surfaces`, `scope.verticals`: pick from the taxonomy. `verticals: ["all"]` means the update is broad. List specific verticals only when Google says it targets them (e.g. product reviews) or several sources report them.
+
+**Need a new category?** Add the key to `schema/taxonomy.json` in the same PR, with `en`/`de` labels, and explain why. Never rename or remove existing keys.
+
+## 4. Impact estimate (`impact`)
+
+`impact.score` is **our own editorial estimate** of how strongly the event changed visibility or traffic, on a scale of 0–5. `impact.basis` says what it is based on:
+
+- `ranking_volatility`: rank trackers (search engines)
+- `ai_visibility`: AI visibility tools such as Peec AI, Profound, Otterly, SISTRIX AI
+- `referral_traffic`: click and referral studies
+- `reporting_only`: data issues
+- `availability`: outages
+- `editorial`: our judgement without measurements
+
+The score scale:
+
+| Score | Meaning | Typical evidence |
+|---|---|---|
+| 0 | no noticeable effect | trackers flat, Google itself says "minor" |
+| 1 | minor | isolated reports, one tracker slightly elevated |
+| 2 | moderate | several trackers elevated, mixed community reports |
+| 3 | significant | broad volatility, many reports, clear winners/losers |
+| 4 | major | high readings across nearly all trackers, widespread industry coverage, many case studies |
+| 5 | extreme | historic: reshaped whole niches (e.g. Panda 2011, Penguin 2012, Sep 2023 HCU, March 2024 core, AI Overviews launch) |
+
+For AI engines, read "trackers" as AI visibility tools and referral traffic studies. A new ChatGPT default model with clearly changed citation patterns might be a 3, while a minor UI change is a 0–1.
+
+- `confidence`: `high` when several trackers and studies agree, `medium` with a few sources, `low` for older or poorly documented events.
+- `notes.en` / `notes.de`: 1–2 sentences explaining the score, in our own words.
+- `affected_verticals`: where the strongest movement was reported.
+- `tracker_readings` (optional): individual public readings as facts with a link, e.g. `{"tracker": "Semrush Sensor", "date": "2024-03-08", "value": 9.4, "scale": "0-10", "source_url": "…"}`. Only cite single readings mentioned in articles or on public pages. **Never bulk-copy a tracker's data series.**
+- Unknown? Use `score: null`. That is better than guessing.
+
+## 5. Sources and copyright (important)
+
+Every entry needs at least one source. Official entries (`official_update`, `official_incident`, `reporting_issue`) need at least one source of type `official` or `operator_rep`.
+
+- `official`: only URLs and accounts of the **operator of one of the entry's engines**, as listed in `taxonomy.engine.*.official_domains`/`official_accounts`. Examples: google.com, @searchliaison, blogs.bing.com, openai.com, help.openai.com, anthropic.com, perplexity.ai.
+- `operator_rep`: statements by individual employees, e.g. Matt Cutts' blog, John Mueller on X, an OpenAI employee on X, or quotes in articles.
+
+The build checks this.
+
+**Allowed:**
+- Taking **facts** (dates, names, durations, "Google said X", "tracker Y showed a peak") from any public source, with a link to it. Facts are not protected by copyright.
+- Short **verbatim quotes** in `sources[].quote`: max 300 characters, max 1–2 sentences, always attributed (citation right, § 51 UrhG / fair use).
+- Official Google status texts in `status_updates`: these are short factual notices.
+
+**Not allowed:**
+- Copying or closely paraphrasing article text. `summary` and `impact.notes` must be **our own words**.
+- Bulk-copying data from trackers, tools or databases, e.g. a tool's complete volatility history or another update list. This also applies to the DemandSphere tracker (CC BY-NC) and to tools' APIs and exports.
+- Content behind a login or paywall, and private communications.
+- Screenshots or images from third parties.
+
+**Preferred sources** (in this order):
+
+1. The operator: status pages, official blogs, release notes, help-center changelogs, official accounts.
+2. Industry news: Search Engine Roundtable, Search Engine Land, Search Engine Journal, SISTRIX, SEO Südwest, The Verge, TechCrunch, heise …
+3. Public tracker and AI visibility pages.
+4. Studies.
+5. Community.
+
+Set `accessed` to the date you checked the source. For older sources, add an `archive_url` (web.archive.org) if you have one.
+
+## 6. Writing style
+
+- `name`: the operator's exact name for official updates ("March 2024 core update"). Otherwise, use a descriptive English name that starts with the engine where it helps: "ChatGPT search available to all users", "Unconfirmed ranking volatility (mid-January 2025)".
+- `summary.en` + `summary.de`: 1–3 factual sentences covering what it was, what it targeted, and anything special. No marketing language. German: use normal German SEO terms ("Core Update", "Rollout").
+- If you wrote one language and machine-translated the other, set `meta.translated` to the translated language (`"de"` or `"en"`). A reviewer can then polish it.
+- Dates are UTC. Use `date_precision: "month"` or `"year"` if the exact day is unknown. In that case, `start` is the first day of the month or year.
+
+## 7. Review status
+
+- `review.status: "verified"` is set only by maintainers (searchVIU).
+- Community PRs use `review.status: "community"`. They are merged automatically if all checks pass (see [CONTRIBUTING.md](../CONTRIBUTING.md)) and shown as "not yet verified" until a maintainer checks them.

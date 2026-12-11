@@ -1,0 +1,102 @@
+{
+  "id": "2026-09-01-google-anti-scraping-rank-trackers",
+  "kind": "observation",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "unconfirmed",
+  "name": "Google anti-scraping measures disrupt rank trackers (autumn 2026)",
+  "summary": {
+    "en": "Since about September 2026 Google has countered automated collection of search results more aggressively. Nozzle described IP blocks against residential proxies, more captchas and manipulated results served to suspected scrapers; SE Ranking, Semrush and Ahrefs reported affected data in October. From late October Google also limited how many google.com/goto result links can be resolved per results page, and in mid-November a sign-in prompt after the first search was seen. Rank trackers and volatility tools were partly unreliable during the November 2026 core update.",
+    "de": "Seit etwa September 2026 geht Google stärker gegen das automatisierte Abrufen von Suchergebnissen vor. Nozzle beschrieb IP-Sperren gegen Residential Proxies, mehr Captchas und manipulierte Ergebnisse für mutmaßliche Scraper; SE Ranking, Semrush und Ahrefs meldeten im Oktober betroffene Daten. Ab Ende Oktober begrenzte Google zudem, wie viele google.com/goto-Ergebnislinks pro Ergebnisseite aufgelöst werden können, und Mitte November wurde eine Anmeldeaufforderung nach der ersten Suche gesichtet. Ranking- und Volatilitäts-Tools waren während des November 2026 Core Updates teils unzuverlässig."
+  },
+  "update_types": [
+    "serving",
+    "other"
+  ],
+  "start": "2026-09-01",
+  "end": null,
+  "date_precision": "month",
+  "rollout_status": "unknown",
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 1,
+    "confidence": "medium",
+    "basis": "editorial",
+    "notes": {
+      "en": "No ranking change for users, but rank-tracking and volatility data for autumn 2026 is less reliable: Nozzle measured 8.0% manipulated SERPs, Ahrefs put affected results at 5–20% depending on the provider, and on November 18 Nozzle received about a tenth of its usual results for around ten hours.",
+      "de": "Keine Ranking-Änderung für Nutzer, aber Ranking- und Volatilitätsdaten für Herbst 2026 sind weniger verlässlich: Nozzle maß 8,0 % manipulierte SERPs, Ahrefs bezifferte betroffene Ergebnisse je nach Anbieter auf 5–20 %, und am 18. November erhielt Nozzle rund zehn Stunden lang nur etwa ein Zehntel der üblichen Ergebnisse."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.seroundtable.com/third-party-google-rank-tracking-broken-42272.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Third-Party Google Rank Tracking Struggling Now",
+      "type": "news",
+      "published": "2026-10-12",
+      "accessed": "2026-12-08",
+      "quote": "Since September 2026, Google has been poisoning the SERPs it serves rank trackers"
+    },
+    {
+      "url": "https://www.seo-suedwest.de/11016-google-begrenzt-die-zahl-der-abrufe-von-goto-ergebnis-links-weitere-einschraenkung-fuer-ki-bots-und-ranking-tracker.html",
+      "publisher": "SEO Südwest",
+      "title": "Google begrenzt die Zahl der Abrufe von Goto-Ergebnis-Links - weitere Einschränkung für KI-Bots und Ranking-Tracker",
+      "type": "news",
+      "published": "2026-10-31",
+      "accessed": "2026-12-08"
+    },
+    {
+      "url": "https://www.seroundtable.com/google-sign-in-protections-after-first-search-42557.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Google Testing Sign In Protections After First Search To Block Scrapers",
+      "type": "operator_rep",
+      "published": "2026-11-17",
+      "accessed": "2026-12-08",
+      "quote": "I don't believe it's meant to happen on the first page of results like this but we may be testing something here."
+    },
+    {
+      "url": "https://www.searchenginejournal.com/check-your-nov-18-rank-data-before-blaming-the-core-update/598449/",
+      "publisher": "Search Engine Journal",
+      "title": "Check Your Nov. 18 Rank Data Before Blaming The Core Update",
+      "type": "news",
+      "published": "2026-11-23",
+      "accessed": "2026-12-08"
+    },
+    {
+      "url": "https://brave.com/blog/google-goto-anti-scraping/",
+      "publisher": "Brave",
+      "title": "How Google's anti-scraping move became our problem (and how we solved it in a user-first way)",
+      "type": "news",
+      "published": "2026-11-11",
+      "accessed": "2026-12-08"
+    }
+  ],
+  "related": [
+    "2025-01-15-javascript-required-rank-trackers",
+    "2026-10-16-unconfirmed-volatility",
+    "2026-11-10-november-2026-core-update"
+  ],
+  "tags": [
+    "rank-tracking",
+    "scraping"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-12-08"
+  },
+  "meta": {
+    "created": "2026-12-08",
+    "updated": "2026-12-08"
+  }
+}

@@ -1,0 +1,90 @@
+{
+  "id": "2026-05-15-spam-policies-cover-generative-ai",
+  "kind": "announcement",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "official",
+  "name": "Spam policies explicitly cover generative AI responses",
+  "summary": {
+    "en": "Google clarified that its Search spam policies apply to all of Google Search, including generative AI responses such as AI Overviews and AI Mode. Attempts to manipulate AI answers are treated like other spam; Google described this as a clarification, not a new policy.",
+    "de": "Google stellte klar, dass die Spam-Richtlinien für die gesamte Google-Suche gelten, auch für generative KI-Antworten wie AI Overviews und AI Mode. Versuche, KI-Antworten zu manipulieren, werden wie anderer Spam behandelt; laut Google eine Klarstellung, keine neue Richtlinie."
+  },
+  "update_types": [
+    "spam",
+    "ai_search"
+  ],
+  "start": "2026-05-15",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "web_search",
+      "ai_overviews",
+      "ai_mode"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": null,
+    "confidence": "high",
+    "basis": "editorial",
+    "notes": {
+      "en": "Documentation clarification; no rollout of its own.",
+      "de": "Klarstellung in der Dokumentation; kein eigener Rollout."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://developers.google.com/search/updates",
+      "publisher": "Google Search Central",
+      "title": "Latest Google Search Documentation Updates",
+      "type": "official",
+      "published": "2026-05-15",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://developers.google.com/search/docs/essentials/spam-policies",
+      "publisher": "Google Search Central",
+      "title": "Spam policies for Google web search",
+      "type": "official",
+      "published": null,
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://searchengineland.com/google-updates-search-spam-policies-to-clarify-it-applies-to-generative-ai-responses-477657",
+      "publisher": "Search Engine Land",
+      "title": "Google confirms spam policies apply to AI Overviews and AI Mode",
+      "type": "news",
+      "published": "2026-05-15",
+      "accessed": "2026-10-09"
+    },
+    {
+      "url": "https://www.seroundtable.com/google-inauthentic-mentions-ai-41401.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Google Strongly Warns Against Manipulating Mentions For AI",
+      "type": "news",
+      "published": "2026-05-28",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "tags": [
+    "spam-policies",
+    "generative-ai",
+    "geo"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-09"
+  }
+}

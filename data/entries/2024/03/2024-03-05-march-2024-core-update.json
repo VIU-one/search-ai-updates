@@ -1,0 +1,118 @@
+{
+  "id": "2024-03-05-march-2024-core-update",
+  "kind": "official_update",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "official",
+  "name": "March 2024 core update",
+  "summary": {
+    "en": "An unusually complex core update that changed several core ranking systems and folded the helpful content system into core ranking, ending standalone helpful content updates. It was announced together with new spam policies (scaled content abuse, site reputation abuse, expired domain abuse); Google aimed to cut unhelpful, unoriginal content by 40% and later reported 45%. The rollout took 45 days.",
+    "de": "Ein ungewöhnlich komplexes Core Update, das mehrere Kern-Rankingsysteme änderte und das Helpful-Content-System in das Core-Ranking integrierte; eigenständige Helpful Content Updates entfielen damit. Angekündigt wurde es zusammen mit neuen Spam-Richtlinien (Scaled Content Abuse, Site Reputation Abuse, Expired Domain Abuse); Google wollte nicht hilfreiche, unoriginelle Inhalte um 40 % reduzieren und meldete später 45 %. Der Rollout dauerte 45 Tage."
+  },
+  "update_types": [
+    "core",
+    "helpful_content"
+  ],
+  "systems": [
+    "helpful-content-system"
+  ],
+  "start": "2024-03-05",
+  "start_time": "2024-03-05T17:02:00Z",
+  "end": "2024-04-19",
+  "end_time": "2024-04-19T17:00:00Z",
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "status_updates": [
+    {
+      "time": "2024-03-05T17:02:00Z",
+      "status": "Informational",
+      "text": "Released <https://developers.google.com/search/blog/2024/03/core-update-spam-policies> the March 2024 core update <https://developers.google.com/search/updates/core-updates>. The rollout may take up to a month to complete."
+    },
+    {
+      "time": "2024-04-26T20:09:00Z",
+      "status": "Available",
+      "text": "The rollout was complete as of April 19, 2024."
+    }
+  ],
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 5,
+    "confidence": "high",
+    "basis": "ranking_volatility",
+    "affected_verticals": [
+      "small_publishers",
+      "affiliate",
+      "product_reviews",
+      "ai_generated_content"
+    ],
+    "notes": {
+      "en": "One of the most disruptive core updates: a 45-day rollout with repeated waves of volatility, alongside a wave of manual actions; many small publishers and affiliate sites lost heavily.",
+      "de": "Eines der folgenreichsten Core Updates: 45 Tage Rollout mit mehreren Volatilitätswellen, begleitet von einer Welle manueller Maßnahmen; viele kleine Publisher und Affiliate-Websites verloren stark."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://status.search.google.com/incidents/1jW2F89qC2NxJBWGiKxE",
+      "publisher": "Google Search Status Dashboard",
+      "title": "March 2024 core update",
+      "type": "official",
+      "published": "2024-03-05",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://developers.google.com/search/blog/2024/03/core-update-spam-policies",
+      "publisher": "Google Search Central Blog",
+      "title": "What web creators should know about our March 2024 core update and new spam policies",
+      "type": "official",
+      "published": "2024-03-05",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://searchengineland.com/google-march-2024-core-update-rollout-is-now-complete-438713",
+      "publisher": "Search Engine Land",
+      "title": "Google March 2024 core update rollout is now complete",
+      "type": "news",
+      "published": "2024-04-26",
+      "accessed": "2026-10-09"
+    },
+    {
+      "url": "https://searchengineland.com/google-march-2024-core-update-key-observations-440148",
+      "publisher": "Search Engine Land",
+      "title": "3 key observations about the Google March 2024 core update",
+      "type": "news",
+      "published": "2024-05-03",
+      "accessed": "2026-10-09"
+    }
+  ],
+  "status_incident": {
+    "provider": "google_search_status",
+    "id": "1jW2F89qC2NxJBWGiKxE",
+    "url": "https://status.search.google.com/incidents/1jW2F89qC2NxJBWGiKxE"
+  },
+  "related": [
+    "2024-03-05-march-2024-spam-update"
+  ],
+  "tags": [
+    "helpful-content",
+    "spam-policies"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-09"
+  }
+}

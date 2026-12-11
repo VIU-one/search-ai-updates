@@ -1,0 +1,58 @@
+{
+  "id": "2020-03-05-mobile-first-indexing-whole-web",
+  "kind": "announcement",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "official",
+  "name": "Mobile-first indexing for the whole web announced",
+  "summary": {
+    "en": "Google announced plans to switch all remaining sites to mobile-first indexing, at the time targeting September 2020; the timeline was later extended.",
+    "de": "Google kündigte an, alle verbleibenden Websites auf Mobile-First-Indexierung umzustellen, damals mit Ziel September 2020; der Zeitplan wurde später verlängert."
+  },
+  "update_types": [
+    "mobile",
+    "indexing"
+  ],
+  "start": "2020-03-05",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "announced",
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": null,
+    "confidence": "low",
+    "basis": "editorial"
+  },
+  "sources": [
+    {
+      "url": "https://developers.google.com/search/blog/2020/03/announcing-mobile-first-indexing-for",
+      "publisher": "Google Search Central Blog",
+      "title": "Announcing mobile first indexing for the whole web",
+      "type": "official",
+      "published": "2020-03-05",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "related": [
+    "2019-05-28-mobile-first-indexing-default-new-sites"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

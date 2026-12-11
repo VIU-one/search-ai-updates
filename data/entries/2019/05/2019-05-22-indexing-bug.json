@@ -1,0 +1,68 @@
+{
+  "id": "2019-05-22-indexing-bug",
+  "kind": "official_incident",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "official",
+  "name": "Indexing issue: new pages not indexed (May 2019)",
+  "summary": {
+    "en": "On 22 May 2019 Google's duplicate-management system ran out of memory after a planned infrastructure upgrade, which stopped the processing of incoming URLs. For about 16 hours newly published pages were not indexed until Google fixed the problem the same evening (Pacific time).",
+    "de": "Am 22. Mai 2019 lief Googles System zur Duplikaterkennung nach einem geplanten Infrastruktur-Upgrade in Speicherprobleme, wodurch die Verarbeitung neuer URLs stoppte. Rund 16 Stunden lang wurden neu veröffentlichte Seiten nicht indexiert, bis Google das Problem am Abend (Pacific Time) behob."
+  },
+  "update_types": [
+    "indexing"
+  ],
+  "start": "2019-05-22",
+  "end": "2019-05-22",
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "web_search",
+      "news"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 1,
+    "confidence": "medium",
+    "basis": "editorial",
+    "affected_verticals": [
+      "news_publishing"
+    ],
+    "notes": {
+      "en": "Short outage that mainly delayed fresh content, notably for news publishers; existing rankings were not affected.",
+      "de": "Kurzer Ausfall, der vor allem frische Inhalte verzögerte, insbesondere bei News-Publishern; bestehende Rankings waren nicht betroffen."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://developers.google.com/search/blog/2019/08/when-indexing-goes-wrong-how-google",
+      "publisher": "Google Search Central Blog",
+      "title": "When indexing goes wrong: how Google Search recovered from indexing issues and lessons learned since",
+      "type": "official",
+      "published": "2019-08-08",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "related": [
+    "2019-04-05-deindexing-bug"
+  ],
+  "tags": [
+    "indexing-bug"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

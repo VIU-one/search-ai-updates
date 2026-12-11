@@ -1,0 +1,74 @@
+{
+  "id": "2021-05-18-mum-announcement",
+  "kind": "announcement",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "official",
+  "name": "MUM announced",
+  "summary": {
+    "en": "At Google I/O 2021 Google presented MUM (Multitask Unified Model), a multilingual and multimodal model trained across 75 languages that Google described as far more powerful than BERT. It was announced as a research milestone with internal pilots, not as a ranking rollout.",
+    "de": "Auf der Google I/O 2021 stellte Google MUM (Multitask Unified Model) vor, ein mehrsprachiges und multimodales Modell, das über 75 Sprachen trainiert wurde und laut Google deutlich leistungsfähiger als BERT ist. Es wurde als Forschungsmeilenstein mit internen Pilotprojekten angekündigt, nicht als Ranking-Rollout."
+  },
+  "update_types": [
+    "query_understanding"
+  ],
+  "systems": [
+    "mum"
+  ],
+  "start": "2021-05-18",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "announced",
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": null,
+    "confidence": "low",
+    "basis": "editorial"
+  },
+  "sources": [
+    {
+      "url": "https://blog.google/products/search/introducing-mum/",
+      "publisher": "Google Blog (The Keyword)",
+      "title": "MUM: A new AI milestone for understanding information",
+      "type": "official",
+      "published": "2021-05-18",
+      "accessed": "2026-10-08",
+      "quote": "MUM uses the T5 text-to-text framework and is 1,000 times more powerful than BERT ."
+    },
+    {
+      "url": "https://searchengineland.com/google-previews-mum-its-new-tech-thats-1000x-more-powerful-than-bert-348707",
+      "publisher": "Search Engine Land",
+      "title": "Google previews MUM, its new tech that's 1,000x more powerful than BERT",
+      "type": "news",
+      "published": "2021-05-18",
+      "accessed": "2026-10-09"
+    },
+    {
+      "url": "https://www.seroundtable.com/google-multitask-unified-model-mum-31441.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Google Multitask Unified Model - MUM",
+      "type": "news",
+      "published": null,
+      "accessed": "2026-10-08"
+    }
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-09"
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "id": "2018-10-31-halloween-update",
+  "kind": "unconfirmed_update",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "unconfirmed",
+  "name": "Unconfirmed ranking update (November 2018, \"Halloween\")",
+  "aka": [
+    "Halloween update"
+  ],
+  "summary": {
+    "en": "From the night of 31 October 2018 webmasters, black-hat forums and some trackers reported ranking changes that seemed to target specific niches; volatility grew again in the first week of November. Google did not confirm an update.",
+    "de": "Ab der Nacht zum 31. Oktober 2018 meldeten Webmaster, Black-Hat-Foren und einige Tracker Ranking-Änderungen, die bestimmte Nischen zu treffen schienen; in der ersten Novemberwoche nahm die Volatilität erneut zu. Google bestätigte kein Update."
+  },
+  "update_types": [
+    "core"
+  ],
+  "start": "2018-10-31",
+  "end": "2018-11-07",
+  "date_precision": "day",
+  "rollout_status": "unknown",
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 1,
+    "confidence": "low",
+    "basis": "ranking_volatility",
+    "notes": {
+      "en": "Chatter and tracker readings were elevated but not broad; the exact cause remained unclear.",
+      "de": "Diskussionen und Tracker-Werte waren erhöht, aber nicht breit; die genaue Ursache blieb unklar."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.seroundtable.com/google-halloween-search-ranking-update-26613.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Google Halloween Ranking Update: Possible Targeted Update Yesterday?",
+      "type": "news",
+      "published": "2018-11-01",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://www.seroundtable.com/google-halloween-search-algorithm-update-continues-26642.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Google Creepy Search Algorithm Update Continues With Stronger Volatility",
+      "type": "news",
+      "published": "2018-11-07",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://twitter.com/Marie_Haynes/status/1057631134886977537",
+      "publisher": "Marie Haynes (X)",
+      "title": "Marie Haynes on ranking changes on 31 October 2018",
+      "type": "community",
+      "published": "2018-10-31",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

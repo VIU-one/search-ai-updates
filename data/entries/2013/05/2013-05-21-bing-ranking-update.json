@@ -1,0 +1,60 @@
+{
+  "id": "2013-05-21-bing-ranking-update",
+  "kind": "unconfirmed_update",
+  "engines": [
+    "bing"
+  ],
+  "confirmation": "unconfirmed",
+  "name": "Unconfirmed Bing ranking update (May 2013)",
+  "summary": {
+    "en": "Two webmasters reported Bing ranking changes and the Bing trackers of SERPs.com and SERP Metrics both rose on 21–22 May 2013. Microsoft did not comment.",
+    "de": "Zwei Webmaster meldeten Ranking-Änderungen in Bing, und die Bing-Tracker von SERPs.com und SERP Metrics stiegen am 21./22. Mai 2013 beide an. Microsoft äußerte sich nicht."
+  },
+  "update_types": [
+    "core"
+  ],
+  "start": "2013-05-21",
+  "end": "2013-05-22",
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 1,
+    "confidence": "low",
+    "basis": "ranking_volatility",
+    "notes": {
+      "en": "Two trackers elevated plus a few reports; no broad industry coverage.",
+      "de": "Zwei Tracker erhöht plus einige Berichte; keine breite Branchenberichterstattung."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.seroundtable.com/bing-update-16835.html",
+      "publisher": "Search Engine Roundtable",
+      "type": "news",
+      "published": "2013-05-24",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "tags": [
+    "bing-ranking"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

@@ -1,0 +1,83 @@
+{
+  "id": "2012-11-05-panda-21",
+  "kind": "official_update",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "official",
+  "name": "Panda update 21",
+  "aka": [
+    "Panda #21"
+  ],
+  "summary": {
+    "en": "Panda data refresh on 5 November 2012, confirmed by Google the next day; about 1.1% of English queries in the US and about 0.4% worldwide were noticeably affected.",
+    "de": "Panda-Daten-Refresh am 5. November 2012, am Folgetag von Google bestätigt; spürbar betroffen waren etwa 1,1 % der englischsprachigen Suchanfragen in den USA und weltweit etwa 0,4 %."
+  },
+  "update_types": [
+    "content_quality"
+  ],
+  "systems": [
+    "panda"
+  ],
+  "start": "2012-11-05",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "share_of_queries": "~1.1% of US English queries, ~0.4% worldwide"
+  },
+  "impact": {
+    "score": 2,
+    "confidence": "low",
+    "basis": "ranking_volatility",
+    "notes": {
+      "en": "Moderate data refresh by Google's figures.",
+      "de": "Laut Googles Zahlen mittelgroßer Daten-Refresh."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://twitter.com/google/status/265896345259360256",
+      "publisher": "Google (@google) on Twitter",
+      "type": "official",
+      "published": "2012-11-06",
+      "accessed": "2026-10-08",
+      "quote": "Panda data refresh rolling out. ~1.1% of English queries noticeably affected."
+    },
+    {
+      "url": "https://www.seroundtable.com/google-panda-21-15918.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Google Panda #21 Update On November 5th",
+      "type": "news",
+      "published": "2012-11-07",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://searchengineland.com/google-releases-panda-update-21-138902",
+      "publisher": "Search Engine Land",
+      "title": "Google Releases Panda Update 21, Impacts 1.1% Of US Queries In English",
+      "type": "news",
+      "published": "2012-11-06",
+      "accessed": "2026-10-09"
+    }
+  ],
+  "related": [
+    "2012-09-27-panda-20",
+    "2012-11-21-panda-22"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-09"
+  }
+}

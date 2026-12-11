@@ -1,0 +1,85 @@
+{
+  "id": "2011-10-05-panda-flux",
+  "kind": "official_update",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "official",
+  "name": "Panda flux (October 2011)",
+  "aka": [
+    "Panda 3.0",
+    "Panda 2.5.1",
+    "Panda 2.5.2",
+    "Panda 2.5.3",
+    "Panda #8"
+  ],
+  "summary": {
+    "en": "On 5 October 2011 Matt Cutts announced 'Panda-related flux' for the following weeks, with about 2% of queries affected. Several Panda changes followed (industry labels 2.5.1 to 2.5.3, around 9, 13 and 19–20 October); Google later said the period would better have been called Panda 3.0.",
+    "de": "Am 5. Oktober 2011 kündigte Matt Cutts für die folgenden Wochen „Panda-bezogene Schwankungen“ an, die etwa 2 % der Suchanfragen betreffen sollten. Es folgten mehrere Panda-Änderungen (Branchenbezeichnungen 2.5.1 bis 2.5.3, um den 9., 13. und 19./20. Oktober); Google sagte später, man hätte diese Phase besser Panda 3.0 genannt."
+  },
+  "update_types": [
+    "content_quality"
+  ],
+  "systems": [
+    "panda"
+  ],
+  "start": "2011-10-05",
+  "end": "2011-10-20",
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "share_of_queries": "~2% of queries (announced flux)"
+  },
+  "impact": {
+    "score": 2,
+    "confidence": "medium",
+    "basis": "ranking_volatility",
+    "notes": {
+      "en": "Several smaller Panda iterations within two weeks; reports of partial recoveries after Panda 2.5.",
+      "de": "Mehrere kleinere Panda-Iterationen innerhalb von zwei Wochen; Berichte über teilweise Erholungen nach Panda 2.5."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://twitter.com/mattcutts/status/124905069748559872",
+      "publisher": "Matt Cutts (Google) on Twitter",
+      "type": "operator_rep",
+      "published": "2011-10-13",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://www.seroundtable.com/google-panda-252-minor-14174.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Google Panda 2.5.2 Update - October 13th",
+      "type": "news",
+      "published": "2011-10-17",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://searchengineland.com/taking-a-closer-look-at-the-googles-panda-2-5-flux-97603",
+      "publisher": "Search Engine Land",
+      "title": "Panda Update 3.0 Live & Panda \"Flux\"",
+      "type": "news",
+      "published": "2011-10-19",
+      "accessed": "2026-10-09"
+    }
+  ],
+  "related": [
+    "2011-09-27-panda-2-5"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-09"
+  }
+}

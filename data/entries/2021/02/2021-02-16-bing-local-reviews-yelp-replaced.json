@@ -1,0 +1,63 @@
+{
+  "id": "2021-02-16-bing-local-reviews-yelp-replaced",
+  "kind": "observation",
+  "engines": [
+    "bing"
+  ],
+  "confirmation": "unconfirmed",
+  "name": "Bing local results replace Yelp reviews with Facebook and Foursquare",
+  "summary": {
+    "en": "Bing's local panels started citing review data from Facebook and Foursquare instead of Yelp, although some listings still linked to Yelp under reviews from the web. Microsoft did not comment.",
+    "de": "Bings lokale Panels zeigten Bewertungsdaten von Facebook und Foursquare statt Yelp, einige Einträge verlinkten aber weiterhin auf Yelp unter „Bewertungen aus dem Web“. Microsoft äußerte sich nicht."
+  },
+  "update_types": [
+    "local",
+    "serp_features"
+  ],
+  "start": "2021-02-16",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "local_maps"
+    ],
+    "verticals": [
+      "local_business"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 1,
+    "confidence": "low",
+    "basis": "editorial",
+    "notes": {
+      "en": "Changes which review sources gain visibility in Bing local panels.",
+      "de": "Ändert, welche Bewertungsquellen in Bings lokalen Panels sichtbar sind."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.seroundtable.com/bing-local-drops-yelp-reviews-for-facebook-foursquare-30932.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Bing Local Replaces Yelp Reviews With Facebook & Foursquare Reviews",
+      "type": "news",
+      "published": "2021-02-16",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "tags": [
+    "bing-local",
+    "reviews"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

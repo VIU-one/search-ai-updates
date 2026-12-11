@@ -1,0 +1,67 @@
+{
+  "id": "2024-06-18-perplexity-telekom-partnership",
+  "kind": "announcement",
+  "engines": [
+    "perplexity"
+  ],
+  "confirmation": "official",
+  "name": "Deutsche Telekom offers Perplexity Pro to customers in Germany",
+  "summary": {
+    "en": "Deutsche Telekom announced a partnership with Perplexity under which its customers in Germany could use Perplexity Pro free of charge for one year. The deal made Perplexity one of the most visible AI answer engines in the German market; later Telekom integrated Perplexity into its own apps and devices.",
+    "de": "Die Deutsche Telekom kündigte eine Partnerschaft mit Perplexity an: Telekom-Kunden in Deutschland konnten Perplexity Pro ein Jahr lang kostenlos nutzen. Damit wurde Perplexity eine der sichtbarsten KI-Antwortmaschinen im deutschen Markt; später integrierte die Telekom Perplexity auch in eigene Apps und Geräte."
+  },
+  "update_types": [
+    "market_launch"
+  ],
+  "start": "2024-06-18",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "ai_answers"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": [
+      "de"
+    ],
+    "regions": [
+      "DE"
+    ]
+  },
+  "impact": {
+    "score": 1,
+    "confidence": "low",
+    "basis": "editorial",
+    "notes": {
+      "en": "Likely contributed to Perplexity's comparatively high share of AI referrals in Germany; no measurements of the effect are public.",
+      "de": "Dürfte zu Perplexitys vergleichsweise hohem Anteil an KI-Referrals in Deutschland beigetragen haben; öffentliche Messungen dazu gibt es nicht."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://heise.de/-9766269",
+      "publisher": "heise online",
+      "title": "Perplexity und Telekom: Partnerschaft für Faule und die Zukunft der Suche",
+      "type": "news",
+      "published": "2024-06-18",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "tags": [
+    "germany",
+    "telekom",
+    "partnership"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

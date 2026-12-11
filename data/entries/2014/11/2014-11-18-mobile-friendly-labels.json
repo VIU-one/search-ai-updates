@@ -1,0 +1,70 @@
+{
+  "id": "2014-11-18-mobile-friendly-labels",
+  "kind": "announcement",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "official",
+  "name": "\"Mobile-friendly\" label in mobile search results",
+  "summary": {
+    "en": "Google began adding a \"mobile-friendly\" label to mobile search results for pages that meet criteria such as readable text without zooming, no Flash and no horizontal scrolling, rolling out globally over several weeks. It also launched the Mobile-Friendly Test and said it was experimenting with using these criteria as a ranking signal.",
+    "de": "Google begann, Seiten in den mobilen Suchergebnissen mit dem Label „Für Mobilgeräte optimiert“ zu kennzeichnen, wenn sie Kriterien wie lesbaren Text ohne Zoomen, kein Flash und kein horizontales Scrollen erfüllen; der Rollout lief über mehrere Wochen weltweit. Zudem startete der Test auf Optimierung für Mobilgeräte, und Google kündigte Experimente mit diesen Kriterien als Rankingsignal an."
+  },
+  "update_types": [
+    "mobile",
+    "serp_features"
+  ],
+  "start": "2014-11-18",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 1,
+    "confidence": "medium",
+    "basis": "editorial",
+    "notes": {
+      "en": "The label itself changed only snippets, but it was the first step towards the April 2015 mobile-friendly ranking update.",
+      "de": "Das Label änderte nur Snippets, war aber der erste Schritt zum Mobile-friendly-Update im April 2015."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://developers.google.com/search/blog/2014/11/helping-users-find-mobile-friendly-pages",
+      "publisher": "Google Search Central Blog",
+      "title": "Helping users find mobile-friendly pages",
+      "type": "official",
+      "published": "2014-11-18",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://www.seroundtable.com/google-mobile-ranking-algorithm-19463.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Google: We're Experimenting With Mobile-Friendly Ranking Factors",
+      "type": "news",
+      "published": "2014-11-19",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "related": [
+    "2015-04-21-mobile-friendly-update"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

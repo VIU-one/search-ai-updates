@@ -1,0 +1,72 @@
+{
+  "id": "2022-09-12-product-snippet-renaming",
+  "kind": "reporting_issue",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "official",
+  "name": "Search Console: Product rich results renamed to Product snippet",
+  "summary": {
+    "en": "Product rich results were renamed 'Product snippet' and some properties were no longer required, so errors and warnings in the report can drop.",
+    "de": "Produkt-Rich-Results wurden in „Produkt-Snippet“ umbenannt und einige Properties sind nicht mehr erforderlich; Fehler und Warnungen im Bericht können daher sinken."
+  },
+  "update_types": [
+    "search_console"
+  ],
+  "start": "2022-09-12",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "search_console"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 0,
+    "confidence": "high",
+    "basis": "reporting_only",
+    "notes": {
+      "en": "Affects reporting, not rankings. Only issue counts, item counts or labels in a single Search Console report shift; performance charts are not affected.",
+      "de": "Betrifft das Reporting, nicht die Rankings. Es verschieben sich nur Problem- oder Elementzahlen bzw. Labels in einem einzelnen Search-Console-Bericht; Leistungsdiagramme sind nicht betroffen."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://support.google.com/webmasters/answer/6211453?hl=en",
+      "publisher": "Google Search Console Help",
+      "title": "Data anomalies in Search Console",
+      "type": "official",
+      "published": null,
+      "accessed": "2026-10-08",
+      "archive_url": "https://web.archive.org/web/20240602010539/https://support.google.com/webmasters/answer/6211453?hl=en"
+    },
+    {
+      "url": "https://developers.google.com/search/blog/2022/09/merchant-listings",
+      "publisher": "Google Search Central Blog",
+      "title": "New Search Console Merchant Listings report: expanding eligibility with Product structured data",
+      "type": "official",
+      "published": "2022-09-13",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "tags": [
+    "rich-results-report",
+    "structured-data",
+    "data-anomaly"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "id": "2023-03-21-gemini-bard-launch",
+  "kind": "official_update",
+  "engines": [
+    "gemini"
+  ],
+  "confirmation": "official",
+  "name": "Bard opens as early experiment in the US and UK",
+  "summary": {
+    "en": "Google opened Bard, its conversational AI assistant based on a lightweight LaMDA model, to users in the US and UK via a waitlist. It was positioned as an experiment separate from Google Search, with a \"Google it\" button that hands queries over to Search. Google had first announced Bard on February 6, 2023, initially for trusted testers.",
+    "de": "Google öffnete Bard, seinen dialogbasierten KI-Assistenten auf Basis eines schlanken LaMDA-Modells, über eine Warteliste für Nutzer in den USA und Großbritannien. Bard wurde als von der Google-Suche getrenntes Experiment positioniert, mit einem „Google it“-Button, der Anfragen an die Suche übergibt. Google hatte Bard am 6. Februar 2023 angekündigt, zunächst nur für ausgewählte Tester."
+  },
+  "update_types": [
+    "product_launch"
+  ],
+  "start": "2023-03-21",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "ai_answers"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": [
+      "en"
+    ],
+    "regions": [
+      "US",
+      "GB"
+    ]
+  },
+  "impact": {
+    "score": 1,
+    "confidence": "medium",
+    "basis": "editorial",
+    "notes": {
+      "en": "Waitlisted launch in two countries; Bard showed few source links at this point, so referral traffic was negligible.",
+      "de": "Launch mit Warteliste in zwei Ländern; Bard zeigte damals kaum Quellenlinks, Referral-Traffic war vernachlässigbar."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://blog.google/technology/ai/try-bard/",
+      "publisher": "The Keyword (Google blog)",
+      "title": "Try Bard and share your feedback",
+      "type": "official",
+      "published": "2023-03-21",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://blog.google/technology/ai/bard-google-ai-search-updates/",
+      "publisher": "The Keyword (Google blog)",
+      "title": "An important next step on our AI journey",
+      "type": "official",
+      "published": "2023-02-06",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "related": [
+    "2023-02-07-bing-chat-launch"
+  ],
+  "tags": [
+    "bard",
+    "launch"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

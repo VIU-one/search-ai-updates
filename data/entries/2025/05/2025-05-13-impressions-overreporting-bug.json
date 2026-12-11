@@ -1,0 +1,74 @@
+{
+  "id": "2025-05-13-impressions-overreporting-bug",
+  "kind": "reporting_issue",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "official",
+  "name": "Search Console: impressions over-reported (May 2025 – April 2026)",
+  "summary": {
+    "en": "A logging error caused Search Console to over-report impressions from May 13, 2025. Google acknowledged it on April 3, 2026 and rolled out a fix through late April; impressions, CTR and average position were affected, clicks were not. After the fix, reported impressions decrease.",
+    "de": "Ein Logging-Fehler führte ab dem 13. Mai 2025 dazu, dass die Search Console zu viele Impressionen meldete. Google bestätigte dies am 3. April 2026 und rollte bis Ende April eine Korrektur aus; betroffen waren Impressionen, CTR und durchschnittliche Position, nicht aber Klicks. Nach der Korrektur sinken die gemeldeten Impressionen."
+  },
+  "update_types": [
+    "search_console"
+  ],
+  "start": "2025-05-13",
+  "end": "2026-04-27",
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "search_console",
+      "web_search"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 3,
+    "confidence": "high",
+    "basis": "reporting_only",
+    "notes": {
+      "en": "Affects reporting, not rankings. Impressions, CTR and average position for nearly a year are distorted, and the fix produced a visible impression drop in spring 2026; year-over-year comparisons across this window are unreliable.",
+      "de": "Betrifft das Reporting, nicht die Rankings. Impressionen, CTR und durchschnittliche Position sind fast ein Jahr lang verzerrt, und die Korrektur führte im Frühjahr 2026 zu einem sichtbaren Rückgang der Impressionen; Jahresvergleiche über diesen Zeitraum sind unzuverlässig."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://support.google.com/webmasters/answer/6211453?hl=en",
+      "publisher": "Google Search Console Help",
+      "title": "Data anomalies in Search Console",
+      "type": "official",
+      "published": null,
+      "accessed": "2026-10-08",
+      "archive_url": "https://web.archive.org/web/20261005050738/https://support.google.com/webmasters/answer/6211453?hl=en"
+    },
+    {
+      "url": "https://ppc.land/google-search-console-impressions-bug-ran-for-nearly-a-year-unnoticed/",
+      "publisher": "PPC Land",
+      "title": "Google Search Console impressions bug ran for nearly a year unnoticed",
+      "type": "news",
+      "published": "2026-04-04",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "tags": [
+    "performance-report",
+    "logging-error",
+    "impressions",
+    "data-anomaly"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

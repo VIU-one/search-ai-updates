@@ -1,0 +1,83 @@
+{
+  "id": "2012-08-20-panda-3-9-1",
+  "kind": "official_update",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "official",
+  "name": "Panda update 3.9.1",
+  "aka": [
+    "Panda 3.9.1",
+    "Panda #18"
+  ],
+  "summary": {
+    "en": "Minor Panda data refresh on Monday, 20 August 2012, which Google confirmed on Twitter two days later with about 1% of queries noticeably affected.",
+    "de": "Kleiner Panda-Daten-Refresh am Montag, 20. August 2012, den Google zwei Tage später auf Twitter bestätigte; etwa 1 % der Suchanfragen war spürbar betroffen."
+  },
+  "update_types": [
+    "content_quality"
+  ],
+  "systems": [
+    "panda"
+  ],
+  "start": "2012-08-20",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "share_of_queries": "~1% of queries"
+  },
+  "impact": {
+    "score": 1,
+    "confidence": "low",
+    "basis": "ranking_volatility",
+    "notes": {
+      "en": "Small data refresh.",
+      "de": "Kleiner Daten-Refresh."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://twitter.com/google/status/238316733197328384",
+      "publisher": "Google (@google) on Twitter",
+      "type": "official",
+      "published": "2012-08-22",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://www.seroundtable.com/google-panda-391-15606.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Google Panda 3.9.1 Update On August 20th",
+      "type": "news",
+      "published": "2012-08-23",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://searchengineland.com/google-panda-refresh-on-august-19th-version-3-9-1-131284",
+      "publisher": "Search Engine Land",
+      "title": "Google Panda Refresh On August 20: Version 3.9.1",
+      "type": "news",
+      "published": "2012-08-22",
+      "accessed": "2026-10-09"
+    }
+  ],
+  "related": [
+    "2012-07-24-panda-3-9",
+    "2012-09-18-panda-3-9-2"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-09"
+  }
+}

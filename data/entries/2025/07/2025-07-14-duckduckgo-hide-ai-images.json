@@ -1,0 +1,70 @@
+{
+  "id": "2025-07-14-duckduckgo-hide-ai-images",
+  "kind": "announcement",
+  "engines": [
+    "duckduckgo"
+  ],
+  "confirmation": "official",
+  "name": "DuckDuckGo filter to hide AI-generated images",
+  "summary": {
+    "en": "DuckDuckGo added a setting to hide AI-generated images in image search, available as a dropdown in the Images tab and as a default in search settings. It relies on open-source blocklists and, by DuckDuckGo's own account, does not catch every AI image.",
+    "de": "DuckDuckGo führte eine Einstellung ein, mit der sich KI-generierte Bilder in der Bildersuche ausblenden lassen – als Auswahl im Bilder-Tab und als Standard in den Sucheinstellungen. Sie basiert auf Open-Source-Blocklisten und erfasst laut DuckDuckGo nicht jedes KI-Bild."
+  },
+  "update_types": [
+    "images_video",
+    "serp_features"
+  ],
+  "start": "2025-07-14",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "images"
+    ],
+    "verticals": [
+      "ai_generated_content"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 1,
+    "confidence": "medium",
+    "basis": "editorial",
+    "notes": {
+      "en": "Opt-in filter; may reduce image search visibility of AI-generated imagery for users who enable it.",
+      "de": "Optionaler Filter; kann die Sichtbarkeit KI-generierter Bilder bei Nutzern mit aktivierter Einstellung senken."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://tech.slashdot.org/story/25/07/18/2046207/duckduckgo-now-lets-you-hide-ai-generated-images-in-search-results",
+      "publisher": "Slashdot (via TechCrunch)",
+      "title": "DuckDuckGo Now Lets You Hide AI-Generated Images In Search Results",
+      "type": "news",
+      "published": "2025-07-18",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://petapixel.com/2025/07/21/duckduckgo-can-now-filter-out-ai-images-from-search-results",
+      "publisher": "PetaPixel",
+      "title": "DuckDuckGo Can Now Filter Out AI Images From Search Results",
+      "type": "news",
+      "published": "2025-07-21",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "tags": [
+    "ai-images"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

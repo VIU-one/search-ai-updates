@@ -1,0 +1,74 @@
+{
+  "id": "2018-10-08-bing-url-submission-tool-bug",
+  "kind": "official_incident",
+  "engines": [
+    "bing"
+  ],
+  "confirmation": "confirmed_later",
+  "name": "Bing URL submission tool backlog (October 2018)",
+  "summary": {
+    "en": "In early October 2018 URLs submitted via the Bing Webmaster Tools Submit URL feature took weeks to be indexed. Bing's Frédéric Dubut confirmed at SMX East that spam submissions moved over from the retired anonymous tool had clogged it; Bing cleared the backlog and planned submission quotas.",
+    "de": "Anfang Oktober 2018 dauerte es Wochen, bis über die Submit-URL-Funktion der Bing Webmaster Tools eingereichte URLs indexiert wurden. Bings Frédéric Dubut bestätigte auf der SMX East, dass vom abgeschalteten anonymen Tool abgewanderter Spam die Warteschlange verstopft hatte; Bing baute den Rückstau ab und plante Kontingente."
+  },
+  "update_types": [
+    "indexing",
+    "webmaster_tools"
+  ],
+  "start": "2018-10-08",
+  "end": "2018-10-25",
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "webmaster_tools"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 1,
+    "confidence": "medium",
+    "basis": "editorial",
+    "notes": {
+      "en": "Slowed indexing of manually submitted URLs only.",
+      "de": "Verlangsamte nur die Indexierung manuell eingereichter URLs."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.seroundtable.com/bing-not-listening-to-submit-url-tool-26482.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Bing Not Listening To Submit URL Webmaster Tools Feature",
+      "type": "news",
+      "published": "2018-10-08",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://www.seroundtable.com/bing-fix-url-submission-tool-26573.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Bing Confirms & Fixes Bug With URL Submission Tool; Will Add Rate Limits",
+      "type": "operator_rep",
+      "published": "2018-10-25",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "related": [
+    "2018-09-20-bing-anonymous-url-submission-retired",
+    "2019-01-31-bing-url-submission-10000-per-day"
+  ],
+  "tags": [
+    "url-submission"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

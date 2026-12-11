@@ -1,0 +1,97 @@
+{
+  "id": "2022-02-22-page-experience-update-for-desktop",
+  "kind": "official_update",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "official",
+  "name": "Page experience update for desktop",
+  "aka": [
+    "Page experience update (desktop)",
+    "Core Web Vitals desktop update"
+  ],
+  "summary": {
+    "en": "Extension of the page experience ranking signals to desktop search, rolled out from February 22 to March 3, 2022. It used the same Core Web Vitals (LCP, FID, CLS), HTTPS and intrusive-interstitial signals as on mobile, but without mobile-friendliness.",
+    "de": "Ausweitung der Page-Experience-Rankingsignale auf die Desktop-Suche, ausgerollt vom 22. Februar bis 3. März 2022. Es galten dieselben Core Web Vitals (LCP, FID, CLS), HTTPS- und Interstitial-Signale wie auf Mobile, jedoch ohne Mobilfreundlichkeit."
+  },
+  "update_types": [
+    "page_experience",
+    "speed"
+  ],
+  "systems": [
+    "page-experience"
+  ],
+  "start": "2022-02-22",
+  "end": "2022-03-03",
+  "start_time": "2022-02-22T08:00:00Z",
+  "end_time": "2022-03-03T08:00:00Z",
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global",
+    "share_of_queries": null
+  },
+  "impact": {
+    "score": 1,
+    "confidence": "medium",
+    "basis": "ranking_volatility",
+    "affected_verticals": [
+      "all"
+    ],
+    "notes": {
+      "en": "Google described page experience as a light-weight signal, comparable to a tie-breaker, and the desktop rollout produced no clearly attributable tracker spike.",
+      "de": "Google bezeichnete Page Experience als eher schwaches Signal (eine Art Tie-Breaker); der Desktop-Rollout erzeugte keinen klar zuordenbaren Ausschlag in den Trackern."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://status.search.google.com/incidents/zDCQR5mxLU3ZrQeQvwqN",
+      "publisher": "Google Search Status Dashboard",
+      "title": "Page experience update for desktop",
+      "type": "official",
+      "published": "2022-02-22",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://developers.google.com/search/blog/2021/11/bringing-page-experience-to-desktop",
+      "publisher": "Google Search Central Blog",
+      "title": "Timeline for bringing page experience ranking to desktop",
+      "type": "official",
+      "published": "2021-11-04",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "status_incident": {
+    "provider": "google_search_status",
+    "id": "zDCQR5mxLU3ZrQeQvwqN",
+    "url": "https://status.search.google.com/incidents/zDCQR5mxLU3ZrQeQvwqN"
+  },
+  "status_updates": [
+    {
+      "time": "2023-03-22T13:33:00Z",
+      "status": "Informational",
+      "text": "The rollout was complete as of March 3, 2022."
+    },
+    {
+      "time": "2023-03-22T13:33:00Z",
+      "status": "Informational",
+      "text": "Released the page experience update for desktop <https://developers.google.com/search/blog/2021/11/bringing-page-experience-to-desktop>."
+    }
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

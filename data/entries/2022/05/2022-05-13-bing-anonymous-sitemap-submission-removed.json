@@ -1,0 +1,82 @@
+{
+  "id": "2022-05-13-bing-anonymous-sitemap-submission-removed",
+  "kind": "announcement",
+  "engines": [
+    "bing"
+  ],
+  "confirmation": "official",
+  "name": "Bing removes anonymous sitemap submission",
+  "summary": {
+    "en": "Bing formally stopped accepting sitemaps submitted anonymously via the bing.com/ping endpoint, citing abuse by spammers. Site owners were directed to reference sitemaps in robots.txt, submit them in Bing Webmaster Tools, or use IndexNow; the ping endpoint had in practice already stopped working in December 2021.",
+    "de": "Bing nahm offiziell keine anonym über den Endpunkt bing.com/ping eingereichten Sitemaps mehr an und begründete das mit Missbrauch durch Spammer. Websitebetreiber sollten Sitemaps in der robots.txt angeben, in den Bing Webmaster Tools einreichen oder IndexNow nutzen; der Ping-Endpunkt funktionierte faktisch schon seit Dezember 2021 nicht mehr."
+  },
+  "update_types": [
+    "crawling",
+    "indexing"
+  ],
+  "start": "2022-05-13",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 0,
+    "confidence": "medium",
+    "basis": "editorial",
+    "notes": {
+      "en": "Process change for sitemap discovery; no ranking effect.",
+      "de": "Prozessänderung bei der Sitemap-Erkennung; kein Ranking-Effekt."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://blogs.bing.com/webmaster/may-2022/Spring-cleaning-Removed-Bing-anonymous-sitemap-submission",
+      "publisher": "Bing Webmaster Blog",
+      "title": "Spring cleaning: Removed Bing anonymous sitemap submission",
+      "type": "official",
+      "published": "2022-05-13",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://searchengineland.com/microsoft-bing-drops-anonymous-sitemap-submission-due-to-spam-issues-385178",
+      "publisher": "Search Engine Land",
+      "title": "Microsoft Bing drops anonymous sitemap submission due to spam issues",
+      "type": "news",
+      "published": "2022-05-13",
+      "accessed": "2026-10-09"
+    },
+    {
+      "url": "https://www.ctrl.blog/entry/sitemap-ping-indexnow/",
+      "publisher": "Ctrl blog",
+      "title": "Bing stops accepting Sitemap pings, switch to IndexNow instead",
+      "type": "community",
+      "published": "2021-12-29",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "related": [
+    "2021-10-18-bing-indexnow-launch"
+  ],
+  "tags": [
+    "sitemaps",
+    "indexnow"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-09"
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "id": "2025-01-30-deepseek-italy-block",
+  "kind": "announcement",
+  "engines": [
+    "deepseek"
+  ],
+  "confirmation": "official",
+  "name": "Italy's data protection authority blocks DeepSeek",
+  "summary": {
+    "en": "The Italian data protection authority (Garante) ordered DeepSeek to block its chatbot for users in Italy over unanswered questions about the processing of personal data; the app disappeared from Italian app stores. Other European regulators, e.g. in the Netherlands, opened investigations.",
+    "de": "Die italienische Datenschutzbehörde (Garante) ordnete an, den DeepSeek-Chatbot für Nutzer in Italien zu sperren, weil Fragen zur Verarbeitung personenbezogener Daten unbeantwortet blieben; die App verschwand aus italienischen App-Stores. Weitere europäische Behörden, z. B. in den Niederlanden, leiteten Prüfungen ein."
+  },
+  "update_types": [
+    "market_launch"
+  ],
+  "start": "2025-01-30",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "ai_answers"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": [
+      "IT"
+    ]
+  },
+  "impact": {
+    "score": 1,
+    "confidence": "medium",
+    "basis": "editorial",
+    "notes": {
+      "en": "Removes a (small) AI referral source in Italy; first EU regulatory block of a major AI assistant since ChatGPT in 2023.",
+      "de": "Entfernt eine (kleine) KI-Referral-Quelle in Italien; erste EU-Sperre eines großen KI-Assistenten seit ChatGPT 2023."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.reuters.com/technology/artificial-intelligence/italys-privacy-watchdog-blocks-chinese-ai-app-deepseek-2025-01-30/",
+      "publisher": "Reuters",
+      "title": "Italy's privacy watchdog blocks Chinese AI app DeepSeek",
+      "type": "news",
+      "published": "2025-01-30",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "related": [
+    "2025-06-27-deepseek-germany-dsa-notice"
+  ],
+  "tags": [
+    "regulation",
+    "gdpr",
+    "italy"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

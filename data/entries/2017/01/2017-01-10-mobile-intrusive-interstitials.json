@@ -1,0 +1,71 @@
+{
+  "id": "2017-01-10-mobile-intrusive-interstitials",
+  "kind": "official_update",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "official",
+  "name": "Mobile intrusive interstitials update",
+  "aka": [
+    "Interstitial penalty"
+  ],
+  "summary": {
+    "en": "From 10 January 2017 Google started ranking mobile pages lower when content is hard to reach right after a click from search, e.g. because of pop-ups or full-screen interstitials. Legally required notices such as cookie or age prompts and small, easily dismissed banners were exempt. Google had announced the change in August 2016.",
+    "de": "Ab dem 10. Januar 2017 rankte Google mobile Seiten schlechter, wenn der Inhalt direkt nach dem Klick aus der Suche schwer erreichbar ist, etwa wegen Pop-ups oder Vollbild-Interstitials. Ausgenommen waren gesetzlich vorgeschriebene Hinweise wie Cookie- oder Altersabfragen sowie kleine, leicht schließbare Banner. Angekündigt wurde die Änderung im August 2016."
+  },
+  "update_types": [
+    "mobile",
+    "page_experience"
+  ],
+  "start": "2017-01-10",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 1,
+    "confidence": "medium",
+    "basis": "ranking_volatility",
+    "notes": {
+      "en": "Few sites reported noticeable losses after the launch.",
+      "de": "Nach dem Start meldeten nur wenige Websites spürbare Verluste."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://developers.google.com/search/blog/2016/08/helping-users-easily-access-content-on",
+      "publisher": "Google Search Central Blog",
+      "title": "Helping users easily access content on mobile",
+      "type": "official",
+      "published": "2016-08-23",
+      "accessed": "2026-10-08",
+      "quote": "January 10, 2017 update : Starting today, pages where content is not easily accessible to a user on the transition from the mobile search results may not rank as high."
+    },
+    {
+      "url": "https://searchengineland.com/google-confirms-rolling-mobile-intrusive-interstitials-penalty-yesterday-267408",
+      "publisher": "Search Engine Land",
+      "title": "Google confirms rolling out the mobile intrusive interstitials penalty yesterday",
+      "type": "news",
+      "published": "2017-01-11",
+      "accessed": "2026-10-09"
+    }
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-09"
+  }
+}

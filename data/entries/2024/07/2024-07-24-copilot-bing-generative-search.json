@@ -1,0 +1,69 @@
+{
+  "id": "2024-07-24-copilot-bing-generative-search",
+  "kind": "official_update",
+  "engines": [
+    "copilot",
+    "bing"
+  ],
+  "confirmation": "official",
+  "name": "Bing generative search",
+  "summary": {
+    "en": "Microsoft began showing generative search in Bing for a small percentage of queries: an AI-composed results page with a generated answer, source references and the regular results alongside. Microsoft said early data showed click volume to websites holding steady.",
+    "de": "Microsoft begann, für einen kleinen Teil der Suchanfragen Bing Generative Search auszuspielen: eine KI-erstellte Ergebnisseite mit generierter Antwort, Quellenverweisen und den regulären Ergebnissen daneben. Laut Microsoft blieben die Klicks auf Websites in frühen Daten stabil."
+  },
+  "update_types": [
+    "ai_search",
+    "serp_features",
+    "citation_behavior"
+  ],
+  "start": "2024-07-24",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "rolling_out",
+  "scope": {
+    "surfaces": [
+      "web_search",
+      "ai_answers"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 1,
+    "confidence": "low",
+    "basis": "editorial",
+    "notes": {
+      "en": "Limited rollout to a small share of queries on an engine with low market share; Microsoft reported no click loss.",
+      "de": "Begrenzter Rollout für einen kleinen Teil der Anfragen in einer Suchmaschine mit geringem Marktanteil; Microsoft meldete keinen Klickverlust."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://blogs.bing.com/search/july-2024/generativesearch",
+      "publisher": "Bing Blogs",
+      "title": "Introducing Bing generative search",
+      "type": "official",
+      "published": "2024-07-24",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "related": [
+    "2025-04-04-copilot-search-bing"
+  ],
+  "tags": [
+    "generative-search",
+    "bing"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

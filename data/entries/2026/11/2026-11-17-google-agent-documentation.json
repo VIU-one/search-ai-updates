@@ -1,0 +1,70 @@
+{
+  "id": "2026-11-17-google-agent-documentation",
+  "kind": "announcement",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "official",
+  "name": "Google documents how to allow Google-Agent traffic",
+  "summary": {
+    "en": "On November 17, 2026 Google published a help document on Google-Agent, the name used by AI agents hosted on Google infrastructure that visit sites on behalf of users. It explains how the agent identifies its requests and how to allow it in CDNs, firewalls and bot-detection services. A week later Google also added several previously undocumented special-case crawlers and user-triggered fetchers to its crawler documentation.",
+    "de": "Am 17. November 2026 veröffentlichte Google ein Hilfedokument zu Google-Agent, dem Namen der auf Google-Infrastruktur laufenden KI-Agenten, die Websites im Auftrag von Nutzern aufrufen. Es erklärt, wie sich der Agent bei Anfragen ausweist und wie man ihn in CDNs, Firewalls und Bot-Erkennungsdiensten zulässt. Eine Woche später ergänzte Google seine Crawler-Dokumentation außerdem um mehrere bisher undokumentierte Spezial-Crawler und nutzerausgelöste Fetcher."
+  },
+  "update_types": [
+    "crawler_bots"
+  ],
+  "start": "2026-11-17",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "ai_browser"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 0,
+    "confidence": "medium",
+    "basis": "editorial",
+    "notes": {
+      "en": "Documentation only; relevant for sites whose bot protection blocks agent traffic.",
+      "de": "Nur Dokumentation; relevant für Websites, deren Bot-Schutz Agenten-Traffic blockiert."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.seroundtable.com/google-agent-bot-42559.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "New Google Search Help Document On How To Allow Google-Agent Traffic",
+      "type": "news",
+      "published": "2026-11-17",
+      "accessed": "2026-12-08"
+    },
+    {
+      "url": "https://www.seroundtable.com/googlebots-additions-42604.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Google Documents Previously Undocumented Crawlers & Fetchers",
+      "type": "news",
+      "published": "2026-11-23",
+      "accessed": "2026-12-08"
+    }
+  ],
+  "tags": [
+    "google-agent",
+    "crawlers"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-12-08"
+  },
+  "meta": {
+    "created": "2026-12-08",
+    "updated": "2026-12-08"
+  }
+}

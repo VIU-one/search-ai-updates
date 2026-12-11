@@ -1,0 +1,65 @@
+{
+  "id": "2023-07-11-claude-ai-launch",
+  "kind": "official_update",
+  "engines": [
+    "claude"
+  ],
+  "confirmation": "official",
+  "name": "Claude 2 and claude.ai public beta",
+  "summary": {
+    "en": "Anthropic released Claude 2 and opened its consumer chat interface claude.ai as a public beta for users in the US and UK. Claude had no web access at this point and answered from training data and uploaded files only.",
+    "de": "Anthropic veröffentlichte Claude 2 und öffnete die Chat-Oberfläche claude.ai als öffentliche Beta für Nutzer in den USA und Großbritannien. Claude hatte damals keinen Webzugriff und antwortete nur aus Trainingsdaten und hochgeladenen Dateien."
+  },
+  "update_types": [
+    "product_launch",
+    "model_release"
+  ],
+  "start": "2023-07-11",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "ai_answers"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": [
+      "US",
+      "GB"
+    ]
+  },
+  "impact": {
+    "score": 0,
+    "confidence": "medium",
+    "basis": "editorial",
+    "notes": {
+      "en": "Without web search there were no citations or referral clicks; relevant only as the start of the consumer product.",
+      "de": "Ohne Websuche gab es keine Quellenlinks oder Referral-Klicks; nur als Start des Endkundenprodukts relevant."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.anthropic.com/news/claude-2",
+      "publisher": "Anthropic",
+      "title": "Claude 2",
+      "type": "official",
+      "published": "2023-07-11",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "tags": [
+    "launch"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

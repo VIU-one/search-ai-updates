@@ -1,0 +1,66 @@
+{
+  "id": "2025-02-05-chatgpt-search-no-login",
+  "kind": "official_update",
+  "engines": [
+    "chatgpt"
+  ],
+  "confirmation": "official",
+  "name": "ChatGPT search available without login",
+  "summary": {
+    "en": "OpenAI made ChatGPT search available to everyone in supported regions without an account or sign-up, on chatgpt.com.",
+    "de": "OpenAI machte ChatGPT search in allen unterstützten Regionen für alle ohne Konto oder Anmeldung auf chatgpt.com verfügbar."
+  },
+  "update_types": [
+    "product_launch"
+  ],
+  "start": "2025-02-05",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "ai_answers",
+      "web_search"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 2,
+    "confidence": "medium",
+    "basis": "editorial",
+    "notes": {
+      "en": "Further widened the audience of search answers with source links; incremental compared with the free-tier launch.",
+      "de": "Erweiterte die Reichweite der Suchantworten mit Quellenlinks weiter; inkrementell gegenüber der Öffnung für Gratis-Nutzer."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://openai.com/index/introducing-chatgpt-search/",
+      "publisher": "OpenAI",
+      "title": "Introducing ChatGPT search (update of February 5, 2025)",
+      "type": "official",
+      "published": "2025-02-05",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "related": [
+    "2024-12-16-chatgpt-search-free-users"
+  ],
+  "tags": [
+    "chatgpt-search",
+    "logged-out"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

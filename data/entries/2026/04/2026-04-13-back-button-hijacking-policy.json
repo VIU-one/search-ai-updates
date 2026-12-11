@@ -1,0 +1,63 @@
+{
+  "id": "2026-04-13-back-button-hijacking-policy",
+  "kind": "announcement",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "official",
+  "name": "New spam policy against back button hijacking",
+  "summary": {
+    "en": "Google made 'back button hijacking' – interfering with browser history so users cannot return to the previous page – an explicit violation of its malicious practices spam policy. Affected pages can receive manual actions or automated demotions; enforcement began on June 15, 2026.",
+    "de": "Google erklärte „Back Button Hijacking“ – das Manipulieren des Browserverlaufs, sodass Nutzer nicht zur vorherigen Seite zurückkehren können – zum ausdrücklichen Verstoß gegen die Spam-Richtlinie zu schädlichen Praktiken. Betroffene Seiten können manuelle Maßnahmen oder automatische Abwertungen erhalten; die Durchsetzung begann am 15. Juni 2026."
+  },
+  "update_types": [
+    "spam",
+    "manual_actions"
+  ],
+  "start": "2026-04-13",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": null,
+    "confidence": "high",
+    "basis": "editorial",
+    "notes": {
+      "en": "New policy with announced enforcement date; effects limited to sites using such scripts (often via ad libraries).",
+      "de": "Neue Richtlinie mit angekündigtem Durchsetzungstermin; Wirkung begrenzt auf Websites mit solchen Skripten (oft über Werbe-Bibliotheken)."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://developers.google.com/search/blog/2026/04/back-button-hijacking",
+      "publisher": "Google Search Central Blog",
+      "title": "Introducing a new spam policy for \"back button hijacking\"",
+      "type": "official",
+      "published": "2026-04-13",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "tags": [
+    "spam-policies",
+    "back-button-hijacking"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

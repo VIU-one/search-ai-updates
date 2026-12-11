@@ -1,0 +1,70 @@
+{
+  "id": "2018-07-20-quality-rater-guidelines-update",
+  "kind": "announcement",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "official",
+  "name": "Search Quality Rater Guidelines update (July 2018)",
+  "summary": {
+    "en": "Google published an updated version of its Search Quality Rater Guidelines. Raters were asked to assess the reputation and expertise of content creators, not just of the website, and to check whether a page has a beneficial purpose.",
+    "de": "Google veröffentlichte eine überarbeitete Fassung der Search Quality Rater Guidelines. Rater sollten nun auch Reputation und Expertise der Content-Ersteller bewerten, nicht nur der Website, und prüfen, ob eine Seite einen nützlichen Zweck erfüllt."
+  },
+  "update_types": [
+    "content_quality"
+  ],
+  "start": "2018-07-20",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 1,
+    "confidence": "medium",
+    "basis": "editorial",
+    "notes": {
+      "en": "Rater guidelines do not change rankings directly, but the E-A-T emphasis shaped how the industry read the August 2018 core update.",
+      "de": "Die Rater-Richtlinien ändern Rankings nicht direkt, die E-A-T-Betonung prägte aber, wie die Branche das Core Update im August 2018 deutete."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.seroundtable.com/google-updated-quality-raters-guidelines-26101.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Google Updated Quality Raters Guidelines On July 20, 2018",
+      "type": "news",
+      "published": "2018-07-24",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://searchengineland.com/google-updates-its-search-quality-rating-guidelines-302553",
+      "publisher": "Search Engine Land",
+      "title": "Google updates its search quality rating guidelines",
+      "type": "news",
+      "published": "2018-07-25",
+      "accessed": "2026-10-09"
+    }
+  ],
+  "related": [
+    "2015-11-19-quality-rater-guidelines-published",
+    "2018-08-01-august-2018-core-update"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-09"
+  }
+}

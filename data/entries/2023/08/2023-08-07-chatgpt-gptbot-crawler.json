@@ -1,0 +1,66 @@
+{
+  "id": "2023-08-07-chatgpt-gptbot-crawler",
+  "kind": "announcement",
+  "engines": [
+    "chatgpt"
+  ],
+  "confirmation": "official",
+  "name": "GPTBot crawler documented",
+  "summary": {
+    "en": "OpenAI documented its web crawler GPTBot, which collects publicly available pages for training its models, and explained how site owners can block or restrict it via robots.txt. Many publishers began blocking GPTBot in the following weeks.",
+    "de": "OpenAI dokumentierte seinen Crawler GPTBot, der öffentlich zugängliche Seiten für das Training seiner Modelle sammelt, und erklärte, wie Website-Betreiber ihn per robots.txt blockieren oder einschränken können. Viele Publisher sperrten GPTBot in den folgenden Wochen."
+  },
+  "update_types": [
+    "crawler_bots"
+  ],
+  "start": "2023-08-07",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "ai_answers"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 1,
+    "confidence": "medium",
+    "basis": "editorial",
+    "notes": {
+      "en": "No direct traffic effect; relevant because it created the first robots.txt control over OpenAI crawling.",
+      "de": "Kein direkter Traffic-Effekt; relevant, weil damit erstmals eine robots.txt-Steuerung für OpenAI-Crawling existierte."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://developers.openai.com/api/docs/bots",
+      "publisher": "OpenAI",
+      "title": "Overview of OpenAI Crawlers",
+      "type": "official",
+      "published": null,
+      "accessed": "2026-10-08"
+    }
+  ],
+  "related": [
+    "2024-07-25-chatgpt-searchgpt-prototype"
+  ],
+  "tags": [
+    "gptbot",
+    "robots-txt",
+    "crawler"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

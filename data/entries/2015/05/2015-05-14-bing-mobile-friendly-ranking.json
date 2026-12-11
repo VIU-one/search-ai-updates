@@ -1,0 +1,73 @@
+{
+  "id": "2015-05-14-bing-mobile-friendly-ranking",
+  "kind": "official_update",
+  "engines": [
+    "bing"
+  ],
+  "confirmation": "official",
+  "name": "Bing mobile-friendly ranking signal",
+  "summary": {
+    "en": "Bing announced that mobile-friendliness would become a ranking signal for searches on mobile devices, weighing navigation, readability, scrolling and compatibility. Unlike Google's update a month earlier, Bing said highly relevant pages would not be pushed down just for not being mobile-friendly; a Mobile Friendliness Test tool followed in November 2015.",
+    "de": "Bing kündigte an, Mobilfreundlichkeit als Ranking-Signal für Suchen auf Mobilgeräten zu nutzen, bewertet nach Navigation, Lesbarkeit, Scrollen und Kompatibilität. Anders als bei Googles Update einen Monat zuvor sollten hochrelevante Seiten laut Bing nicht nur wegen fehlender Mobilfreundlichkeit abrutschen; im November 2015 folgte ein Mobile-Friendliness-Testtool."
+  },
+  "update_types": [
+    "mobile"
+  ],
+  "start": "2015-05-14",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 1,
+    "confidence": "low",
+    "basis": "editorial",
+    "notes": {
+      "en": "Mobile-only signal that Bing explicitly kept subordinate to relevance; no broad volatility reported.",
+      "de": "Nur mobiles Signal, das Bing ausdrücklich der Relevanz unterordnete; keine breite Volatilität berichtet."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://blogs.bing.com/webmaster/May-2015/Our-approach-to-mobile-friendly-search",
+      "publisher": "Bing Webmaster Blog",
+      "title": "Our approach to mobile-friendly search",
+      "type": "official",
+      "published": "2015-05-14",
+      "accessed": "2026-10-08",
+      "archive_url": "https://web.archive.org/web/20240418051033/https://blogs.bing.com/webmaster/May-2015/Our-approach-to-mobile-friendly-search/"
+    },
+    {
+      "url": "https://techcrunch.com/2015/05/14/bing-follows-google-with-its-own-mobile-friendly-ranking-algorithm-change",
+      "publisher": "TechCrunch",
+      "title": "Bing Follows Google With Its Own “Mobile-Friendly” Ranking Algorithm Change",
+      "type": "news",
+      "published": "2015-05-14",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "related": [
+    "2015-04-21-mobile-friendly-update"
+  ],
+  "tags": [
+    "mobile-friendly"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-09"
+  }
+}

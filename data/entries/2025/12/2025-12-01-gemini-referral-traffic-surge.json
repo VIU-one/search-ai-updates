@@ -1,0 +1,73 @@
+{
+  "id": "2025-12-01-gemini-referral-traffic-surge",
+  "kind": "observation",
+  "engines": [
+    "gemini"
+  ],
+  "confirmation": "unconfirmed",
+  "name": "Gemini referral traffic surges (late 2025 – early 2026)",
+  "summary": {
+    "en": "Several data sets showed referral traffic from Gemini to websites rising sharply from autumn 2025: Similarweb data reported by Digiday showed strong growth from September to November 2025, and SE Ranking's analytics panel saw Gemini referrals grow 51% in December and 42% in January, overtaking Perplexity globally. ChatGPT still accounted for the large majority of AI referrals.",
+    "de": "Mehrere Datensätze zeigten ab Herbst 2025 einen starken Anstieg des Referral-Traffics von Gemini auf Websites: Similarweb-Daten (via Digiday) zeigten starkes Wachstum von September bis November 2025, und im Analytics-Panel von SE Ranking wuchsen die Gemini-Referrals im Dezember um 51 % und im Januar um 42 %, womit Gemini Perplexity weltweit überholte. ChatGPT lieferte weiterhin den Großteil der KI-Referrals."
+  },
+  "update_types": [
+    "other"
+  ],
+  "start": "2025-12-01",
+  "end": "2026-01-31",
+  "date_precision": "month",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "ai_answers"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 2,
+    "confidence": "medium",
+    "basis": "referral_traffic",
+    "notes": {
+      "en": "Two independent data sources agree on the trend; absolute volumes remain small compared with organic search.",
+      "de": "Zwei unabhängige Datenquellen bestätigen den Trend; die absoluten Mengen bleiben im Vergleich zur organischen Suche gering."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://digiday.com/media/in-graphic-detail-the-state-of-ai-referral-traffic-in-2025/",
+      "publisher": "Digiday",
+      "title": "In Graphic Detail: The state of AI referral traffic in 2025",
+      "type": "news",
+      "published": "2025-12-22",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://www.searchenginejournal.com/google-gemini-sends-more-traffic-to-sites-than-perplexity-report/570714/",
+      "publisher": "Search Engine Journal",
+      "title": "Google Gemini sends more traffic to sites than Perplexity: report",
+      "type": "news",
+      "published": "2026-03-30",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "related": [
+    "2025-11-18-gemini-3-app"
+  ],
+  "tags": [
+    "referral-traffic",
+    "study"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

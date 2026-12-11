@@ -1,0 +1,83 @@
+{
+  "id": "2017-08-22-hawk-local-update",
+  "kind": "unconfirmed_update",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "unconfirmed",
+  "name": "Unconfirmed local search update (August 2017, \"Hawk\")",
+  "aka": [
+    "Hawk"
+  ],
+  "summary": {
+    "en": "On 22 August 2017 Google appeared to tighten the local proximity filter introduced with the 2016 \"Possum\" change: businesses in the same building were still filtered, but fewer nearby competitors were hidden. Local SEO expert Joy Hawkins spotted it in daily rank tracking; the community named it \"Hawk\". Google did not confirm it.",
+    "de": "Am 22. August 2017 schien Google den mit „Possum“ 2016 eingeführten lokalen Nähe-Filter zu verschärfen: Unternehmen im selben Gebäude wurden weiter gefiltert, nahe gelegene Wettbewerber aber seltener ausgeblendet. Die Local-SEO-Expertin Joy Hawkins bemerkte es im täglichen Rank-Tracking; die Community nannte es „Hawk“. Google bestätigte es nicht."
+  },
+  "update_types": [
+    "local"
+  ],
+  "start": "2017-08-22",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "local_maps"
+    ],
+    "verticals": [
+      "local_business"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 2,
+    "confidence": "medium",
+    "basis": "ranking_volatility",
+    "affected_verticals": [
+      "local_business"
+    ],
+    "notes": {
+      "en": "Many businesses filtered since Possum reappeared in local packs; organic results were not affected.",
+      "de": "Viele seit Possum gefilterte Unternehmen tauchten wieder in Local Packs auf; organische Ergebnisse waren nicht betroffen."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://searchengineland.com/august-22-2017-hawk-google-local-algorithm-update-282269",
+      "publisher": "Search Engine Land",
+      "title": "August 22, 2017: The day the 'Hawk' Google local algorithm update swooped in",
+      "type": "news",
+      "published": "2017-09-08",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://www.sterlingsky.ca/august-22-2017-day-google-rolled-back-possum-proximity-filter/",
+      "publisher": "Sterling Sky (Joy Hawkins)",
+      "title": "August 22, 2017 - The Day Google Rolled Back the Possum Proximity Filter",
+      "type": "community",
+      "published": "2017-08-22",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://www.seroundtable.com/google-local-algorithm-update-possum-24430.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Google Local Algorithm Update August 22, 2017: Possum Updated?",
+      "type": "news",
+      "published": "2017-09-08",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "related": [
+    "2016-09-01-possum-local-update"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "id": "2016-03-03-unconfirmed-updates",
+  "kind": "unconfirmed_update",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "unconfirmed",
+  "name": "Unconfirmed ranking updates (March 2016)",
+  "summary": {
+    "en": "In March 2016 analysts and webmasters reported several waves of ranking movement, around 3, 14 and 21 March, largely affecting sites with earlier quality problems. Google did not confirm an update.",
+    "de": "Im März 2016 berichteten Analysten und Webmaster von mehreren Wellen von Ranking-Bewegungen um den 3., 14. und 21. März, überwiegend bei Sites mit früheren Qualitätsproblemen. Google bestätigte kein Update."
+  },
+  "update_types": [
+    "content_quality"
+  ],
+  "start": "2016-03-03",
+  "end": "2016-03-26",
+  "date_precision": "day",
+  "rollout_status": "unknown",
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 2,
+    "confidence": "low",
+    "basis": "ranking_volatility",
+    "notes": {
+      "en": "Several waves with notable movement for quality-affected sites; tracker signals were moderate.",
+      "de": "Mehrere Wellen mit spürbarer Bewegung bei qualitätsbetroffenen Sites; die Tracker-Signale waren moderat."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.gsqi.com/marketing-blog/march-2016-google-algorithm-update/",
+      "publisher": "GSQI (Glenn Gabe)",
+      "title": "March 2016 Google Algorithm Updates – Was it Panda, More Quality Updates, or Something Else?",
+      "type": "community",
+      "published": "2016-03-27",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://www.seroundtable.com/google-update-21716.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Google Search Update Sign? Seeing Some Early Signs",
+      "type": "news",
+      "published": "2016-03-02",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://www.seroundtable.com/google-early-march-2016-update-gone-unnoticed-21816.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Former Googler: Google's Early March Update Gone Unnoticed Long Enough",
+      "type": "news",
+      "published": "2016-03-22",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

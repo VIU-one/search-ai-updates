@@ -1,0 +1,101 @@
+{
+  "id": "2016-01-09-january-2016-core-update",
+  "kind": "official_update",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "confirmed_later",
+  "name": "January 2016 core algorithm update",
+  "aka": [
+    "Panda integrated into core"
+  ],
+  "summary": {
+    "en": "Strong ranking shifts around the weekend of 9–10 January 2016 were confirmed by Google on 12 January as an unnamed core algorithm change, not the long-awaited Penguin refresh. In the same week Google said Panda had become one of its core ranking signals instead of running as a separate filter.",
+    "de": "Starke Ranking-Verschiebungen rund um das Wochenende 9./10. Januar 2016 bestätigte Google am 12. Januar als unbenannte Änderung am Kernalgorithmus – nicht als das erwartete Penguin-Update. In derselben Woche erklärte Google, Panda sei nun eines der zentralen Ranking-Signale und laufe nicht mehr als separater Filter."
+  },
+  "update_types": [
+    "core",
+    "content_quality"
+  ],
+  "systems": [
+    "panda"
+  ],
+  "start": "2016-01-09",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 3,
+    "confidence": "low",
+    "basis": "ranking_volatility",
+    "notes": {
+      "en": "Industry coverage described the movement as large and widespread; no tracker readings are documented in our sources.",
+      "de": "Die Fachpresse beschrieb die Bewegungen als groß und breit gestreut; Tracker-Werte sind in unseren Quellen nicht dokumentiert."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://twitter.com/methode/status/686843053659799552",
+      "publisher": "Gary Illyes, Google (X)",
+      "title": "Gary Illyes confirms core algorithm update",
+      "type": "operator_rep",
+      "published": "2016-01-12",
+      "accessed": "2026-10-08",
+      "quote": "yes, the changes you saw are part of a core algo update."
+    },
+    {
+      "url": "https://twitter.com/JohnMu/status/686852847263215616",
+      "publisher": "John Mueller, Google (X)",
+      "title": "John Mueller: not Penguin",
+      "type": "operator_rep",
+      "published": "2016-01-12",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://www.seroundtable.com/google-core-ranking-21460.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Google Confirms There Was A Core Search Ranking Update That Wasn't Penguin Related",
+      "type": "news",
+      "published": "2016-01-12",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://www.seroundtable.com/google-panda-core-ranking-algorithm-21465.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Google Panda Is Now Part Of Google's Main Core Ranking Algorithm",
+      "type": "news",
+      "published": "2016-01-12",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://searchengineland.com/google-had-a-major-core-ranking-algorithm-update-this-past-weekend-240067",
+      "publisher": "Search Engine Land",
+      "title": "Google Had A Major Core Ranking Algorithm Update This Past Weekend",
+      "type": "news",
+      "published": "2016-01-12",
+      "accessed": "2026-10-09"
+    }
+  ],
+  "tags": [
+    "panda"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-09"
+  }
+}

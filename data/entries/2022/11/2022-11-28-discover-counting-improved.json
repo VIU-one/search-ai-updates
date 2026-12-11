@@ -1,0 +1,65 @@
+{
+  "id": "2022-11-28-discover-counting-improved",
+  "kind": "reporting_issue",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "official",
+  "name": "Search Console: Discover click and impression counting improved",
+  "summary": {
+    "en": "Google improved how Discover clicks and impressions are counted. Sites can see an increase in Discover data that more accurately reflects their presence in Discover.",
+    "de": "Google verbesserte die Zählung von Discover-Klicks und -Impressionen. Websites sehen ggf. einen Anstieg der Discover-Daten, der ihre Präsenz in Discover genauer abbildet."
+  },
+  "update_types": [
+    "search_console"
+  ],
+  "start": "2022-11-28",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "search_console",
+      "discover"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 2,
+    "confidence": "high",
+    "basis": "reporting_only",
+    "notes": {
+      "en": "Affects reporting, not rankings. Causes a noticeable dip or jump in Search Console performance charts for many affected properties.",
+      "de": "Betrifft das Reporting, nicht die Rankings. Führt bei vielen betroffenen Properties zu einer deutlichen Delle oder einem Sprung in den Leistungsdiagrammen der Search Console."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://support.google.com/webmasters/answer/6211453?hl=en",
+      "publisher": "Google Search Console Help",
+      "title": "Data anomalies in Search Console",
+      "type": "official",
+      "published": null,
+      "accessed": "2026-10-08",
+      "archive_url": "https://web.archive.org/web/20240602010539/https://support.google.com/webmasters/answer/6211453?hl=en"
+    }
+  ],
+  "tags": [
+    "performance-report",
+    "discover",
+    "data-anomaly"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

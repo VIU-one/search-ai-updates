@@ -1,0 +1,85 @@
+{
+  "id": "2026-08-24-chatgpt-ads-europe",
+  "kind": "official_update",
+  "engines": [
+    "chatgpt"
+  ],
+  "confirmation": "official",
+  "name": "ChatGPT ads expand to 31 European markets",
+  "summary": {
+    "en": "On August 18, 2026 OpenAI announced that ChatGPT ads would expand the following week to 31 European countries, including Germany, Austria, France, Spain, Italy and the Netherlands, for Free and Go users. Self-service access via Ads Manager followed on August 31.",
+    "de": "OpenAI kündigte am 18. August 2026 an, ChatGPT-Anzeigen in der Folgewoche auf 31 europäische Länder auszuweiten, darunter Deutschland, Österreich, Frankreich, Spanien, Italien und die Niederlande, für Free- und Go-Nutzer. Der Self-Service-Zugang über den Ads Manager folgte am 31. August."
+  },
+  "update_types": [
+    "ads_monetization",
+    "market_launch"
+  ],
+  "start": "2026-08-24",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "ai_answers"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": [
+      "DE",
+      "AT",
+      "FR",
+      "ES",
+      "IT",
+      "NL",
+      "SE",
+      "NO",
+      "DK"
+    ]
+  },
+  "impact": {
+    "score": 2,
+    "confidence": "low",
+    "basis": "editorial",
+    "notes": {
+      "en": "First ads in ChatGPT for German-speaking users; relevant for click shares in DACH, no measurements yet.",
+      "de": "Erste Anzeigen in ChatGPT für deutschsprachige Nutzer; relevant für Klickanteile im DACH-Raum, noch keine Messungen."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://openai.com/index/chatgpt-ads-expands-across-europe/",
+      "publisher": "OpenAI",
+      "title": "ChatGPT Ads expands across Europe",
+      "type": "official",
+      "published": "2026-08-18",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://www.pinmeto.com/news/chatgpt-ads-31-european-markets-2026/",
+      "publisher": "PinMeTo",
+      "title": "ChatGPT Ads Come to 31 European Markets on August 24",
+      "type": "news",
+      "published": null,
+      "accessed": "2026-10-08"
+    }
+  ],
+  "related": [
+    "2026-02-09-chatgpt-ads-test-us"
+  ],
+  "tags": [
+    "ads",
+    "europe",
+    "germany"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

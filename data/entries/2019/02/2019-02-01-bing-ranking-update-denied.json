@@ -1,0 +1,60 @@
+{
+  "id": "2019-02-01-bing-ranking-update-denied",
+  "kind": "observation",
+  "engines": [
+    "bing"
+  ],
+  "confirmation": "denied",
+  "name": "Bing ranking update reports (February 2019)",
+  "summary": {
+    "en": "An SEO reported large Bing ranking and indexing shifts in mid-February 2019. Bing's Frédéric Dubut said nothing out of the ordinary had happened and that the ranking model is updated so often that such changes are expected.",
+    "de": "Ein SEO meldete Mitte Februar 2019 starke Ranking- und Indexierungsverschiebungen in Bing. Bings Frédéric Dubut sagte, es sei nichts Ungewöhnliches passiert; das Ranking-Modell werde so oft aktualisiert, dass solche Änderungen normal seien."
+  },
+  "update_types": [
+    "core"
+  ],
+  "start": "2019-02-01",
+  "end": null,
+  "date_precision": "month",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 1,
+    "confidence": "low",
+    "basis": "ranking_volatility",
+    "notes": {
+      "en": "Bing denied a special update; single forum report.",
+      "de": "Bing verneinte ein besonderes Update; einzelner Forenbericht."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.seroundtable.com/bing-algorithm-ranking-update-27135.html",
+      "publisher": "Search Engine Roundtable",
+      "type": "news",
+      "published": "2019-02-19",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "tags": [
+    "bing-ranking"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

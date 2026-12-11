@@ -1,0 +1,63 @@
+{
+  "id": "2003-11-01-word-stemming",
+  "kind": "observation",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "official",
+  "name": "Word stemming in Google web search",
+  "summary": {
+    "en": "Around November 2003 Google made stemming visible in web search, so queries also matched word variations (e.g. singular/plural). GoogleGuy said on 3 December 2003 that stemming had become more visible within the previous month after a less visible test phase and could be switched off with a plus sign before a word.",
+    "de": "Um November 2003 machte Google Stemming in der Websuche sichtbar, sodass Suchanfragen auch Wortvarianten (z. B. Singular/Plural) fanden. GoogleGuy erklärte am 3. Dezember 2003, Stemming sei im Vormonat nach einer weniger sichtbaren Testphase stärker sichtbar geworden und lasse sich mit einem Pluszeichen vor einem Wort abschalten."
+  },
+  "update_types": [
+    "query_understanding"
+  ],
+  "start": "2003-11-01",
+  "end": null,
+  "date_precision": "month",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "share_of_queries": null
+  },
+  "impact": {
+    "score": null,
+    "confidence": "low",
+    "basis": "editorial",
+    "notes": {
+      "en": "Coincided with the Florida update, so its own effect on rankings cannot be separated.",
+      "de": "Fiel mit dem Florida-Update zusammen, daher lässt sich der eigene Ranking-Effekt nicht abgrenzen."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://seroundtable.com/archives/000008.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Word Stemming Enhancements",
+      "type": "news",
+      "published": "2003-12-04",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "related": [
+    "2003-11-01-florida-update"
+  ],
+  "tags": [
+    "historic"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

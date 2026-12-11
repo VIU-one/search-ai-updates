@@ -1,0 +1,104 @@
+{
+  "id": "2026-05-21-may-2026-core-update",
+  "kind": "official_update",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "official",
+  "name": "May 2026 core update",
+  "summary": {
+    "en": "A regular core update that Google said was meant to surface relevant, satisfying content from all types of sites, with no new guidance. It finished in just under 12 days, with volatility waves after the first weekend, around May 29-30 and on the day it completed.",
+    "de": "Ein reguläres Core Update, das laut Google relevante, zufriedenstellende Inhalte aller Arten von Websites besser sichtbar machen sollte, ohne neue Empfehlungen. Es war nach knapp 12 Tagen abgeschlossen, mit Volatilitätswellen nach dem ersten Wochenende, um den 29./30. Mai und am Tag des Abschlusses."
+  },
+  "update_types": [
+    "core"
+  ],
+  "start": "2026-05-21",
+  "start_time": "2026-05-21T15:40:00Z",
+  "end": "2026-06-02",
+  "end_time": "2026-06-02T12:40:00Z",
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "status_updates": [
+    {
+      "time": "2026-05-21T15:43:28Z",
+      "status": "SERVICE_INFORMATION",
+      "text": "Released the May 2026 core update <https://developers.google.com/search/updates/core-updates>. The rollout may take up to 2 weeks to complete."
+    },
+    {
+      "time": "2026-06-02T12:43:57Z",
+      "status": "AVAILABLE",
+      "text": "The rollout was complete as of June 2, 2026."
+    }
+  ],
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 3,
+    "confidence": "low",
+    "basis": "ranking_volatility",
+    "notes": {
+      "en": "Industry observers described it as a typical, broad core update that felt larger than March 2026; few quantitative studies available yet.",
+      "de": "Beobachter beschrieben es als typisches, breites Core Update, das größer wirkte als im März 2026; bisher kaum quantitative Analysen."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://status.search.google.com/incidents/wdAXJk6LRRihEjpzEeWE",
+      "publisher": "Google Search Status Dashboard",
+      "title": "May 2026 core update",
+      "type": "official",
+      "published": "2026-05-21",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://developers.google.com/search/updates/core-updates",
+      "publisher": "Google Search Central",
+      "title": "Google Search core updates",
+      "type": "official",
+      "published": null,
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://www.seroundtable.com/google-may-2026-core-update-done-41435.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Google May 2026 Core Update Has Completed Rolling Out",
+      "type": "news",
+      "published": "2026-06-02",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://www.seroundtable.com/google-may-core-update-volatility-41434.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Google May core update volatility",
+      "type": "news",
+      "published": null,
+      "accessed": "2026-10-08"
+    }
+  ],
+  "status_incident": {
+    "provider": "google_search_status",
+    "id": "wdAXJk6LRRihEjpzEeWE",
+    "url": "https://status.search.google.com/incidents/wdAXJk6LRRihEjpzEeWE"
+  },
+  "related": [
+    "2026-03-27-march-2026-core-update"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

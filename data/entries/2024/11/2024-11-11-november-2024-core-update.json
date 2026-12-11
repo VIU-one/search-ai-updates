@@ -1,0 +1,112 @@
+{
+  "id": "2024-11-11-november-2024-core-update",
+  "kind": "official_update",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "official",
+  "name": "November 2024 core update",
+  "summary": {
+    "en": "A regular core update that rolled out over 24 days. During the rollout, on November 19, 2024, Google clarified its site reputation abuse policy (third-party content is not exempt because of first-party involvement), which led to manual actions against several large publishers.",
+    "de": "Ein reguläres Core Update mit 24 Tagen Rollout. Während des Rollouts präzisierte Google am 19. November 2024 seine Richtlinie zu Site Reputation Abuse (Drittinhalte sind auch bei Beteiligung des Websitebetreibers nicht ausgenommen), was zu manuellen Maßnahmen gegen mehrere große Publisher führte."
+  },
+  "update_types": [
+    "core"
+  ],
+  "start": "2024-11-11",
+  "start_time": "2024-11-11T19:00:00Z",
+  "end": "2024-12-05",
+  "end_time": "2024-12-05T08:00:00Z",
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "status_updates": [
+    {
+      "time": "2024-11-11T21:23:00Z",
+      "status": "Informational",
+      "text": "Released the November 2024 core update <https://developers.google.com/search/updates/core-updates>. The rollout may take up to 2 weeks to complete."
+    },
+    {
+      "time": "2024-12-05T18:31:00Z",
+      "status": "Available",
+      "text": "The rollout was complete as of December 5, 2024."
+    }
+  ],
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 3,
+    "confidence": "medium",
+    "basis": "ranking_volatility",
+    "notes": {
+      "en": "Typical core update: Semrush peaked at 5.8 after an already turbulent pre-update period, with a late spike around November 25-26; less volatile than August 2024.",
+      "de": "Typisches Core Update: Semrush erreichte nach einer bereits unruhigen Vorphase einen Höchstwert von 5,8, mit einem späten Ausschlag um den 25./26. November; weniger volatil als August 2024."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://status.search.google.com/incidents/G7rp11wqTaTGn6JjiPF3",
+      "publisher": "Google Search Status Dashboard",
+      "title": "November 2024 core update",
+      "type": "official",
+      "published": "2024-11-11",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://developers.google.com/search/updates/core-updates",
+      "publisher": "Google Search Central",
+      "title": "Google Search core updates",
+      "type": "official",
+      "published": null,
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://developers.google.com/search/blog/2024/11/site-reputation-abuse",
+      "publisher": "Google Search Central Blog",
+      "title": "Updating our site reputation abuse policy",
+      "type": "official",
+      "published": "2024-11-19",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://searchengineland.com/data-providers-google-november-2024-core-update-was-less-volatile-449040",
+      "publisher": "Search Engine Land",
+      "title": "Data providers: Google November 2024 core update was less volatile",
+      "type": "news",
+      "published": "2024-12-10",
+      "accessed": "2026-10-09"
+    },
+    {
+      "url": "https://www.semrush.com/blog/november-core-update/",
+      "publisher": "Semrush",
+      "title": "November 2024 Google Core Update",
+      "type": "tool",
+      "published": "2024-12-18",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "status_incident": {
+    "provider": "google_search_status",
+    "id": "G7rp11wqTaTGn6JjiPF3",
+    "url": "https://status.search.google.com/incidents/G7rp11wqTaTGn6JjiPF3"
+  },
+  "related": [
+    "2024-12-12-december-2024-core-update"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-09"
+  }
+}

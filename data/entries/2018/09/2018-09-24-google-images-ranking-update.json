@@ -1,0 +1,70 @@
+{
+  "id": "2018-09-24-google-images-ranking-update",
+  "kind": "official_update",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "official",
+  "name": "Google Images ranking overhaul",
+  "summary": {
+    "en": "Google said it had overhauled the Google Images ranking algorithm to favour results with both good images and good content on the page: the authority of the hosting page became a more important signal, fresher content was preferred, and the image's position on the page was taken into account. Image results also gained more context such as captions.",
+    "de": "Google gab bekannt, den Ranking-Algorithmus der Bildersuche überarbeitet zu haben, um Treffer mit guten Bildern und gutem Seiteninhalt zu bevorzugen: Die Autorität der Seite wurde ein wichtigeres Signal, aktuellere Inhalte wurden bevorzugt, und die Position des Bildes auf der Seite floss ein. Bildergebnisse erhielten zudem mehr Kontext wie Bildunterschriften."
+  },
+  "update_types": [
+    "images_video"
+  ],
+  "start": "2018-09-24",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "images"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 2,
+    "confidence": "low",
+    "basis": "editorial",
+    "notes": {
+      "en": "Google described a broad algorithm change for image search; public measurements of its impact are scarce.",
+      "de": "Google beschrieb eine umfassende Algorithmusänderung der Bildersuche; öffentliche Messungen der Auswirkungen gibt es kaum."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://blog.google/products/search/making-visual-content-more-useful-search/",
+      "publisher": "Google Blog",
+      "title": "Making visual content more useful in Search",
+      "type": "official",
+      "published": "2018-09-24",
+      "accessed": "2026-10-08",
+      "quote": "For starters, the authority of a web page is now a more important signal in the ranking."
+    },
+    {
+      "url": "https://www.seroundtable.com/google-images-algorithm-update-26422.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Google Images Algorithm Now Uses Page Authority & Image Placement On A Page",
+      "type": "news",
+      "published": "2018-09-26",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "related": [
+    "2018-09-24-google-discover"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

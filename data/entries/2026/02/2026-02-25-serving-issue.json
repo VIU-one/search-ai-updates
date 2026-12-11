@@ -1,0 +1,88 @@
+{
+  "id": "2026-02-25-serving-issue",
+  "kind": "official_incident",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "official",
+  "name": "Search results serving issue (February 2026)",
+  "summary": {
+    "en": "Google had trouble serving search results for about 15 minutes in the early hours of February 25, 2026 (UTC) and reported it only after the fix.",
+    "de": "Google hatte in den frühen Stunden des 25. Februar 2026 (UTC) etwa 15 Minuten lang Probleme bei der Auslieferung von Suchergebnissen und meldete dies erst nach der Behebung."
+  },
+  "update_types": [
+    "serving"
+  ],
+  "start": "2026-02-25",
+  "start_time": "2026-02-25T03:55:00Z",
+  "end": "2026-02-25",
+  "end_time": "2026-02-25T04:10:00Z",
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "status_updates": [
+    {
+      "time": "2026-02-25T06:33:39Z",
+      "status": "SERVICE_DISRUPTION",
+      "text": "Serving was experiencing an issue."
+    },
+    {
+      "time": "2026-02-25T06:34:29Z",
+      "status": "AVAILABLE",
+      "text": "We fixed the issue with serving search results. There will be no more updates."
+    }
+  ],
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 0,
+    "confidence": "medium",
+    "basis": "editorial",
+    "notes": {
+      "en": "Very short serving disruption; at most a brief traffic dip, no ranking effect.",
+      "de": "Sehr kurze Auslieferungsstörung; allenfalls ein kurzer Traffic-Knick, kein Rankingeffekt."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://status.search.google.com/incidents/TZF4pLmbzFdoBPP6o3iv",
+      "publisher": "Google Search Status Dashboard",
+      "title": "Serving was experiencing an issue",
+      "type": "official",
+      "published": "2026-02-25",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://searchengineland.com/google-fixed-a-serving-issue-with-search-results-470163",
+      "publisher": "Search Engine Land",
+      "title": "Google fixed a serving issue with search results",
+      "type": "news",
+      "published": "2026-02-25",
+      "accessed": "2026-10-09"
+    }
+  ],
+  "status_incident": {
+    "provider": "google_search_status",
+    "id": "TZF4pLmbzFdoBPP6o3iv",
+    "url": "https://status.search.google.com/incidents/TZF4pLmbzFdoBPP6o3iv"
+  },
+  "tags": [
+    "outage"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-09"
+  }
+}

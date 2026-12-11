@@ -1,0 +1,84 @@
+{
+  "id": "2018-09-27-small-core-update",
+  "kind": "official_update",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "confirmed_later",
+  "name": "Smaller core update (late September 2018)",
+  "aka": [
+    "Birthday update"
+  ],
+  "summary": {
+    "en": "After trackers and SEOs reported ranking changes around 27 September 2018, Danny Sullivan confirmed that Google had released a smaller core algorithm update that week, not a major one like the August 2018 update. The community called it the \"Birthday update\" because it fell on Google's birthday.",
+    "de": "Nachdem Tracker und SEOs um den 27. September 2018 Ranking-Änderungen meldeten, bestätigte Danny Sullivan, dass Google in dieser Woche ein kleineres Core-Algorithmus-Update veröffentlicht hatte, kein großes wie im August 2018. Die Community nannte es „Birthday Update“, da es auf Googles Geburtstag fiel."
+  },
+  "update_types": [
+    "core"
+  ],
+  "start": "2018-09-27",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 2,
+    "confidence": "medium",
+    "basis": "ranking_volatility",
+    "affected_verticals": [
+      "health"
+    ],
+    "notes": {
+      "en": "Noticeable shifts, partly for sites affected by the August 2018 update, but smaller than a broad core update.",
+      "de": "Spürbare Verschiebungen, teils bei Sites, die vom Update im August 2018 betroffen waren, aber kleiner als ein Broad Core Update."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://twitter.com/dannysullivan/status/1046145741243047936",
+      "publisher": "Danny Sullivan, Google (X)",
+      "title": "Danny Sullivan: a smaller update this week",
+      "type": "operator_rep",
+      "published": "2018-09-29",
+      "accessed": "2026-10-08",
+      "quote": "We haven't had a major update of that nature, but we did have a smaller one this week."
+    },
+    {
+      "url": "https://searchengineland.com/google-confirms-small-search-ranking-algorithm-update-this-past-week-306103",
+      "publisher": "Search Engine Land",
+      "title": "Google confirms small search ranking algorithm update this past week",
+      "type": "news",
+      "published": "2018-09-30",
+      "accessed": "2026-10-09"
+    },
+    {
+      "url": "https://www.seroundtable.com/google-birthday-algorithm-update-26453.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Google Birthday Update: Google Confirms Small Algorithm Update On September 27th",
+      "type": "news",
+      "published": "2018-09-30",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "related": [
+    "2018-08-01-august-2018-core-update"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-09"
+  }
+}

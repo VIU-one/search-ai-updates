@@ -1,0 +1,74 @@
+{
+  "id": "2025-10-21-chatgpt-atlas-launch",
+  "kind": "official_update",
+  "engines": [
+    "chatgpt"
+  ],
+  "confirmation": "official",
+  "name": "ChatGPT Atlas",
+  "summary": {
+    "en": "OpenAI launched ChatGPT Atlas, a web browser for macOS with ChatGPT built in, including a sidebar, browser memories and an agent mode for paid users. It was available worldwide on macOS from launch.",
+    "de": "OpenAI veröffentlichte ChatGPT Atlas, einen Webbrowser für macOS mit integriertem ChatGPT, inklusive Seitenleiste, Browser-Erinnerungen und Agent-Modus für zahlende Nutzer. Atlas war ab Start weltweit für macOS verfügbar."
+  },
+  "update_types": [
+    "product_launch"
+  ],
+  "start": "2025-10-21",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "ai_browser",
+      "ai_answers"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 1,
+    "confidence": "medium",
+    "basis": "editorial",
+    "notes": {
+      "en": "High attention, but small market share; traffic from Atlas was hard to separate from other Chrome-based traffic.",
+      "de": "Viel Aufmerksamkeit, aber geringer Marktanteil; Traffic aus Atlas war kaum von anderem Chromium-Traffic zu unterscheiden."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://openai.com/index/introducing-chatgpt-atlas/",
+      "publisher": "OpenAI",
+      "title": "Introducing ChatGPT Atlas",
+      "type": "official",
+      "published": "2025-10-21",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://www.seroundtable.com/openai-web-browser-chatgpt-atlas-40302.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "OpenAI Launches Web Browser - ChatGPT Atlas",
+      "type": "news",
+      "published": "2025-10-22",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "related": [
+    "2026-07-09-chatgpt-atlas-retirement"
+  ],
+  "tags": [
+    "atlas",
+    "browser"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

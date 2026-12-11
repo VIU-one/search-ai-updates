@@ -1,0 +1,68 @@
+{
+  "id": "2024-03-05-helpful-content-into-core",
+  "kind": "announcement",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "official",
+  "name": "Helpful content system folded into core ranking",
+  "summary": {
+    "en": "With the March 2024 core update, Google said the helpful content system was no longer a separate system: its signals became part of several core ranking systems. As a result, there would be no more standalone helpful content updates.",
+    "de": "Mit dem Core Update im März 2024 gab Google bekannt, dass das Helpful-Content-System kein eigenständiges System mehr ist: Seine Signale wurden Teil mehrerer Core-Ranking-Systeme. Eigenständige Helpful Content Updates gibt es seitdem nicht mehr."
+  },
+  "update_types": [
+    "helpful_content",
+    "core"
+  ],
+  "systems": [
+    "helpful-content-system"
+  ],
+  "start": "2024-03-05",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": null,
+    "confidence": "high",
+    "basis": "editorial",
+    "notes": {
+      "en": "Structural change announced with the March 2024 core update; volatility is recorded on that update's entry.",
+      "de": "Strukturelle Änderung, angekündigt mit dem Core Update im März 2024; die Volatilität ist beim Eintrag dieses Updates erfasst."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://developers.google.com/search/blog/2024/03/core-update-spam-policies",
+      "publisher": "Google Search Central Blog",
+      "title": "What web creators should know about our March 2024 core update and new spam policies",
+      "type": "official",
+      "published": "2024-03-05",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "related": [
+    "2024-03-05-march-2024-core-update"
+  ],
+  "tags": [
+    "helpful-content"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

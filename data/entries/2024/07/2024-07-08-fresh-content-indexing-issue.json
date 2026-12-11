@@ -1,0 +1,84 @@
+{
+  "id": "2024-07-08-fresh-content-indexing-issue",
+  "kind": "official_incident",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "official",
+  "name": "Fresh content indexing issue (July 2024)",
+  "summary": {
+    "en": "A short problem on July 8, 2024 that slowed the indexing of fresh content for a small number of sites; Google posted it on the dashboard after it had already been fixed.",
+    "de": "Ein kurzes Problem am 8. Juli 2024, das die Indexierung neuer Inhalte bei einer kleinen Zahl von Websites verlangsamte; Google veröffentlichte die Meldung erst nach der Behebung."
+  },
+  "update_types": [
+    "indexing"
+  ],
+  "start": "2024-07-08",
+  "start_time": "2024-07-08T21:32:00Z",
+  "end": "2024-07-08",
+  "end_time": "2024-07-08T23:21:00Z",
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "status_updates": [
+    {
+      "time": "2024-07-09T09:37:00Z",
+      "status": "Disruption",
+      "text": "There was an ongoing issue with indexing fresh content in Google Search that was affecting a small number sites. Sites may experience slower than usual indexing times."
+    },
+    {
+      "time": "2024-07-09T09:38:00Z",
+      "status": "Available",
+      "text": "We fixed the issue with indexing fresh content. There will be no more updates."
+    }
+  ],
+  "scope": {
+    "surfaces": [
+      "web_search",
+      "news"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 1,
+    "confidence": "low",
+    "basis": "editorial",
+    "affected_verticals": [
+      "news_publishing"
+    ],
+    "notes": {
+      "en": "Brief indexing delay of about two hours, mainly relevant for news publishers; no ranking effect.",
+      "de": "Kurze Indexierungsverzögerung von etwa zwei Stunden, vor allem für News-Publisher relevant; kein Rankingeffekt."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://status.search.google.com/incidents/mFyYTxqTvS3Gp9fD3JP2",
+      "publisher": "Google Search Status Dashboard",
+      "title": "Fresh content indexing issue",
+      "type": "official",
+      "published": "2024-07-08",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "status_incident": {
+    "provider": "google_search_status",
+    "id": "mFyYTxqTvS3Gp9fD3JP2",
+    "url": "https://status.search.google.com/incidents/mFyYTxqTvS3Gp9fD3JP2"
+  },
+  "tags": [
+    "indexing-delay"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

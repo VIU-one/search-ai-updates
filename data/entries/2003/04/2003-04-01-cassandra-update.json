@@ -1,0 +1,64 @@
+{
+  "id": "2003-04-01-cassandra-update",
+  "kind": "unconfirmed_update",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "unconfirmed",
+  "name": "Cassandra update (Google Dance, April 2003)",
+  "aka": [
+    "Cassandra"
+  ],
+  "summary": {
+    "en": "Google index update around 11 April 2003, named 'Cassandra' in the WebmasterWorld forum. It is commonly linked to action against hidden text, hidden links and heavy cross-linking between sites of the same owner, though Google never confirmed details.",
+    "de": "Google-Index-Update um den 11. April 2003, im WebmasterWorld-Forum „Cassandra“ genannt. Es wird häufig mit Maßnahmen gegen versteckten Text, versteckte Links und starke Querverlinkung zwischen Websites desselben Betreibers in Verbindung gebracht; Google bestätigte keine Details."
+  },
+  "update_types": [
+    "webspam_links"
+  ],
+  "start": "2003-04-01",
+  "end": null,
+  "date_precision": "month",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "share_of_queries": null
+  },
+  "impact": {
+    "score": null,
+    "confidence": "low",
+    "basis": "ranking_volatility",
+    "notes": {
+      "en": "Poorly documented; descriptions of its targets come from later secondary summaries.",
+      "de": "Schlecht dokumentiert; die Beschreibung der Ziele stammt aus späteren Sekundärquellen."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.seroundtable.com/archives/000053.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Google Dances 2003 - Collections of Threads",
+      "type": "news",
+      "published": "2003-12-31",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "tags": [
+    "historic",
+    "google-dance"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

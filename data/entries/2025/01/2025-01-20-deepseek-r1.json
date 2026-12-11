@@ -1,0 +1,79 @@
+{
+  "id": "2025-01-20-deepseek-r1",
+  "kind": "official_update",
+  "engines": [
+    "deepseek"
+  ],
+  "confirmation": "official",
+  "name": "DeepSeek-R1 release and app surge",
+  "summary": {
+    "en": "DeepSeek released its R1 reasoning model and made it available in its web chat and apps (DeepThink). By January 27, 2025 the DeepSeek app was the most downloaded free app in the US App Store; the same day a large-scale attack led DeepSeek to restrict new registrations.",
+    "de": "DeepSeek veröffentlichte das Reasoning-Modell R1 und stellte es im Web-Chat und in den Apps (DeepThink) bereit. Am 27. Januar 2025 war die DeepSeek-App die meistgeladene kostenlose App im US-App-Store; am selben Tag schränkte DeepSeek nach einem großangelegten Angriff neue Registrierungen ein."
+  },
+  "update_types": [
+    "model_release",
+    "product_launch"
+  ],
+  "start": "2025-01-20",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "ai_answers"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 2,
+    "confidence": "medium",
+    "basis": "editorial",
+    "notes": {
+      "en": "Huge short-term attention and downloads, including in Europe; DeepSeek's web search was often unavailable under load, so referral traffic stayed small.",
+      "de": "Enorme kurzfristige Aufmerksamkeit und Downloads, auch in Europa; die Websuche von DeepSeek war unter Last oft nicht verfügbar, der Referral-Traffic blieb daher gering."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://api-docs.deepseek.com/news/news250120",
+      "publisher": "DeepSeek API Docs",
+      "title": "DeepSeek-R1 Release",
+      "type": "official",
+      "published": "2025-01-20",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://www.cnbc.com/2025/01/27/chinas-deepseek-ai-tops-chatgpt-app-store-what-you-should-know.html",
+      "publisher": "CNBC",
+      "title": "China's DeepSeek AI dethrones ChatGPT on App Store",
+      "type": "news",
+      "published": "2025-01-27",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://www.theguardian.com/technology/2025/jan/27/deepseek-cyberattack-ai",
+      "publisher": "The Guardian",
+      "title": "DeepSeek hit by cyberattack",
+      "type": "news",
+      "published": "2025-01-27",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "tags": [
+    "deepseek-r1",
+    "reasoning"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

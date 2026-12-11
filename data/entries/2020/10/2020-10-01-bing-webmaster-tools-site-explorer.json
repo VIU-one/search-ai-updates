@@ -1,0 +1,65 @@
+{
+  "id": "2020-10-01-bing-webmaster-tools-site-explorer",
+  "kind": "official_update",
+  "engines": [
+    "bing"
+  ],
+  "confirmation": "official",
+  "name": "Bing Webmaster Tools Site Explorer",
+  "summary": {
+    "en": "Bing Webmaster Tools added Site Explorer, a folder-tree view of how Bing sees a site, with counts of indexed, erroring, warned and excluded URLs plus clicks, impressions and backlinks per folder, linked to URL Inspection and the robots.txt tester.",
+    "de": "Die Bing Webmaster Tools erhielten den Site Explorer, eine Ordneransicht, wie Bing eine Website sieht – mit Anzahl indexierter, fehlerhafter, gewarnter und ausgeschlossener URLs sowie Klicks, Impressionen und Backlinks je Ordner, verknüpft mit URL-Prüfung und robots.txt-Tester."
+  },
+  "update_types": [
+    "webmaster_tools",
+    "indexing"
+  ],
+  "start": "2020-10-01",
+  "end": null,
+  "date_precision": "month",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "webmaster_tools"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 0,
+    "confidence": "medium",
+    "basis": "editorial",
+    "notes": {
+      "en": "Diagnostic tooling only.",
+      "de": "Nur Diagnose-Werkzeug."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://blogs.bing.com/webmaster/2020/10/Site-explorer-SEO-explore-your-site/",
+      "publisher": "Bing Webmaster Blog",
+      "title": "Site explorer: SEO-explore your site",
+      "type": "official",
+      "published": "2020-10-01",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "related": [
+    "2020-02-19-bing-webmaster-tools-new-portal"
+  ],
+  "tags": [
+    "bing-webmaster-tools"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

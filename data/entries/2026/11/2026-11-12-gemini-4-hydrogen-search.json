@@ -1,0 +1,122 @@
+{
+  "id": "2026-11-12-gemini-4-hydrogen-search",
+  "kind": "official_update",
+  "engines": [
+    "google",
+    "gemini"
+  ],
+  "confirmation": "official",
+  "name": "Gemini 4 Hydrogen in Google Search and the Gemini app",
+  "summary": {
+    "en": "On November 12, 2026 Google made Gemini 4 Hydrogen available globally to all users in Google Search (AI Mode and AI Overviews) in all AI Mode languages, with improved query fan-out, links to a broader range of sites and more visual answers. In the Gemini app it is selectable for everyone, and free users get it through automatic model selection. Gemini 4 Carbon (from November 10) and Gemini 4 Neon (from November 18) are reserved for paying subscribers.",
+    "de": "Am 12. November 2026 stellte Google Gemini 4 Hydrogen weltweit allen Nutzern in der Google Suche bereit (AI Mode und AI Overviews, in allen AI-Mode-Sprachen) – mit verbessertem Query Fan-out, Links zu einer breiteren Auswahl an Websites und visuelleren Antworten. In der Gemini App ist es für alle auswählbar; kostenlose Nutzer erhalten es über die automatische Modellauswahl. Gemini 4 Carbon (ab 10. November) und Gemini 4 Neon (ab 18. November) bleiben zahlenden Abonnenten vorbehalten."
+  },
+  "update_types": [
+    "ai_search",
+    "model_release",
+    "citation_behavior"
+  ],
+  "start": "2026-11-12",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "ai_mode",
+      "ai_overviews",
+      "ai_answers"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 2,
+    "confidence": "low",
+    "basis": "editorial",
+    "notes": {
+      "en": "New model behind AI Overviews and AI Mode for all users, with changed query fan-out and link selection. There are no public measurements yet, and the launch fell into the November 2026 core update, which makes the effects hard to separate.",
+      "de": "Neues Modell hinter AI Overviews und AI Mode für alle Nutzer, mit verändertem Query Fan-out und anderer Linkauswahl. Öffentliche Messungen gibt es noch nicht, und der Start fiel in das November 2026 Core Update, was die Effekte schwer trennbar macht."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://blog.google/products-and-platforms/products/search/gemini-4-hydrogen-search-upgrade/",
+      "publisher": "The Keyword (Google blog)",
+      "title": "Google Search gets a major upgrade with Gemini 4 Hydrogen",
+      "type": "official",
+      "published": "2026-11-12",
+      "accessed": "2026-12-08",
+      "quote": "Hydrogen is now available globally in Google Search for all users"
+    },
+    {
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-hydrogen/",
+      "publisher": "The Keyword (Google blog)",
+      "title": "Introducing Gemini 4 Hydrogen",
+      "type": "official",
+      "published": "2026-11-12",
+      "accessed": "2026-12-08"
+    },
+    {
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-carbon-now-available/",
+      "publisher": "The Keyword (Google blog)",
+      "title": "Gemini 4 Carbon is now available",
+      "type": "official",
+      "published": "2026-11-10",
+      "accessed": "2026-12-08"
+    },
+    {
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/",
+      "publisher": "The Keyword (Google blog)",
+      "title": "Introducing Gemini 4 Neon",
+      "type": "official",
+      "published": "2026-11-18",
+      "accessed": "2026-12-08"
+    },
+    {
+      "url": "https://www.seroundtable.com/google-search-gemini-4-hydrogen-42526.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Google Search Gets Massive Upgrade With Gemini 4 Hydrogen",
+      "type": "news",
+      "published": "2026-11-12",
+      "accessed": "2026-12-08"
+    },
+    {
+      "url": "https://www.seroundtable.com/google-ai-mode-drops-gemini-label-42540.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Google AI Mode Drops Gemini Label & Rolls Out Gemini 4 Carbon To Pro Subs",
+      "type": "news",
+      "published": "2026-11-16",
+      "accessed": "2026-12-08"
+    },
+    {
+      "url": "https://www.seroundtable.com/google-ai-mode-gemini-4-neon-42681.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Gemini 4 Neon Now On Google AI Mode For Subscribers",
+      "type": "news",
+      "published": "2026-12-03",
+      "accessed": "2026-12-08"
+    }
+  ],
+  "related": [
+    "2026-10-13-gemini-4-argon",
+    "2026-11-10-november-2026-core-update",
+    "2026-10-15-ai-mode-ai-overviews-links"
+  ],
+  "tags": [
+    "gemini-4",
+    "ai-mode",
+    "ai-overviews"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-12-08"
+  },
+  "meta": {
+    "created": "2026-12-08",
+    "updated": "2026-12-08"
+  }
+}

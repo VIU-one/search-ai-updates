@@ -1,0 +1,69 @@
+{
+  "id": "2015-03-16-doorway-pages-update",
+  "kind": "official_update",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "official",
+  "name": "Doorway pages ranking adjustment",
+  "aka": [
+    "Doorway update"
+  ],
+  "summary": {
+    "en": "Google announced an upcoming ranking adjustment to better handle doorway pages, i.e. many similar pages or domains created to capture search traffic and funnel users elsewhere, and updated its guideline definition. Google later said the change had launched.",
+    "de": "Google kündigte eine Ranking-Anpassung an, um Doorway-Pages besser zu behandeln, also viele ähnliche Seiten oder Domains, die Suchtraffic abgreifen und Nutzer weiterleiten sollen, und präzisierte die Definition in den Richtlinien. Später bestätigte Google den Start."
+  },
+  "update_types": [
+    "spam"
+  ],
+  "start": "2015-03-16",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 1,
+    "confidence": "low",
+    "basis": "editorial",
+    "notes": {
+      "en": "Targeted at sites with large doorway campaigns; no broad volatility was attributed to it.",
+      "de": "Zielte auf Sites mit großen Doorway-Kampagnen; breite Volatilität wurde ihm nicht zugeschrieben."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://developers.google.com/search/blog/2015/03/an-update-on-doorway-pages",
+      "publisher": "Google Search Central Blog",
+      "title": "An update on doorway pages",
+      "type": "official",
+      "published": "2015-03-16",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://www.seroundtable.com/google-doorway-algorithm-launched-20201.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Google: The Doorway Algorithm Did Launch",
+      "type": "news",
+      "published": "2015-04-24",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

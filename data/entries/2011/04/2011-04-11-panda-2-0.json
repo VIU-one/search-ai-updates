@@ -1,0 +1,72 @@
+{
+  "id": "2011-04-11-panda-2-0",
+  "kind": "official_update",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "official",
+  "name": "High-quality sites algorithm goes global (Panda 2.0)",
+  "aka": [
+    "Panda 2.0"
+  ],
+  "summary": {
+    "en": "Google rolled out the Panda algorithm to all English-language users worldwide and began, in some high-confidence cases, to use data about sites that users had blocked. Google said the new signals affected about 2% of US queries to a reasonable degree.",
+    "de": "Google rollte den Panda-Algorithmus für alle englischsprachigen Nutzer weltweit aus und begann, in einigen eindeutigen Fällen Daten über von Nutzern blockierte Websites einzubeziehen. Die neuen Signale betrafen laut Google etwa 2 % der US-Suchanfragen in nennenswertem Umfang."
+  },
+  "update_types": [
+    "content_quality"
+  ],
+  "systems": [
+    "panda"
+  ],
+  "start": "2011-04-11",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": [
+      "en"
+    ],
+    "regions": "global",
+    "share_of_queries": "~2% of US queries (new signals)"
+  },
+  "impact": {
+    "score": 3,
+    "confidence": "medium",
+    "basis": "ranking_volatility",
+    "notes": {
+      "en": "Extended Panda's effect to English results outside the US, where many sites then saw Panda-like drops for the first time.",
+      "de": "Brachte die Panda-Effekte in englischsprachige Ergebnisse außerhalb der USA, wo viele Websites nun erstmals Panda-typische Verluste sahen."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://developers.google.com/search/blog/2011/04/high-quality-sites-algorithm-goes",
+      "publisher": "Google Search Central Blog",
+      "title": "High-quality sites algorithm goes global, incorporates user feedback",
+      "type": "official",
+      "published": "2011-04-11",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "related": [
+    "2011-02-24-panda",
+    "2011-08-12-panda-international",
+    "2011-05-09-panda-2-1"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

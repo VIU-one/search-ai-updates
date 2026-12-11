@@ -1,0 +1,92 @@
+{
+  "id": "2023-12-21-indexing-issue",
+  "kind": "official_incident",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "official",
+  "name": "Indexing issue (December 21, 2023)",
+  "aka": [
+    "Google Search is experiencing an indexing issue"
+  ],
+  "summary": {
+    "en": "Indexing incident on December 21, 2023 that delayed indexing for a small number of sites. Google fixed it the same day, noting that affected URLs would need some time to be reprocessed.",
+    "de": "Indexierungsstörung am 21. Dezember 2023, die bei einer kleinen Zahl von Websites zu verzögerter Indexierung führte. Google behob sie am selben Tag; betroffene URLs mussten danach erst neu verarbeitet werden."
+  },
+  "update_types": [
+    "indexing"
+  ],
+  "start": "2023-12-21",
+  "end": "2023-12-21",
+  "start_time": "2023-12-21T17:00:00Z",
+  "end_time": "2023-12-21T22:30:00Z",
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global",
+    "share_of_queries": null
+  },
+  "impact": {
+    "score": 1,
+    "confidence": "medium",
+    "basis": "editorial",
+    "affected_verticals": [
+      "news_publishing"
+    ],
+    "notes": {
+      "en": "Limited to delayed indexing of new content for a minority of sites; large publishers did not appear to be affected.",
+      "de": "Beschränkt auf verzögerte Indexierung neuer Inhalte bei wenigen Websites; große Publisher schienen nicht betroffen."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://status.search.google.com/incidents/ABYXX7927AzqGbGTk5tm",
+      "publisher": "Google Search Status Dashboard",
+      "title": "Google Search is experiencing an indexing issue",
+      "type": "official",
+      "published": "2023-12-21",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://searchengineland.com/google-search-is-investigating-reports-of-delayed-indexing-issues-436055",
+      "publisher": "Search Engine Land",
+      "title": "Google Search is investigating reports of delayed indexing issues",
+      "type": "news",
+      "published": "2023-12-21",
+      "accessed": "2026-10-09"
+    }
+  ],
+  "status_incident": {
+    "provider": "google_search_status",
+    "id": "ABYXX7927AzqGbGTk5tm",
+    "url": "https://status.search.google.com/incidents/ABYXX7927AzqGbGTk5tm"
+  },
+  "status_updates": [
+    {
+      "time": "2023-12-21T17:02:00Z",
+      "status": "Disruption",
+      "text": "Google is investigating reports about delayed indexing in Google Search that's affecting a small number of sites. We're working on identifying the root cause. Next update will be within 12 hours."
+    },
+    {
+      "time": "2023-12-21T22:32:00Z",
+      "status": "Available",
+      "text": "We identified and fixed the issue with indexing. Sites may still experience some delayed indexing until the previously affected URLs have been reprocessed. There will be no more updates."
+    }
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-09"
+  }
+}

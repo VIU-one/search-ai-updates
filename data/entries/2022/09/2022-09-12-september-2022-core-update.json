@@ -1,0 +1,110 @@
+{
+  "id": "2022-09-12-september-2022-core-update",
+  "kind": "official_update",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "official",
+  "name": "September 2022 core update",
+  "summary": {
+    "en": "Broad core update released September 12, 2022 and completed September 26. From September 20 it overlapped with the September 2022 product reviews update.",
+    "de": "Breites Core Update, gestartet am 12. September 2022 und am 26. September abgeschlossen. Ab dem 20. September überschnitt es sich mit dem September 2022 Product Reviews Update."
+  },
+  "update_types": [
+    "core"
+  ],
+  "start": "2022-09-12",
+  "end": "2022-09-26",
+  "start_time": "2022-09-12T07:00:00Z",
+  "end_time": "2022-09-26T07:00:00Z",
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global",
+    "share_of_queries": null
+  },
+  "impact": {
+    "score": 3,
+    "confidence": "medium",
+    "basis": "ranking_volatility",
+    "affected_verticals": [
+      "forums_ugc",
+      "entertainment",
+      "health"
+    ],
+    "notes": {
+      "en": "Semrush Sensor peaked at about 5.2, far below May 2022 (9.3), and Semrush rated the volatility increase roughly half as strong; still, many individual sites reported moves.",
+      "de": "Der Semrush Sensor erreichte nur etwa 5,2 (Mai 2022: 9,3), Semrush bewertete den Volatilitätsanstieg als rund halb so stark; einzelne Websites meldeten dennoch deutliche Bewegungen."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://status.search.google.com/incidents/Y2Cg5k2xLJvfNqR58kEt",
+      "publisher": "Google Search Status Dashboard",
+      "title": "September 2022 core update",
+      "type": "official",
+      "published": "2022-09-12",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://developers.google.com/search/updates/core-updates",
+      "publisher": "Google Search Central",
+      "title": "Google Search's core updates and your website",
+      "type": "official",
+      "published": null,
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://www.semrush.com/blog/september-2022-core-update-impact/",
+      "publisher": "Semrush Blog",
+      "title": "September 2022 Core Update impact",
+      "type": "tool",
+      "published": "2022-09-27",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://searchengineland.com/googles-september-2022-core-update-hit-fast-but-was-less-significant-than-previous-updates-388088",
+      "publisher": "Search Engine Land",
+      "title": "Google's September 2022 core update hit fast but was less significant than previous updates",
+      "type": "news",
+      "published": "2022-09-21",
+      "accessed": "2026-10-09"
+    }
+  ],
+  "status_incident": {
+    "provider": "google_search_status",
+    "id": "Y2Cg5k2xLJvfNqR58kEt",
+    "url": "https://status.search.google.com/incidents/Y2Cg5k2xLJvfNqR58kEt"
+  },
+  "status_updates": [
+    {
+      "time": "2023-03-22T13:44:00Z",
+      "status": "Informational",
+      "text": "The rollout was complete as of September 26, 2022"
+    },
+    {
+      "time": "2023-03-22T13:44:00Z",
+      "status": "Informational",
+      "text": "Released the September 2022 core update <https://developers.google.com/search/updates/core-updates>."
+    }
+  ],
+  "related": [
+    "2022-09-20-september-2022-product-reviews-update"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-09"
+  }
+}

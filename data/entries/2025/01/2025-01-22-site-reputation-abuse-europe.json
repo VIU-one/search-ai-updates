@@ -1,0 +1,90 @@
+{
+  "id": "2025-01-22-site-reputation-abuse-europe",
+  "kind": "observation",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "unconfirmed",
+  "name": "Site reputation abuse manual actions reach European publishers (January 2025)",
+  "summary": {
+    "en": "Around 22 January 2025 many European publishers appear to have received site reputation abuse manual actions, first for hosted coupon sections. Drops were reported in Italy, France and Spain, and from about 27 January also in Germany, where third-party discount-code pages vanished from results. Google did not comment publicly on the expansion.",
+    "de": "Um den 22. Januar 2025 erhielten offenbar viele europäische Publisher manuelle Maßnahmen wegen Site Reputation Abuse, zunächst für eingebundene Gutscheinbereiche. Einbrüche wurden aus Italien, Frankreich und Spanien gemeldet, ab etwa 27. Januar auch aus Deutschland, wo Rabattcode-Seiten von Drittanbietern aus den Ergebnissen verschwanden. Google äußerte sich nicht öffentlich zur Ausweitung."
+  },
+  "update_types": [
+    "site_reputation",
+    "manual_actions"
+  ],
+  "start": "2025-01-22",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "unknown",
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "news_publishing",
+      "affiliate"
+    ],
+    "languages": [
+      "it",
+      "fr",
+      "es",
+      "de"
+    ],
+    "regions": [
+      "IT",
+      "FR",
+      "ES",
+      "DE"
+    ]
+  },
+  "impact": {
+    "score": 2,
+    "confidence": "medium",
+    "basis": "editorial",
+    "notes": {
+      "en": "Sharp losses for affected coupon sections across several EU markets; little effect on general volatility.",
+      "de": "Starke Verluste für betroffene Gutscheinbereiche in mehreren EU-Märkten; kaum Effekt auf die allgemeine Volatilität."
+    },
+    "affected_verticals": [
+      "news_publishing",
+      "affiliate"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.seroundtable.com/google-expands-site-reputation-abuse-enforcement-eu-38789.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Google Expands Site Reputation Abuse Enforcement To Europe",
+      "type": "news",
+      "published": "2025-01-23",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://www.seroundtable.com/google-expands-site-reputation-abuse-enforcement-to-germany-38819.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Google Expands Site Reputation Abuse Enforcement To German Sites",
+      "type": "news",
+      "published": "2025-01-29",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "related": [
+    "2024-05-06-site-reputation-abuse-manual-actions"
+  ],
+  "tags": [
+    "parasite-seo",
+    "coupons",
+    "europe"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

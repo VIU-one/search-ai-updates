@@ -1,0 +1,127 @@
+{
+  "id": "2026-09-24-september-2026-spam-update",
+  "kind": "official_update",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "official",
+  "name": "September 2026 spam update",
+  "summary": {
+    "en": "The fourth spam update of 2026, global and for all languages, and the first that year announced with up to two weeks of rollout; it completed on October 8, 2026. Google did not name a target; early observations pointed to templated, programmatic pages.",
+    "de": "Das vierte Spam Update 2026, global und für alle Sprachen, und das erste in diesem Jahr mit bis zu zwei Wochen angekündigtem Rollout; abgeschlossen am 8. Oktober 2026. Google nannte kein konkretes Ziel; erste Beobachtungen deuteten auf templatebasierte, programmatische Seiten."
+  },
+  "update_types": [
+    "spam"
+  ],
+  "systems": [
+    "spambrain"
+  ],
+  "start": "2026-09-24",
+  "start_time": "2026-09-24T16:15:00Z",
+  "end": "2026-10-08",
+  "end_time": "2026-10-08T08:00:00Z",
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "status_updates": [
+    {
+      "time": "2026-09-24T16:15:47Z",
+      "status": "SERVICE_INFORMATION",
+      "text": "Released the September 2026 spam update <https://developers.google.com/search/docs/appearance/spam-updates>, which applies globally and to all languages. The rollout may take up to two weeks to complete."
+    },
+    {
+      "time": "2026-10-08T08:37:09Z",
+      "status": "AVAILABLE",
+      "text": "The rollout was complete as of October 8, 2026."
+    }
+  ],
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 3,
+    "confidence": "low",
+    "basis": "ranking_volatility",
+    "affected_verticals": [
+      "ai_generated_content"
+    ],
+    "notes": {
+      "en": "Strong movement across many trackers on September 25–27 with big drops for several sites across verticals and countries, followed by further waves around September 30 and October 4–6 according to Search Engine Roundtable. No winners-and-losers analysis was published after the rollout ended.",
+      "de": "Starke Bewegung in vielen Trackern vom 25. bis 27. September mit deutlichen Verlusten bei mehreren Websites über Branchen und Länder hinweg; laut Search Engine Roundtable folgten weitere Wellen um den 30. September und vom 4. bis 6. Oktober. Eine Gewinner-Verlierer-Analyse nach Rolloutende wurde nicht veröffentlicht."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://status.search.google.com/incidents/XhUDXP7A67iHCD2kmbVu",
+      "publisher": "Google Search Status Dashboard",
+      "title": "September 2026 spam update",
+      "type": "official",
+      "published": "2026-09-24",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://developers.google.com/search/updates/spam-updates",
+      "publisher": "Google Search Central",
+      "title": "Google Search spam updates",
+      "type": "official",
+      "published": null,
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://www.seroundtable.com/google-september-2026-spam-update-42163.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Google September 2026 spam update",
+      "type": "news",
+      "published": "2026-09-24",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://seroundtable.com/google-september-2026-spam-update-weekend-impact-42174.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Google September 2026 Spam Update Has Big Weekend Impact",
+      "type": "news",
+      "published": "2026-09-28",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://www.seroundtable.com/google-september-2026-spam-update-phase-3-42239.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Final Phase Of Google September 2026 Spam Update Rollout Oct 4-6?",
+      "type": "news",
+      "published": "2026-10-06",
+      "accessed": "2026-12-08"
+    },
+    {
+      "url": "https://www.seroundtable.com/google-september-2026-spam-update-done-42235.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Google September 2026 Spam Update Has Finished Rolling Out",
+      "type": "news",
+      "published": "2026-10-08",
+      "accessed": "2026-12-08"
+    }
+  ],
+  "status_incident": {
+    "provider": "google_search_status",
+    "id": "XhUDXP7A67iHCD2kmbVu",
+    "url": "https://status.search.google.com/incidents/XhUDXP7A67iHCD2kmbVu"
+  },
+  "related": [
+    "2026-10-16-unconfirmed-volatility",
+    "2026-12-08-december-2026-spam-update"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-12-08"
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "id": "2022-01-01-bing-indexnow-url-sharing",
+  "kind": "official_update",
+  "engines": [
+    "bing"
+  ],
+  "confirmation": "official",
+  "name": "IndexNow shares submitted URLs between search engines",
+  "summary": {
+    "en": "Search engines participating in IndexNow started sharing submitted URLs with each other, beginning with Bing and Yandex, so a site only needs to ping one endpoint. A shared endpoint at api.indexnow.org was introduced.",
+    "de": "An IndexNow teilnehmende Suchmaschinen begannen, eingereichte URLs untereinander zu teilen, zunächst Bing und Yandex, sodass Websites nur noch einen Endpunkt anpingen müssen. Ein gemeinsamer Endpunkt unter api.indexnow.org wurde eingeführt."
+  },
+  "update_types": [
+    "indexing",
+    "crawling"
+  ],
+  "start": "2022-01-01",
+  "end": null,
+  "date_precision": "month",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 1,
+    "confidence": "medium",
+    "basis": "editorial",
+    "notes": {
+      "en": "Speeds up discovery for IndexNow adopters across engines.",
+      "de": "Beschleunigt die Entdeckung für IndexNow-Nutzer über mehrere Suchmaschinen."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://blogs.bing.com/webmaster/january-2022/IndexNow-Announcing-Sharing-of-Submitted-URLs",
+      "publisher": "Bing Webmaster Blog",
+      "title": "IndexNow: Announcing Sharing of Submitted URLs",
+      "type": "official",
+      "published": "2022-01-01",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "related": [
+    "2021-10-18-bing-indexnow-launch"
+  ],
+  "tags": [
+    "indexnow"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

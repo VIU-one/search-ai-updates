@@ -1,0 +1,66 @@
+{
+  "id": "2024-10-01-copilot-redesign",
+  "kind": "official_update",
+  "engines": [
+    "copilot"
+  ],
+  "confirmation": "official",
+  "name": "Copilot consumer app redesign (\"An AI companion for everyone\")",
+  "summary": {
+    "en": "Microsoft AI relaunched the consumer Copilot on web, Windows, iOS and Android with a new conversational interface, Copilot Voice, Copilot Daily news briefings from licensed partners (e.g. Reuters, Financial Times) and Copilot Labs features such as Think Deeper and Copilot Vision.",
+    "de": "Microsoft AI startete den Verbraucher-Copilot im Web, unter Windows, iOS und Android neu, mit neuer dialogorientierter Oberfläche, Copilot Voice, Copilot-Daily-Nachrichtenbriefings von lizenzierten Partnern (z. B. Reuters, Financial Times) und Copilot-Labs-Funktionen wie Think Deeper und Copilot Vision."
+  },
+  "update_types": [
+    "product_launch"
+  ],
+  "start": "2024-10-01",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "ai_answers"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 1,
+    "confidence": "low",
+    "basis": "editorial",
+    "notes": {
+      "en": "The more chat-centred design moved Copilot away from search-style answers; no public data on the effect on outbound links.",
+      "de": "Das stärker chatorientierte Design entfernte Copilot von suchähnlichen Antworten; keine öffentlichen Daten zum Effekt auf ausgehende Links."
+    },
+    "affected_verticals": [
+      "news_publishing"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://blogs.microsoft.com/blog/2024/10/01/an-ai-companion-for-everyone/",
+      "publisher": "Official Microsoft Blog",
+      "title": "An AI companion for everyone",
+      "type": "official",
+      "published": "2024-10-01",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "tags": [
+    "copilot",
+    "redesign",
+    "news-licensing"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

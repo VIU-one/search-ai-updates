@@ -1,0 +1,66 @@
+{
+  "id": "2020-10-28-discover-video-misclassification-fix",
+  "kind": "reporting_issue",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "official",
+  "name": "Search Console: Discover video appearance misclassification fixed",
+  "summary": {
+    "en": "Google fixed an issue where some Discover data had been classified as video in the Performance report. Discover video appearance numbers can drop from this date.",
+    "de": "Google behob einen Fehler, durch den manche Discover-Daten im Leistungsbericht als Video klassifiziert worden waren. Die Werte für die Darstellung „Video“ in Discover können ab diesem Datum sinken."
+  },
+  "update_types": [
+    "search_console"
+  ],
+  "start": "2020-10-28",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "search_console",
+      "discover"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 1,
+    "confidence": "high",
+    "basis": "reporting_only",
+    "notes": {
+      "en": "Affects reporting, not rankings. Visible as a step, dip or jump in a specific report, filter or search appearance; site-wide totals barely move.",
+      "de": "Betrifft das Reporting, nicht die Rankings. Sichtbar als Sprung oder Delle in einem bestimmten Bericht, Filter oder einer Darstellungsform; die Gesamtwerte der Website ändern sich kaum."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://support.google.com/webmasters/answer/6211453?hl=en",
+      "publisher": "Google Search Console Help",
+      "title": "Data anomalies in Search Console",
+      "type": "official",
+      "published": null,
+      "accessed": "2026-10-08",
+      "archive_url": "https://web.archive.org/web/20201202195217/https://support.google.com/webmasters/answer/6211453?hl=en"
+    }
+  ],
+  "tags": [
+    "performance-report",
+    "discover",
+    "video",
+    "data-anomaly"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

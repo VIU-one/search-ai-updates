@@ -1,0 +1,75 @@
+{
+  "id": "2014-12-22-pigeon-expansion",
+  "kind": "official_update",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "official",
+  "name": "Local search algorithm (Pigeon) expands to UK, Canada and Australia",
+  "aka": [
+    "Pigeon"
+  ],
+  "summary": {
+    "en": "Google confirmed that the local ranking algorithm launched in the US in July 2014 (\"Pigeon\") had rolled out to the United Kingdom, Canada and Australia during the previous week, and later to other English-speaking locales except India.",
+    "de": "Google bestätigte, dass der im Juli 2014 in den USA gestartete lokale Ranking-Algorithmus („Pigeon“) in der Vorwoche in Großbritannien, Kanada und Australien ausgerollt worden war, später auch in weiteren englischsprachigen Ländern außer Indien."
+  },
+  "update_types": [
+    "local"
+  ],
+  "start": "2014-12-22",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "local_maps",
+      "web_search"
+    ],
+    "verticals": [
+      "local_business"
+    ],
+    "languages": [
+      "en"
+    ],
+    "regions": [
+      "GB",
+      "CA",
+      "AU"
+    ]
+  },
+  "impact": {
+    "score": 2,
+    "confidence": "low",
+    "basis": "ranking_volatility",
+    "affected_verticals": [
+      "local_business"
+    ],
+    "notes": {
+      "en": "Local SEO tools such as BrightLocal noticed clear shifts in local results in the affected countries; few public measurements exist.",
+      "de": "Local-SEO-Tools wie BrightLocal bemerkten deutliche Verschiebungen in den lokalen Ergebnissen der betroffenen Länder; öffentliche Messungen gibt es kaum."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://searchengineland.com/google-pigeon-update-194292",
+      "publisher": "Google (statement to Search Engine Land)",
+      "title": "Google Pigeon Update Rolls Out To UK, Canada & Australia",
+      "type": "operator_rep",
+      "published": "2014-12-22",
+      "accessed": "2026-10-09",
+      "quote": "I can confirm that this update has rolled out to the UK, Canada and Australia."
+    }
+  ],
+  "related": [
+    "2014-07-24-pigeon"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-09"
+  }
+}

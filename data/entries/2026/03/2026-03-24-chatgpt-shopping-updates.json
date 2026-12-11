@@ -1,0 +1,63 @@
+{
+  "id": "2026-03-24-chatgpt-shopping-updates",
+  "kind": "official_update",
+  "engines": [
+    "chatgpt"
+  ],
+  "confirmation": "official",
+  "name": "Shopping updates in ChatGPT (March 2026)",
+  "summary": {
+    "en": "OpenAI made product results in ChatGPT more visual, added side-by-side product comparisons and image-based product search, and improved product data coverage and freshness for all users.",
+    "de": "OpenAI gestaltete Produktergebnisse in ChatGPT visueller, ergänzte Produktvergleiche nebeneinander und die Produktsuche per Bild und verbesserte Abdeckung und Aktualität der Produktdaten für alle Nutzer."
+  },
+  "update_types": [
+    "serp_features",
+    "retrieval_source"
+  ],
+  "start": "2026-03-24",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "ai_answers",
+      "shopping"
+    ],
+    "verticals": [
+      "ecommerce"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 1,
+    "confidence": "low",
+    "basis": "editorial",
+    "notes": {
+      "en": "Changes the product data and layout shown to all users; relevant for retailers' product feeds.",
+      "de": "Verändert Produktdaten und Darstellung für alle Nutzer; relevant für Produktfeeds von Händlern."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+      "publisher": "OpenAI Help Center",
+      "title": "ChatGPT release notes: Shopping updates in ChatGPT",
+      "type": "official",
+      "published": "2026-03-24",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "tags": [
+    "shopping"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

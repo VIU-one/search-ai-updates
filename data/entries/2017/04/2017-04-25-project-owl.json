@@ -1,0 +1,80 @@
+{
+  "id": "2017-04-25-project-owl",
+  "kind": "official_update",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "official",
+  "name": "Project Owl quality improvements",
+  "aka": [
+    "Owl"
+  ],
+  "summary": {
+    "en": "Google adjusted ranking signals to surface more authoritative pages and demote low-quality content for the small share of queries that had been returning offensive or clearly misleading results. It also added feedback forms for autocomplete and featured snippets and updated its quality rater guidelines.",
+    "de": "Google passte Ranking-Signale an, um bei dem kleinen Anteil an Suchanfragen, die anstößige oder klar irreführende Ergebnisse lieferten, autoritativere Seiten zu bevorzugen und minderwertige Inhalte abzuwerten. Zusätzlich gab es Feedback-Formulare für Autocomplete und Featured Snippets sowie aktualisierte Quality-Rater-Richtlinien."
+  },
+  "update_types": [
+    "content_quality",
+    "serp_features"
+  ],
+  "start": "2017-04-25",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "news_publishing"
+    ],
+    "languages": "all",
+    "regions": "global",
+    "share_of_queries": "~0.25% of daily queries"
+  },
+  "impact": {
+    "score": 1,
+    "confidence": "low",
+    "basis": "ranking_volatility",
+    "notes": {
+      "en": "Narrowly targeted at a small fraction of queries; no broad ranking volatility was reported.",
+      "de": "Eng auf einen kleinen Anteil an Suchanfragen begrenzt; breite Ranking-Volatilität wurde nicht gemeldet."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://blog.google/products/search/our-latest-quality-improvements-search/",
+      "publisher": "Google Blog (The Keyword)",
+      "title": "Our latest quality improvements for Search",
+      "type": "official",
+      "published": "2017-04-25",
+      "accessed": "2026-10-08",
+      "quote": "To help prevent the spread of such content for this subset of queries, we've improved our evaluation methods and made algorithmic updates to surface more authoritative content."
+    },
+    {
+      "url": "https://searchengineland.com/googles-project-owl-attack-fake-news-273700",
+      "publisher": "Search Engine Land",
+      "title": "Google's 'Project Owl' -- a three-pronged attack on fake news & problematic content",
+      "type": "news",
+      "published": "2017-04-25",
+      "accessed": "2026-10-09"
+    },
+    {
+      "url": "https://www.seroundtable.com/google-owl-update-23758.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Google Owl Update Promotes More Authoritative Content For Fake News Queries",
+      "type": "news",
+      "published": "2017-04-25",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-09"
+  }
+}

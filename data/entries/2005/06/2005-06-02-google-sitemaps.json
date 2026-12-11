@@ -1,0 +1,65 @@
+{
+  "id": "2005-06-02-google-sitemaps",
+  "kind": "announcement",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "official",
+  "name": "Google Sitemaps launched",
+  "aka": [
+    "XML Sitemaps"
+  ],
+  "summary": {
+    "en": "Google launched Google Sitemaps (beta), letting webmasters submit XML files listing their URLs and update information to help Google discover and crawl pages. The programme later grew into Google Webmaster Tools, and the sitemap protocol was adopted by other search engines.",
+    "de": "Google startete Google Sitemaps (Beta): Webmaster konnten XML-Dateien mit ihren URLs und Aktualisierungsangaben einreichen, damit Google Seiten leichter findet und crawlt. Daraus entstanden später die Google Webmaster Tools; das Sitemap-Protokoll übernahmen auch andere Suchmaschinen."
+  },
+  "update_types": [
+    "crawling",
+    "webmaster_tools"
+  ],
+  "start": "2005-06-02",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "web_search",
+      "webmaster_tools"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "share_of_queries": null
+  },
+  "impact": {
+    "score": 0,
+    "confidence": "low",
+    "basis": "editorial",
+    "notes": {
+      "en": "A crawling aid, not a ranking change.",
+      "de": "Ein Hilfsmittel fürs Crawling, keine Ranking-Änderung."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://googleblog.blogspot.com/2005/06/webmaster-friendly.html",
+      "publisher": "Official Google Blog",
+      "title": "Webmaster-friendly",
+      "type": "official",
+      "published": "2005-06-02",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "tags": [
+    "historic"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

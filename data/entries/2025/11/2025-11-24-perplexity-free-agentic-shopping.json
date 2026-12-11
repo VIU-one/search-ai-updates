@@ -1,0 +1,74 @@
+{
+  "id": "2025-11-24-perplexity-free-agentic-shopping",
+  "kind": "announcement",
+  "engines": [
+    "perplexity"
+  ],
+  "confirmation": "official",
+  "name": "Perplexity agentic shopping free for US users (PayPal checkout)",
+  "summary": {
+    "en": "Perplexity opened its in-answer checkout to all US users on web and desktop, with PayPal as merchant of record; iOS and Comet were to follow. Previously, buying directly from answers was limited to paid subscribers.",
+    "de": "Perplexity öffnete den Checkout direkt aus der Antwort für alle US-Nutzer im Web und auf dem Desktop, mit PayPal als Merchant of Record; iOS und Comet sollten folgen. Zuvor war der Kauf aus Antworten heraus zahlenden Abonnenten vorbehalten."
+  },
+  "update_types": [
+    "product_launch"
+  ],
+  "start": "2025-11-24",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "ai_answers",
+      "shopping"
+    ],
+    "verticals": [
+      "ecommerce"
+    ],
+    "languages": [
+      "en"
+    ],
+    "regions": [
+      "US"
+    ]
+  },
+  "impact": {
+    "score": 1,
+    "confidence": "low",
+    "basis": "editorial",
+    "notes": {
+      "en": "Purchases complete inside Perplexity, so product visibility matters more than click-outs for participating merchants.",
+      "de": "Käufe werden innerhalb von Perplexity abgeschlossen; für teilnehmende Händler zählt daher die Produktsichtbarkeit mehr als Klicks."
+    },
+    "affected_verticals": [
+      "ecommerce"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.shopifreaks.com/perplexity-to-make-its-agentic-shopping-available-to-everyone-for-free/",
+      "publisher": "Shopifreaks",
+      "title": "Perplexity to make its agentic shopping available to everyone for free",
+      "type": "news",
+      "published": "2025-11-24",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "related": [
+    "2024-11-18-perplexity-shopping"
+  ],
+  "tags": [
+    "shopping",
+    "paypal",
+    "agentic-commerce"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

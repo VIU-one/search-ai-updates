@@ -1,0 +1,72 @@
+{
+  "id": "2026-04-23-unconfirmed-volatility",
+  "kind": "unconfirmed_update",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "unconfirmed",
+  "name": "Unconfirmed ranking volatility (late April 2026)",
+  "summary": {
+    "en": "About two weeks after the March 2026 core update completed, trackers rose on 23 April and again on 27–28 April 2026. Google did not confirm an update.",
+    "de": "Rund zwei Wochen nach Abschluss des March 2026 Core Updates stiegen die Tracker am 23. April und erneut am 27./28. April 2026. Google bestätigte kein Update."
+  },
+  "update_types": [
+    "other"
+  ],
+  "start": "2026-04-23",
+  "end": "2026-04-28",
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 2,
+    "confidence": "low",
+    "basis": "ranking_volatility",
+    "notes": {
+      "en": "Two short waves across several trackers plus forum reports; no Google statement.",
+      "de": "Zwei kurze Wellen in mehreren Trackern plus Foren-Berichte; keine Aussage von Google."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.seroundtable.com/google-search-ranking-volatility-heating-up-41205.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Google Search Ranking Volatility Heating Up April 23rd",
+      "type": "news",
+      "published": "2026-04-23",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://www.seroundtable.com/google-search-ranking-volatility-heat-41234.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Google Search Ranking Volatility Heating Up April 27th & 28th",
+      "type": "news",
+      "published": "2026-04-28",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "related": [
+    "2026-03-27-march-2026-core-update"
+  ],
+  "tags": [
+    "seroundtable"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

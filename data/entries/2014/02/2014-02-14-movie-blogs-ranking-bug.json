@@ -1,0 +1,78 @@
+{
+  "id": "2014-02-14-movie-blogs-ranking-bug",
+  "kind": "official_incident",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "confirmed_later",
+  "name": "Ranking issue hits movie blogs (SlashFilm)",
+  "summary": {
+    "en": "From about 14 February 2014 SlashFilm, ScreenRant and other movie blogs lost most of their Google traffic. Matt Cutts later said it had been a transient issue affecting a small number of sites and that it was fixed; traffic largely returned around 25 February.",
+    "de": "Ab etwa 14. Februar 2014 verloren SlashFilm, ScreenRant und andere Film-Blogs den Großteil ihres Google-Traffics. Matt Cutts erklärte später, es habe sich um ein vorübergehendes Problem bei wenigen Sites gehandelt, das behoben sei; der Traffic kam um den 25. Februar weitgehend zurück."
+  },
+  "update_types": [
+    "serving"
+  ],
+  "start": "2014-02-14",
+  "end": "2014-02-25",
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "entertainment"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 1,
+    "confidence": "medium",
+    "basis": "editorial",
+    "affected_verticals": [
+      "entertainment"
+    ],
+    "notes": {
+      "en": "Severe for the few affected sites but limited to a small group.",
+      "de": "Für die wenigen betroffenen Sites gravierend, aber auf eine kleine Gruppe beschränkt."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.seroundtable.com/google-bug-slashfilm-18169.html",
+      "publisher": "Matt Cutts, Google (statement to Search Engine Roundtable)",
+      "title": "Google Bug Fix Returns Traffic To SlashFilm & Other Movie Blogs",
+      "type": "operator_rep",
+      "published": "2014-02-26",
+      "accessed": "2026-10-08",
+      "quote": "this was a transient issue that affected a small number of sites, and the issue is now fixed"
+    },
+    {
+      "url": "https://www.seroundtable.com/google-movie-blogs-rankings-18155.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Movie blogs lose Google rankings",
+      "type": "news",
+      "published": null,
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://twitter.com/slashfilm/status/438364937149095936",
+      "publisher": "SlashFilm (X)",
+      "title": "SlashFilm: Google traffic is back",
+      "type": "community",
+      "published": "2014-02-25",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

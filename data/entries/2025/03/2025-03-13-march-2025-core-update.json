@@ -1,0 +1,98 @@
+{
+  "id": "2025-03-13-march-2025-core-update",
+  "kind": "official_update",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "official",
+  "name": "March 2025 core update",
+  "summary": {
+    "en": "The first core update of 2025, described by Google as a regular update to better surface relevant, satisfying content from all types of sites. It rolled out over 14 days.",
+    "de": "Das erste Core Update 2025, von Google als reguläres Update beschrieben, das relevante, zufriedenstellende Inhalte aller Arten von Websites besser sichtbar machen soll. Der Rollout dauerte 14 Tage."
+  },
+  "update_types": [
+    "core"
+  ],
+  "start": "2025-03-13",
+  "start_time": "2025-03-13T16:00:00Z",
+  "end": "2025-03-27",
+  "end_time": "2025-03-27T12:35:00Z",
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "status_updates": [
+    {
+      "time": "2025-03-13T16:23:00Z",
+      "status": "Informational",
+      "text": "Released the March 2025 core update <https://developers.google.com/search/updates/core-updates>. The rollout may take up to 2 weeks to complete."
+    },
+    {
+      "time": "2025-03-27T12:34:00Z",
+      "status": "Available",
+      "text": "The rollout was complete as of March 27, 2025."
+    }
+  ],
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 3,
+    "confidence": "medium",
+    "basis": "ranking_volatility",
+    "affected_verticals": [
+      "ecommerce",
+      "entertainment",
+      "news_publishing"
+    ],
+    "notes": {
+      "en": "Semrush saw volatility similar to the December 2024 core update; Similarweb looked calmer, so trackers partly disagreed.",
+      "de": "Semrush sah eine ähnliche Volatilität wie beim December 2024 Core Update; Similarweb wirkte ruhiger, die Tracker waren sich also nicht ganz einig."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://status.search.google.com/incidents/zpmwuSwifjDjfrVdaZUx",
+      "publisher": "Google Search Status Dashboard",
+      "title": "March 2025 core update",
+      "type": "official",
+      "published": "2025-03-13",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://developers.google.com/search/updates/core-updates",
+      "publisher": "Google Search Central",
+      "title": "Google Search core updates",
+      "type": "official",
+      "published": null,
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://searchengineland.com/data-providers-google-march-2025-core-update-had-similar-volatility-to-the-previous-update-453778",
+      "publisher": "Search Engine Land",
+      "title": "Data providers: Google March 2025 core update had similar volatility to the previous update",
+      "type": "news",
+      "published": "2025-04-01",
+      "accessed": "2026-10-09"
+    }
+  ],
+  "status_incident": {
+    "provider": "google_search_status",
+    "id": "zpmwuSwifjDjfrVdaZUx",
+    "url": "https://status.search.google.com/incidents/zpmwuSwifjDjfrVdaZUx"
+  },
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-09"
+  }
+}

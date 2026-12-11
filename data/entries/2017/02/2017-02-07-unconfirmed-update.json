@@ -1,0 +1,94 @@
+{
+  "id": "2017-02-07-unconfirmed-update",
+  "kind": "unconfirmed_update",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "unconfirmed",
+  "name": "Unconfirmed ranking update (February 2017)",
+  "aka": [
+    "Phantom 5"
+  ],
+  "summary": {
+    "en": "A large unconfirmed update hit on 7 February 2017, about a week after tools and black-hat forums had reported a smaller shift around 1 February that seemed to affect private blog networks and link spam. Analysts linked the 7 February changes to content quality (some called it \"Phantom 5\"); Google declined to comment.",
+    "de": "Am 7. Februar 2017 kam ein großes unbestätigtes Update, etwa eine Woche nachdem Tools und Black-Hat-Foren um den 1. Februar eine kleinere Verschiebung gemeldet hatten, die private Blognetzwerke und Linkspam zu treffen schien. Analysten brachten die Änderungen vom 7. Februar mit Content-Qualität in Verbindung (teils „Phantom 5“ genannt); Google wollte das nicht kommentieren."
+  },
+  "update_types": [
+    "content_quality",
+    "core"
+  ],
+  "start": "2017-02-07",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "unknown",
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 3,
+    "confidence": "medium",
+    "basis": "ranking_volatility",
+    "notes": {
+      "en": "Trackers and many case studies showed big gains and losses across niches.",
+      "de": "Tracker und viele Fallstudien zeigten große Gewinne und Verluste in verschiedenen Nischen."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.seroundtable.com/google-algorithm-update-targets-pbn-23358.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "New Google Algorithm Update Targets PBNs & Links, Penguin Tweak?",
+      "type": "news",
+      "published": "2017-02-03",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://www.seroundtable.com/google-search-algorithm-update-23381.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Google Search Algorithm Update February 7th",
+      "type": "news",
+      "published": "2017-02-08",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://www.seroundtable.com/google-algorithm-update-big-23401.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "February 7th Google Algorithm Update Was Big",
+      "type": "news",
+      "published": "2017-02-13",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://www.gsqi.com/marketing-blog/google-algorithm-update-february-7-2017/",
+      "publisher": "GSQI (Glenn Gabe)",
+      "title": "The February 7, 2017 Google Algorithm Update",
+      "type": "community",
+      "published": null,
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "http://blog.searchmetrics.com/us/2017/02/15/google-phantom-5-update/",
+      "publisher": "Searchmetrics",
+      "title": "Google Phantom 5 update",
+      "type": "tool",
+      "published": "2017-02-15",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

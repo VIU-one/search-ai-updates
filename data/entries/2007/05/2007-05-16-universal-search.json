@@ -1,0 +1,76 @@
+{
+  "id": "2007-05-16-universal-search",
+  "kind": "official_update",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "official",
+  "name": "Universal search",
+  "aka": [
+    "Blended search"
+  ],
+  "summary": {
+    "en": "Google began blending results from its vertical search engines (news, images, video, local, books) into the regular web results instead of showing them only in separate tabs or blocks above the results. This changed the layout of many result pages and created new ways to gain visibility.",
+    "de": "Google begann, Ergebnisse seiner vertikalen Suchen (News, Bilder, Video, Local, Books) in die normalen Web-Ergebnisse einzumischen, statt sie nur in eigenen Tabs oder Blöcken oberhalb zu zeigen. Das veränderte das Layout vieler Ergebnisseiten und eröffnete neue Sichtbarkeitswege."
+  },
+  "update_types": [
+    "serp_features",
+    "product_launch"
+  ],
+  "start": "2007-05-16",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "web_search",
+      "news",
+      "images",
+      "video",
+      "local_maps"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "share_of_queries": null
+  },
+  "impact": {
+    "score": 3,
+    "confidence": "medium",
+    "basis": "editorial",
+    "notes": {
+      "en": "Reshaped result pages by pushing vertical results into organic positions, displacing classic web results for many queries.",
+      "de": "Veränderte die Ergebnisseiten grundlegend, weil vertikale Ergebnisse organische Positionen einnahmen und klassische Web-Ergebnisse verdrängten."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://googleblog.blogspot.com/2007/05/universal-search-best-answer-is-still.html",
+      "publisher": "Official Google Blog",
+      "title": "Universal search: The best answer is still the best answer",
+      "type": "official",
+      "published": "2007-05-16",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://searchengineland.com/google-20-google-universal-search-11232",
+      "publisher": "Search Engine Land",
+      "title": "Google Launches \"Universal Search\" & Blended Results",
+      "type": "news",
+      "published": "2007-05-16",
+      "accessed": "2026-10-09"
+    }
+  ],
+  "tags": [
+    "historic"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-09"
+  }
+}

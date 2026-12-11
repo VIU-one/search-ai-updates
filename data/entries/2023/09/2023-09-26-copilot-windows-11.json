@@ -1,0 +1,73 @@
+{
+  "id": "2023-09-26-copilot-windows-11",
+  "kind": "official_update",
+  "engines": [
+    "copilot"
+  ],
+  "confirmation": "official",
+  "name": "Copilot in Windows 11 starts rolling out",
+  "summary": {
+    "en": "Microsoft began rolling out Copilot in Windows (preview) with a free Windows 11 update on September 26, 2023, putting the Bing Chat-based assistant on the taskbar and behind Win+C. The same announcement brought personalised Bing Chat answers based on chat history and DALL-E 3 in Bing Image Creator; EU markets were initially excluded.",
+    "de": "Microsoft startete am 26. September 2023 mit einem kostenlosen Windows-11-Update den Rollout von Copilot in Windows (Vorschau) und brachte den auf Bing Chat basierenden Assistenten in die Taskleiste und auf Win+C. Dieselbe Ankündigung brachte personalisierte Bing-Chat-Antworten auf Basis des Chatverlaufs und DALL-E 3 im Bing Image Creator; EU-Märkte waren zunächst ausgenommen."
+  },
+  "update_types": [
+    "product_launch"
+  ],
+  "start": "2023-09-26",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "ai_answers"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 1,
+    "confidence": "low",
+    "basis": "editorial",
+    "notes": {
+      "en": "Broadened distribution of the Bing Chat assistant to Windows users; no public data isolates an effect on referral traffic.",
+      "de": "Verbreiterte die Reichweite des Bing-Chat-Assistenten auf Windows-Nutzer; öffentliche Daten zu Effekten auf Referral-Traffic gibt es nicht."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://blogs.microsoft.com/blog/2023/09/21/announcing-microsoft-copilot-your-everyday-ai-companion/",
+      "publisher": "Official Microsoft Blog",
+      "title": "Announcing Microsoft Copilot, your everyday AI companion",
+      "type": "official",
+      "published": "2023-09-21",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://techcommunity.microsoft.com/blog/windows-itpro-blog/what%E2%80%99s-new-with-windows-at-microsoft-ignite-2023/3980507",
+      "publisher": "Windows IT Pro Blog (Microsoft Tech Community)",
+      "title": "What's new with Windows at Microsoft Ignite 2023",
+      "type": "official",
+      "published": "2023-11-15",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "related": [
+    "2023-11-15-copilot-rename"
+  ],
+  "tags": [
+    "windows",
+    "distribution"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

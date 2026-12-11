@@ -1,0 +1,90 @@
+{
+  "id": "2021-02-10-passage-ranking",
+  "kind": "official_update",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "official",
+  "name": "Passage ranking",
+  "aka": [
+    "Passage indexing"
+  ],
+  "summary": {
+    "en": "Google launched passage ranking for US English queries on 10 February 2021, letting its systems judge the relevance of individual passages within a page rather than only the page as a whole. It was first presented at Search On in October 2020, when Google estimated it would improve 7% of queries once rolled out globally.",
+    "de": "Google startete Passage Ranking am 10. Februar 2021 für US-englische Suchanfragen; damit kann die Relevanz einzelner Abschnitte einer Seite bewertet werden, nicht nur die der ganzen Seite. Vorgestellt wurde es bei Search On im Oktober 2020, wo Google schätzte, dass es nach globalem Rollout 7 % der Suchanfragen verbessern werde."
+  },
+  "update_types": [
+    "query_understanding"
+  ],
+  "start": "2021-02-10",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": [
+      "en"
+    ],
+    "regions": [
+      "US"
+    ]
+  },
+  "impact": {
+    "score": 1,
+    "confidence": "medium",
+    "basis": "ranking_volatility",
+    "notes": {
+      "en": "Industry observers saw minimal measurable impact at launch.",
+      "de": "Beobachter sahen zum Start kaum messbare Auswirkungen."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://blog.google/products/search/search-on/",
+      "publisher": "Google Blog (The Keyword)",
+      "title": "How AI is powering a more helpful Google",
+      "type": "official",
+      "published": "2020-10-15",
+      "accessed": "2026-10-08",
+      "quote": "This technology will improve 7 percent of search queries across all languages as we roll it out globally."
+    },
+    {
+      "url": "https://twitter.com/dannysullivan/status/1359928916274647042",
+      "publisher": "Danny Sullivan, Google (X)",
+      "title": "Danny Sullivan on passage ranking launch",
+      "type": "operator_rep",
+      "published": "2021-02-11",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://www.seroundtable.com/google-passage-ranking-live-30920.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Google Passage Ranking Is Officially Live In The US English Results",
+      "type": "news",
+      "published": "2021-02-11",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://searchengineland.com/google-passage-ranking-now-live-in-us-english-search-results-346034",
+      "publisher": "Search Engine Land",
+      "title": "Google passage ranking now live in US English search results",
+      "type": "news",
+      "published": "2021-02-11",
+      "accessed": "2026-10-09"
+    }
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-09"
+  }
+}

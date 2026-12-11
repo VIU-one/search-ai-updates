@@ -1,0 +1,104 @@
+{
+  "id": "2022-03-23-march-2022-product-reviews-update",
+  "kind": "official_update",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "official",
+  "name": "March 2022 product reviews update",
+  "summary": {
+    "en": "Third product reviews update, rolled out March 23 to April 6, 2022, affecting English-language product reviews. Google's accompanying post also clarified that the guidance applies to ranked lists and comparison reviews and asked for first-hand evidence for 'best' recommendations.",
+    "de": "Drittes Product Reviews Update, ausgerollt vom 23. März bis 6. April 2022 für englischsprachige Produkttests. Googles Begleitartikel stellte klar, dass die Vorgaben auch für Bestenlisten und Vergleichstests gelten, und forderte Belege für „Beste“-Empfehlungen."
+  },
+  "update_types": [
+    "reviews"
+  ],
+  "systems": [
+    "product-reviews-system"
+  ],
+  "start": "2022-03-23",
+  "end": "2022-04-06",
+  "start_time": "2022-03-23T07:00:00Z",
+  "end_time": "2022-04-06T07:00:00Z",
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "product_reviews",
+      "affiliate"
+    ],
+    "languages": [
+      "en"
+    ],
+    "regions": "global",
+    "share_of_queries": null
+  },
+  "impact": {
+    "score": 3,
+    "confidence": "low",
+    "basis": "ranking_volatility",
+    "affected_verticals": [
+      "product_reviews",
+      "affiliate"
+    ],
+    "notes": {
+      "en": "Semrush later described it as considerably stronger than the July 2022 product reviews update, and affiliate sites reported notable swings; detailed public tracker values are scarce.",
+      "de": "Semrush beschrieb es später als deutlich stärker als das Product Reviews Update vom Juli 2022, Affiliate-Seiten berichteten von spürbaren Schwankungen; konkrete öffentliche Trackerwerte gibt es kaum."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://status.search.google.com/incidents/iYWoNu4QXRsQUrzxrbLv",
+      "publisher": "Google Search Status Dashboard",
+      "title": "March 2022 product reviews update",
+      "type": "official",
+      "published": "2022-03-23",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://developers.google.com/search/blog/2022/03/product-review-ranking-one-year-on",
+      "publisher": "Google Search Central Blog",
+      "title": "Improving Product Review ranking, one year on",
+      "type": "official",
+      "published": "2022-03-23",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://searchengineland.com/google-july-2022-product-reviews-update-had-very-little-ranking-volatility-say-data-providers-387061",
+      "publisher": "Search Engine Land",
+      "title": "Google July 2022 product reviews update had very little ranking volatility, say data providers",
+      "type": "news",
+      "published": "2022-08-10",
+      "accessed": "2026-10-09"
+    }
+  ],
+  "status_incident": {
+    "provider": "google_search_status",
+    "id": "iYWoNu4QXRsQUrzxrbLv",
+    "url": "https://status.search.google.com/incidents/iYWoNu4QXRsQUrzxrbLv"
+  },
+  "status_updates": [
+    {
+      "time": "2023-03-22T13:35:00Z",
+      "status": "Informational",
+      "text": "Released <https://developers.google.com/search/blog/2022/03/product-review-ranking-one-year-on> the March 2022 product reviews update <https://developers.google.com/search/updates/product-reviews-update>."
+    },
+    {
+      "time": "2023-03-22T13:36:00Z",
+      "status": "Informational",
+      "text": "The rollout was complete as of April 6, 2022."
+    }
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-09"
+  }
+}

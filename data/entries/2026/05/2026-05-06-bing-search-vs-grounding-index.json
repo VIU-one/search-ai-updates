@@ -1,0 +1,75 @@
+{
+  "id": "2026-05-06-bing-search-vs-grounding-index",
+  "kind": "announcement",
+  "engines": [
+    "bing"
+  ],
+  "confirmation": "official",
+  "name": "Bing explains search indexing vs. grounding indexing",
+  "summary": {
+    "en": "Bing described how indexing for AI grounding differs from classic search indexing: both share crawling and ranking foundations, but grounding optimises which information an AI system can reliably use in an answer rather than which pages a user should visit, and therefore weighs evidence strength differently.",
+    "de": "Bing erläuterte, wie sich Indexierung für KI-Grounding von klassischer Suchindexierung unterscheidet: Beide teilen Crawling- und Ranking-Grundlagen, Grounding optimiert aber, welche Informationen ein KI-System verlässlich in einer Antwort nutzen kann, statt welche Seiten ein Nutzer besuchen sollte, und gewichtet die Belegkraft daher anders."
+  },
+  "update_types": [
+    "ai_search",
+    "indexing",
+    "citation_behavior"
+  ],
+  "start": "2026-05-06",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "web_search",
+      "ai_answers"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 0,
+    "confidence": "medium",
+    "basis": "editorial",
+    "notes": {
+      "en": "Explanatory post; no system change announced.",
+      "de": "Erklärender Beitrag; keine Systemänderung angekündigt."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://blogs.bing.com/search/2026/5/Evolving-role-of-the-index-From-ranking-pages-to-supporting-answers/",
+      "publisher": "Microsoft Bing Blogs",
+      "title": "Evolving role of the index: From ranking pages to supporting answers",
+      "type": "official",
+      "published": "2026-05-06",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://www.seroundtable.com/bing-search-indexing-vs-grounding-indexing-41284.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Microsoft Bing On Search Indexing vs. Grounding Indexing",
+      "type": "news",
+      "published": "2026-05-07",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "related": [
+    "2026-02-26-bing-webmaster-guidelines-grounding"
+  ],
+  "tags": [
+    "grounding"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

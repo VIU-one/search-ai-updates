@@ -1,0 +1,90 @@
+{
+  "id": "2026-11-10-chatgpt-businesses-business-hub",
+  "kind": "official_update",
+  "engines": [
+    "chatgpt"
+  ],
+  "confirmation": "official",
+  "name": "Businesses in ChatGPT (Business Hub)",
+  "summary": {
+    "en": "On November 10, 2026 OpenAI launched 'Businesses in ChatGPT' in beta: businesses can claim their profile through Business Hub wherever ChatGPT is available and see aggregated insights such as mentions, website clicks and discovery topics above certain thresholds. Eligible ecommerce and online service businesses in the US could also publish a Business Agent, which can serve as the destination of ChatGPT ads; from November 19 eligible businesses outside the US could claim and publish agents as well.",
+    "de": "Am 10. November 2026 startete OpenAI „Businesses in ChatGPT“ als Beta: Unternehmen können ihr Profil über den Business Hub überall dort beanspruchen, wo ChatGPT verfügbar ist, und sehen oberhalb bestimmter Schwellen aggregierte Daten wie Erwähnungen, Website-Klicks und Themen, über die sie gefunden werden. Berechtigte E-Commerce- und Online-Dienstleister in den USA konnten zudem einen Business Agent veröffentlichen, der als Ziel von ChatGPT-Anzeigen dienen kann; seit dem 19. November können auch berechtigte Unternehmen außerhalb der USA Agenten beanspruchen und veröffentlichen."
+  },
+  "update_types": [
+    "product_launch",
+    "webmaster_tools"
+  ],
+  "start": "2026-11-10",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "rolling_out",
+  "scope": {
+    "surfaces": [
+      "ai_answers",
+      "webmaster_tools"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 1,
+    "confidence": "low",
+    "basis": "editorial",
+    "notes": {
+      "en": "First official visibility data from OpenAI for businesses (mentions and clicks), comparable to a small webmaster tool. Search Engine Roundtable reported that the data was still empty a week after launch.",
+      "de": "Erste offizielle Sichtbarkeitsdaten von OpenAI für Unternehmen (Erwähnungen und Klicks), vergleichbar mit einem kleinen Webmaster-Tool. Search Engine Roundtable berichtete, dass eine Woche nach dem Start noch keine Daten angezeigt wurden."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://openai.com/index/introducing-businesses-chatgpt",
+      "publisher": "OpenAI",
+      "title": "Introducing Businesses in ChatGPT",
+      "type": "official",
+      "published": "2026-11-10",
+      "accessed": "2026-12-08",
+      "quote": "We don't share users' conversations or Business Agent chats with businesses."
+    },
+    {
+      "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+      "publisher": "OpenAI Help Center",
+      "title": "ChatGPT release notes: Business Hub",
+      "type": "official",
+      "published": "2026-11-10",
+      "accessed": "2026-12-08"
+    },
+    {
+      "url": "https://www.seroundtable.com/chatgpt-business-hub-42505.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Businesses in ChatGPT Business Hub Live With Click Data",
+      "type": "news",
+      "published": "2026-11-10",
+      "accessed": "2026-12-08"
+    },
+    {
+      "url": "https://www.seroundtable.com/chatgpt-ads-updates-42623.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "ChatGPT Ads New Call-To-Actions, Business Agents Expand, More Audience Metrics & More",
+      "type": "news",
+      "published": "2026-11-25",
+      "accessed": "2026-12-08"
+    }
+  ],
+  "tags": [
+    "business-hub",
+    "business-agents",
+    "ai-visibility-data"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-12-08"
+  },
+  "meta": {
+    "created": "2026-12-08",
+    "updated": "2026-12-08"
+  }
+}

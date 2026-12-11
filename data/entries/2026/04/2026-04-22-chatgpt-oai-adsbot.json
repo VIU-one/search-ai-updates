@@ -1,0 +1,70 @@
+{
+  "id": "2026-04-22-chatgpt-oai-adsbot",
+  "kind": "announcement",
+  "engines": [
+    "chatgpt"
+  ],
+  "confirmation": "official",
+  "name": "OAI-AdsBot user agent",
+  "summary": {
+    "en": "OpenAI documented a new user agent, OAI-AdsBot, which visits landing pages submitted as ChatGPT ads to check them against its ad policies.",
+    "de": "OpenAI dokumentierte den neuen User Agent OAI-AdsBot, der als ChatGPT-Anzeigen eingereichte Landingpages besucht, um sie anhand der Werberichtlinien zu prüfen."
+  },
+  "update_types": [
+    "crawler_bots"
+  ],
+  "start": "2026-04-22",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "ai_answers"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 0,
+    "confidence": "medium",
+    "basis": "editorial",
+    "notes": {
+      "en": "Only visits ad landing pages; no effect on organic visibility.",
+      "de": "Besucht nur Anzeigen-Landingpages; kein Effekt auf organische Sichtbarkeit."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://developers.openai.com/api/docs/bots",
+      "publisher": "OpenAI",
+      "title": "Overview of OpenAI Crawlers",
+      "type": "official",
+      "published": null,
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://www.seroundtable.com/oai-adsbot-41196.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "OpenAI Ads New Ads Bot - OAI-AdsBot",
+      "type": "news",
+      "published": "2026-04-22",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "tags": [
+    "crawler",
+    "ads"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

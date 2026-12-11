@@ -1,0 +1,75 @@
+{
+  "id": "2025-04-25-gemini-google-extended-grounding",
+  "kind": "announcement",
+  "engines": [
+    "gemini"
+  ],
+  "confirmation": "official",
+  "name": "Google-Extended documentation clarified: training and grounding in Gemini Apps",
+  "summary": {
+    "en": "Google rewrote the Google-Extended description in its crawler documentation: the token controls whether crawled content may be used to train Gemini models and for grounding (supplying Search index content to the model at prompt time) in Gemini Apps and the Vertex AI API. It is not a ranking signal and does not affect inclusion in Google Search.",
+    "de": "Google formulierte die Beschreibung von Google-Extended in der Crawler-Dokumentation neu: Das Token steuert, ob gecrawlte Inhalte für das Training von Gemini-Modellen und für Grounding (Bereitstellung von Inhalten aus dem Suchindex zur Laufzeit) in Gemini Apps und der Vertex-AI-API genutzt werden dürfen. Es ist kein Rankingsignal und beeinflusst die Aufnahme in die Google-Suche nicht."
+  },
+  "update_types": [
+    "crawler_bots",
+    "retrieval_source"
+  ],
+  "start": "2025-04-25",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "ai_answers"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 1,
+    "confidence": "medium",
+    "basis": "editorial",
+    "notes": {
+      "en": "Clarifies that blocking Google-Extended can remove a site from Gemini app grounding, but not from AI Overviews or AI Mode.",
+      "de": "Stellt klar, dass ein Blockieren von Google-Extended eine Website aus dem Grounding der Gemini-App entfernen kann, nicht aber aus AI Overviews oder AI Mode."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://developers.google.com/search/docs/crawling-indexing/google-common-crawlers",
+      "publisher": "Google Search Central",
+      "title": "Google's common crawlers",
+      "type": "official",
+      "published": null,
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://ppc.land/google-extended/",
+      "publisher": "PPC Land",
+      "title": "Explaining Google-Extended",
+      "type": "news",
+      "published": "2026-09-27",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "related": [
+    "2023-09-28-gemini-google-extended"
+  ],
+  "tags": [
+    "google-extended",
+    "robots-txt",
+    "grounding"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

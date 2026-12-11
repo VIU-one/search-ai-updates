@@ -1,0 +1,78 @@
+{
+  "id": "2016-05-01-mobile-friendly-update-boost",
+  "kind": "official_update",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "official",
+  "name": "Mobile-friendly ranking signal boost",
+  "aka": [
+    "Mobilegeddon 2"
+  ],
+  "summary": {
+    "en": "Google strengthened the existing mobile-friendly ranking signal for mobile search results, as announced in March 2016. The rollout began in May and John Mueller said on 12 May 2016 that it had fully rolled out; pages that were already mobile-friendly were not affected.",
+    "de": "Google verstärkte das bestehende Mobile-Friendly-Rankingsignal in der mobilen Suche, wie im März 2016 angekündigt. Der Rollout begann im Mai; laut John Mueller war er am 12. Mai 2016 abgeschlossen. Bereits mobilfreundliche Seiten waren nicht betroffen."
+  },
+  "update_types": [
+    "mobile"
+  ],
+  "start": "2016-05-01",
+  "end": "2016-05-12",
+  "date_precision": "month",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 1,
+    "confidence": "medium",
+    "basis": "ranking_volatility",
+    "notes": {
+      "en": "Google framed it as an incremental change and the industry reported little visible movement.",
+      "de": "Google stellte es als inkrementelle Änderung dar; die Branche berichtete kaum sichtbare Bewegung."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://developers.google.com/search/blog/2016/03/continuing-to-make-web-more-mobile",
+      "publisher": "Google Search Central Blog",
+      "title": "Continuing to make the web more mobile friendly",
+      "type": "official",
+      "published": "2016-03-16",
+      "accessed": "2026-10-08",
+      "quote": "Today we're announcing that beginning in May, we'll start rolling out an update to mobile search results that increases the effect of the ranking signal to help our users find even more pages that are relevant and mobile-friendly."
+    },
+    {
+      "url": "https://twitter.com/JohnMu/status/730682483277234176",
+      "publisher": "John Mueller, Google (X)",
+      "title": "Mobile changes now fully rolled out",
+      "type": "operator_rep",
+      "published": "2016-05-12",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://searchengineland.com/googles-mobile-friendly-algorithm-boost-rolled-249357",
+      "publisher": "Search Engine Land",
+      "title": "Google's mobile-friendly algorithm boost has rolled out",
+      "type": "news",
+      "published": "2016-05-12",
+      "accessed": "2026-10-09"
+    }
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-09"
+  }
+}

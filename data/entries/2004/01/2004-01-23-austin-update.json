@@ -1,0 +1,76 @@
+{
+  "id": "2004-01-23-austin-update",
+  "kind": "unconfirmed_update",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "unconfirmed",
+  "name": "Austin update",
+  "aka": [
+    "Austin"
+  ],
+  "summary": {
+    "en": "Ranking update around 23 January 2004, seen as a continuation of the Florida update. Many sites that had survived Florida lost rankings; reports linked it to stronger action against on-page spam such as invisible text and stuffed meta tags and against free-for-all link pages.",
+    "de": "Ranking-Update um den 23. Januar 2004, das als Fortsetzung des Florida-Updates galt. Viele Websites, die Florida überstanden hatten, verloren Rankings; Berichte verbanden es mit härterem Vorgehen gegen On-Page-Spam wie unsichtbaren Text und überladene Meta-Tags sowie gegen Free-for-all-Linkseiten."
+  },
+  "update_types": [
+    "webspam_links",
+    "core"
+  ],
+  "start": "2004-01-23",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "share_of_queries": null
+  },
+  "impact": {
+    "score": 3,
+    "confidence": "low",
+    "basis": "ranking_volatility",
+    "notes": {
+      "en": "Contemporary reports describe heavy losses for many sites shortly after Florida; no quantitative data.",
+      "de": "Zeitgenössische Berichte beschreiben starke Verluste vieler Websites kurz nach Florida; keine quantitativen Daten."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.searchenginejournal.com/the-latest-on-update-austin-googles-january-update/237/",
+      "publisher": "Search Engine Journal",
+      "title": "The latest on update Austin (Google's January update)",
+      "type": "news",
+      "published": "2004-01-31",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Timeline_of_Google_Search",
+      "publisher": "Wikipedia",
+      "title": "Timeline of Google Search",
+      "type": "community",
+      "published": null,
+      "accessed": "2026-10-08"
+    }
+  ],
+  "related": [
+    "2003-11-01-florida-update",
+    "2004-02-01-brandy-update"
+  ],
+  "tags": [
+    "historic"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

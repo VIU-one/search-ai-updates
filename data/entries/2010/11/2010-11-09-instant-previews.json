@@ -1,0 +1,57 @@
+{
+  "id": "2010-11-09-instant-previews",
+  "kind": "official_update",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "official",
+  "name": "Instant Previews",
+  "summary": {
+    "en": "Google added Instant Previews, a magnifying-glass feature that showed a visual preview of the landing page next to each result, with the relevant text highlighted.",
+    "de": "Google führte Instant Previews ein: Über ein Lupen-Symbol ließ sich neben jedem Ergebnis eine visuelle Vorschau der Zielseite mit hervorgehobenen relevanten Textstellen anzeigen."
+  },
+  "update_types": [
+    "serp_features"
+  ],
+  "start": "2010-11-09",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "share_of_queries": null
+  },
+  "impact": {
+    "score": 0,
+    "confidence": "low",
+    "basis": "editorial",
+    "notes": {
+      "en": "Interface feature; it made page design visible in the SERP but did not change rankings.",
+      "de": "Oberflächen-Funktion; machte das Seitendesign in der SERP sichtbar, änderte aber keine Rankings."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://googleblog.blogspot.com/2010/11/beyond-instant-results-instant-previews.html",
+      "publisher": "Official Google Blog",
+      "title": "Beyond Instant results: Instant Previews",
+      "type": "official",
+      "published": "2010-11-09",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "id": "2026-05-08-unconfirmed-volatility",
+  "kind": "unconfirmed_update",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "unconfirmed",
+  "name": "Unconfirmed ranking volatility before the May 2026 core update",
+  "summary": {
+    "en": "Trackers spiked on 8 May, 13–14 May and on 19 May 2026 (Google I/O day), shortly before the May 2026 core update started on 21 May. Google did not confirm any of these waves.",
+    "de": "Die Tracker schlugen am 8. Mai, 13./14. Mai und am 19. Mai 2026 (Tag der Google I/O) aus, kurz bevor am 21. Mai das May 2026 Core Update begann. Google bestätigte keine dieser Wellen."
+  },
+  "update_types": [
+    "other"
+  ],
+  "start": "2026-05-08",
+  "end": "2026-05-19",
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 2,
+    "confidence": "low",
+    "basis": "ranking_volatility",
+    "notes": {
+      "en": "Several moderate spikes across trackers before an official core update; at least one tracker had data problems at the time.",
+      "de": "Mehrere mittlere Ausschläge vor einem offiziellen Core Update; mindestens ein Tracker hatte damals Datenprobleme."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.seroundtable.com/google-search-ranking-volatility-heated-41293.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Google Search Ranking Volatility Heated Today - May 8th",
+      "type": "news",
+      "published": "2026-05-08",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://www.seroundtable.com/google-search-ranking-volatility-heated-41324.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Google Search Ranking Volatility Heated May 13th & 14th",
+      "type": "news",
+      "published": "2026-05-14",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://www.seroundtable.com/google-i-o-search-ranking-volatility-41344.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Google I/O 2026 Search Ranking Volatility & Update",
+      "type": "news",
+      "published": "2026-05-19",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "related": [
+    "2026-05-21-may-2026-core-update"
+  ],
+  "tags": [
+    "google-io",
+    "seroundtable"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

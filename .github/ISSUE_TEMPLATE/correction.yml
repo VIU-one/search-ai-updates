@@ -1,0 +1,15 @@
+name: Correction
+description: Something in an existing entry is wrong or missing.
+labels: [correction]
+body:
+  - type: input
+    id: entry
+    attributes: { label: Entry id, placeholder: "2024-03-05-march-2024-core-update" }
+    validations: { required: true }
+  - type: textarea
+    id: what
+    attributes: { label: "What should be changed and why?" }
+    validations: { required: true }
+  - type: textarea
+    id: sources
+    attributes: { label: Sources }

@@ -1,0 +1,70 @@
+{
+  "id": "2011-01-01-scraper-update",
+  "kind": "official_update",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "official",
+  "name": "Scraper / original content algorithm change",
+  "summary": {
+    "en": "Algorithm change launched in the last week of January 2011 that helps sites with original content rank above sites that copy or scrape it. Matt Cutts said slightly over 2% of queries changed in some way, but fewer than 0.5% noticeably. It followed a Google blog post announcing stronger action against spam and content farms.",
+    "de": "Algorithmus-Änderung aus der letzten Januarwoche 2011, die Websites mit Originalinhalten vor Seiten bringen soll, die Inhalte kopieren oder scrapen. Laut Matt Cutts änderten sich gut 2 % der Suchanfragen, spürbar aber weniger als 0,5 %. Vorausgegangen war ein Google-Blogpost, der härteres Vorgehen gegen Spam und Content-Farmen ankündigte."
+  },
+  "update_types": [
+    "content_quality",
+    "spam"
+  ],
+  "start": "2011-01-01",
+  "end": null,
+  "date_precision": "month",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "share_of_queries": "~2% of queries changed; <0.5% noticeably"
+  },
+  "impact": {
+    "score": 2,
+    "confidence": "low",
+    "basis": "ranking_volatility",
+    "notes": {
+      "en": "Targeted change with small noticeable impact by Google's figures; it was soon overshadowed by Panda.",
+      "de": "Gezielte Änderung mit laut Google geringer spürbarer Wirkung; wurde kurz darauf von Panda überlagert."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.mattcutts.com/blog/algorithm-change-launched/",
+      "publisher": "Matt Cutts (Google), mattcutts.com",
+      "title": "Algorithm change launched",
+      "type": "operator_rep",
+      "published": "2011-01-28",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://googleblog.blogspot.com/2011/01/google-search-and-search-engine-spam.html",
+      "publisher": "Official Google Blog",
+      "title": "Google search and search engine spam",
+      "type": "official",
+      "published": "2011-01-21",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "related": [
+    "2011-02-24-panda",
+    "2011-06-16-panda-2-2"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

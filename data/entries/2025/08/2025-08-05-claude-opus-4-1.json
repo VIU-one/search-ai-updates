@@ -1,0 +1,69 @@
+{
+  "id": "2025-08-05-claude-opus-4-1",
+  "kind": "official_update",
+  "engines": [
+    "claude"
+  ],
+  "confirmation": "official",
+  "name": "Claude Opus 4.1",
+  "summary": {
+    "en": "Anthropic released Claude Opus 4.1, an incremental upgrade of Opus 4 with better coding and agentic performance, for paid Claude users and the API.",
+    "de": "Anthropic veröffentlichte Claude Opus 4.1, ein inkrementelles Upgrade von Opus 4 mit besseren Coding- und Agenten-Fähigkeiten, für zahlende Claude-Nutzer und per API."
+  },
+  "update_types": [
+    "model_release"
+  ],
+  "start": "2025-08-05",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "ai_answers"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": null,
+    "confidence": "low",
+    "basis": "editorial",
+    "notes": {
+      "en": "Model mainly for paid plans; no public data on changed answers or citations, so no score.",
+      "de": "Modell vor allem für zahlende Tarife; keine öffentlichen Daten zu veränderten Antworten oder Quellenangaben, daher kein Score."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.anthropic.com/news/claude-opus-4-1",
+      "publisher": "Anthropic",
+      "title": "Claude Opus 4.1",
+      "type": "official",
+      "published": "2025-08-05",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://support.claude.com/en/articles/12138966-release-notes",
+      "publisher": "Claude Help Center (Anthropic)",
+      "title": "Release notes",
+      "type": "official",
+      "published": "2025-08-05",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "tags": [
+    "claude-opus-4-1"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

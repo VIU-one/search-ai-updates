@@ -1,0 +1,102 @@
+{
+  "id": "2026-11-24-december-2026-core-update",
+  "kind": "official_update",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "official",
+  "name": "December 2026 core update",
+  "summary": {
+    "en": "On November 24, 2026 Google preannounced a core update for the first time: the December 2026 core update is scheduled for release in December 2026 and focuses on how Google's systems understand and rank relevant content, including for longer and more complex questions, and on personalized results for people with personalization turned on. It will apply to all locations and languages. As of December 8, 2026 the rollout had not started; Google said it would announce the start on the day.",
+    "de": "Am 24. November 2026 kündigte Google erstmals ein Core Update vorab an: Das December 2026 Core Update soll im Dezember 2026 erscheinen und betrifft, wie Googles Systeme relevante Inhalte verstehen und ranken – auch bei längeren, komplexeren Fragen – sowie personalisierte Ergebnisse für Nutzer mit aktivierter Personalisierung. Es gilt für alle Länder und Sprachen. Bis zum 8. Dezember 2026 hatte der Rollout nicht begonnen; Google will den Start am jeweiligen Tag bekannt geben."
+  },
+  "update_types": [
+    "core"
+  ],
+  "start": "2026-11-24",
+  "start_time": "2026-11-24T15:02:00Z",
+  "end_time": null,
+  "end": null,
+  "rollout_status": "announced",
+  "status_updates": [
+    {
+      "time": "2026-11-24T15:03:11Z",
+      "status": "SERVICE_INFORMATION",
+      "text": "Preannounced the December 2026 core update, which focuses on multiple improvements to how our systems understand and rank relevant content (including for longer and more complex questions), as well as improving personalized results for people who have personalization turned on. This core update applies to all locations and languages where Google Search is available, and our guidance about general core updates <https://developers.google.com/search/docs/appearance/core-updates> applies. This update is scheduled to be released in December 2026."
+    }
+  ],
+  "date_precision": "day",
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": null,
+    "confidence": "low",
+    "basis": "editorial",
+    "notes": {
+      "en": "Not released yet, so there is nothing to measure. The advance notice follows Google's new practice of preannouncing significant ranking changes on the Search Status Dashboard, which Google ties to the UK CMA's conduct requirements.",
+      "de": "Noch nicht veröffentlicht, daher gibt es nichts zu messen. Die Vorankündigung folgt Googles neuer Praxis, größere Ranking-Änderungen vorab im Search Status Dashboard anzukündigen; Google verweist dabei auf die Verhaltensauflagen der britischen CMA."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://status.search.google.com/incidents/AXrqxXXdtSjj3672ux7X",
+      "publisher": "Google Search Status Dashboard",
+      "title": "December 2026 core update",
+      "type": "official",
+      "published": "2026-11-24",
+      "accessed": "2026-12-08"
+    },
+    {
+      "url": "https://developers.google.com/search/docs/ranking/stay-informed",
+      "publisher": "Google Search Central",
+      "title": "How to Stay Informed on Google Search Ranking Updates",
+      "type": "official",
+      "published": null,
+      "accessed": "2026-12-08"
+    },
+    {
+      "url": "https://www.seroundtable.com/google-december-2026-core-update-42615.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Google December 2026 Core Update Preannounced - Complex Queries & Personalization",
+      "type": "operator_rep",
+      "published": "2026-11-24",
+      "accessed": "2026-12-08",
+      "quote": "We don't have a date yet -- we will announce it as usual the day it starts rolling out."
+    },
+    {
+      "url": "https://www.searchenginejournal.com/google-december-2026-core-update/598760/",
+      "publisher": "Search Engine Journal",
+      "title": "Google Announces December 2026 Core Update Ahead Of Rollout",
+      "type": "news",
+      "published": "2026-11-24",
+      "accessed": "2026-12-08"
+    }
+  ],
+  "status_incident": {
+    "provider": "google_search_status",
+    "id": "AXrqxXXdtSjj3672ux7X",
+    "url": "https://status.search.google.com/incidents/AXrqxXXdtSjj3672ux7X"
+  },
+  "related": [
+    "2026-11-10-november-2026-core-update",
+    "2026-11-24-search-ranking-hub",
+    "2026-12-08-december-2026-spam-update"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-12-08"
+  },
+  "meta": {
+    "created": "2026-12-08",
+    "updated": "2026-12-08"
+  }
+}

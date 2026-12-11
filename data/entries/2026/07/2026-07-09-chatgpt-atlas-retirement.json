@@ -1,0 +1,66 @@
+{
+  "id": "2026-07-09-chatgpt-atlas-retirement",
+  "kind": "announcement",
+  "engines": [
+    "chatgpt"
+  ],
+  "confirmation": "official",
+  "name": "ChatGPT Atlas retirement",
+  "summary": {
+    "en": "OpenAI announced it would deprecate the Atlas browser and bring its browser-based agent features into ChatGPT and Codex instead. Atlas stopped working on August 9, 2026.",
+    "de": "OpenAI kündigte an, den Atlas-Browser einzustellen und dessen browserbasierte Agentenfunktionen stattdessen in ChatGPT und Codex zu integrieren. Atlas funktioniert seit dem 9. August 2026 nicht mehr."
+  },
+  "update_types": [
+    "product_launch"
+  ],
+  "start": "2026-07-09",
+  "end": "2026-08-09",
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "ai_browser"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 0,
+    "confidence": "medium",
+    "basis": "editorial",
+    "notes": {
+      "en": "Atlas had a small user base; no measurable traffic effect expected.",
+      "de": "Atlas hatte eine kleine Nutzerbasis; kein messbarer Traffic-Effekt zu erwarten."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+      "publisher": "OpenAI Help Center",
+      "title": "ChatGPT release notes: Retiring Atlas",
+      "type": "official",
+      "published": "2026-07-09",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "related": [
+    "2025-10-21-chatgpt-atlas-launch"
+  ],
+  "tags": [
+    "atlas",
+    "browser",
+    "retirement"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

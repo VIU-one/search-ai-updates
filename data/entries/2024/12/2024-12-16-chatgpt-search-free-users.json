@@ -1,0 +1,67 @@
+{
+  "id": "2024-12-16-chatgpt-search-free-users",
+  "kind": "official_update",
+  "engines": [
+    "chatgpt"
+  ],
+  "confirmation": "official",
+  "name": "ChatGPT search available to all logged-in users",
+  "summary": {
+    "en": "OpenAI made ChatGPT search available to all logged-in users, including the free tier, in all regions where ChatGPT is offered, together with search in Advanced Voice and improved mobile maps results.",
+    "de": "OpenAI machte ChatGPT search für alle eingeloggten Nutzer verfügbar, auch in der Gratis-Version, in allen Regionen, in denen ChatGPT angeboten wird; dazu kamen Suche im Advanced Voice Mode und verbesserte Kartenergebnisse auf Mobilgeräten."
+  },
+  "update_types": [
+    "product_launch",
+    "market_launch"
+  ],
+  "start": "2024-12-16",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "ai_answers",
+      "web_search"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 3,
+    "confidence": "medium",
+    "basis": "editorial",
+    "notes": {
+      "en": "Opened search with source links to the large free user base worldwide, including Germany; a step change for ChatGPT referral volume.",
+      "de": "Öffnete die Suche mit Quellenlinks für die große Gratis-Nutzerbasis weltweit, auch in Deutschland; ein Sprung für das Referral-Volumen aus ChatGPT."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://openai.com/index/introducing-chatgpt-search/",
+      "publisher": "OpenAI",
+      "title": "Introducing ChatGPT search (update of December 16, 2024)",
+      "type": "official",
+      "published": "2024-12-16",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "related": [
+    "2024-10-31-chatgpt-search-launch"
+  ],
+  "tags": [
+    "chatgpt-search",
+    "free-tier"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

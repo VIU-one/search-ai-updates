@@ -1,0 +1,64 @@
+# Search & AI Updates
+
+A maintained, source-backed timeline of **updates in search engines and AI assistants**: Google, Bing, ChatGPT, Gemini, Perplexity, Copilot, Claude and more. It covers official updates, acknowledged incidents, Search Console/Bing Webmaster Tools data anomalies, model and retrieval changes in AI assistants, unconfirmed volatility and smaller observations. Every entry has a classification, an impact estimate and public sources, in English and German.
+
+Maintained by [searchVIU](https://www.searchviu.com/en/search-ai-updates/). Free to use under **CC BY 4.0**. [Contributions welcome](CONTRIBUTING.md).
+
+## Use the data
+
+| Feed | Folder | Content |
+|---|---|---|
+| All | [`dist/`](dist/) | everything |
+| Google | [`dist/google/`](dist/google/) | Google Search incl. AI Overviews/AI Mode, Gemini |
+| Bing | [`dist/bing/`](dist/bing/) | Bing, Copilot and Bing-powered engines |
+| AI | [`dist/ai/`](dist/ai/) | AI assistants and AI search features of all engines |
+
+Each folder contains:
+
+- `updates.json`: full detail, newest first
+- `timeline.json`: compact, for chart overlays
+- `updates.csv`: for spreadsheets
+
+[`dist/taxonomy.json`](dist/taxonomy.json) has all categories with English/German labels.
+
+Raw URL example: `https://raw.githubusercontent.com/VIU-one/search-ai-updates/main/dist/updates.json`
+
+Every entry can be filtered by:
+
+- **engine:** directly affected engines, plus indirectly affected ones (e.g. Bing → DuckDuckGo, Ecosia)
+- **kind:** official update · official incident · reporting issue · unconfirmed update · observation · announcement
+- **confirmation:** official · confirmed later · unconfirmed · denied
+- **update type:** core, spam, helpful content, reviews, model release, retrieval/index, citations, crawlers & bots, market launch, …
+- **surface:** web search, Discover, AI Overviews, AI Mode, AI assistant answers, Search Console, Bing Webmaster Tools, …
+- **vertical:** all sites, health, finance, e-commerce, affiliate, news publishers, local, …
+- **impact:** editorial estimate 0–5 with confidence, basis (rank trackers, AI visibility, referral traffic, …) and rationale
+- **dates:** start/end (UTC), duration, rollout status
+- **review status:** verified by maintainers or community submission
+
+## License
+
+- **Data** (`data/`, `dist/`, `schema/`): [CC BY 4.0](LICENSE-DATA.md). Use it for anything, including commercially, as long as you credit the source:
+  > Source: searchVIU Search & AI Updates – https://www.searchviu.com/en/search-ai-updates/ (CC BY 4.0)
+- **Code** (`scripts/`, `.github/`): [MIT](LICENSE)
+
+## Repository layout
+
+```
+data/entries/YYYY/MM/<id>.json   one file per entry (the source of truth)
+schema/entry.schema.json         entry format (JSON Schema)
+schema/taxonomy.json             engines + categories; extend here
+schema/feeds.json                which entries go into which dist/ feed
+schema/source-domains.json       domains community PRs may link without review
+scripts/build.py                 validate + generate dist/
+scripts/pr_guard.py              auto-merge policy for community PRs
+docs/EDITORIAL.md                how to classify, rate and source entries
+```
+
+## Building locally
+
+```bash
+python3 scripts/build.py --check   # validate
+python3 scripts/build.py           # regenerate dist/
+```
+
+Python 3.9+ and the standard library are all you need.

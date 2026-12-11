@@ -1,0 +1,102 @@
+{
+  "id": "2026-11-24-search-ranking-hub",
+  "kind": "announcement",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "official",
+  "name": "Search ranking hub and advance notice for ranking updates",
+  "summary": {
+    "en": "On November 24, 2026 Google added a ranking section to Search Central with pages on its principles for ranking results, on how to stay informed about ranking and policy changes, and on submitting feedback through Search Console with a hashtag from the Search Status Dashboard. Google says it will post advance notice of significant ranking updates on the dashboard, for UK users under the CMA's conduct requirements, starting with the December 2026 core update. It also published documentation on generative AI controls and on attribution in AI features.",
+    "de": "Am 24. November 2026 ergänzte Google Search Central um einen Ranking-Bereich mit Seiten zu den Grundsätzen des Rankings, dazu, wie man über Ranking- und Richtlinienänderungen informiert bleibt, und zum Feedback über die Search Console mit einem Hashtag aus dem Search Status Dashboard. Google will größere Ranking-Updates vorab im Dashboard ankündigen – für britische Nutzer gemäß den Verhaltensauflagen der CMA –, beginnend mit dem December 2026 Core Update. Außerdem erschienen Dokumentationen zu Steuerungsmöglichkeiten für generative KI und zur Quellenzuordnung in KI-Funktionen."
+  },
+  "update_types": [
+    "other",
+    "ai_search"
+  ],
+  "start": "2026-11-24",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "web_search",
+      "ai_overviews",
+      "ai_mode"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 0,
+    "confidence": "high",
+    "basis": "editorial",
+    "notes": {
+      "en": "Documentation and process change without direct ranking effect. Site owners get earlier warning of major updates and a formal feedback channel.",
+      "de": "Dokumentations- und Prozessänderung ohne direkten Ranking-Effekt. Website-Betreiber erfahren früher von großen Updates und erhalten einen formalen Feedback-Kanal."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://developers.google.com/search/updates",
+      "publisher": "Google Search Central",
+      "title": "Latest documentation updates: Added a ranking section to the Search Central documentation",
+      "type": "official",
+      "published": "2026-11-24",
+      "accessed": "2026-12-08"
+    },
+    {
+      "url": "https://developers.google.com/search/docs/ranking/stay-informed",
+      "publisher": "Google Search Central",
+      "title": "How to Stay Informed on Google Search Ranking Updates",
+      "type": "official",
+      "published": null,
+      "accessed": "2026-12-08",
+      "quote": "for changes where UK users may experience a significant ranking shift"
+    },
+    {
+      "url": "https://www.seroundtable.com/google-search-ranking-hub-42616.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "New Google Search Ranking Hub, Ranking Principles, Feedback & AI Training Control",
+      "type": "news",
+      "published": "2026-11-24",
+      "accessed": "2026-12-08"
+    },
+    {
+      "url": "https://www.seroundtable.com/google-ai-overviews-ai-mode-link-selection-42617.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Google On How Links Are Selected & Shown In AI Overviews & AI Mode",
+      "type": "news",
+      "published": "2026-11-24",
+      "accessed": "2026-12-08"
+    },
+    {
+      "url": "https://www.searchenginejournal.com/google-documents-advance-notice-for-significant-ranking-updates/598773/",
+      "publisher": "Search Engine Journal",
+      "title": "Google Explains How To Send Feedback On A Core Update",
+      "type": "news",
+      "published": "2026-11-24",
+      "accessed": "2026-12-08"
+    }
+  ],
+  "related": [
+    "2026-11-24-december-2026-core-update"
+  ],
+  "tags": [
+    "documentation",
+    "cma",
+    "preannouncement"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-12-08"
+  },
+  "meta": {
+    "created": "2026-12-08",
+    "updated": "2026-12-08"
+  }
+}

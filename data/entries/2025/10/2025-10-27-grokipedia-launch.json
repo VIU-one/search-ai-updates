@@ -1,0 +1,73 @@
+{
+  "id": "2025-10-27-grokipedia-launch",
+  "kind": "announcement",
+  "engines": [
+    "grok"
+  ],
+  "confirmation": "official",
+  "name": "Grokipedia launch",
+  "summary": {
+    "en": "xAI launched Grokipedia, an AI-generated encyclopedia written by Grok, with about 800,000 articles at launch, many adapted from Wikipedia. In the following months Grokipedia pages gained Google traffic and were cited by several AI assistants, before losing visibility again in 2026.",
+    "de": "xAI startete Grokipedia, eine von Grok geschriebene KI-Enzyklopädie mit zum Start rund 800.000 Artikeln, viele davon aus Wikipedia übernommen. In den Folgemonaten gewannen Grokipedia-Seiten Google-Traffic und wurden von mehreren KI-Assistenten zitiert, bevor die Sichtbarkeit 2026 wieder sank."
+  },
+  "update_types": [
+    "product_launch"
+  ],
+  "start": "2025-10-27",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "ai_answers"
+    ],
+    "verticals": [
+      "education"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 2,
+    "confidence": "low",
+    "basis": "editorial",
+    "notes": {
+      "en": "A new mass-scale AI-written reference source that competed with Wikipedia and other reference sites for citations, including in other assistants.",
+      "de": "Neue massenhaft KI-generierte Nachschlagequelle, die mit Wikipedia und anderen Referenzseiten um Zitate konkurrierte, auch in anderen Assistenten."
+    },
+    "affected_verticals": [
+      "education"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.nytimes.com/2025/10/27/technology/grokipedia-launch-elon-musk.html",
+      "publisher": "The New York Times",
+      "title": "Elon Musk launches Grokipedia",
+      "type": "news",
+      "published": "2025-10-27",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://www.theguardian.com/technology/2026/jan/24/latest-chatgpt-model-uses-elon-musks-grokipedia-as-source-tests-reveal",
+      "publisher": "The Guardian",
+      "title": "Latest ChatGPT model uses Elon Musk's Grokipedia as source, tests reveal",
+      "type": "news",
+      "published": "2026-01-24",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "tags": [
+    "grokipedia",
+    "wikipedia"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

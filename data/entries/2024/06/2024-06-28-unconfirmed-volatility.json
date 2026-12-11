@@ -1,0 +1,67 @@
+{
+  "id": "2024-06-28-unconfirmed-volatility",
+  "kind": "unconfirmed_update",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "unconfirmed",
+  "name": "Unconfirmed ranking volatility (late June 2024)",
+  "summary": {
+    "en": "Right after the June 2024 spam update finished, many trackers rose again over the weekend of 28–29 June 2024, with e-commerce sites among those reporting drops. Not all tools showed it and Google did not comment.",
+    "de": "Direkt nach dem Abschluss des June 2024 Spam Updates stiegen viele Tracker am Wochenende 28./29. Juni 2024 erneut an; unter anderem E-Commerce-Websites meldeten Rückgänge. Nicht alle Tools zeigten den Ausschlag, Google äußerte sich nicht."
+  },
+  "update_types": [
+    "other"
+  ],
+  "start": "2024-06-28",
+  "end": "2024-06-29",
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 2,
+    "confidence": "low",
+    "basis": "ranking_volatility",
+    "notes": {
+      "en": "Several trackers elevated, others flat; a short weekend event documented mainly by one outlet.",
+      "de": "Mehrere Tracker erhöht, andere unauffällig; kurzes Wochenend-Ereignis, im Wesentlichen von einer Quelle dokumentiert."
+    },
+    "affected_verticals": [
+      "ecommerce"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.seroundtable.com/weekend-google-search-ranking-volatility-37649.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Google Search Ranking Volatility Over June 28th & 29th Weekend",
+      "type": "news",
+      "published": "2024-06-30",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "related": [
+    "2024-06-20-june-2024-spam-update"
+  ],
+  "tags": [
+    "seroundtable"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

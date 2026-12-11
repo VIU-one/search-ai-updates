@@ -1,0 +1,65 @@
+{
+  "id": "2011-10-18-ssl-search-not-provided",
+  "kind": "announcement",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "official",
+  "name": "SSL search for signed-in users ('not provided')",
+  "aka": [
+    "(not provided)",
+    "Encrypted search",
+    "Query encryption"
+  ],
+  "summary": {
+    "en": "Google made SSL-encrypted search the default for users signed in to Google.com. Organic clicks from these users no longer passed the search query in the referrer, so analytics tools began showing '(not provided)' instead of the keyword.",
+    "de": "Google machte die SSL-verschlüsselte Suche zum Standard für bei Google.com angemeldete Nutzer. Organische Klicks dieser Nutzer übermittelten die Suchanfrage nicht mehr im Referrer, sodass Analytics-Tools „(not provided)“ statt des Keywords anzeigten."
+  },
+  "update_types": [
+    "other"
+  ],
+  "start": "2011-10-18",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "regions": [
+      "US"
+    ],
+    "share_of_queries": null
+  },
+  "impact": {
+    "score": 0,
+    "confidence": "medium",
+    "basis": "reporting_only",
+    "notes": {
+      "en": "No ranking effect, but a lasting loss of organic keyword data in analytics that grew as encryption expanded.",
+      "de": "Kein Ranking-Effekt, aber ein dauerhafter Verlust organischer Keyword-Daten in Analytics, der mit der Ausweitung der Verschlüsselung wuchs."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://googleblog.blogspot.com/2011/10/making-search-more-secure.html",
+      "publisher": "Official Google Blog",
+      "title": "Making search more secure",
+      "type": "official",
+      "published": "2011-10-18",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

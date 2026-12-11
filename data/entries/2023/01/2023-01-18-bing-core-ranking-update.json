@@ -1,0 +1,75 @@
+{
+  "id": "2023-01-18-bing-core-ranking-update",
+  "kind": "official_update",
+  "engines": [
+    "bing"
+  ],
+  "confirmation": "confirmed_later",
+  "name": "Bing core ranking update (January 2023)",
+  "summary": {
+    "en": "From 18–19 January 2023 many sites saw large Bing ranking and traffic gains or losses across verticals and countries. In February Microsoft said it had applied a new AI model (later described as GPT-4) to its core ranking engine weeks earlier, producing its largest relevance jump in two decades.",
+    "de": "Ab dem 18./19. Januar 2023 verzeichneten viele Websites über Branchen und Länder hinweg starke Ranking- und Traffic-Gewinne oder -Verluste in Bing. Im Februar erklärte Microsoft, es habe Wochen zuvor ein neues KI-Modell (später als GPT-4 beschrieben) im Core-Ranking eingesetzt und damit den größten Relevanzsprung seit zwei Jahrzehnten erzielt."
+  },
+  "update_types": [
+    "core",
+    "query_understanding"
+  ],
+  "start": "2023-01-18",
+  "end": "2023-01-19",
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 3,
+    "confidence": "medium",
+    "basis": "ranking_volatility",
+    "notes": {
+      "en": "Broad gains and losses documented in Bing Webmaster Tools data across many sites; Microsoft later called it its biggest relevance jump in 20 years.",
+      "de": "Breite Gewinne und Verluste in Bing-Webmaster-Tools-Daten vieler Websites dokumentiert; Microsoft nannte es später den größten Relevanzsprung seit 20 Jahren."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.seroundtable.com/bing-algorithm-update-january-18-2023-34784.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Now Confirmed Bing Algorithm Update On Wednesday, January 18th",
+      "type": "news",
+      "published": "2023-01-23",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://blogs.bing.com/search-quality-insights/2023/12/Introducing-Deep-Search/",
+      "publisher": "Bing Search Quality Insights",
+      "title": "Introducing deep search",
+      "type": "official",
+      "published": "2023-12-05",
+      "accessed": "2026-10-08",
+      "quote": "GPT-4 is already used in many places on Bing, including Copilot, Image Creator from Designer, and already in regular web result ranking where, in January, it powered one of the single biggest relevance improvements in Bing’s history."
+    }
+  ],
+  "related": [
+    "2023-02-07-bing-chat-launch"
+  ],
+  "tags": [
+    "bing-ranking",
+    "gpt-4"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

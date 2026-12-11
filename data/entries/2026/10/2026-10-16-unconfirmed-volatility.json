@@ -1,0 +1,93 @@
+{
+  "id": "2026-10-16-unconfirmed-volatility",
+  "kind": "unconfirmed_update",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "unconfirmed",
+  "name": "Unconfirmed ranking volatility (October 2026)",
+  "summary": {
+    "en": "After the September 2026 spam update ended, Search Engine Roundtable reported several waves of ranking volatility and SEO chatter: around October 16, October 20–21, October 24 and a larger spike from October 27 that kept building until at least October 29. Google confirmed none of them; the November 2026 core update followed on November 10. Rank-tracking tools were partly impaired by Google's anti-scraping measures at the time, so the tool data should be read with caution.",
+    "de": "Nach dem Ende des September 2026 Spam Updates berichtete Search Engine Roundtable über mehrere Wellen von Ranking-Volatilität und SEO-Diskussionen: um den 16. Oktober, am 20./21. Oktober, am 24. Oktober und ein größerer Ausschlag ab dem 27. Oktober, der bis mindestens 29. Oktober zunahm. Google bestätigte keine davon; am 10. November folgte das November 2026 Core Update. Ranking-Tools waren zu dieser Zeit durch Googles Anti-Scraping-Maßnahmen teils beeinträchtigt, die Tool-Daten sind daher mit Vorsicht zu lesen."
+  },
+  "update_types": [
+    "other"
+  ],
+  "start": "2026-10-16",
+  "end": "2026-10-29",
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 2,
+    "confidence": "low",
+    "basis": "ranking_volatility",
+    "affected_verticals": [
+      "ymyl"
+    ],
+    "notes": {
+      "en": "Many of the trackers shown by Search Engine Roundtable were elevated on these days, and Glenn Gabe saw individual YMYL sites drop out of the results and return. The articles give no numeric readings, and forum reports of Discover and News losses are anecdotal.",
+      "de": "Viele der von Search Engine Roundtable gezeigten Tracker waren an diesen Tagen erhöht, und Glenn Gabe beobachtete einzelne YMYL-Websites, die aus den Ergebnissen verschwanden und zurückkehrten. Die Artikel nennen keine Messwerte; Forenberichte über Verluste in Discover und News sind anekdotisch."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.seroundtable.com/google-search-ranking-volatility-chatter-42317.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Google Search Ranking Volatility & Chatter Spike Today",
+      "type": "news",
+      "published": "2026-10-16",
+      "accessed": "2026-12-08"
+    },
+    {
+      "url": "https://www.seroundtable.com/google-search-ranking-volatility-42347.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Google Search Ranking Volatility & Chatter Heats Up October 20 & 21",
+      "type": "news",
+      "published": "2026-10-21",
+      "accessed": "2026-12-08"
+    },
+    {
+      "url": "https://www.seroundtable.com/google-search-ranking-volatility-heated-42373.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Google Search Ranking Volatility Gets Heated October 24th",
+      "type": "news",
+      "published": "2026-10-25",
+      "accessed": "2026-12-08"
+    },
+    {
+      "url": "https://www.seroundtable.com/google-search-ranking-volatility-42379.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Unconfirmed Google Search Ranking Update: Volatility & Chatter Spike",
+      "type": "news",
+      "published": "2026-10-27",
+      "accessed": "2026-12-08"
+    }
+  ],
+  "related": [
+    "2026-09-24-september-2026-spam-update",
+    "2026-11-10-november-2026-core-update",
+    "2026-09-01-google-anti-scraping-rank-trackers"
+  ],
+  "tags": [
+    "seroundtable"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-12-08"
+  },
+  "meta": {
+    "created": "2026-12-08",
+    "updated": "2026-12-08"
+  }
+}

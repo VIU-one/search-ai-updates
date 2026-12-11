@@ -1,0 +1,75 @@
+{
+  "id": "2026-05-07-faq-rich-results-discontinued",
+  "kind": "announcement",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "official",
+  "name": "FAQ rich results discontinued",
+  "summary": {
+    "en": "Google stopped showing FAQ rich results in Search as of May 7, 2026, ending the phase-out begun in 2023. Search Console reports a drop in FAQ impressions; FAQ reporting in Search Console and the API was phased out in the following months.",
+    "de": "Google zeigt seit dem 7. Mai 2026 keine FAQ-Rich-Results mehr an und beendet damit den 2023 begonnenen Ausstieg. Die Search Console meldet einen Rückgang der FAQ-Impressionen; FAQ-Berichte in Search Console und API wurden in den Folgemonaten eingestellt."
+  },
+  "update_types": [
+    "serp_features",
+    "search_console"
+  ],
+  "start": "2026-05-07",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "web_search",
+      "search_console"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 1,
+    "confidence": "high",
+    "basis": "editorial",
+    "notes": {
+      "en": "End of a SERP feature; FAQ search appearance data drops to zero, rankings unaffected.",
+      "de": "Ende eines SERP-Features; Daten zur FAQ-Darstellung fallen auf null, Rankings unverändert."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://developers.google.com/search/updates",
+      "publisher": "Google Search Central",
+      "title": "Latest Google Search Documentation Updates",
+      "type": "official",
+      "published": "2026-05-08",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://support.google.com/webmasters/answer/6211453?hl=en",
+      "publisher": "Google Search Console Help",
+      "title": "Data anomalies in Search Console",
+      "type": "official",
+      "published": null,
+      "accessed": "2026-10-08"
+    }
+  ],
+  "related": [
+    "2023-08-08-howto-faq-rich-results-reduced"
+  ],
+  "tags": [
+    "rich-results",
+    "faq"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

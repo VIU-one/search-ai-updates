@@ -1,0 +1,73 @@
+{
+  "id": "2026-05-21-links-report-broken",
+  "kind": "reporting_issue",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "official",
+  "name": "Search Console: Links report shows sharp drops (May–June 2026)",
+  "summary": {
+    "en": "From around 21 May 2026 the Search Console Links report showed sharp declines or no links at all for many sites. Google's John Mueller acknowledged the problem, Google temporarily switched the report back to the previous week's data, and the report showed fresh data again after a fix on 12 June 2026. Actual links and rankings were not affected; the timing next to the May 2026 core update was a coincidence.",
+    "de": "Ab etwa 21. Mai 2026 zeigte der Links-Bericht der Search Console bei vielen Websites starke Rückgänge oder gar keine Links mehr. Googles John Mueller bestätigte das Problem, Google stellte den Bericht vorübergehend auf die Daten der Vorwoche zurück, und nach einem Fix am 12. Juni 2026 zeigte er wieder aktuelle Daten. Tatsächliche Links und Rankings waren nicht betroffen; die zeitliche Nähe zum Core Update vom Mai 2026 war Zufall."
+  },
+  "update_types": [
+    "search_console"
+  ],
+  "start": "2026-05-21",
+  "end": "2026-06-12",
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "search_console"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 0,
+    "confidence": "high",
+    "basis": "reporting_only",
+    "notes": {
+      "en": "Data display bug only; links and rankings were unaffected.",
+      "de": "Reiner Anzeigefehler; Links und Rankings waren nicht betroffen."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.seroundtable.com/google-search-console-links-report-broke-41371.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Google Search Console Links Report Is Broken",
+      "type": "operator_rep",
+      "published": "2026-05-21",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://www.seroundtable.com/google-search-console-link-report-fixed-41499.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Google Search Console Link Report Finally Fixed & Updated",
+      "type": "news",
+      "published": "2026-06-12",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "related": [
+    "2026-05-21-may-2026-core-update"
+  ],
+  "tags": [
+    "search-console",
+    "links-report"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

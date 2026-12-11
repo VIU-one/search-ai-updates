@@ -1,0 +1,82 @@
+{
+  "id": "2020-02-19-bing-webmaster-tools-new-portal",
+  "kind": "official_update",
+  "engines": [
+    "bing"
+  ],
+  "confirmation": "official",
+  "name": "New Bing Webmaster Tools portal",
+  "summary": {
+    "en": "Bing rebuilt Bing Webmaster Tools: a redesigned portal with merged Backlinks, Search Performance and Sitemaps reports rolled out from February 2020, and by July all users were migrated. New tools included URL Inspection (beta), Site Scan and a robots.txt tester using Bing's production parser.",
+    "de": "Bing baute die Bing Webmaster Tools neu: Ein überarbeitetes Portal mit zusammengeführten Berichten zu Backlinks, Suchleistung und Sitemaps wurde ab Februar 2020 ausgerollt, bis Juli waren alle Nutzer migriert. Neu kamen URL-Prüfung (Beta), Site Scan und ein robots.txt-Tester mit Bings Produktiv-Parser hinzu."
+  },
+  "update_types": [
+    "webmaster_tools"
+  ],
+  "start": "2020-02-19",
+  "end": "2020-07-29",
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "webmaster_tools"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 0,
+    "confidence": "high",
+    "basis": "editorial",
+    "notes": {
+      "en": "Tooling overhaul; no ranking effect.",
+      "de": "Überarbeitung der Tools; kein Ranking-Effekt."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://blogs.bing.com/webmaster/2020/2/Announcing-the-new-Bing-Webmaster-Tools/",
+      "publisher": "Bing Webmaster Blog",
+      "title": "Announcing the new Bing Webmaster Tools",
+      "type": "official",
+      "published": "2020-02-19",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://blogs.bing.com/webmaster/2020/5/New-Features-in-new-Bing-Webmaster-Tools-Portal-and-OAuth-support-for-Bing-Webmaster-APIs/",
+      "publisher": "Bing Webmaster Blog",
+      "title": "New Features in new Bing Webmaster Tools Portal and OAuth support for Bing Webmaster APIs",
+      "type": "official",
+      "published": "2020-05-19",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://blogs.bing.com/webmaster/2020/7/Announcing-the-new-Bing-Webmaster-Tools-(migration-complete)/",
+      "publisher": "Bing Webmaster Blog",
+      "title": "Announcing the new Bing Webmaster Tools (migration complete)",
+      "type": "official",
+      "published": "2020-07-29",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "related": [
+    "2020-09-09-bing-webmaster-tools-geo-targeting-removed",
+    "2020-10-01-bing-webmaster-tools-site-explorer"
+  ],
+  "tags": [
+    "bing-webmaster-tools",
+    "robots-txt"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "id": "2025-05-20-gemini-2-5-flash-default",
+  "kind": "official_update",
+  "engines": [
+    "gemini"
+  ],
+  "confirmation": "official",
+  "name": "Gemini 2.5 Flash becomes default model (Google I/O 2025)",
+  "summary": {
+    "en": "At Google I/O 2025, Google made Gemini 2.5 Flash the default model in the Gemini app, after Gemini 2.5 Pro (experimental) had been opened to all users in late March. Deep Research gained support for users' own files.",
+    "de": "Auf der Google I/O 2025 machte Google Gemini 2.5 Flash zum Standardmodell der Gemini-App, nachdem Gemini 2.5 Pro (experimentell) Ende März für alle Nutzer freigegeben worden war. Deep Research kann nun auch eigene Dateien einbeziehen."
+  },
+  "update_types": [
+    "model_release"
+  ],
+  "start": "2025-05-20",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "ai_answers"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": null,
+    "confidence": "low",
+    "basis": "editorial",
+    "notes": {
+      "en": "Default model change; no public data isolating its effect on citations or referrals.",
+      "de": "Wechsel des Standardmodells; keine öffentlichen Daten, die den Effekt auf Quellenangaben oder Referrals isolieren."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://blog.google/products/gemini/gemini-app-updates-io-2025/",
+      "publisher": "The Keyword (Google blog)",
+      "title": "Gemini gets more personal, proactive and powerful",
+      "type": "official",
+      "published": "2025-05-20",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://gemini.google/release-notes/",
+      "publisher": "Gemini Apps release notes",
+      "title": "Gemini Apps' release updates & improvements",
+      "type": "official",
+      "published": null,
+      "accessed": "2026-10-08"
+    }
+  ],
+  "related": [
+    "2025-01-30-gemini-2-0-flash-default",
+    "2025-09-18-gemini-in-chrome-us"
+  ],
+  "tags": [
+    "gemini-2-5",
+    "default-model",
+    "google-io"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

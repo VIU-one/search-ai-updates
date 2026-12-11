@@ -1,0 +1,73 @@
+{
+  "id": "2025-12-17-gemini-3-flash-default",
+  "kind": "official_update",
+  "engines": [
+    "gemini"
+  ],
+  "confirmation": "official",
+  "name": "Gemini 3 Flash becomes default model in the Gemini app",
+  "summary": {
+    "en": "Google released Gemini 3 Flash and made it the new default model in the Gemini app for all users worldwide, replacing Gemini 2.5 Flash; the model picker offers \"Fast\" and \"Thinking\" modes based on 3 Flash and \"Pro\" for Gemini 3 Pro.",
+    "de": "Google veröffentlichte Gemini 3 Flash und machte es weltweit für alle Nutzer zum neuen Standardmodell der Gemini-App als Ersatz für Gemini 2.5 Flash; die Modellauswahl bietet „Fast“ und „Thinking“ auf Basis von 3 Flash sowie „Pro“ für Gemini 3 Pro."
+  },
+  "update_types": [
+    "model_release"
+  ],
+  "start": "2025-12-17",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "ai_answers"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": null,
+    "confidence": "low",
+    "basis": "editorial",
+    "notes": {
+      "en": "Default model for the free tier changed; effects on citations are not isolated in public data.",
+      "de": "Das Standardmodell im kostenlosen Tarif wechselte; Effekte auf Quellenangaben sind in öffentlichen Daten nicht isoliert."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://blog.google/products/gemini/gemini-3-flash-gemini-app/",
+      "publisher": "The Keyword (Google blog)",
+      "title": "Gemini 3 Flash comes to the Gemini app",
+      "type": "official",
+      "published": "2025-12-17",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://gemini.google/release-notes/",
+      "publisher": "Gemini Apps release notes",
+      "title": "Gemini Apps' release updates & improvements",
+      "type": "official",
+      "published": "2025-12-17",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "related": [
+    "2025-11-18-gemini-3-app"
+  ],
+  "tags": [
+    "gemini-3",
+    "default-model"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

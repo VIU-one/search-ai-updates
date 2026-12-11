@@ -1,0 +1,60 @@
+{
+  "id": "2009-02-12-canonical-tag",
+  "kind": "announcement",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "official",
+  "name": "rel=\"canonical\" link element introduced",
+  "aka": [
+    "Canonical tag"
+  ],
+  "summary": {
+    "en": "Google announced support for the rel=\"canonical\" link element, which lets site owners name the preferred URL among duplicate or very similar pages. Yahoo and Microsoft announced support at the same time.",
+    "de": "Google kündigte Unterstützung für das Link-Element rel=\"canonical\" an, mit dem Website-Betreiber unter doppelten oder sehr ähnlichen Seiten die bevorzugte URL angeben können. Yahoo und Microsoft kündigten gleichzeitig Unterstützung an."
+  },
+  "update_types": [
+    "indexing"
+  ],
+  "start": "2009-02-12",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "share_of_queries": null
+  },
+  "impact": {
+    "score": 0,
+    "confidence": "low",
+    "basis": "editorial",
+    "notes": {
+      "en": "A technical tool against duplicate content; no ranking shift.",
+      "de": "Ein technisches Mittel gegen Duplicate Content; keine Ranking-Verschiebung."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://developers.google.com/search/blog/2009/02/specify-your-canonical",
+      "publisher": "Google Search Central Blog (Webmaster Central)",
+      "title": "Specify your canonical",
+      "type": "official",
+      "published": "2009-02-12",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

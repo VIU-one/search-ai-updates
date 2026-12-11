@@ -1,0 +1,63 @@
+{
+  "id": "2011-06-02-schema-org",
+  "kind": "announcement",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "official",
+  "name": "Schema.org structured data vocabulary",
+  "aka": [
+    "Schema.org"
+  ],
+  "summary": {
+    "en": "Google, Bing and Yahoo jointly launched schema.org, a shared vocabulary for structured data markup that the engines would use for rich results. Google recommended microdata with schema.org as the preferred format for new markup.",
+    "de": "Google, Bing und Yahoo starteten gemeinsam schema.org, ein gemeinsames Vokabular für strukturierte Daten, das die Suchmaschinen für erweiterte Suchergebnisse nutzen. Google empfahl Microdata mit schema.org als bevorzugtes Format für neue Auszeichnungen."
+  },
+  "update_types": [
+    "serp_features"
+  ],
+  "start": "2011-06-02",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "share_of_queries": null
+  },
+  "impact": {
+    "score": 0,
+    "confidence": "low",
+    "basis": "editorial",
+    "notes": {
+      "en": "Markup standard; it affected result appearance over time, not rankings.",
+      "de": "Auszeichnungs-Standard; wirkte mit der Zeit auf die Ergebnisdarstellung, nicht auf Rankings."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://developers.google.com/search/blog/2011/06/introducing-schemaorg-search-engines",
+      "publisher": "Google Search Central Blog (Webmaster Central)",
+      "title": "Introducing schema.org: Search engines come together for a richer web",
+      "type": "official",
+      "published": "2011-06-02",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "related": [
+    "2009-05-12-rich-snippets"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

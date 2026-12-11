@@ -1,0 +1,76 @@
+{
+  "id": "2025-03-20-meta-ai-europe",
+  "kind": "announcement",
+  "engines": [
+    "meta_ai"
+  ],
+  "confirmation": "official",
+  "name": "Meta AI launches in the EU and Europe",
+  "summary": {
+    "en": "Meta began rolling out Meta AI's chat function in WhatsApp, Facebook, Instagram and Messenger in all 27 EU countries and 14 other European countries, supporting six languages including German. The European version launched with fewer features than the US version, e.g. without image generation.",
+    "de": "Meta begann, die Chatfunktion von Meta AI in WhatsApp, Facebook, Instagram und Messenger in allen 27 EU-Staaten und 14 weiteren europäischen Ländern auszurollen, in sechs Sprachen einschließlich Deutsch. Die europäische Version startete mit weniger Funktionen als die US-Version, z. B. ohne Bildgenerierung."
+  },
+  "update_types": [
+    "market_launch"
+  ],
+  "start": "2025-03-20",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "rolling_out",
+  "scope": {
+    "surfaces": [
+      "ai_answers"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": [
+      "en",
+      "de",
+      "fr",
+      "es",
+      "it",
+      "pt"
+    ],
+    "regions": [
+      "EU",
+      "NO",
+      "IS",
+      "CH",
+      "RS"
+    ]
+  },
+  "impact": {
+    "score": 1,
+    "confidence": "low",
+    "basis": "editorial",
+    "notes": {
+      "en": "Huge potential reach via WhatsApp, but Meta AI rarely links to websites; no measurable referral effect reported.",
+      "de": "Riesige potenzielle Reichweite über WhatsApp, aber Meta AI verlinkt selten auf Websites; kein messbarer Referral-Effekt berichtet."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://techcrunch.com/2025/03/20/meta-ai-is-finally-coming-to-the-eu-but-with-limitations/",
+      "publisher": "TechCrunch",
+      "title": "Meta AI is finally coming to the EU, but with limitations",
+      "type": "news",
+      "published": "2025-03-20",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "tags": [
+    "europe",
+    "eu",
+    "whatsapp"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

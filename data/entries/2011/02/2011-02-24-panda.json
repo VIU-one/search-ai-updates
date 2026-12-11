@@ -1,0 +1,86 @@
+{
+  "id": "2011-02-24-panda",
+  "kind": "official_update",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "official",
+  "name": "Panda (high-quality sites algorithm)",
+  "aka": [
+    "Farmer update",
+    "Panda 1.0"
+  ],
+  "summary": {
+    "en": "Major algorithm change launched in the US to reduce the rankings of low-quality sites, such as pages that add little value or copy content from elsewhere, and to reward sites with original, in-depth content. Google said it noticeably affected 11.8% of queries. The industry first called it the \"Farmer\" update because content farms were hit hard; Google's internal name Panda came later.",
+    "de": "Großes Algorithmus-Update in den USA, das minderwertige Websites (z. B. Seiten mit wenig Mehrwert oder kopierten Inhalten) abwerten und Seiten mit originären, tiefgehenden Inhalten belohnen sollte. Laut Google waren 11,8 % der Suchanfragen spürbar betroffen. In der Branche hieß es zunächst \"Farmer Update\", weil Content-Farmen stark verloren; der interne Name Panda wurde erst später bekannt."
+  },
+  "update_types": [
+    "content_quality"
+  ],
+  "systems": [
+    "panda"
+  ],
+  "start": "2011-02-24",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": [
+      "en"
+    ],
+    "regions": [
+      "US"
+    ],
+    "share_of_queries": "11.8% of queries (US)"
+  },
+  "impact": {
+    "score": 5,
+    "confidence": "medium",
+    "basis": "ranking_volatility",
+    "notes": {
+      "en": "One of the most consequential updates in Google's history: content farms and article directories lost large shares of their visibility almost overnight.",
+      "de": "Eines der folgenreichsten Updates der Google-Geschichte: Content-Farmen und Artikelverzeichnisse verloren nahezu über Nacht große Teile ihrer Sichtbarkeit."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://googleblog.blogspot.com/2011/02/finding-more-high-quality-sites-in.html",
+      "publisher": "Official Google Blog",
+      "title": "Finding more high-quality sites in search",
+      "type": "official",
+      "published": "2011-02-24",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://developers.google.com/search/docs/appearance/ranking-systems-guide",
+      "publisher": "Google Search Central",
+      "title": "A guide to Google Search ranking systems",
+      "type": "official",
+      "published": null,
+      "accessed": "2026-10-08",
+      "quote": "Announced in 2011 and given the nickname of the \"Panda,\" it evolved and became part of our core ranking systems in 2015."
+    }
+  ],
+  "related": [
+    "2011-01-01-scraper-update",
+    "2011-04-11-panda-2-0"
+  ],
+  "tags": [
+    "content-farms"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

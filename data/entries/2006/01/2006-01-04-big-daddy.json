@@ -1,0 +1,76 @@
+{
+  "id": "2006-01-04-big-daddy",
+  "kind": "official_update",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "official",
+  "name": "Bigdaddy infrastructure update",
+  "aka": [
+    "Big Daddy"
+  ],
+  "summary": {
+    "en": "New crawling and indexing infrastructure that Google first exposed on two test data centers and then rolled out to all data centers in early 2006. Matt Cutts stressed it was neither an algorithm update nor a data refresh; it mainly changed the handling of canonical URLs, redirects and duplicate URLs, and some sites saw pages drop out of the index.",
+    "de": "Neue Crawling- und Indexierungs-Infrastruktur, die Google zunächst auf zwei Test-Rechenzentren zeigte und Anfang 2006 auf alle Rechenzentren ausrollte. Laut Matt Cutts war es weder ein Algorithmus-Update noch ein Daten-Refresh; geändert wurde vor allem der Umgang mit kanonischen URLs, Weiterleitungen und doppelten URLs, und manche Websites verloren Seiten aus dem Index."
+  },
+  "update_types": [
+    "infrastructure",
+    "indexing"
+  ],
+  "systems": [
+    "bigdaddy"
+  ],
+  "start": "2006-01-04",
+  "end": "2006-03-27",
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "share_of_queries": null
+  },
+  "impact": {
+    "score": 3,
+    "confidence": "low",
+    "basis": "ranking_volatility",
+    "notes": {
+      "en": "Infrastructure change rather than a ranking update, but it caused noticeable indexing and supplemental-index issues for many sites during the rollout.",
+      "de": "Eher Infrastruktur- als Ranking-Änderung, führte während des Rollouts aber bei vielen Websites zu spürbaren Problemen mit Indexierung und Supplemental Index."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.mattcutts.com/blog/bigdaddy/",
+      "publisher": "Matt Cutts (Google), mattcutts.com",
+      "title": "Feedback on Bigdaddy data center",
+      "type": "operator_rep",
+      "published": "2006-01-04",
+      "accessed": "2026-10-08",
+      "quote": "this is neither an update nor a data refresh; this is new infrastructure."
+    },
+    {
+      "url": "https://www.seroundtable.com/archives/003548.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Big Daddy Roll Out Complete",
+      "type": "news",
+      "published": "2006-03-27",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "tags": [
+    "historic"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

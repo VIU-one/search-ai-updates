@@ -1,0 +1,65 @@
+{
+  "id": "2025-01-16-le-chat-afp-partnership",
+  "kind": "official_update",
+  "engines": [
+    "le_chat"
+  ],
+  "confirmation": "official",
+  "name": "Mistral and AFP: news content in Le Chat",
+  "summary": {
+    "en": "Mistral signed a content agreement with Agence France-Presse that lets Le Chat draw on AFP's newswire output (about 2,300 stories a day in six languages, including German) when answering.",
+    "de": "Mistral schloss eine Content-Vereinbarung mit der Agence France-Presse: Le Chat kann für Antworten auf AFP-Meldungen zurückgreifen (rund 2.300 Meldungen täglich in sechs Sprachen, darunter Deutsch)."
+  },
+  "update_types": [
+    "retrieval_source"
+  ],
+  "start": "2025-01-16",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "ai_answers"
+    ],
+    "verticals": [
+      "news_publishing"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 1,
+    "confidence": "low",
+    "basis": "editorial",
+    "notes": {
+      "en": "Licensed wire content competes with publisher pages for news citations in Le Chat.",
+      "de": "Lizenzierte Agenturinhalte konkurrieren in Le Chat mit Verlagsseiten um News-Zitate."
+    },
+    "affected_verticals": [
+      "news_publishing"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://mistral.ai/news/mistral-afp",
+      "publisher": "Mistral AI",
+      "title": "Purr-fectly informed",
+      "type": "official",
+      "published": "2025-01-16",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "tags": [
+    "afp",
+    "news-licensing"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

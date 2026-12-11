@@ -1,0 +1,80 @@
+{
+  "id": "2024-07-09-pre-core-volatility",
+  "kind": "unconfirmed_update",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "unconfirmed",
+  "name": "Unconfirmed ranking volatility before the August 2024 core update (July–August 2024)",
+  "summary": {
+    "en": "From about 9 July until the August 2024 core update started, trackers showed repeated spikes (around 9, 18 and 23 July, 31 July–1 August, 6 August and 9–10 August 2024). Google had said a core update was coming in the following weeks but did not confirm any of these waves.",
+    "de": "Von etwa 9. Juli bis zum Start des August 2024 Core Updates zeigten Tracker wiederholt Ausschläge (um den 9., 18. und 23. Juli, 31. Juli–1. August, 6. August und 9./10. August 2024). Google hatte ein Core Update für die kommenden Wochen angekündigt, bestätigte aber keine dieser Wellen."
+  },
+  "update_types": [
+    "other"
+  ],
+  "start": "2024-07-09",
+  "end": "2024-08-14",
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 2,
+    "confidence": "medium",
+    "basis": "ranking_volatility",
+    "notes": {
+      "en": "A long series of moderate spikes across most trackers rather than one large event; possibly testing ahead of the core update.",
+      "de": "Eine lange Serie mittlerer Ausschläge in den meisten Trackern statt eines großen Ereignisses; möglicherweise Tests vor dem Core Update."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.seroundtable.com/ongoing-google-search-ranking-volatility-37804.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Ongoing Google Search Ranking Volatility For 2 Weeks",
+      "type": "news",
+      "published": "2024-07-29",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://www.seroundtable.com/google-search-ranking-volatility-bursting-37828.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Google Search Ranking Volatility Bursting At The Seams",
+      "type": "news",
+      "published": "2024-08-01",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://www.seroundtable.com/google-search-ranking-volatility-37851.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Google Search Ranking Volatility Heats Up After DOJ Monopoly Ruling",
+      "type": "news",
+      "published": "2024-08-06",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "related": [
+    "2024-08-15-august-2024-core-update"
+  ],
+  "tags": [
+    "seroundtable"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

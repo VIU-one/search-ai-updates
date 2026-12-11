@@ -1,0 +1,87 @@
+{
+  "id": "2026-01-27-yahoo-scout-launch",
+  "kind": "official_update",
+  "engines": [
+    "yahoo"
+  ],
+  "confirmation": "official",
+  "name": "Yahoo Scout AI answer engine (beta)",
+  "summary": {
+    "en": "Yahoo launched Yahoo Scout, an AI answer engine in beta for US users at scout.yahoo.com and in the Yahoo Search app, also integrated into Mail, News, Finance and Sports. It uses Anthropic's Claude as the main model and Microsoft Bing's grounding API for web sources, combined with Yahoo's own content. Scout left beta on November 10, 2026, when Yahoo made it part of its rebuilt search.",
+    "de": "Yahoo startete Yahoo Scout, eine KI-Antwortmaschine in der Beta für Nutzer in den USA unter scout.yahoo.com und in der Yahoo-Search-App, integriert auch in Mail, News, Finance und Sports. Als Hauptmodell dient Anthropics Claude, Webquellen kommen über Microsofts Bing-Grounding-API, ergänzt um eigene Yahoo-Inhalte. Am 10. November 2026 verließ Scout die Beta und wurde Teil der neu gebauten Yahoo-Suche."
+  },
+  "update_types": [
+    "ai_search",
+    "product_launch"
+  ],
+  "start": "2026-01-27",
+  "end": "2026-11-10",
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "ai_answers",
+      "web_search"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": [
+      "en"
+    ],
+    "regions": [
+      "US"
+    ]
+  },
+  "impact": {
+    "score": 1,
+    "confidence": "low",
+    "basis": "editorial",
+    "notes": {
+      "en": "New AI answer surface on a large US portal; citation and traffic effects not yet measured publicly.",
+      "de": "Neue KI-Antwortfläche auf einem großen US-Portal; Auswirkungen auf Zitierungen und Traffic noch nicht öffentlich gemessen."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.yahooinc.com/press/introducing-yahoo-scout-a-new-ai-answer-engine",
+      "publisher": "Yahoo Inc.",
+      "title": "Introducing Yahoo Scout, a new AI answer engine",
+      "type": "official",
+      "published": "2026-01-27",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://www.seroundtable.com/yahoo-scout-40813.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Yahoo! Scout - Yahoo's Official Return To Search With AI",
+      "type": "news",
+      "published": "2026-01-28",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://www.yahooinc.com/press/after-delivering-more-than-3-billion-answers-yahoo-scout-exits-beta-to-underpin-all-of-yahoo-search",
+      "publisher": "Yahoo Inc.",
+      "title": "After Delivering More Than 3 Billion Answers, Yahoo Scout Exits Beta to Underpin All of Yahoo Search",
+      "type": "official",
+      "published": "2026-11-10",
+      "accessed": "2026-12-08"
+    }
+  ],
+  "related": [
+    "2026-11-10-yahoo-pivot-search"
+  ],
+  "tags": [
+    "ai-answers",
+    "bing-grounding"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-12-08"
+  }
+}

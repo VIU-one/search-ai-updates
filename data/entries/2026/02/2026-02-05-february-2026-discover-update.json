@@ -1,0 +1,115 @@
+{
+  "id": "2026-02-05-february-2026-discover-update",
+  "kind": "official_update",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "official",
+  "name": "February 2026 Discover core update",
+  "aka": [
+    "February 2026 Discover update"
+  ],
+  "summary": {
+    "en": "The first core update Google labelled as Discover-only; it does not affect web search rankings. It aims to show more locally relevant content from sites in the user's country, less clickbait and sensationalism, and more in-depth, original content from sites with topic expertise. It launched for English-language users in the US, with other countries and languages to follow.",
+    "de": "Das erste Core Update, das Google ausschließlich für Discover auswies; Rankings in der Websuche sind nicht betroffen. Es soll mehr lokal relevante Inhalte von Websites aus dem Land des Nutzers, weniger Clickbait und Sensationsinhalte sowie mehr tiefgehende, originelle Inhalte von Websites mit Themenexpertise zeigen. Gestartet wurde es für englischsprachige Nutzer in den USA, weitere Länder und Sprachen sollen folgen."
+  },
+  "update_types": [
+    "discover",
+    "core"
+  ],
+  "start": "2026-02-05",
+  "start_time": "2026-02-05T17:00:00Z",
+  "end": "2026-02-27",
+  "end_time": "2026-02-27T10:00:00Z",
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "status_updates": [
+    {
+      "time": "2026-02-05T17:03:04Z",
+      "status": "SERVICE_INFORMATION",
+      "text": "Released the February 2026 Discover core update <https://developers.google.com/search/blog/2026/02/discover-core-update> for English language users in the US (will look to expand it to all countries and languages in the future). This update is designed to improve the quality of Discover overall. Our guidance about general core updates <https://developers.google.com/search/docs/appearance/core-updates> and Discover <https://developers.google.com/search/docs/appearance/google-discover> applies. The rollout may take up to 2 weeks to complete."
+    },
+    {
+      "time": "2026-02-27T10:02:36Z",
+      "status": "AVAILABLE",
+      "text": "The rollout was complete as of February 27, 2026."
+    }
+  ],
+  "scope": {
+    "surfaces": [
+      "discover"
+    ],
+    "verticals": [
+      "news_publishing"
+    ],
+    "languages": [
+      "en"
+    ],
+    "regions": [
+      "US"
+    ]
+  },
+  "impact": {
+    "score": 2,
+    "confidence": "medium",
+    "basis": "ranking_volatility",
+    "affected_verticals": [
+      "news_publishing"
+    ],
+    "notes": {
+      "en": "Limited to Discover in the US; early NewzDash data showed stronger local publishers and fewer domains in top slots, while some sites, especially non-US publishers, reported steep Discover drops.",
+      "de": "Auf Discover in den USA beschränkt; frühe NewzDash-Daten zeigten gestärkte lokale Publisher und weniger Domains in Top-Positionen, während manche Websites, vor allem nicht-US-Publisher, starke Discover-Verluste meldeten."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://status.search.google.com/incidents/mYbNTqV1ytDc2fA8hUz4",
+      "publisher": "Google Search Status Dashboard",
+      "title": "February 2026 Discover update",
+      "type": "official",
+      "published": "2026-02-05",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://developers.google.com/search/blog/2026/02/discover-core-update",
+      "publisher": "Google Search Central Blog",
+      "title": "Google's February 2026 Discover core update",
+      "type": "official",
+      "published": "2026-02-05",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://www.searchenginejournal.com/googles-discover-core-update-finishes-rolling-out/568413/",
+      "publisher": "Search Engine Journal",
+      "title": "Google's Discover core update finishes rolling out",
+      "type": "news",
+      "published": null,
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://www.seo-kreativ.de/en/blog/google-discover-core-update-february-2026-completed-what-the-newzdash-data-reveals/",
+      "publisher": "SEO-Kreativ",
+      "title": "Google Discover Core Update February 2026 Completed: What the NewzDash Data Reveals",
+      "type": "news",
+      "published": null,
+      "accessed": "2026-10-08"
+    }
+  ],
+  "status_incident": {
+    "provider": "google_search_status",
+    "id": "mYbNTqV1ytDc2fA8hUz4",
+    "url": "https://status.search.google.com/incidents/mYbNTqV1ytDc2fA8hUz4"
+  },
+  "tags": [
+    "discover"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

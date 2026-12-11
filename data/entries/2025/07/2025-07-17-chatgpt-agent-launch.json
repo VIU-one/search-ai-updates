@@ -1,0 +1,63 @@
+{
+  "id": "2025-07-17-chatgpt-agent-launch",
+  "kind": "official_update",
+  "engines": [
+    "chatgpt"
+  ],
+  "confirmation": "official",
+  "name": "ChatGPT agent",
+  "summary": {
+    "en": "OpenAI launched ChatGPT agent, which combines a visual browser, a text browser and other tools to carry out multi-step tasks on websites on the user's behalf. It rolled out to Pro, Plus and Team users.",
+    "de": "OpenAI startete ChatGPT agent, das einen visuellen Browser, einen Textbrowser und weitere Werkzeuge kombiniert, um mehrstufige Aufgaben auf Websites im Auftrag der Nutzer zu erledigen. Der Rollout erfolgte für Pro-, Plus- und Team-Nutzer."
+  },
+  "update_types": [
+    "product_launch"
+  ],
+  "start": "2025-07-17",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "ai_answers",
+      "ai_browser"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 1,
+    "confidence": "low",
+    "basis": "editorial",
+    "notes": {
+      "en": "Agentic visits to websites instead of human clicks; small volume, but relevant for how sites are accessed and measured.",
+      "de": "Agentische Website-Besuche statt menschlicher Klicks; geringes Volumen, aber relevant dafür, wie Websites genutzt und gemessen werden."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://openai.com/index/introducing-chatgpt-agent/",
+      "publisher": "OpenAI",
+      "title": "Introducing ChatGPT agent",
+      "type": "official",
+      "published": "2025-07-17",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "tags": [
+    "agent",
+    "agentic"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "id": "2013-10-04-penguin-2-1",
+  "kind": "official_update",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "official",
+  "name": "Penguin 2.1",
+  "aka": [
+    "Penguin 5"
+  ],
+  "summary": {
+    "en": "Update of the second-generation Penguin webspam algorithm, announced by Matt Cutts on Twitter. He said it affected about 1% of searches to a noticeable degree.",
+    "de": "Aktualisierung des Penguin-Webspam-Algorithmus der zweiten Generation, angekündigt von Matt Cutts auf Twitter. Spürbar betroffen war laut ihm etwa 1 % der Suchanfragen."
+  },
+  "update_types": [
+    "webspam_links",
+    "link_spam"
+  ],
+  "systems": [
+    "penguin"
+  ],
+  "start": "2013-10-04",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "share_of_queries": "~1% of searches"
+  },
+  "impact": {
+    "score": 3,
+    "confidence": "low",
+    "basis": "ranking_volatility",
+    "notes": {
+      "en": "Small share by Google's numbers, but many affected sites reported severe drops.",
+      "de": "Laut Google kleiner Anteil, doch viele betroffene Websites meldeten starke Einbrüche."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://twitter.com/mattcutts/status/386231794883780609",
+      "publisher": "Matt Cutts (Google) on Twitter",
+      "type": "operator_rep",
+      "published": "2013-10-04",
+      "accessed": "2026-10-08",
+      "quote": "Penguin 2.1 launching today. Affects ~1% of searches to a noticeable degree."
+    },
+    {
+      "url": "https://www.seroundtable.com/google-penguin-2-1-17474.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Google Unleashes Penguin 2.1",
+      "type": "news",
+      "published": "2013-10-04",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "related": [
+    "2013-05-22-penguin-2-0",
+    "2014-10-17-penguin-3-0"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "id": "2019-06-04-site-diversity-change",
+  "kind": "official_update",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "official",
+  "name": "Site diversity change",
+  "aka": [
+    "Diversity update"
+  ],
+  "summary": {
+    "en": "Google limited how many results from the same site usually appear in the top web results to two, treating subdomains generally as part of the root domain. It began on 4 June 2019 and was fully live on 6 June; Google stressed it was separate from the June 2019 core update and only concerned the main web listings, not features like Top Stories.",
+    "de": "Google begrenzte die Zahl der Ergebnisse derselben Website in den Top-Ergebnissen in der Regel auf zwei; Subdomains werden meist der Hauptdomain zugerechnet. Die Änderung begann am 4. Juni 2019 und war am 6. Juni vollständig live. Laut Google war sie unabhängig vom June 2019 Core Update und betraf nur die normalen Web-Ergebnisse, nicht Features wie Top Stories."
+  },
+  "update_types": [
+    "serp_features"
+  ],
+  "start": "2019-06-04",
+  "end": "2019-06-06",
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 1,
+    "confidence": "medium",
+    "basis": "ranking_volatility",
+    "notes": {
+      "en": "Analyses after the launch found only a marginal increase in domain diversity.",
+      "de": "Analysen nach dem Start fanden nur eine geringe Zunahme der Domain-Vielfalt."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://twitter.com/searchliaison/status/1136739064193998848",
+      "publisher": "Google SearchLiaison (X)",
+      "title": "Google SearchLiaison on the site diversity change",
+      "type": "official",
+      "published": "2019-06-06",
+      "accessed": "2026-10-08",
+      "quote": "This site diversity change means that you usually won't see more than two listings from the same site in our top results."
+    },
+    {
+      "url": "https://www.seroundtable.com/google-search-domain-diversity-update-27696.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Google Search Change Restricts Two Results From Same Domain For Most Search Results",
+      "type": "news",
+      "published": "2019-06-06",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://searchengineland.com/google-search-update-aims-to-show-more-diverse-results-from-different-domain-names-317934",
+      "publisher": "Search Engine Land",
+      "title": "Google search update aims to show more diverse results from different domain names",
+      "type": "news",
+      "published": "2019-06-06",
+      "accessed": "2026-10-09"
+    }
+  ],
+  "related": [
+    "2019-06-03-june-2019-core-update"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-09"
+  }
+}

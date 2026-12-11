@@ -1,0 +1,82 @@
+{
+  "id": "2016-11-10-unconfirmed-update",
+  "kind": "unconfirmed_update",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "unconfirmed",
+  "name": "Unconfirmed ranking update (November 2016)",
+  "summary": {
+    "en": "Around 10 November 2016 some trackers (MozCast, Accuranker, Algoroo) and webmaster forums showed a ranking update; around 18 November many reported that it was partly reversed. John Mueller said there was nothing to announce, while Gary Illyes answered \"most likely\" when asked whether there had been an update.",
+    "de": "Um den 10. November 2016 zeigten einige Tracker (MozCast, Accuranker, Algoroo) und Webmaster-Foren ein Ranking-Update; um den 18. November berichteten viele von einer teilweisen Umkehr. John Mueller sagte, es gebe nichts anzukündigen, Gary Illyes antwortete auf die Frage nach einem Update mit „most likely“."
+  },
+  "update_types": [
+    "core"
+  ],
+  "start": "2016-11-10",
+  "end": "2016-11-18",
+  "date_precision": "day",
+  "rollout_status": "unknown",
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 2,
+    "confidence": "low",
+    "basis": "ranking_volatility",
+    "notes": {
+      "en": "Mixed tracker readings and strong forum discussion, followed by an apparent reversal.",
+      "de": "Gemischte Tracker-Werte und viel Diskussion in Foren, gefolgt von einer scheinbaren Umkehr."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.seroundtable.com/google-search-update-22988.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Was There A Google Search Update On November 10th?",
+      "type": "news",
+      "published": "2016-11-14",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://www.seroundtable.com/google-nothing-announce-23002.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Google: Nothing To Announce For November 10th Search Algorithm Update",
+      "type": "news",
+      "published": "2016-11-16",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://twitter.com/methode/status/798163257894662144",
+      "publisher": "Gary Illyes, Google (X)",
+      "title": "Gary Illyes: most likely",
+      "type": "operator_rep",
+      "published": "2016-11-14",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://www.seroundtable.com/google-update-november-18-23024.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Google Update Reversed November 10th Update On November 18th",
+      "type": "news",
+      "published": "2016-11-21",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

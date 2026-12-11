@@ -1,0 +1,66 @@
+{
+  "id": "2005-01-18-nofollow-attribute",
+  "kind": "announcement",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "official",
+  "name": "rel=\"nofollow\" link attribute introduced",
+  "aka": [
+    "nofollow"
+  ],
+  "summary": {
+    "en": "Google introduced the rel=\"nofollow\" link attribute to fight comment spam: links marked with it would not pass ranking credit. Yahoo and MSN supported it at the same time, and blog software quickly added it to user-generated links.",
+    "de": "Google führte das Link-Attribut rel=\"nofollow\" gegen Kommentar-Spam ein: So markierte Links sollten keine Ranking-Signale weitergeben. Yahoo und MSN unterstützten es gleichzeitig, Blog-Software setzte es rasch für nutzergenerierte Links ein."
+  },
+  "update_types": [
+    "webspam_links"
+  ],
+  "start": "2005-01-18",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "forums_ugc"
+    ],
+    "share_of_queries": null
+  },
+  "impact": {
+    "score": 1,
+    "confidence": "low",
+    "basis": "editorial",
+    "notes": {
+      "en": "Long-term importance for link building was large, but it caused no immediate ranking shift.",
+      "de": "Langfristig sehr wichtig für den Linkaufbau, löste aber keine unmittelbare Ranking-Verschiebung aus."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://googleblog.blogspot.com/2005/01/preventing-comment-spam.html",
+      "publisher": "Official Google Blog",
+      "title": "Preventing comment spam",
+      "type": "official",
+      "published": "2005-01-18",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "related": [
+    "2009-06-15-pagerank-sculpting-nofollow"
+  ],
+  "tags": [
+    "historic"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

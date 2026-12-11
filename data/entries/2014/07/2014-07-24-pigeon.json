@@ -1,0 +1,82 @@
+{
+  "id": "2014-07-24-pigeon",
+  "kind": "official_update",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "official",
+  "name": "Local search algorithm update (Pigeon)",
+  "aka": [
+    "Pigeon"
+  ],
+  "summary": {
+    "en": "New local ranking algorithm, launched for US English results, that ties local results more closely to web search signals such as the general ranking signals, Knowledge Graph, spelling correction and synonyms, and improves distance and location ranking. Google confirmed it to Search Engine Land but gave no name; the industry called it Pigeon. It later expanded to other English locales.",
+    "de": "Neuer lokaler Ranking-Algorithmus für US-englische Ergebnisse, der lokale Ergebnisse enger an Signale der Websuche bindet (allgemeine Ranking-Signale, Knowledge Graph, Rechtschreibkorrektur, Synonyme) und Entfernung und Standort besser gewichtet. Google bestätigte ihn gegenüber Search Engine Land, nannte aber keinen Namen; in der Branche hieß er Pigeon. Später folgten weitere englischsprachige Länder."
+  },
+  "update_types": [
+    "local"
+  ],
+  "start": "2014-07-24",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "web_search",
+      "local_maps"
+    ],
+    "verticals": [
+      "local_business"
+    ],
+    "languages": [
+      "en"
+    ],
+    "regions": [
+      "US"
+    ],
+    "share_of_queries": null
+  },
+  "impact": {
+    "score": 3,
+    "confidence": "medium",
+    "basis": "ranking_volatility",
+    "affected_verticals": [
+      "local_business",
+      "travel"
+    ],
+    "notes": {
+      "en": "Clear shifts in local packs and a boost for directory sites in local results; no query share disclosed by Google.",
+      "de": "Deutliche Verschiebungen in Local Packs und Zugewinne für Verzeichnisse in lokalen Ergebnissen; Google nannte keinen Anteil betroffener Suchanfragen."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://searchengineland.com/google-makes-significant-changes-local-search-ranking-algorithm-197778",
+      "publisher": "Google (statement to Search Engine Land)",
+      "title": "Google \"Pigeon\" Updates Local Search Algorithm With Stronger Ties To Web Search Signal",
+      "type": "operator_rep",
+      "published": "2014-07-25",
+      "accessed": "2026-10-09"
+    },
+    {
+      "url": "https://www.seroundtable.com/google-local-search-algorithm-updated-18904.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Google Launches New Local Search Algorithm: SEOs Notice Significant Ranking Changes",
+      "type": "news",
+      "published": "2014-07-25",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "related": [
+    "2012-02-01-venice"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-09"
+  }
+}

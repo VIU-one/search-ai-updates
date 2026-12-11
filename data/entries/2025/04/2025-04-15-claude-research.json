@@ -1,0 +1,78 @@
+{
+  "id": "2025-04-15-claude-research",
+  "kind": "official_update",
+  "engines": [
+    "claude"
+  ],
+  "confirmation": "official",
+  "name": "Claude Research and Google Workspace integration",
+  "summary": {
+    "en": "Anthropic launched Research, which runs several connected web and workspace searches and returns a cited report, as an early beta for Max, Team and Enterprise plans in the US, Japan and Brazil. Web search was extended to Japan and Brazil at the same time.",
+    "de": "Anthropic startete Research, das mehrere verknüpfte Web- und Workspace-Suchen durchführt und einen Bericht mit Quellen liefert, als frühe Beta für Max-, Team- und Enterprise-Tarife in den USA, Japan und Brasilien. Gleichzeitig wurde die Websuche auf Japan und Brasilien ausgeweitet."
+  },
+  "update_types": [
+    "product_launch",
+    "retrieval_source"
+  ],
+  "start": "2025-04-15",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "ai_answers"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": [
+      "US",
+      "JP",
+      "BR"
+    ]
+  },
+  "impact": {
+    "score": 1,
+    "confidence": "low",
+    "basis": "editorial",
+    "notes": {
+      "en": "Research reports fetch and cite many pages per query, but the feature was limited to paid plans in three countries.",
+      "de": "Research-Berichte rufen pro Anfrage viele Seiten ab und zitieren sie, die Funktion war aber auf Bezahltarife in drei Ländern beschränkt."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://claude.com/blog/research",
+      "publisher": "Claude Blog (Anthropic)",
+      "title": "Claude takes research to new places",
+      "type": "official",
+      "published": "2025-04-15",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://www.maginative.com/article/anthropic-launches-research-beta-and-google-workspace-access-for-claude/",
+      "publisher": "Maginative",
+      "title": "Anthropic Launches Research Beta and Google Workspace Access for Claude",
+      "type": "news",
+      "published": "2025-04-15",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "related": [
+    "2025-03-20-claude-web-search"
+  ],
+  "tags": [
+    "deep-research",
+    "web-search"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

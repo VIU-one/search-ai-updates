@@ -1,0 +1,75 @@
+{
+  "id": "2020-06-18-unconfirmed-volatility",
+  "kind": "unconfirmed_update",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "unconfirmed",
+  "name": "Unconfirmed ranking volatility (June 2020)",
+  "aka": [
+    "Federal update"
+  ],
+  "summary": {
+    "en": "After smaller tremors earlier in the month, SEOs and most rank trackers reported strong movement around 18 June and again from 22–23 June 2020. Some observers saw government and official sites gaining (nicknamed the 'Federal update'), others suspected a partial reversal of May 2020 core update effects. Google confirmed nothing.",
+    "de": "Nach kleineren Ausschlägen zu Monatsbeginn meldeten SEOs und die meisten Rank-Tracker starke Bewegungen um den 18. Juni und erneut am 22./23. Juni 2020. Manche sahen Behörden- und offizielle Websites im Vorteil (Spitzname „Federal Update“), andere vermuteten eine teilweise Umkehr des May 2020 Core Updates. Google bestätigte nichts."
+  },
+  "update_types": [
+    "other"
+  ],
+  "start": "2020-06-18",
+  "end": "2020-06-25",
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 2,
+    "confidence": "low",
+    "basis": "ranking_volatility",
+    "notes": {
+      "en": "Several trackers spiked strongly, but interpretations of who won or lost were anecdotal.",
+      "de": "Mehrere Tracker schlugen stark aus, die Deutungen zu Gewinnern und Verlierern blieben aber anekdotisch."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.seroundtable.com/big-google-search-ranking-algorithm-update-29662.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "A Big Google Search Ranking Algorithm Update Happening Now?",
+      "type": "news",
+      "published": "2020-06-23",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://www.seroundtable.com/july-2020-google-webmaster-report-29714.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "July 2020 Google Webmaster Report",
+      "type": "news",
+      "published": "2020-07-02",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "related": [
+    "2020-05-04-may-2020-core-update"
+  ],
+  "tags": [
+    "seroundtable"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

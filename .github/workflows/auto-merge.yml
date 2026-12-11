@@ -1,0 +1,73 @@
+# Trusted context: runs code from main only. Downloads the PR's files as DATA via the API
+# (scripts/pr_guard.py) and merges automatically if the policy in CONTRIBUTING.md is met.
+name: Auto-merge community entries
+on:
+  workflow_run:
+    workflows: [Validate]
+    types: [completed]
+permissions:
+  contents: write
+  pull-requests: write
+  issues: write
+  actions: read
+concurrency: { group: auto-merge, cancel-in-progress: false }
+jobs:
+  guard:
+    if: github.event.workflow_run.event == 'pull_request'
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      GITHUB_REPOSITORY: ${{ github.repository }}
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: main }
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - uses: actions/download-artifact@v4
+        with:
+          name: pr-number
+          run-id: ${{ github.event.workflow_run.id }}
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+      - name: Read PR number (untrusted artifact -> must be an integer)
+        id: pr
+        run: |
+          n=$(tr -cd '0-9' < pr-number.txt)
+          test -n "$n"
+          echo "number=$n" >> "$GITHUB_OUTPUT"
+      - name: Check policy
+        id: guard
+        if: github.event.workflow_run.conclusion == 'success'
+        run: |
+          set +e
+          python3 scripts/pr_guard.py ${{ steps.pr.outputs.number }} > report.md
+          echo "code=$?" >> "$GITHUB_OUTPUT"
+          cat report.md
+      - name: Validation failed in PR
+        if: github.event.workflow_run.conclusion != 'success'
+        run: |
+          gh pr edit ${{ steps.pr.outputs.number }} --add-label invalid
+          gh pr comment ${{ steps.pr.outputs.number }} --body "❌ Validation failed — see the *Validate* check for details (\`python3 scripts/build.py --check\` locally)."
+      - name: Comment
+        if: steps.guard.outcome == 'success'
+        run: gh pr comment ${{ steps.pr.outputs.number }} --body-file report.md
+      - name: Needs review
+        if: steps.guard.outputs.code == '2'
+        run: gh pr edit ${{ steps.pr.outputs.number }} --add-label needs-review
+      - name: Invalid
+        if: steps.guard.outputs.code == '1'
+        run: gh pr edit ${{ steps.pr.outputs.number }} --add-label invalid
+      - name: Merge
+        if: steps.guard.outputs.code == '0'
+        run: |
+          gh pr edit ${{ steps.pr.outputs.number }} --add-label auto-merged
+          gh pr merge ${{ steps.pr.outputs.number }} --squash \
+            --match-head-commit ${{ github.event.workflow_run.head_sha }}
+      # Merges made with GITHUB_TOKEN do not trigger other workflows -> rebuild dist/ here.
+      - name: Rebuild dist
+        if: steps.guard.outputs.code == '0'
+        run: |
+          git fetch origin main && git reset --hard origin/main
+          python3 scripts/build.py
+          git config user.name "searchviu-bot"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add dist && git diff --cached --quiet || (git commit -m "Rebuild dist after #${{ steps.pr.outputs.number }}" && git push)

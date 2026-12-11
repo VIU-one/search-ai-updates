@@ -1,0 +1,75 @@
+{
+  "id": "2024-12-17-bing-llm-slm-models",
+  "kind": "announcement",
+  "engines": [
+    "bing"
+  ],
+  "confirmation": "official",
+  "name": "Bing moves to LLM/SLM models with TensorRT-LLM",
+  "summary": {
+    "en": "Microsoft said Bing search now combines large and small language models, with small models trained for about 100 times the throughput of LLMs, and uses NVIDIA TensorRT-LLM to cut latency and cost. The main beneficiary named was Deep Search, which uses the small models at runtime to pick web results.",
+    "de": "Microsoft erklärte, die Bing-Suche kombiniere nun große und kleine Sprachmodelle; die kleinen Modelle erreichen etwa den 100-fachen Durchsatz von LLMs, und NVIDIA TensorRT-LLM senkt Latenz und Kosten. Als Hauptnutznießer wurde Deep Search genannt, das die kleinen Modelle zur Laufzeit für die Auswahl der Web-Ergebnisse nutzt."
+  },
+  "update_types": [
+    "infrastructure",
+    "query_understanding"
+  ],
+  "start": "2024-12-17",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": null,
+    "confidence": "low",
+    "basis": "editorial",
+    "notes": {
+      "en": "Infrastructure announcement; no measurable ranking shift reported.",
+      "de": "Infrastruktur-Ankündigung; keine messbare Ranking-Verschiebung berichtet."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://blogs.bing.com/search-quality-insights/December-2024/Bing-s-Transition-to-LLM-SLM-Models-Optimizing-Search-with-TensorRT-LLM",
+      "publisher": "Bing Search Quality Insights",
+      "title": "Bing’s Transition to LLM/SLM Models: Optimizing Search with TensorRT-LLM",
+      "type": "official",
+      "published": "2024-12-17",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://searchengineland.com/bing-search-gets-faster-more-accurate-and-efficient-through-slm-models-and-tensorrt-llm-449427",
+      "publisher": "Search Engine Land",
+      "title": "Bing Search gets faster, more accurate and efficient through SLM models and TensorRT-LLM",
+      "type": "news",
+      "published": "2024-12-17",
+      "accessed": "2026-10-09"
+    }
+  ],
+  "related": [
+    "2023-12-05-bing-deep-search"
+  ],
+  "tags": [
+    "slm",
+    "llm",
+    "deep-search"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-09"
+  }
+}

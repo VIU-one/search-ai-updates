@@ -1,0 +1,81 @@
+{
+  "id": "2019-11-07-november-2019-updates",
+  "kind": "unconfirmed_update",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "confirmed_later",
+  "name": "November 2019 ranking updates",
+  "summary": {
+    "en": "From around 7–8 November 2019 many site owners reported traffic swings of 30–50%, although most rank trackers showed little. On 12 November Google said it had released several routine updates the previous week, but did not name them or give guidance.",
+    "de": "Ab etwa dem 7./8. November 2019 meldeten viele Website-Betreiber Traffic-Schwankungen von 30–50 %, während die meisten Rank-Tracker wenig zeigten. Am 12. November erklärte Google, in der Vorwoche mehrere routinemäßige Updates ausgerollt zu haben, ohne sie zu benennen oder Hinweise zu geben."
+  },
+  "update_types": [
+    "other"
+  ],
+  "start": "2019-11-07",
+  "end": "2019-11-12",
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 2,
+    "confidence": "low",
+    "basis": "ranking_volatility",
+    "notes": {
+      "en": "Strong community reports of losses but weak tracker signals; Google acknowledged several updates without describing them.",
+      "de": "Deutliche Berichte über Verluste aus der Community, aber schwache Tracker-Signale; Google räumte mehrere Updates ein, ohne sie zu beschreiben."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://twitter.com/searchliaison/status/1194365014703923200",
+      "publisher": "Google SearchLiaison (X)",
+      "title": "Google SearchLiaison on updates in early November 2019",
+      "type": "official",
+      "published": "2019-11-12",
+      "accessed": "2026-10-08",
+      "quote": "Some have asked if we had an update to Google Search last week. We did, actually several updates"
+    },
+    {
+      "url": "https://www.seroundtable.com/google-search-algorithm-ranking-update-november-8-28512.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Unconfirmed Google Search Algorithm Ranking Update November 8th",
+      "type": "news",
+      "published": "2019-11-11",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://www.seroundtable.com/google-confirmed-search-algorithm-update-28528.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Google Confirmed Search Algorithm Update Rolled Out; Here Is What We Know",
+      "type": "news",
+      "published": "2019-11-13",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "related": [
+    "2019-11-01-november-2019-local-search-update"
+  ],
+  "tags": [
+    "seroundtable"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

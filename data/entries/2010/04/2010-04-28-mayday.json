@@ -1,0 +1,82 @@
+{
+  "id": "2010-04-28-mayday",
+  "kind": "official_update",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "confirmed_later",
+  "name": "May Day update",
+  "aka": [
+    "Mayday",
+    "May Day"
+  ],
+  "summary": {
+    "en": "Algorithm change between late April and early May 2010 that mainly reduced long-tail traffic for large sites with many thin item pages. Matt Cutts confirmed it was a ranking change aimed at surfacing higher-quality sites for long-tail queries, unrelated to Caffeine, and said it would not be rolled back.",
+    "de": "Algorithmus-Änderung zwischen Ende April und Anfang Mai 2010, die vor allem den Longtail-Traffic großer Websites mit vielen dünnen Artikel- bzw. Produktseiten reduzierte. Matt Cutts bestätigte eine Ranking-Änderung, die für Longtail-Suchen hochwertigere Seiten nach oben bringen sollte, unabhängig von Caffeine, und kündigte an, sie nicht zurückzunehmen."
+  },
+  "update_types": [
+    "content_quality"
+  ],
+  "start": "2010-04-28",
+  "end": "2010-05-03",
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "share_of_queries": null
+  },
+  "impact": {
+    "score": 3,
+    "confidence": "low",
+    "basis": "ranking_volatility",
+    "affected_verticals": [
+      "ecommerce"
+    ],
+    "notes": {
+      "en": "Strong forum reaction and clear traffic losses for large e-commerce and listing sites; Google framed it as a long-tail quality change.",
+      "de": "Starke Reaktionen in Foren und deutliche Traffic-Verluste bei großen E-Commerce- und Verzeichnis-Websites; Google beschrieb es als Qualitätsänderung im Longtail."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.youtube.com/watch?v=WJ6CtBmaIQM",
+      "publisher": "Google Search Central (YouTube)",
+      "title": "Can you give us an update on rankings for long-tail searches?",
+      "type": "operator_rep",
+      "published": null,
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://developers.google.com/search/blog/2010/06/caffeine-oder-mayday-anderungen-bei-den?hl=de",
+      "publisher": "Google Search Central Blog (German)",
+      "title": "Caffeine oder Mayday? Änderungen bei den Long-Tail-Suchergebnissen",
+      "type": "official",
+      "published": "2010-06-28",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://www.seroundtable.com/archives/022289.html",
+      "publisher": "Search Engine Roundtable",
+      "type": "news",
+      "published": "2010-05-28",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "related": [
+    "2010-06-08-caffeine"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

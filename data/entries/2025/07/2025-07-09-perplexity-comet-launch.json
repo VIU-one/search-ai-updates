@@ -1,0 +1,73 @@
+{
+  "id": "2025-07-09-perplexity-comet-launch",
+  "kind": "official_update",
+  "engines": [
+    "perplexity"
+  ],
+  "confirmation": "official",
+  "name": "Perplexity Comet browser launch",
+  "summary": {
+    "en": "Perplexity released Comet, a Chromium-based browser with Perplexity as default search engine and a built-in assistant that can summarise pages and carry out tasks. Access was initially limited to Perplexity Max subscribers and invitees.",
+    "de": "Perplexity veröffentlichte Comet, einen Chromium-basierten Browser mit Perplexity als Standardsuchmaschine und integriertem Assistenten, der Seiten zusammenfasst und Aufgaben erledigt. Zunächst nur für Max-Abonnenten und per Einladung verfügbar."
+  },
+  "update_types": [
+    "product_launch"
+  ],
+  "start": "2025-07-09",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "ai_browser"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 1,
+    "confidence": "low",
+    "basis": "editorial",
+    "notes": {
+      "en": "Small user base at launch; relevant as a new source of agent traffic and as another default-search placement for Perplexity.",
+      "de": "Zum Start kleine Nutzerbasis; relevant als neue Quelle für Agenten-Traffic und als weitere Standardsuche für Perplexity."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.perplexity.ai/hub/blog/introducing-comet",
+      "publisher": "Perplexity Blog",
+      "title": "Introducing Comet",
+      "type": "official",
+      "published": "2025-07-09",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://www.heise.de/en/news/Perplexity-s-own-browser-Comet-with-integrated-AI-agents-now-available-10481861.html",
+      "publisher": "heise online",
+      "title": "Perplexity's own browser \"Comet\" with integrated AI agents now available",
+      "type": "news",
+      "published": "2025-07-10",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "related": [
+    "2025-10-02-perplexity-comet-free"
+  ],
+  "tags": [
+    "comet",
+    "ai-browser"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "id": "2020-10-01-bing-crawler-dns-issue",
+  "kind": "official_incident",
+  "engines": [
+    "bing"
+  ],
+  "confirmation": "confirmed_later",
+  "name": "Bing crawling and indexing issue (October 2020)",
+  "summary": {
+    "en": "In October 2020 many site owners, often on Cloudflare, reported pages dropping out of Bing or not being indexed. Microsoft's Fabrice Canel confirmed that part of Bing's crawler had DNS resolution problems and had crawled from unusual IPs for a few days.",
+    "de": "Im Oktober 2020 meldeten viele Website-Betreiber, häufig mit Cloudflare, dass Seiten aus Bing verschwanden oder nicht indexiert wurden. Microsofts Fabrice Canel bestätigte, dass ein Teil des Bing-Crawlers DNS-Auflösungsprobleme hatte und einige Tage von ungewöhnlichen IPs aus crawlte."
+  },
+  "update_types": [
+    "crawling",
+    "indexing"
+  ],
+  "start": "2020-10-01",
+  "end": "2020-10-27",
+  "date_precision": "month",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 2,
+    "confidence": "low",
+    "basis": "editorial",
+    "notes": {
+      "en": "Deindexing reports from many sites, concentrated on Cloudflare-hosted domains; temporary.",
+      "de": "Deindexierungsberichte vieler Websites, gehäuft bei Cloudflare-gehosteten Domains; vorübergehend."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.seroundtable.com/microsoft-bing-search-having-indexing-issues-30331.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Microsoft Bing May Be Having Search Indexing Issues",
+      "type": "operator_rep",
+      "published": "2020-10-27",
+      "accessed": "2026-10-08",
+      "quote": "we were crawling outside of usual IPs for few days — Fabrice Canel (Microsoft)"
+    }
+  ],
+  "tags": [
+    "bingbot",
+    "dns",
+    "cloudflare"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

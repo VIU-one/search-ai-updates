@@ -1,0 +1,99 @@
+{
+  "id": "2024-06-20-june-2024-spam-update",
+  "kind": "official_update",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "official",
+  "name": "June 2024 spam update",
+  "summary": {
+    "en": "A broad, global spam update that rolled out over seven days. Google clarified that it was neither a link spam update nor the algorithmic enforcement of the site reputation abuse policy, which at that time was handled only by manual actions.",
+    "de": "Ein breites, globales Spam Update mit siebentägigem Rollout. Google stellte klar, dass es weder ein Link-Spam-Update noch die algorithmische Durchsetzung der Site-Reputation-Abuse-Richtlinie war, die damals nur über manuelle Maßnahmen erfolgte."
+  },
+  "update_types": [
+    "spam"
+  ],
+  "systems": [
+    "spambrain"
+  ],
+  "start": "2024-06-20",
+  "start_time": "2024-06-20T15:12:00Z",
+  "end": "2024-06-27",
+  "end_time": "2024-06-27T16:11:00Z",
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "status_updates": [
+    {
+      "time": "2024-06-20T15:13:00Z",
+      "status": "Informational",
+      "text": "Released the June 2024 spam update <https://developers.google.com/search/updates/spam-updates>. The rollout may take up to 1 week to complete."
+    },
+    {
+      "time": "2024-06-27T16:10:00Z",
+      "status": "Available",
+      "text": "The rollout was complete as of June 27, 2024."
+    }
+  ],
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 2,
+    "confidence": "medium",
+    "basis": "ranking_volatility",
+    "affected_verticals": [
+      "ai_generated_content"
+    ],
+    "notes": {
+      "en": "Noticeable movement for sites violating spam policies, but no broad reshuffle comparable to a core update.",
+      "de": "Spürbare Bewegungen bei Websites mit Richtlinienverstößen, aber keine breite Umwälzung wie bei einem Core Update."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://status.search.google.com/incidents/QdUeCQx3LRVbzQ3E7FiD",
+      "publisher": "Google Search Status Dashboard",
+      "title": "June 2024 spam update",
+      "type": "official",
+      "published": "2024-06-20",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://developers.google.com/search/updates/spam-updates",
+      "publisher": "Google Search Central",
+      "title": "Google Search spam updates",
+      "type": "official",
+      "published": null,
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://searchengineland.com/google-june-2024-spam-update-done-rolling-out-443504",
+      "publisher": "Search Engine Land",
+      "title": "Google June 2024 spam update done rolling out",
+      "type": "news",
+      "published": "2024-06-27",
+      "accessed": "2026-10-09"
+    }
+  ],
+  "status_incident": {
+    "provider": "google_search_status",
+    "id": "QdUeCQx3LRVbzQ3E7FiD",
+    "url": "https://status.search.google.com/incidents/QdUeCQx3LRVbzQ3E7FiD"
+  },
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-09"
+  }
+}

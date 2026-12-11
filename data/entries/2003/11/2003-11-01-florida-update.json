@@ -1,0 +1,85 @@
+{
+  "id": "2003-11-01-florida-update",
+  "kind": "official_update",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "confirmed_later",
+  "name": "Florida update",
+  "aka": [
+    "Florida"
+  ],
+  "summary": {
+    "en": "Large ranking change in November 2003, shortly before the holiday shopping season, that removed many long-established pages from top positions, especially commercial sites relying on keyword-heavy on-page optimisation and manipulative linking. Google never named it; the name comes from a WebmasterWorld thread, but Google's VP of Engineering publicly defended the change as a quality improvement.",
+    "de": "Große Ranking-Änderung im November 2003 kurz vor dem Weihnachtsgeschäft, durch die viele lange gut platzierte Seiten abstürzten, vor allem kommerzielle Websites mit Keyword-lastiger Onpage-Optimierung und manipulativen Links. Google hat das Update nie selbst benannt (der Name stammt aus einem WebmasterWorld-Thread), der damalige VP of Engineering verteidigte die Änderung aber öffentlich als Qualitätsverbesserung."
+  },
+  "update_types": [
+    "spam",
+    "webspam_links"
+  ],
+  "start": "2003-11-01",
+  "end": null,
+  "date_precision": "month",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "ecommerce",
+      "affiliate"
+    ],
+    "languages": [
+      "en"
+    ],
+    "share_of_queries": null
+  },
+  "impact": {
+    "score": 5,
+    "confidence": "low",
+    "basis": "ranking_volatility",
+    "affected_verticals": [
+      "ecommerce",
+      "affiliate"
+    ],
+    "notes": {
+      "en": "Widely regarded as the first Google update that wiped out entire commercial niches overnight; reconstructed from contemporary forum and press coverage, no tracker data exists.",
+      "de": "Gilt als erstes Google-Update, das ganze kommerzielle Nischen über Nacht umkrempelte; Bewertung beruht auf zeitgenössischen Foren- und Presseberichten, Tracker-Daten gibt es nicht."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.seroundtable.com/archives/000003.html",
+      "publisher": "Google (Wayne Rosing, VP Engineering), quoted by Forbes via Search Engine Roundtable",
+      "title": "Forbes Quotes Google's Rosing on Florida Update",
+      "type": "operator_rep",
+      "published": "2003-12-03",
+      "accessed": "2026-10-08",
+      "quote": "shows there was a significant quality improvement for our users"
+    },
+    {
+      "url": "https://www.seroundtable.com/archives/015692.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "The Guardian Says the Google Florida Update Happened in 2004, Not 2003",
+      "type": "news",
+      "published": null,
+      "accessed": "2026-10-08"
+    }
+  ],
+  "related": [
+    "2004-01-23-austin-update",
+    "2003-11-01-word-stemming"
+  ],
+  "tags": [
+    "historic"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

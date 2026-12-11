@@ -1,0 +1,76 @@
+{
+  "id": "2015-07-18-panda-4-2",
+  "kind": "official_update",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "official",
+  "name": "Panda 4.2",
+  "aka": [
+    "Panda 4.2",
+    "Panda 29"
+  ],
+  "summary": {
+    "en": "Panda data refresh that began around 18 July 2015, about ten months after the previous one. Google's Gary Illyes said it would take months to complete because of technical reasons, affected 2-3% of queries and was rolling out globally.",
+    "de": "Panda-Daten-Refresh, der um den 18. Juli 2015 begann, rund zehn Monate nach dem vorherigen. Laut Googles Gary Illyes sollte der Rollout aus technischen Gründen Monate dauern; betroffen waren 2–3 % der Suchanfragen, ausgerollt wurde weltweit."
+  },
+  "update_types": [
+    "content_quality"
+  ],
+  "systems": [
+    "panda"
+  ],
+  "start": "2015-07-18",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "regions": "global",
+    "share_of_queries": "2-3% of queries"
+  },
+  "impact": {
+    "score": 1,
+    "confidence": "low",
+    "basis": "ranking_volatility",
+    "notes": {
+      "en": "The very slow rollout spread the effect over months, so trackers showed little concentrated volatility.",
+      "de": "Durch den sehr langsamen Rollout verteilte sich die Wirkung über Monate, Tracker zeigten kaum gebündelte Volatilität."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://twitter.com/methode/status/624561137003053056",
+      "publisher": "Gary Illyes (Google) on Twitter",
+      "type": "operator_rep",
+      "published": "2015-07-24",
+      "accessed": "2026-10-08",
+      "quote": "Yes, last weekend we began rolling out a Panda refresh that will take a few months to complete. It affects 2-3% of the queries."
+    },
+    {
+      "url": "https://www.seroundtable.com/google-panda-42-release-20640.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Google Releases Panda 4.2 & You Didn't Notice",
+      "type": "news",
+      "published": "2015-07-23",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "related": [
+    "2014-09-25-panda-4-1"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "id": "2026-08-13-chatgpt-sources-less-visible",
+  "kind": "observation",
+  "engines": [
+    "chatgpt"
+  ],
+  "confirmation": "unconfirmed",
+  "name": "ChatGPT sources button moved into menu",
+  "summary": {
+    "en": "Glenn Gabe noticed that ChatGPT sometimes no longer shows the visible 'Sources' button below answers; the source list can then only be opened via the overflow menu. It was unclear whether this was a test or a rollout.",
+    "de": "Glenn Gabe bemerkte, dass ChatGPT unter Antworten teils keinen sichtbaren „Quellen“-Button mehr zeigt; die Quellenliste ist dann nur noch über das Drei-Punkte-Menü erreichbar. Unklar war, ob es sich um einen Test oder einen Rollout handelte."
+  },
+  "update_types": [
+    "citation_behavior"
+  ],
+  "start": "2026-08-13",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "unknown",
+  "scope": {
+    "surfaces": [
+      "ai_answers"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 1,
+    "confidence": "low",
+    "basis": "editorial",
+    "notes": {
+      "en": "Hiding the sources panel likely reduces clicks on cited sites; no measurements yet.",
+      "de": "Das Verstecken der Quellenleiste dürfte Klicks auf zitierte Websites reduzieren; noch keine Messungen."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.seroundtable.com/openai-chatgpt-sources-less-visible-41864.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "OpenAI Makes ChatGPT Sources Less Visible",
+      "type": "news",
+      "published": "2026-08-13",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "tags": [
+    "citations",
+    "ui-test"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

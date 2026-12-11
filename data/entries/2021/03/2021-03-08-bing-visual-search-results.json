@@ -1,0 +1,70 @@
+{
+  "id": "2021-03-08-bing-visual-search-results",
+  "kind": "official_update",
+  "engines": [
+    "bing"
+  ],
+  "confirmation": "official",
+  "name": "Bing visually rich search results (March 2021)",
+  "summary": {
+    "en": "Bing rolled out more visual result layouts: aggregated recipe answers with expandable cards, visual idea grids for DIY and home queries, infographic-style overviews for broad topics and richer local and list answers. More information is answered directly on the results page.",
+    "de": "Bing führte visuellere Ergebnis-Layouts ein: aggregierte Rezept-Antworten mit aufklappbaren Karten, visuelle Ideen-Raster für DIY- und Wohn-Suchen, infografikartige Übersichten zu breiten Themen sowie reichhaltigere lokale und Listen-Antworten. Mehr Informationen werden direkt auf der Ergebnisseite beantwortet."
+  },
+  "update_types": [
+    "serp_features"
+  ],
+  "start": "2021-03-08",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "web_search",
+      "images"
+    ],
+    "verticals": [
+      "food_recipes"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 1,
+    "confidence": "low",
+    "basis": "editorial",
+    "notes": {
+      "en": "More answers on the SERP for recipe and topic queries may reduce clicks for some publishers.",
+      "de": "Mehr Antworten auf der SERP bei Rezept- und Themen-Suchen können Klicks für manche Publisher reduzieren."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://blogs.bing.com/search/2021_03/Microsoft-Bing-delivers-more-visually-immersive-experiences-that-save-you-time",
+      "publisher": "Microsoft Bing Blogs",
+      "title": "Microsoft Bing delivers more visually immersive experiences that save you time",
+      "type": "official",
+      "published": "2021-03-08",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://www.seroundtable.com/microsoft-bing-search-updates-get-more-visual-31041.html",
+      "publisher": "Search Engine Roundtable",
+      "type": "news",
+      "published": "2021-03-09",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "tags": [
+    "serp-design",
+    "recipes"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

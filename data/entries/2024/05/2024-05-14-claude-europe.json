@@ -1,0 +1,64 @@
+{
+  "id": "2024-05-14-claude-europe",
+  "kind": "official_update",
+  "engines": [
+    "claude"
+  ],
+  "confirmation": "official",
+  "name": "Claude available in Europe",
+  "summary": {
+    "en": "Anthropic launched claude.ai, the Claude iOS app and the Team plan across Europe, including the EU. The assistant was offered with the Claude 3 model family and support for major European languages such as German and French.",
+    "de": "Anthropic brachte claude.ai, die Claude-iOS-App und den Team-Tarif nach Europa, einschließlich der EU. Angeboten wurde die Claude-3-Modellfamilie mit Unterstützung großer europäischer Sprachen wie Deutsch und Französisch."
+  },
+  "update_types": [
+    "market_launch"
+  ],
+  "start": "2024-05-14",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "ai_answers"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": [
+      "EU"
+    ]
+  },
+  "impact": {
+    "score": 0,
+    "confidence": "medium",
+    "basis": "editorial",
+    "notes": {
+      "en": "Claude still had no web search at that time, so the EU launch did not create referral traffic yet.",
+      "de": "Claude hatte zu diesem Zeitpunkt noch keine Websuche; der EU-Start erzeugte daher noch keinen Referral-Traffic."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.anthropic.com/news/claude-europe",
+      "publisher": "Anthropic",
+      "title": "Claude is now available in Europe",
+      "type": "official",
+      "published": "2024-05-14",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "tags": [
+    "europe",
+    "eu"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

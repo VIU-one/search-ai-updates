@@ -1,0 +1,61 @@
+{
+  "id": "2021-05-13-unconfirmed-update",
+  "kind": "unconfirmed_update",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "unconfirmed",
+  "name": "Unconfirmed ranking update (May 2021)",
+  "summary": {
+    "en": "After several weekend updates in spring 2021, SEOs and automated trackers reported a mid-week update on 13 May 2021 that continued through the following weekend, with Semrush Sensor showing very high readings. Google did not confirm it; the page experience update was still a month away.",
+    "de": "Nach mehreren Wochenend-Updates im Frühjahr 2021 meldeten SEOs und Tracker ein Update ab Mittwoch, dem 13. Mai 2021, das sich übers folgende Wochenende fortsetzte; der Semrush Sensor zeigte sehr hohe Werte. Google bestätigte es nicht; das Page Experience Update stand noch einen Monat bevor."
+  },
+  "update_types": [
+    "other"
+  ],
+  "start": "2021-05-13",
+  "end": "2021-05-16",
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 2,
+    "confidence": "low",
+    "basis": "ranking_volatility",
+    "notes": {
+      "en": "Several trackers spiked strongly and forum chatter was high, but no broad pattern was documented.",
+      "de": "Mehrere Tracker schlugen stark aus und die Forendiskussion war rege, ein breites Muster wurde aber nicht dokumentiert."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.seroundtable.com/google-search-ranking-algorithm-update-31435.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Mid-May Google Search Ranking Algorithm Update Continues",
+      "type": "news",
+      "published": "2021-05-16",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "tags": [
+    "seroundtable"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

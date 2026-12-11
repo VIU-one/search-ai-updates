@@ -1,0 +1,61 @@
+{
+  "id": "2011-06-07-authorship-markup",
+  "kind": "announcement",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "official",
+  "name": "Authorship markup (rel=author)",
+  "aka": [
+    "Google Authorship",
+    "rel=author"
+  ],
+  "summary": {
+    "en": "Google began supporting authorship markup with rel=\"author\", linking content to an author page and later to a Google+ profile. Google used it to show author information, and soon author photos, next to search results.",
+    "de": "Google unterstützte ab jetzt Autoren-Auszeichnung mit rel=\"author\", die Inhalte mit einer Autorenseite und später mit einem Google+-Profil verknüpfte. Google zeigte damit Autoreninformationen und bald auch Autorenfotos neben Suchergebnissen."
+  },
+  "update_types": [
+    "serp_features"
+  ],
+  "start": "2011-06-07",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "share_of_queries": null
+  },
+  "impact": {
+    "score": 1,
+    "confidence": "low",
+    "basis": "editorial",
+    "notes": {
+      "en": "Author snippets could raise click-through rates; no ranking change was announced.",
+      "de": "Autoren-Snippets konnten die Klickrate erhöhen; eine Ranking-Änderung wurde nicht angekündigt."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://developers.google.com/search/blog/2011/06/authorship-markup-and-web-search",
+      "publisher": "Google Search Central Blog (Webmaster Central)",
+      "title": "Authorship markup and web search",
+      "type": "official",
+      "published": "2011-06-07",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

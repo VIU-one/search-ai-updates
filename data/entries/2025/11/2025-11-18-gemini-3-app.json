@@ -1,0 +1,74 @@
+{
+  "id": "2025-11-18-gemini-3-app",
+  "kind": "official_update",
+  "engines": [
+    "gemini"
+  ],
+  "confirmation": "official",
+  "name": "Gemini 3 arrives in the Gemini app",
+  "summary": {
+    "en": "Google released Gemini 3 and rolled Gemini 3 Pro out globally in the Gemini app (as \"Thinking\" in the model picker) on launch day, together with generative interfaces (visual layout, dynamic view), an app redesign and Gemini Agent for US Ultra subscribers. Gemini 3 also came to AI Mode in Search on the same day.",
+    "de": "Google veröffentlichte Gemini 3 und stellte Gemini 3 Pro am selben Tag weltweit in der Gemini-App bereit (als „Thinking“ in der Modellauswahl), zusammen mit generativen Oberflächen (Visual Layout, Dynamic View), einem neuen App-Design und Gemini Agent für Ultra-Abonnenten in den USA. Gemini 3 kam am selben Tag auch in den AI Mode der Suche."
+  },
+  "update_types": [
+    "model_release"
+  ],
+  "start": "2025-11-18",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "ai_answers"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 2,
+    "confidence": "medium",
+    "basis": "referral_traffic",
+    "notes": {
+      "en": "Usage of Gemini grew strongly around the Gemini 3 launch, and referral studies show Gemini traffic to websites jumping in the following months.",
+      "de": "Die Nutzung von Gemini wuchs rund um den Launch von Gemini 3 stark; Referral-Studien zeigen in den Folgemonaten einen deutlichen Anstieg des Gemini-Traffics auf Websites."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://blog.google/products/gemini/gemini-3-gemini-app/",
+      "publisher": "The Keyword (Google blog)",
+      "title": "Gemini 3 brings upgraded smarts and new capabilities to the Gemini app",
+      "type": "official",
+      "published": "2025-11-18",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://gemini.google/release-notes/",
+      "publisher": "Gemini Apps release notes",
+      "title": "Gemini Apps' release updates & improvements",
+      "type": "official",
+      "published": null,
+      "accessed": "2026-10-08"
+    }
+  ],
+  "related": [
+    "2025-11-07-unconfirmed-volatility",
+    "2025-12-17-gemini-3-flash-default",
+    "2025-12-01-gemini-referral-traffic-surge"
+  ],
+  "tags": [
+    "gemini-3"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

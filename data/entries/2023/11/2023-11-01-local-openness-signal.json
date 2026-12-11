@@ -1,0 +1,85 @@
+{
+  "id": "2023-11-01-local-openness-signal",
+  "kind": "official_update",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "confirmed_later",
+  "name": "Local ranking: stronger 'openness' signal",
+  "summary": {
+    "en": "Local SEOs noticed from around the November 2023 core update that businesses shown as closed at the time of the search lost a lot of visibility in local results. On 15 December 2023 Google's Search Liaison confirmed that 'openness' had recently become a stronger signal for non-navigational local queries, and warned against faking opening hours because the signal might be adjusted again.",
+    "de": "Local-SEOs bemerkten etwa ab dem Core Update vom November 2023, dass Unternehmen, die zum Suchzeitpunkt als geschlossen angezeigt wurden, in lokalen Ergebnissen deutlich an Sichtbarkeit verloren. Am 15. Dezember 2023 bestätigte Googles Search Liaison, dass 'Geöffnet-Sein' für nicht-navigationale lokale Suchanfragen zuletzt ein stärkeres Signal geworden sei, und warnte davor, Öffnungszeiten zu manipulieren, da das Signal erneut angepasst werden könne."
+  },
+  "update_types": [
+    "local"
+  ],
+  "start": "2023-11-01",
+  "end": null,
+  "date_precision": "month",
+  "rollout_status": "unknown",
+  "scope": {
+    "surfaces": [
+      "local_maps"
+    ],
+    "verticals": [
+      "local_business"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 2,
+    "confidence": "medium",
+    "basis": "editorial",
+    "notes": {
+      "en": "Clear, confirmed effect on local pack visibility for businesses outside their opening hours; no effect on organic web results.",
+      "de": "Klarer, bestätigter Effekt auf die Local-Pack-Sichtbarkeit von Unternehmen außerhalb ihrer Öffnungszeiten; kein Effekt auf organische Web-Ergebnisse."
+    },
+    "affected_verticals": [
+      "local_business"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://searchengineland.com/google-local-search-ranking-algorithm-strengthens-openness-signal-435834",
+      "publisher": "Search Engine Land",
+      "title": "Google local search ranking algorithm strengthens 'openness' signal",
+      "type": "operator_rep",
+      "published": "2023-12-17",
+      "accessed": "2026-10-09",
+      "quote": "\"We've long used 'openness' as part of our local ranking systems, and it recently became a stronger signal for non-navigational queries.\" (Danny Sullivan, Google Search Liaison)"
+    },
+    {
+      "url": "https://www.sterlingsky.ca/google-confirmed-openness-update/",
+      "publisher": "Sterling Sky",
+      "title": "Google confirmed openness update",
+      "type": "community",
+      "published": null,
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://www.searchenginejournal.com/google-confirms-business-openness-as-local-ranking-factor/504173/",
+      "publisher": "Search Engine Journal",
+      "title": "Google Confirms Business Openness As Local Ranking Factor",
+      "type": "news",
+      "published": "2023-12-15",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "related": [
+    "2023-11-02-november-2023-core-update"
+  ],
+  "tags": [
+    "local",
+    "openness"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-09"
+  }
+}

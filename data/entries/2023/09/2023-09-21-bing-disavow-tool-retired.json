@@ -1,0 +1,75 @@
+{
+  "id": "2023-09-21-bing-disavow-tool-retired",
+  "kind": "announcement",
+  "engines": [
+    "bing"
+  ],
+  "confirmation": "official",
+  "name": "Bing Webmaster Tools retires Disavow Links tool",
+  "summary": {
+    "en": "Bing announced that the Disavow Links feature and its API would be removed from Bing Webmaster Tools in October 2023. Bing said its AI systems can now distinguish natural from unnatural links and discount the latter on their own; the backlinks report stayed.",
+    "de": "Bing kündigte an, die Disavow-Links-Funktion samt API im Oktober 2023 aus den Bing Webmaster Tools zu entfernen. Laut Bing können seine KI-Systeme natürliche und unnatürliche Links inzwischen selbst unterscheiden und Letztere entwerten; der Backlink-Bericht blieb erhalten."
+  },
+  "update_types": [
+    "webmaster_tools",
+    "webspam_links"
+  ],
+  "start": "2023-09-21",
+  "end": "2023-10-31",
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "webmaster_tools"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 0,
+    "confidence": "medium",
+    "basis": "editorial",
+    "notes": {
+      "en": "Removes a tool; Bing says unnatural links were already being discounted algorithmically.",
+      "de": "Entfernt ein Werkzeug; laut Bing wurden unnatürliche Links ohnehin algorithmisch entwertet."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://blogs.bing.com/webmaster/september-2023/Bing-Webmaster-Tools-to-Remove-Disavow-Links-Feature-in-October-2023",
+      "publisher": "Bing Webmaster Blog",
+      "title": "Bing Webmaster Tools to Remove Disavow Links Feature in October 2023",
+      "type": "official",
+      "published": "2023-09-21",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://searchengineland.com/bing-webmaster-tools-disavow-link-tool-is-going-away-432172",
+      "publisher": "Search Engine Land",
+      "title": "Bing Webmaster Tools disavow link tool is going away",
+      "type": "news",
+      "published": "2023-09-21",
+      "accessed": "2026-10-09"
+    }
+  ],
+  "related": [
+    "2012-06-27-bing-disavow-links-tool"
+  ],
+  "tags": [
+    "bing-webmaster-tools",
+    "disavow",
+    "links"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-09"
+  }
+}

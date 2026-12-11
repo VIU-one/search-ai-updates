@@ -1,0 +1,64 @@
+{
+  "id": "2003-03-01-boston-update",
+  "kind": "unconfirmed_update",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "unconfirmed",
+  "name": "Boston update (Google Dance, March 2003)",
+  "aka": [
+    "Boston"
+  ],
+  "summary": {
+    "en": "Monthly Google index update ('Google Dance') in early March 2003 that webmasters named 'Boston' after the SES Boston conference; it is often cited as the first Google update with a name. Google did not describe its content; later summaries associate it with algorithm and backlink changes.",
+    "de": "Monatliches Google-Index-Update („Google Dance“) Anfang März 2003, das Webmaster nach der Konferenz SES Boston „Boston“ tauften; es gilt oft als erstes benanntes Google-Update. Google äußerte sich nicht zum Inhalt; spätere Zusammenfassungen verbinden es mit Algorithmus- und Backlink-Änderungen."
+  },
+  "update_types": [
+    "core"
+  ],
+  "start": "2003-03-01",
+  "end": null,
+  "date_precision": "month",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "share_of_queries": null
+  },
+  "impact": {
+    "score": null,
+    "confidence": "low",
+    "basis": "ranking_volatility",
+    "notes": {
+      "en": "Only forum discussions from the time; no data on the scale of the changes.",
+      "de": "Nur zeitgenössische Forendiskussionen; keine Daten zum Ausmaß der Veränderungen."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.seroundtable.com/archives/000053.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Google Dances 2003 - Collections of Threads",
+      "type": "news",
+      "published": "2003-12-31",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "tags": [
+    "historic",
+    "google-dance"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

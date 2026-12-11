@@ -1,0 +1,65 @@
+{
+  "id": "2024-01-09-job-pages-counting-change",
+  "kind": "reporting_issue",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "official",
+  "name": "Search Console: job listing and detail page counting changed",
+  "summary": {
+    "en": "Search Console changed how it counts impressions and clicks for job listing and job detail pages. Job sites can see increases that reflect more accurate counting, not real growth.",
+    "de": "Die Search Console änderte die Zählung von Impressionen und Klicks für Stellenlisten- und Stellendetailseiten. Jobportale sehen ggf. Anstiege, die auf genauere Zählung und nicht auf echtes Wachstum zurückgehen."
+  },
+  "update_types": [
+    "search_console"
+  ],
+  "start": "2024-01-09",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "search_console",
+      "web_search"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 2,
+    "confidence": "high",
+    "basis": "reporting_only",
+    "notes": {
+      "en": "Affects reporting, not rankings. Job sites in particular can see a clear step up in impressions and clicks.",
+      "de": "Betrifft das Reporting, nicht die Rankings. Vor allem Jobportale können einen deutlichen Sprung bei Impressionen und Klicks sehen."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://support.google.com/webmasters/answer/6211453?hl=en",
+      "publisher": "Google Search Console Help",
+      "title": "Data anomalies in Search Console",
+      "type": "official",
+      "published": null,
+      "accessed": "2026-10-08",
+      "archive_url": "https://web.archive.org/web/20240602010539/https://support.google.com/webmasters/answer/6211453?hl=en"
+    }
+  ],
+  "tags": [
+    "performance-report",
+    "jobs",
+    "data-anomaly"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

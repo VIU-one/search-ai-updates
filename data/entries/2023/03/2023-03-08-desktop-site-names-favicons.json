@@ -1,0 +1,71 @@
+{
+  "id": "2023-03-08-desktop-site-names-favicons",
+  "kind": "announcement",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "official",
+  "name": "Site names and favicons on desktop search results",
+  "summary": {
+    "en": "After testing since late 2022, Google rolled out site names and favicons in desktop search results globally in March 2023, matching the mobile layout introduced in October 2022; ads switched to a bold 'Sponsored' label at the same time. Site owners can influence the shown name via WebSite structured data on the homepage.",
+    "de": "Nach Tests seit Ende 2022 führte Google im März 2023 Websitenamen und Favicons global in den Desktop-Suchergebnissen ein – analog zum mobilen Layout vom Oktober 2022; Anzeigen erhielten gleichzeitig ein fettes 'Gesponsert'-Label. Website-Betreiber können den angezeigten Namen über WebSite-Structured-Data auf der Startseite beeinflussen."
+  },
+  "update_types": [
+    "serp_features"
+  ],
+  "start": "2023-03-08",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 1,
+    "confidence": "medium",
+    "basis": "editorial",
+    "notes": {
+      "en": "A visible change of the result snippet that could shift click behaviour, but it did not change rankings.",
+      "de": "Sichtbare Änderung des Ergebnis-Snippets, die das Klickverhalten verschieben konnte, aber keine Rankings veränderte."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://searchengineland.com/google-rolled-out-new-site-names-favicon-and-sponsored-label-on-desktop-search-394084",
+      "publisher": "Search Engine Land",
+      "title": "Google rolled out new site names, favicon and sponsored label on desktop search",
+      "type": "news",
+      "published": "2023-03-08",
+      "accessed": "2026-10-09"
+    },
+    {
+      "url": "https://developers.google.com/search/docs/appearance/site-names",
+      "publisher": "Google Search Central",
+      "title": "Provide a site name to Google Search",
+      "type": "official",
+      "published": null,
+      "accessed": "2026-10-08"
+    }
+  ],
+  "tags": [
+    "site-names",
+    "favicons",
+    "desktop"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-09"
+  }
+}

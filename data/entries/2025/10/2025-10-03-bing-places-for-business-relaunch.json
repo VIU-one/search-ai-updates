@@ -1,0 +1,71 @@
+{
+  "id": "2025-10-03-bing-places-for-business-relaunch",
+  "kind": "official_update",
+  "engines": [
+    "bing"
+  ],
+  "confirmation": "official",
+  "name": "New Bing Places for Business",
+  "summary": {
+    "en": "Microsoft relaunched Bing Places for Business with a redesigned dashboard, simpler onboarding and claiming, a faster Google Business Profile import, bulk editing and a Recommendation tool based on listing health. The service moved to bing.com/forbusiness and existing listings were migrated.",
+    "de": "Microsoft startete Bing Places for Business neu: überarbeitetes Dashboard, einfacheres Onboarding und Beanspruchen, schnellerer Import aus Google Business Profile, Massenbearbeitung und ein Empfehlungs-Tool auf Basis der Eintragsqualität. Der Dienst zog nach bing.com/forbusiness um, bestehende Einträge wurden migriert."
+  },
+  "update_types": [
+    "local",
+    "webmaster_tools"
+  ],
+  "start": "2025-10-03",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "local_maps"
+    ],
+    "verticals": [
+      "local_business"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 0,
+    "confidence": "medium",
+    "basis": "editorial",
+    "notes": {
+      "en": "Listing management tool; some bulk features were temporarily unavailable during migration.",
+      "de": "Werkzeug zur Eintragsverwaltung; einige Massenfunktionen waren während der Migration vorübergehend nicht verfügbar."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://blogs.bing.com/search/October-2025/Introducing-the-New-Bing-Places-for-Business-Built-for-Business-Owners,-Powered-by-Research",
+      "publisher": "Microsoft Bing Blogs",
+      "title": "Introducing the New Bing Places for Business: Built for Business Owners, Powered by Research",
+      "type": "official",
+      "published": "2025-10-03",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://www.seroundtable.com/bing-places-update-coming-soon-40101.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Bing Places Update Coming Soon: Navigation, Experience & More",
+      "type": "news",
+      "published": "2025-09-15",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "tags": [
+    "bing-places",
+    "local"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "id": "2014-05-05-bing-ranking-update",
+  "kind": "unconfirmed_update",
+  "engines": [
+    "bing"
+  ],
+  "confirmation": "unconfirmed",
+  "name": "Unconfirmed Bing ranking update (May 2014)",
+  "summary": {
+    "en": "A webmaster saw about 15% lower rankings across Bing and Yahoo around 5 May 2014, and the Bing trackers of SERPs.com, SERP Metrics and DigitalPoint showed changes that day. Microsoft did not comment.",
+    "de": "Ein Webmaster sah um den 5. Mai 2014 rund 15 % schlechtere Rankings in Bing und Yahoo, und die Bing-Tracker von SERPs.com, SERP Metrics und DigitalPoint zeigten an diesem Tag Ausschläge. Microsoft äußerte sich nicht."
+  },
+  "update_types": [
+    "core"
+  ],
+  "start": "2014-05-05",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 1,
+    "confidence": "low",
+    "basis": "ranking_volatility",
+    "notes": {
+      "en": "Several trackers elevated, but little community chatter.",
+      "de": "Mehrere Tracker erhöht, aber kaum Diskussion in der Community."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.seroundtable.com/bing-search-update-18525.html",
+      "publisher": "Search Engine Roundtable",
+      "type": "news",
+      "published": "2014-05-09",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "tags": [
+    "bing-ranking"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

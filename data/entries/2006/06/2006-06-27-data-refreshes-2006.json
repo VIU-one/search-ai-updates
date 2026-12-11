@@ -1,0 +1,60 @@
+{
+  "id": "2006-06-27-data-refreshes-2006",
+  "kind": "official_update",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "confirmed_later",
+  "name": "Data refreshes (June–August 2006)",
+  "summary": {
+    "en": "Matt Cutts confirmed Google data refreshes on 27 June, 27 July and 17 August 2006, which webmasters had noticed as ranking changes. He later said this roughly monthly refresh had become an approximately daily process in late 2006, so its changes became less visible.",
+    "de": "Matt Cutts bestätigte Google-Data-Refreshes am 27. Juni, 27. Juli und 17. August 2006, die Webmaster als Ranking-Veränderungen bemerkt hatten. Später erklärte er, dieser etwa monatliche Refresh sei Ende 2006 zu einem annähernd täglichen Prozess geworden, sodass die Änderungen weniger auffielen."
+  },
+  "update_types": [
+    "core"
+  ],
+  "start": "2006-06-27",
+  "end": "2006-08-17",
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "share_of_queries": null
+  },
+  "impact": {
+    "score": 1,
+    "confidence": "low",
+    "basis": "ranking_volatility",
+    "notes": {
+      "en": "Data refreshes within an existing algorithm; individually reported by webmasters, but small according to Google.",
+      "de": "Daten-Refreshes innerhalb eines bestehenden Algorithmus; von Webmastern bemerkt, laut Google aber klein."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.mattcutts.com/blog/explaining-algorithm-updates-and-data-refreshes/",
+      "publisher": "Matt Cutts (Google), mattcutts.com",
+      "title": "Explaining algorithm updates and data refreshes",
+      "type": "operator_rep",
+      "published": "2006-12-23",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "tags": [
+    "historic"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

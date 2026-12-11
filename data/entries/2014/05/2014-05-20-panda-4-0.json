@@ -1,0 +1,78 @@
+{
+  "id": "2014-05-20-panda-4-0",
+  "kind": "official_update",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "official",
+  "name": "Panda 4.0",
+  "aka": [
+    "Panda 4.0"
+  ],
+  "summary": {
+    "en": "New version of the Panda algorithm (not just a data refresh), announced by Matt Cutts on Twitter. It reportedly affected about 7.5% of English queries noticeably and was described as gentler for some sites, laying the groundwork for future changes.",
+    "de": "Neue Version des Panda-Algorithmus (nicht nur ein Daten-Refresh), angekündigt von Matt Cutts auf Twitter. Berichten zufolge waren etwa 7,5 % der englischsprachigen Suchanfragen spürbar betroffen; für manche Websites sollte es sanfter wirken und den Weg für künftige Änderungen bereiten."
+  },
+  "update_types": [
+    "content_quality"
+  ],
+  "systems": [
+    "panda"
+  ],
+  "start": "2014-05-20",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "share_of_queries": "~7.5% of English queries (reported)"
+  },
+  "impact": {
+    "score": 4,
+    "confidence": "medium",
+    "basis": "ranking_volatility",
+    "affected_verticals": [
+      "news_publishing",
+      "ecommerce"
+    ],
+    "notes": {
+      "en": "Largest Panda change since 2011; well-known sites such as eBay and several aggregators and comparison sites lost much visibility.",
+      "de": "Größte Panda-Änderung seit 2011; bekannte Websites wie eBay sowie mehrere Aggregatoren und Vergleichsportale verloren viel Sichtbarkeit."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://twitter.com/mattcutts/status/468891756982185985",
+      "publisher": "Matt Cutts (Google) on Twitter",
+      "type": "operator_rep",
+      "published": "2014-05-20",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://www.seroundtable.com/google-panda-4-18583.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Google Panda 4.0 Now Rolling Out; A New Panda Algorithm",
+      "type": "news",
+      "published": "2014-05-21",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "related": [
+    "2014-05-17-payday-loan-2-0",
+    "2014-09-25-panda-4-1"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

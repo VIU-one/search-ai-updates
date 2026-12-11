@@ -1,0 +1,70 @@
+{
+  "id": "2023-09-19-gemini-bard-extensions-double-check",
+  "kind": "official_update",
+  "engines": [
+    "gemini"
+  ],
+  "confirmation": "official",
+  "name": "Bard Extensions and Search-based double-check",
+  "summary": {
+    "en": "Google added Extensions to Bard (Gmail, Docs, Drive, Maps, YouTube, Flights, Hotels) and upgraded the \"Google it\" button into a double-check: Bard uses Google Search to highlight statements that are supported or contradicted on the web, with links to the corresponding pages. Both started in English.",
+    "de": "Google ergänzte Bard um Erweiterungen (Gmail, Docs, Drive, Maps, YouTube, Flüge, Hotels) und machte aus dem „Google it“-Button einen Faktencheck: Bard markiert per Google-Suche Aussagen, die im Web bestätigt oder widerlegt werden, und verlinkt die entsprechenden Seiten. Beides startete auf Englisch."
+  },
+  "update_types": [
+    "citation_behavior",
+    "retrieval_source",
+    "product_launch"
+  ],
+  "start": "2023-09-19",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "ai_answers"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": [
+      "en"
+    ],
+    "regions": "global"
+  },
+  "impact": {
+    "score": 1,
+    "confidence": "low",
+    "basis": "editorial",
+    "notes": {
+      "en": "Double-check adds web links on demand only; extensions keep users inside Google products (Maps, YouTube, Flights) rather than sending clicks to sites.",
+      "de": "Der Faktencheck zeigt Weblinks nur auf Abruf; die Erweiterungen halten Nutzer eher in Google-Produkten (Maps, YouTube, Flüge), statt Klicks an Websites zu senden."
+    },
+    "affected_verticals": [
+      "travel"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://blog.google/intl/en-in/google-bard-new-features-update-sept-2023/",
+      "publisher": "The Keyword (Google blog, India)",
+      "title": "Google Bard September update: App extensions and new features",
+      "type": "official",
+      "published": "2023-09-19",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "tags": [
+    "bard",
+    "extensions",
+    "double-check"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

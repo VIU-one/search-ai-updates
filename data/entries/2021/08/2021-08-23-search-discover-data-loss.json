@@ -1,0 +1,82 @@
+{
+  "id": "2021-08-23-search-discover-data-loss",
+  "kind": "reporting_issue",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "official",
+  "name": "Search Console: Search and Discover data loss (August 2021)",
+  "summary": {
+    "en": "An internal problem caused Search Console to lose Search and Discover performance data for August 23–24, 2021. Performance charts show a sharp drop on these days that does not reflect real clicks or impressions; the data was not recovered.",
+    "de": "Ein internes Problem führte dazu, dass die Search Console für den 23. und 24. August 2021 Leistungsdaten für Suche und Discover verlor. Die Diagramme zeigen an diesen Tagen einen starken Einbruch, der nicht den echten Klicks oder Impressionen entspricht; die Daten wurden nicht wiederhergestellt."
+  },
+  "update_types": [
+    "search_console"
+  ],
+  "start": "2021-08-23",
+  "end": "2021-08-24",
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "search_console",
+      "web_search",
+      "discover"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 3,
+    "confidence": "high",
+    "basis": "reporting_only",
+    "notes": {
+      "en": "Affects reporting, not rankings. Strong, broad effect on Search Console charts for a large share of properties; comparisons across this period are distorted.",
+      "de": "Betrifft das Reporting, nicht die Rankings. Starker, breiter Effekt auf die Search-Console-Diagramme sehr vieler Properties; Vergleiche über diesen Zeitraum sind verzerrt."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://support.google.com/webmasters/answer/6211453?hl=en",
+      "publisher": "Google Search Console Help",
+      "title": "Data anomalies in Search Console",
+      "type": "official",
+      "published": null,
+      "accessed": "2026-10-08",
+      "archive_url": "https://web.archive.org/web/20240602010539/https://support.google.com/webmasters/answer/6211453?hl=en"
+    },
+    {
+      "url": "https://searchengineland.com/google-search-console-lost-performance-report-data-for-august-23rd-and-24th-374139",
+      "publisher": "Search Engine Land",
+      "title": "Google Search Console lost performance report data for August 23rd and 24th",
+      "type": "news",
+      "published": "2021-08-31",
+      "accessed": "2026-10-09"
+    },
+    {
+      "url": "https://www.searchenginejournal.com/google-reports-data-loss-in-search-console/417586/",
+      "publisher": "Search Engine Journal",
+      "title": "Google Reports Data Loss in Search Console",
+      "type": "news",
+      "published": null,
+      "accessed": "2026-10-08"
+    }
+  ],
+  "tags": [
+    "performance-report",
+    "data-loss",
+    "data-anomaly"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-09"
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "id": "2026-12-05-branded-query-classification",
+  "kind": "reporting_issue",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "official",
+  "name": "Search Console: branded query classification changed",
+  "summary": {
+    "en": "From December 5, 2026 clicks and impressions can be lower when Performance reports (Search results, Discover, Google News) are filtered to branded queries. Google attributes this to precision improvements in how branded queries are classified and says the change is internal to Search Console and does not affect Search.",
+    "de": "Seit dem 5. Dezember 2026 können Klicks und Impressionen niedriger ausfallen, wenn Leistungsberichte (Suchergebnisse, Discover, Google News) auf markenbezogene Suchanfragen gefiltert werden. Google begründet das mit einer genaueren Klassifizierung markenbezogener Suchanfragen; die Änderung betreffe nur die Search Console, nicht die Suche."
+  },
+  "update_types": [
+    "search_console"
+  ],
+  "start": "2026-12-05",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "search_console"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 1,
+    "confidence": "high",
+    "basis": "reporting_only",
+    "notes": {
+      "en": "Reporting only: branded and non-branded figures before and after December 5 are not directly comparable.",
+      "de": "Nur Reporting: Zahlen zu Marken- und Nicht-Marken-Suchanfragen vor und nach dem 5. Dezember sind nicht direkt vergleichbar."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://support.google.com/webmasters/answer/6211453?hl=en",
+      "publisher": "Google Search Console Help",
+      "title": "Data anomalies in Search Console",
+      "type": "official",
+      "published": null,
+      "accessed": "2026-12-08"
+    },
+    {
+      "url": "https://www.seroundtable.com/google-search-console-improvements-in-branded-query-classification-42704.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Google Search Console Made Precision Improvements In Branded Query Classification",
+      "type": "news",
+      "published": "2026-12-07",
+      "accessed": "2026-12-08"
+    },
+    {
+      "url": "https://www.seo-suedwest.de/11065-google-search-console-zahl-der-markenbezogenen-suchanfragen-kann-seit-dem-5-dezember-niedriger-sein.html",
+      "publisher": "SEO Südwest",
+      "title": "Google Search Console: Zahl der markenbezogenen Suchanfragen kann seit dem 5. Dezember niedriger sein",
+      "type": "news",
+      "published": "2026-12-08",
+      "accessed": "2026-12-08"
+    }
+  ],
+  "tags": [
+    "branded-queries",
+    "data-anomaly"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-12-08"
+  },
+  "meta": {
+    "created": "2026-12-08",
+    "updated": "2026-12-08"
+  }
+}

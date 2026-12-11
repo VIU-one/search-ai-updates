@@ -1,0 +1,76 @@
+{
+  "id": "2012-12-13-unconfirmed-volatility",
+  "kind": "unconfirmed_update",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "denied",
+  "name": "Unconfirmed ranking volatility (mid-December 2012)",
+  "summary": {
+    "en": "Around 13 December 2012 webmasters reported large ranking and traffic changes, and MozCast, SERPmetrics and SERPS.com all showed strong movement. Google first said it was not Panda and then that there had been no update at all; a confirmed Panda refresh followed a week later.",
+    "de": "Um den 13. Dezember 2012 berichteten Webmaster von starken Ranking- und Traffic-Veränderungen; MozCast, SERPmetrics und SERPS.com zeigten deutliche Ausschläge. Google sagte zunächst, es sei kein Panda gewesen, und dann, es habe gar kein Update gegeben; eine Woche später folgte ein bestätigter Panda-Refresh."
+  },
+  "update_types": [
+    "core"
+  ],
+  "start": "2012-12-13",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "share_of_queries": null
+  },
+  "impact": {
+    "score": 2,
+    "confidence": "low",
+    "basis": "ranking_volatility",
+    "notes": {
+      "en": "Several trackers showed clear movement, but Google denied any update.",
+      "de": "Mehrere Tracker zeigten deutliche Bewegung, Google bestritt aber jedes Update."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.seroundtable.com/google-update-16088.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Google Update On December 14, 2012? Looks Like It.",
+      "type": "news",
+      "published": "2012-12-14",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://www.seroundtable.com/no-google-update-16101.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Google Says There Was No Update, We're Dreaming",
+      "type": "news",
+      "published": "2012-12-18",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://www.seroundtable.com/google-clueless-16139.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Who Is Clueless When Google Updates Are Not Confirmed",
+      "type": "news",
+      "published": "2012-12-27",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "related": [
+    "2012-12-21-panda-23"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

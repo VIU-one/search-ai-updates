@@ -1,0 +1,61 @@
+{
+  "id": "2026-04-08-meta-ai-muse-spark",
+  "kind": "official_update",
+  "engines": [
+    "meta_ai"
+  ],
+  "confirmation": "official",
+  "name": "Muse Spark model in Meta AI",
+  "summary": {
+    "en": "Meta Superintelligence Labs introduced Muse Spark, the first model of its new Muse line, and made it available in the Meta AI app and on meta.ai. Meta did not say whether it changed how Meta AI searches or cites the web.",
+    "de": "Meta Superintelligence Labs stellte Muse Spark vor, das erste Modell der neuen Muse-Reihe, und machte es in der Meta-AI-App und auf meta.ai verfügbar. Meta machte keine Angaben dazu, ob sich Websuche oder Quellenangaben von Meta AI ändern."
+  },
+  "update_types": [
+    "model_release"
+  ],
+  "start": "2026-04-08",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "ai_answers"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": null,
+    "confidence": "low",
+    "basis": "editorial",
+    "notes": {
+      "en": "Not assessed: no public data on changes to citations or referral traffic.",
+      "de": "Nicht bewertet: keine öffentlichen Daten zu veränderten Quellenangaben oder Referral-Traffic."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://ai.meta.com/blog/introducing-muse-spark-msl/",
+      "publisher": "Meta AI Blog",
+      "title": "Introducing Muse Spark: Scaling Towards Personal Superintelligence",
+      "type": "official",
+      "published": "2026-04-08",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "tags": [
+    "muse"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

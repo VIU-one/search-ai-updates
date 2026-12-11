@@ -1,0 +1,102 @@
+{
+  "id": "2025-10-03-data-center-serving-issue",
+  "kind": "official_incident",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "official",
+  "name": "Data center serving issue (October 2025)",
+  "summary": {
+    "en": "A data center problem affected the serving of some pages in some locales from October 3 to 6, 2025. Google did not name the affected regions and said the problem eventually resolved itself.",
+    "de": "Ein Rechenzentrumsproblem beeinträchtigte vom 3. bis 6. Oktober 2025 die Auslieferung einiger Seiten in einigen Ländern/Sprachräumen. Google nannte keine betroffenen Regionen und erklärte, das Problem habe sich schließlich von selbst gelöst."
+  },
+  "update_types": [
+    "serving"
+  ],
+  "start": "2025-10-03",
+  "start_time": "2025-10-03T20:00:00Z",
+  "end": "2025-10-06",
+  "end_time": "2025-10-06T20:40:00Z",
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "status_updates": [
+    {
+      "time": "2025-10-03T21:21:00Z",
+      "status": "Disruption",
+      "text": "There's an ongoing data center issue that may impact serving of some pages in some locales. We're working on identifying the root cause. The next update will be within 24 hours."
+    },
+    {
+      "time": "2025-10-04T19:22:00Z",
+      "status": "Disruption",
+      "text": "We've identified an issue with serving and have been working on a fix. The next update will be within 48 hours."
+    },
+    {
+      "time": "2025-10-06T20:40:00Z",
+      "status": "Available",
+      "text": "The issue with serving has resolved itself. There will be no more updates."
+    }
+  ],
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 1,
+    "confidence": "low",
+    "basis": "editorial",
+    "notes": {
+      "en": "Possible traffic dips for some publishers in unnamed regions; no measurable broad ranking effect reported.",
+      "de": "Mögliche Trafficeinbrüche für einige Publisher in nicht genannten Regionen; keine breite Rankingwirkung gemeldet."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://status.search.google.com/incidents/pW6WN7Ymo49q7z8pKk9w",
+      "publisher": "Google Search Status Dashboard",
+      "title": "Serving is experiencing an ongoing issue",
+      "type": "official",
+      "published": "2025-10-03",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://searchengineland.com/google-search-serving-issue-in-some-locales-462998",
+      "publisher": "Search Engine Land",
+      "title": "Google Search serving issue in some locales",
+      "type": "news",
+      "published": "2025-10-03",
+      "accessed": "2026-10-09"
+    },
+    {
+      "url": "https://ppc.land/google-data-center-issue-disrupts-search-results-in-multiple-regions/",
+      "publisher": "PPC Land",
+      "title": "Google data center issue disrupts search results in multiple regions",
+      "type": "news",
+      "published": null,
+      "accessed": "2026-10-08"
+    }
+  ],
+  "status_incident": {
+    "provider": "google_search_status",
+    "id": "pW6WN7Ymo49q7z8pKk9w",
+    "url": "https://status.search.google.com/incidents/pW6WN7Ymo49q7z8pKk9w"
+  },
+  "tags": [
+    "outage",
+    "data-center"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-09"
+  }
+}

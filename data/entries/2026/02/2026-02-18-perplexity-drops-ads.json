@@ -1,0 +1,64 @@
+{
+  "id": "2026-02-18-perplexity-drops-ads",
+  "kind": "announcement",
+  "engines": [
+    "perplexity"
+  ],
+  "confirmation": "official",
+  "name": "Perplexity abandons advertising in answers",
+  "summary": {
+    "en": "According to a Financial Times report, Perplexity executives said the company had phased out its sponsored-answer ads during 2025 and did not plan to bring ads back, arguing that ads could undermine trust in answers.",
+    "de": "Laut einem Bericht der Financial Times erklärten Perplexity-Manager, das Unternehmen habe seine gesponserten Antworten im Lauf von 2025 auslaufen lassen und plane keine Rückkehr zu Werbung, da Anzeigen das Vertrauen in die Antworten untergraben könnten."
+  },
+  "update_types": [
+    "ads_monetization"
+  ],
+  "start": "2026-02-18",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "ai_answers"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 0,
+    "confidence": "medium",
+    "basis": "editorial",
+    "notes": {
+      "en": "Ads were never a large format, so removing them has no measurable visibility effect.",
+      "de": "Anzeigen waren nie ein großes Format; ihr Wegfall hat keine messbare Sichtbarkeitswirkung."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.macrumors.com/2026/02/18/perplexity-abandons-ai-advertising/",
+      "publisher": "MacRumors",
+      "title": "Perplexity Abandons AI Advertising",
+      "type": "news",
+      "published": "2026-02-18",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "related": [
+    "2024-11-12-perplexity-sponsored-questions-ads"
+  ],
+  "tags": [
+    "ads"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

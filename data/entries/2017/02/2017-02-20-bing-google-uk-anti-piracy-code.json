@@ -1,0 +1,77 @@
+{
+  "id": "2017-02-20-bing-google-uk-anti-piracy-code",
+  "kind": "announcement",
+  "engines": [
+    "bing",
+    "google"
+  ],
+  "confirmation": "official",
+  "name": "UK Code of Practice on Search and Copyright (Bing and Google)",
+  "summary": {
+    "en": "Bing and Google signed a voluntary UK code of practice, brokered by the Intellectual Property Office with music and film industry bodies, to demote copyright-infringing sites faster in UK search results and to reduce their visibility by mid-2017. The code was agreed on 9 February and made public on 20 February 2017.",
+    "de": "Bing und Google unterzeichneten einen freiwilligen britischen Verhaltenskodex, vermittelt vom Intellectual Property Office mit Musik- und Filmverbänden, um urheberrechtsverletzende Websites in britischen Suchergebnissen schneller herabzustufen und ihre Sichtbarkeit bis Mitte 2017 zu senken. Der Kodex wurde am 9. Februar vereinbart und am 20. Februar 2017 öffentlich."
+  },
+  "update_types": [
+    "other"
+  ],
+  "start": "2017-02-20",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "entertainment"
+    ],
+    "languages": "all",
+    "regions": [
+      "GB"
+    ]
+  },
+  "impact": {
+    "score": 1,
+    "confidence": "medium",
+    "basis": "editorial",
+    "notes": {
+      "en": "Affects piracy sites in UK results only.",
+      "de": "Betrifft nur Piraterie-Websites in britischen Ergebnissen."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.engadget.com/2017-02-20-uk-code-practice-pirate-sites-google-bing.html",
+      "publisher": "Engadget",
+      "title": "Google and Microsoft agree to demote pirate search results",
+      "type": "news",
+      "published": "2017-02-20",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://www.hsfkramer.com/notes/tmt/2017-03/creative-industries-and-search-engines-agree-voluntary-anti-piracy-code",
+      "publisher": "Herbert Smith Freehills",
+      "title": "Creative industries and search engines agree voluntary anti-piracy code",
+      "type": "news",
+      "published": "2017-03-01",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "related": [
+    "2014-10-17-pirate-update-2"
+  ],
+  "tags": [
+    "piracy",
+    "copyright",
+    "uk"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "id": "2016-09-01-possum-local-update",
+  "kind": "unconfirmed_update",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "unconfirmed",
+  "name": "Unconfirmed local search update (September 2016)",
+  "aka": [
+    "Possum"
+  ],
+  "summary": {
+    "en": "Around 1 September 2016 local pack and Local Finder rankings changed sharply, with much stronger filtering of businesses that share an address or category with a competitor. The local SEO community named it \"Possum\"; Google never confirmed it.",
+    "de": "Um den 1. September 2016 änderten sich die Rankings im Local Pack und Local Finder deutlich; Unternehmen mit gleicher Adresse oder Kategorie wie ein Wettbewerber wurden viel stärker gefiltert. Die Local-SEO-Community nannte es „Possum“; Google hat es nie bestätigt."
+  },
+  "update_types": [
+    "local"
+  ],
+  "start": "2016-09-01",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "unknown",
+  "scope": {
+    "surfaces": [
+      "local_maps"
+    ],
+    "verticals": [
+      "local_business"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 2,
+    "confidence": "medium",
+    "basis": "ranking_volatility",
+    "affected_verticals": [
+      "local_business"
+    ],
+    "notes": {
+      "en": "Large changes in local packs reported by several local SEO practitioners; organic web results were largely unaffected.",
+      "de": "Mehrere Local-SEO-Experten berichteten große Änderungen in den Local Packs; die organischen Ergebnisse blieben weitgehend unberührt."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://searchengineland.com/everything-need-know-googles-possum-algorithm-update-258900",
+      "publisher": "Search Engine Land",
+      "title": "Everything you need to know about Google's 'Possum' algorithm update",
+      "type": "news",
+      "published": null,
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://www.searchinfluence.com/blog/how-google-possum-has-affected-3-pack-a-before-and-after-review/",
+      "publisher": "Search Influence",
+      "title": "How Google Possum Has Affected 3 Pack: A Before and After Review",
+      "type": "study",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

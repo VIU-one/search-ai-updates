@@ -1,0 +1,81 @@
+{
+  "id": "2023-05-10-gemini-bard-waitlist-removed",
+  "kind": "official_update",
+  "engines": [
+    "gemini"
+  ],
+  "confirmation": "official",
+  "name": "Bard drops waitlist, moves to PaLM 2 (Google I/O 2023)",
+  "summary": {
+    "en": "At Google I/O 2023, Google removed the Bard waitlist, opened it in more than 180 countries and territories (not yet the EU) and switched it to the PaLM 2 model. Google also announced more precise source citations: annotated passages are underlined and linked to the source. A first PaLM-based upgrade for math and logic had already reached Bard on March 31, 2023.",
+    "de": "Auf der Google I/O 2023 entfernte Google die Bard-Warteliste, öffnete den Dienst in über 180 Ländern und Gebieten (noch ohne EU) und stellte auf das Modell PaLM 2 um. Zudem kündigte Google präzisere Quellenangaben an: annotierte Passagen werden unterstrichen und mit der Quelle verlinkt. Ein erstes PaLM-basiertes Upgrade für Mathematik und Logik hatte Bard bereits am 31. März 2023 erhalten."
+  },
+  "update_types": [
+    "model_release",
+    "market_launch",
+    "citation_behavior"
+  ],
+  "start": "2023-05-10",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "ai_answers"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": [
+      "en",
+      "ja",
+      "ko"
+    ],
+    "regions": "global"
+  },
+  "impact": {
+    "score": 1,
+    "confidence": "medium",
+    "basis": "editorial",
+    "notes": {
+      "en": "Large expansion of reach, but citations remained rare and Bard was not a measurable traffic source for most sites.",
+      "de": "Deutlich größere Reichweite, aber Quellenangaben blieben selten; Bard war für die meisten Websites keine messbare Traffic-Quelle."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://blog.google/technology/ai/google-bard-updates-io-2023/",
+      "publisher": "The Keyword (Google blog)",
+      "title": "Bard updates from Google I/O 2023: Images, new features",
+      "type": "official",
+      "published": "2023-05-10",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://www.searchenginejournal.com/google-has-a-new-page-for-bard-chatbot-updates/484426/",
+      "publisher": "Search Engine Journal",
+      "title": "Google Has A New Page For Bard Chatbot Updates",
+      "type": "news",
+      "published": "2023-04-10",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "related": [
+    "2023-03-21-gemini-bard-launch",
+    "2023-07-13-gemini-bard-eu-germany"
+  ],
+  "tags": [
+    "bard",
+    "palm-2",
+    "google-io"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

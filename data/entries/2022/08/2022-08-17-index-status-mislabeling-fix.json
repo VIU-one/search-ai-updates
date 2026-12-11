@@ -1,0 +1,63 @@
+{
+  "id": "2022-08-17-index-status-mislabeling-fix",
+  "kind": "reporting_issue",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "official",
+  "name": "Search Console: index status mislabeling corrected",
+  "summary": {
+    "en": "Google fixed an internal problem that had mislabeled the index status of some pages. Some sites see fewer indexed URLs in the Page indexing report; this is a reporting correction.",
+    "de": "Google behob ein internes Problem, durch das der Indexstatus mancher Seiten falsch gekennzeichnet war. Manche Websites sehen im Bericht zur Seitenindexierung weniger indexierte URLs; es handelt sich um eine Korrektur des Reportings."
+  },
+  "update_types": [
+    "search_console"
+  ],
+  "start": "2022-08-17",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "search_console"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 1,
+    "confidence": "high",
+    "basis": "reporting_only",
+    "notes": {
+      "en": "Affects reporting, not rankings. Visible as a step, dip or jump in a specific report, filter or search appearance; site-wide totals barely move.",
+      "de": "Betrifft das Reporting, nicht die Rankings. Sichtbar als Sprung oder Delle in einem bestimmten Bericht, Filter oder einer Darstellungsform; die Gesamtwerte der Website ändern sich kaum."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://support.google.com/webmasters/answer/6211453?hl=en",
+      "publisher": "Google Search Console Help",
+      "title": "Data anomalies in Search Console",
+      "type": "official",
+      "published": null,
+      "accessed": "2026-10-08",
+      "archive_url": "https://web.archive.org/web/20240602010539/https://support.google.com/webmasters/answer/6211453?hl=en"
+    }
+  ],
+  "tags": [
+    "index-coverage",
+    "data-anomaly"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

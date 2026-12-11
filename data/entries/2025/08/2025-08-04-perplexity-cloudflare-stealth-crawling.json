@@ -1,0 +1,75 @@
+{
+  "id": "2025-08-04-perplexity-cloudflare-stealth-crawling",
+  "kind": "observation",
+  "engines": [
+    "perplexity"
+  ],
+  "confirmation": "denied",
+  "name": "Cloudflare accuses Perplexity of stealth crawling",
+  "summary": {
+    "en": "Cloudflare reported that, when its declared crawlers were blocked, Perplexity fetched content with a generic Chrome user agent and rotating, unlisted IPs across tens of thousands of domains. Cloudflare removed Perplexity from its verified bots and added blocking rules; Perplexity disputed the findings and attributed the traffic to user-initiated fetching.",
+    "de": "Cloudflare berichtete, dass Perplexity bei gesperrten deklarierten Crawlern Inhalte mit einem generischen Chrome-User-Agent und wechselnden, nicht gelisteten IPs auf zehntausenden Domains abrief. Cloudflare strich Perplexity aus der Liste verifizierter Bots und ergänzte Blockierregeln; Perplexity bestritt die Vorwürfe und verwies auf nutzerausgelöste Abrufe."
+  },
+  "update_types": [
+    "crawler_bots"
+  ],
+  "start": "2025-08-04",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "ai_answers"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 2,
+    "confidence": "medium",
+    "basis": "editorial",
+    "notes": {
+      "en": "Cloudflare's managed rules started blocking the undeclared crawler on many sites, which can reduce how often those sites are cited in Perplexity.",
+      "de": "Cloudflares Managed Rules blockieren den nicht deklarierten Crawler seither auf vielen Websites, was deren Zitierhäufigkeit in Perplexity senken kann."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://blog.cloudflare.com/perplexity-is-using-stealth-undeclared-crawlers-to-evade-website-no-crawl-directives/",
+      "publisher": "Cloudflare Blog",
+      "title": "Perplexity is using stealth, undeclared crawlers to evade website no-crawl directives",
+      "type": "news",
+      "published": "2025-08-04",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://www.perplexity.ai/hub/blog/agents-or-bots-making-sense-of-ai-on-the-open-web",
+      "publisher": "Perplexity Blog",
+      "title": "Agents or Bots? Making Sense of AI on the Open Web",
+      "type": "official",
+      "published": "2025-08-05",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "related": [
+    "2024-06-19-perplexity-crawler-robots-controversy"
+  ],
+  "tags": [
+    "cloudflare",
+    "robots-txt",
+    "perplexitybot",
+    "perplexity-user"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

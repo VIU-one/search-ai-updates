@@ -1,0 +1,64 @@
+{
+  "id": "2010-09-08-google-instant",
+  "kind": "official_update",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "official",
+  "name": "Google Instant",
+  "aka": [
+    "Instant"
+  ],
+  "summary": {
+    "en": "Google launched Google Instant, which updated search results live as users typed, based on the predicted query. It expanded Google Suggest and changed how people formed queries; SEOs debated whether long-tail traffic would suffer.",
+    "de": "Google startete Google Instant: Die Suchergebnisse aktualisierten sich bereits während des Tippens auf Basis der vorhergesagten Suchanfrage. Das erweiterte Google Suggest und veränderte die Formulierung von Suchanfragen; SEOs diskutierten mögliche Folgen für Long-Tail-Traffic."
+  },
+  "update_types": [
+    "serp_features",
+    "product_launch"
+  ],
+  "start": "2010-09-08",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "share_of_queries": null
+  },
+  "impact": {
+    "score": 1,
+    "confidence": "low",
+    "basis": "editorial",
+    "notes": {
+      "en": "Changed the search interface and query behaviour; no direct ranking change.",
+      "de": "Veränderte Suchoberfläche und Suchverhalten; keine direkte Ranking-Änderung."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://googleblog.blogspot.com/2010/09/search-now-faster-than-speed-of-type.html",
+      "publisher": "Official Google Blog",
+      "title": "Search: now faster than the speed of type",
+      "type": "official",
+      "published": "2010-09-08",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "related": [
+    "2008-08-25-google-suggest"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

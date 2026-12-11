@@ -1,0 +1,72 @@
+{
+  "id": "2021-02-18-featured-snippet-drop",
+  "kind": "observation",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "unconfirmed",
+  "name": "Sharp drop in featured snippets (February–March 2021)",
+  "summary": {
+    "en": "Around 18–19 February 2021 trackers recorded a sudden fall in the share of results with featured snippets (MozCast saw its lowest level since 2015), hitting YMYL and short-head queries in particular. Most snippets returned around 11–12 March; observers suspected a bug or test, and Google did not comment.",
+    "de": "Um den 18./19. Februar 2021 verzeichneten Tracker einen plötzlichen Rückgang des Anteils an Ergebnissen mit Featured Snippets (MozCast: niedrigster Stand seit 2015), vor allem bei YMYL- und kurzen Suchanfragen. Die meisten Snippets kehrten um den 11./12. März zurück; Beobachter vermuteten einen Bug oder Test, Google äußerte sich nicht."
+  },
+  "update_types": [
+    "serp_features"
+  ],
+  "start": "2021-02-18",
+  "end": "2021-03-11",
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 2,
+    "confidence": "medium",
+    "basis": "ranking_volatility",
+    "affected_verticals": [
+      "ymyl"
+    ],
+    "notes": {
+      "en": "Several trackers measured a 25–40% drop in snippet prevalence for about three weeks; affected sites lost snippet traffic until the reversal.",
+      "de": "Mehrere Tracker maßen für rund drei Wochen 25–40 % weniger Featured Snippets; betroffene Websites verloren bis zur Rückkehr Snippet-Traffic."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://searchengineland.com/google-search-may-be-showing-featured-snippets-less-often-346414",
+      "publisher": "Search Engine Land",
+      "title": "Google Search may be showing featured snippets less often",
+      "type": "news",
+      "published": "2021-02-24",
+      "accessed": "2026-10-09"
+    },
+    {
+      "url": "https://www.mariehaynes.com/newsletter/episode-175-light-version/",
+      "publisher": "Marie Haynes Consulting",
+      "title": "Newsletter episode 175 (March 18, 2021)",
+      "type": "community",
+      "published": "2021-03-18",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "tags": [
+    "featured-snippets"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-09"
+  }
+}

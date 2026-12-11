@@ -1,0 +1,80 @@
+{
+  "id": "2026-11-19-bing-ads-ai-overviews",
+  "kind": "official_update",
+  "engines": [
+    "bing"
+  ],
+  "confirmation": "official",
+  "name": "Ads in AI Overviews on Bing",
+  "summary": {
+    "en": "In its November 2026 product update, published on November 19, Microsoft Advertising said ads are now available in AI Overviews on Bing in all markets except China. They appear next to AI-generated answers when an advertiser's offers are relevant and run through existing campaigns such as Performance Max and AI Max without separate setup. Search Engine Roundtable had seen such ads about three weeks earlier, and sponsored results at the top of Bing's AI Mode on November 9.",
+    "de": "In seinem Produkt-Update für November 2026, veröffentlicht am 19. November, teilte Microsoft Advertising mit, dass Anzeigen in AI Overviews auf Bing nun in allen Märkten außer China verfügbar sind. Sie erscheinen neben KI-generierten Antworten, wenn die Angebote eines Werbetreibenden passen, und laufen ohne eigene Einrichtung über bestehende Kampagnen wie Performance Max und AI Max. Search Engine Roundtable hatte solche Anzeigen bereits rund drei Wochen zuvor gesehen, am 9. November zudem gesponserte Ergebnisse oben im AI Mode von Bing."
+  },
+  "update_types": [
+    "ads_monetization"
+  ],
+  "start": "2026-11-19",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "web_search",
+      "ai_answers"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 1,
+    "confidence": "low",
+    "basis": "editorial",
+    "notes": {
+      "en": "Ads now compete with cited sources for attention in Bing's AI answers, including in Germany; there is no public click data.",
+      "de": "Anzeigen konkurrieren nun in Bings KI-Antworten mit den zitierten Quellen um Aufmerksamkeit, auch in Deutschland; öffentliche Klickdaten gibt es nicht."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://about.ads.microsoft.com/en/blog/post/november-2026/put-ai-to-work-engaging-customers-in-more-places-whats-new-in-microsoft-advertising-this-november",
+      "publisher": "Microsoft Advertising Blog",
+      "title": "Put AI to work engaging customers in more places: What's new in Microsoft Advertising this November",
+      "type": "official",
+      "published": "2026-11-19",
+      "accessed": "2026-12-08",
+      "quote": "Ads in AI Overviews are now available in all markets except China."
+    },
+    {
+      "url": "https://www.seroundtable.com/microsoft-ads-in-ai-overviews-on-bing-42578.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Microsoft Confirms Ads Are In AI Overviews On Bing Search",
+      "type": "news",
+      "published": "2026-11-19",
+      "accessed": "2026-12-08"
+    },
+    {
+      "url": "https://www.seroundtable.com/bing-ads-top-ai-mode-results-42479.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Bing Ads At Top Of AI Mode Results",
+      "type": "news",
+      "published": "2026-11-09",
+      "accessed": "2026-12-08"
+    }
+  ],
+  "tags": [
+    "ads",
+    "ai-overviews"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-12-08"
+  },
+  "meta": {
+    "created": "2026-12-08",
+    "updated": "2026-12-08"
+  }
+}

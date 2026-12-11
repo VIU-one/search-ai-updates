@@ -1,0 +1,65 @@
+{
+  "id": "2018-12-01-image-mobile-clicks-dropped",
+  "kind": "reporting_issue",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "official",
+  "name": "Search Console: missing Google Images mobile click data",
+  "summary": {
+    "en": "Part of the click data for Google Images on mobile devices was lost for December 1–3, 2018. Performance reports can show a dip in image clicks for these days although actual traffic was unaffected.",
+    "de": "Für den 1. bis 3. Dezember 2018 ging ein Teil der Klickdaten aus der Google-Bildersuche auf Mobilgeräten verloren. Die Leistungsberichte können für diese Tage eine Delle bei Bilder-Klicks zeigen, obwohl der tatsächliche Traffic nicht betroffen war."
+  },
+  "update_types": [
+    "search_console"
+  ],
+  "start": "2018-12-01",
+  "end": "2018-12-03",
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "search_console",
+      "images"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 1,
+    "confidence": "high",
+    "basis": "reporting_only",
+    "notes": {
+      "en": "Affects reporting, not rankings. Visible as a step, dip or jump in a specific report, filter or search appearance; site-wide totals barely move.",
+      "de": "Betrifft das Reporting, nicht die Rankings. Sichtbar als Sprung oder Delle in einem bestimmten Bericht, Filter oder einer Darstellungsform; die Gesamtwerte der Website ändern sich kaum."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://support.google.com/webmasters/answer/6211453?hl=en",
+      "publisher": "Google Search Console Help",
+      "title": "Data anomalies in Search Console",
+      "type": "official",
+      "published": null,
+      "accessed": "2026-10-08",
+      "archive_url": "https://web.archive.org/web/20191102002943/https://support.google.com/webmasters/answer/6211453?hl=en"
+    }
+  ],
+  "tags": [
+    "performance-report",
+    "logging-error",
+    "data-anomaly"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

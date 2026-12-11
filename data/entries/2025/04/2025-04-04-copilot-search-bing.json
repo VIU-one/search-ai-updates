@@ -1,0 +1,70 @@
+{
+  "id": "2025-04-04-copilot-search-bing",
+  "kind": "official_update",
+  "engines": [
+    "copilot",
+    "bing"
+  ],
+  "confirmation": "official",
+  "name": "Copilot Search in Bing",
+  "summary": {
+    "en": "Microsoft launched Copilot Search in Bing worldwide (except Russia and China), a mode that blends classic and generative search. Answers cite sources prominently with inline links per sentence, plus a list of all links used, and suggest follow-up searches; it is reachable via the Bing navigation bar and the Bing app.",
+    "de": "Microsoft startete Copilot Search in Bing weltweit (außer Russland und China), einen Modus, der klassische und generative Suche verbindet. Antworten nennen Quellen prominent mit Inline-Links pro Satz sowie einer Liste aller genutzten Links und schlagen Folgesuchen vor; erreichbar über die Bing-Navigation und die Bing-App."
+  },
+  "update_types": [
+    "ai_search",
+    "citation_behavior",
+    "product_launch"
+  ],
+  "start": "2025-04-04",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "web_search",
+      "ai_answers"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 1,
+    "confidence": "low",
+    "basis": "editorial",
+    "notes": {
+      "en": "Opt-in mode, not the default results page; dense inline citations, but low usage limits the traffic effect.",
+      "de": "Opt-in-Modus, nicht die Standard-Ergebnisseite; dichte Inline-Quellenangaben, geringe Nutzung begrenzt aber den Traffic-Effekt."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://blogs.bing.com/search/April-2025/Introducing-Copilot-Search-in-Bing",
+      "publisher": "Bing Blogs",
+      "title": "Introducing Copilot Search in Bing",
+      "type": "official",
+      "published": "2025-04-04",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "related": [
+    "2024-07-24-copilot-bing-generative-search"
+  ],
+  "tags": [
+    "copilot-search",
+    "generative-search",
+    "bing"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

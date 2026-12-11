@@ -1,0 +1,107 @@
+{
+  "id": "2023-02-21-february-2023-product-reviews-update",
+  "kind": "official_update",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "official",
+  "name": "February 2023 product reviews update",
+  "summary": {
+    "en": "Sixth product reviews update, rolled out February 21 to March 7, 2023. For the first time it applied beyond English, to eleven languages: English, Spanish, German, French, Italian, Vietnamese, Indonesian, Russian, Dutch, Portuguese and Polish.",
+    "de": "Sechstes Product Reviews Update, ausgerollt vom 21. Februar bis 7. März 2023. Erstmals galt es über Englisch hinaus für elf Sprachen, darunter Deutsch, Spanisch, Französisch, Italienisch, Niederländisch, Portugiesisch und Polnisch."
+  },
+  "update_types": [
+    "reviews"
+  ],
+  "systems": [
+    "product-reviews-system"
+  ],
+  "start": "2023-02-21",
+  "end": "2023-03-07",
+  "start_time": "2023-02-21T08:00:00Z",
+  "end_time": "2023-03-07T08:00:00Z",
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "product_reviews",
+      "affiliate"
+    ],
+    "languages": [
+      "en",
+      "es",
+      "de",
+      "fr",
+      "it",
+      "vi",
+      "id",
+      "ru",
+      "nl",
+      "pt",
+      "pl"
+    ],
+    "regions": "global",
+    "share_of_queries": null
+  },
+  "impact": {
+    "score": 3,
+    "confidence": "medium",
+    "basis": "ranking_volatility",
+    "affected_verticals": [
+      "product_reviews",
+      "affiliate",
+      "ecommerce"
+    ],
+    "notes": {
+      "en": "Data providers rated it more volatile than previous product reviews updates; Semrush measured a volatility increase about 156% larger than in July 2022 (sensor up to about 5.4 on US desktop).",
+      "de": "Datenanbieter stuften es als volatiler ein als frühere Product Reviews Updates; Semrush maß einen um rund 156 % stärkeren Volatilitätsanstieg als im Juli 2022 (Sensor bis etwa 5,4, US-Desktop)."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://status.search.google.com/incidents/NDjZ11MEUJb5i62hy5aN",
+      "publisher": "Google Search Status Dashboard",
+      "title": "February 2023 product reviews update",
+      "type": "official",
+      "published": "2023-02-21",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://searchengineland.com/google-february-2023-product-reviews-update-more-volatile-than-previous-updates-say-data-providers-394103",
+      "publisher": "Search Engine Land",
+      "title": "Google February 2023 product reviews update more volatile than previous updates, say data providers",
+      "type": "news",
+      "published": "2023-03-09",
+      "accessed": "2026-10-09"
+    }
+  ],
+  "status_incident": {
+    "provider": "google_search_status",
+    "id": "NDjZ11MEUJb5i62hy5aN",
+    "url": "https://status.search.google.com/incidents/NDjZ11MEUJb5i62hy5aN"
+  },
+  "status_updates": [
+    {
+      "time": "2023-03-22T13:51:00Z",
+      "status": "Informational",
+      "text": "Released the February 2023 product reviews update <https://developers.google.com/search/updates/product-reviews-update>. This update applies to the following languages globally: English, Spanish, German, French, Italian, Vietnamese, Indonesian, Russian, Dutch, Portuguese, Polish."
+    },
+    {
+      "time": "2023-03-22T13:52:00Z",
+      "status": "Informational",
+      "text": "The rollout was complete as of March 7, 2023"
+    }
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-09"
+  }
+}

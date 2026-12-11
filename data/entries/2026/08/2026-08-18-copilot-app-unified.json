@@ -1,0 +1,82 @@
+{
+  "id": "2026-08-18-copilot-app-unified",
+  "kind": "official_update",
+  "engines": [
+    "copilot"
+  ],
+  "confirmation": "official",
+  "name": "Consumer Copilot merged into the unified Microsoft Copilot app",
+  "summary": {
+    "en": "From August 18, 2026 Microsoft moved consumer Copilot users on web, desktop and mobile to an updated Copilot app shared with Microsoft 365 work accounts, with stricter free-tier limits and higher limits for Microsoft 365 subscribers. Deep Research, Podcasts and Group Chat were retired in the consumer app, and the work web app moved from m365.cloud.microsoft to copilot.cloud.microsoft with automatic redirects.",
+    "de": "Ab dem 18. August 2026 überführte Microsoft Copilot-Nutzer mit privatem Konto auf Web, Desktop und Mobilgeräten in eine aktualisierte Copilot-App, die auch Microsoft-365-Arbeitskonten nutzen, mit strengeren Limits im kostenlosen Tarif und höheren Limits für Microsoft-365-Abonnenten. Deep Research, Podcasts und Gruppenchat wurden in der Verbraucher-App eingestellt, und die Web-App für Arbeitskonten zog von m365.cloud.microsoft nach copilot.cloud.microsoft um, mit automatischer Weiterleitung."
+  },
+  "update_types": [
+    "product_launch"
+  ],
+  "start": "2026-08-18",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "rolling_out",
+  "scope": {
+    "surfaces": [
+      "ai_answers"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": null,
+    "confidence": "low",
+    "basis": "editorial",
+    "notes": {
+      "en": "Structural change of the consumer product (feature retirements, tighter free limits, new hostnames that may affect referrer attribution); effect on traffic not yet measured.",
+      "de": "Struktureller Umbau des Verbraucherprodukts (eingestellte Funktionen, engere Gratis-Limits, neue Hostnamen mit möglichen Folgen für die Referrer-Zuordnung); Traffic-Effekte sind noch nicht gemessen."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://support.microsoft.com/en-us/microsoft-365-copilot/learning/changes-microsoft-copilot-app",
+      "publisher": "Microsoft Support",
+      "title": "Copilot app updates for personal, work, and school accounts",
+      "type": "official",
+      "published": null,
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://learn.microsoft.com/en-us/partner-center/announcements/2026-august",
+      "publisher": "Microsoft Learn (Partner Center announcements)",
+      "title": "August 2026 announcements",
+      "type": "official",
+      "published": "2026-08-25",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://www.elevenforum.com/t/new-co-pilot-behavior-starting-today.48941/",
+      "publisher": "ElevenForum",
+      "title": "New CO-Pilot behavior starting today",
+      "type": "community",
+      "published": "2026-08-21",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "related": [
+    "2024-10-01-copilot-redesign"
+  ],
+  "tags": [
+    "copilot-app",
+    "deep-research",
+    "referrer"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

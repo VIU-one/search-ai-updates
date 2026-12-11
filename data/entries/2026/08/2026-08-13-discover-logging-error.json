@@ -1,0 +1,74 @@
+{
+  "id": "2026-08-13-discover-logging-error",
+  "kind": "reporting_issue",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "official",
+  "name": "Search Console: Discover logging error (August 13, 2026)",
+  "summary": {
+    "en": "A logging error lowered Discover clicks and impressions for August 13, 2026, including impressions in the generative AI in Discover report for eligible properties. Actual traffic was not affected.",
+    "de": "Ein Logging-Fehler verringerte für den 13. August 2026 Discover-Klicks und -Impressionen, bei berechtigten Properties auch die Impressionen im Bericht zu generativer KI in Discover. Der tatsächliche Traffic war nicht betroffen."
+  },
+  "update_types": [
+    "search_console"
+  ],
+  "start": "2026-08-13",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "search_console",
+      "discover"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 2,
+    "confidence": "high",
+    "basis": "reporting_only",
+    "notes": {
+      "en": "Affects reporting, not rankings. Causes a noticeable dip or jump in Search Console performance charts for many affected properties.",
+      "de": "Betrifft das Reporting, nicht die Rankings. Führt bei vielen betroffenen Properties zu einer deutlichen Delle oder einem Sprung in den Leistungsdiagrammen der Search Console."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://support.google.com/webmasters/answer/6211453?hl=en",
+      "publisher": "Google Search Console Help",
+      "title": "Data anomalies in Search Console",
+      "type": "official",
+      "published": null,
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://www.relevantaudience.com/seo/search-console-logging-error-august-2026/",
+      "publisher": "Relevant Audience",
+      "title": "Search Console logging error hits AI and Discover data",
+      "type": "news",
+      "published": "2026-08-19",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "tags": [
+    "performance-report",
+    "discover",
+    "generative-ai-report",
+    "logging-error",
+    "data-anomaly"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

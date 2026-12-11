@@ -1,0 +1,79 @@
+{
+  "id": "2024-11-12-ecosia-qwant-eusp-joint-venture",
+  "kind": "announcement",
+  "engines": [
+    "ecosia",
+    "qwant"
+  ],
+  "confirmation": "official",
+  "name": "Ecosia and Qwant announce European Search Perspective (EUSP)",
+  "summary": {
+    "en": "Ecosia and Qwant announced a 50/50 joint venture, European Search Perspective (EUSP), to build a European web index to reduce their dependence on Bing and Google. The index was to start with French and German results in 2025 and be offered to other search engines and AI companies.",
+    "de": "Ecosia und Qwant kündigten ein 50/50-Joint-Venture namens European Search Perspective (EUSP) an, das einen europäischen Webindex aufbauen soll, um die Abhängigkeit von Bing und Google zu verringern. Der Index sollte 2025 mit französischen und deutschen Ergebnissen starten und auch anderen Suchmaschinen und KI-Firmen angeboten werden."
+  },
+  "update_types": [
+    "retrieval_source",
+    "infrastructure"
+  ],
+  "start": "2024-11-12",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": [
+      "fr",
+      "de"
+    ],
+    "regions": [
+      "FR",
+      "DE"
+    ]
+  },
+  "impact": {
+    "score": null,
+    "confidence": "low",
+    "basis": "editorial",
+    "notes": {
+      "en": "Announcement only; effects on results came with the later rollouts.",
+      "de": "Nur Ankündigung; Auswirkungen auf Ergebnisse kamen mit den späteren Rollouts."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://blog.ecosia.org/eusp/",
+      "publisher": "Ecosia Blog",
+      "title": "We're teaming up with Qwant to build a European search index",
+      "type": "official",
+      "published": "2024-12-03",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://www.verdict.co.uk/ecosia-qwant-search-index-development/",
+      "publisher": "Verdict",
+      "title": "Ecosia and Qwant partner for European search index development",
+      "type": "news",
+      "published": "2024-11-12",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "tags": [
+    "eusp",
+    "european-index",
+    "powered-by"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

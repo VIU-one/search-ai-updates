@@ -1,0 +1,75 @@
+{
+  "id": "2012-01-18-panda-3-2",
+  "kind": "official_update",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "confirmed_later",
+  "name": "Panda update 3.2",
+  "aka": [
+    "Panda 3.2",
+    "Panda #10"
+  ],
+  "summary": {
+    "en": "Panda data refresh in mid-January 2012 (around 15–18 January). Google confirmed it about a week later as a minor update without new ranking signals.",
+    "de": "Panda-Daten-Refresh Mitte Januar 2012 (um den 15.–18. Januar). Google bestätigte ihn etwa eine Woche später als kleines Update ohne neue Ranking-Signale."
+  },
+  "update_types": [
+    "content_quality"
+  ],
+  "systems": [
+    "panda"
+  ],
+  "start": "2012-01-18",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "share_of_queries": null
+  },
+  "impact": {
+    "score": 1,
+    "confidence": "low",
+    "basis": "ranking_volatility",
+    "notes": {
+      "en": "Data refresh only; small impact.",
+      "de": "Nur Daten-Refresh; geringe Auswirkungen."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.seroundtable.com/google-panda-32-update-14632.html",
+      "publisher": "Search Engine Roundtable (Google statement)",
+      "title": "Confirmed: Google Panda 3.2 Update",
+      "type": "operator_rep",
+      "published": "2012-01-25",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://searchengineland.com/google-panda-3-2-update-confirmed-109321",
+      "publisher": "Search Engine Land",
+      "title": "Google Panda 3.2 Update Confirmed",
+      "type": "news",
+      "published": "2012-01-26",
+      "accessed": "2026-10-09"
+    }
+  ],
+  "related": [
+    "2011-11-18-panda-3-1"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-09"
+  }
+}

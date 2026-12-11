@@ -1,0 +1,80 @@
+{
+  "id": "2005-05-01-bourbon-update",
+  "kind": "official_update",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "confirmed_later",
+  "name": "Bourbon update",
+  "aka": [
+    "Bourbon"
+  ],
+  "summary": {
+    "en": "Multi-part Google update between late May and early June 2005, named 'Bourbon' on WebmasterWorld. Google's forum representative GoogleGuy said it contained about 3.5 search quality improvements rolled out over several weeks and advised webmasters to stop checking rankings for a while; SEOs associated it with spam, duplicate content and link changes.",
+    "de": "Mehrteiliges Google-Update zwischen Ende Mai und Anfang Juni 2005, auf WebmasterWorld „Bourbon“ genannt. Googles Forenvertreter GoogleGuy sagte, es umfasse etwa 3,5 Verbesserungen der Suchqualität, die über mehrere Wochen ausgerollt würden, und riet Webmastern, eine Weile keine Rankings zu prüfen; SEOs verbanden es mit Spam, Duplicate Content und Link-Änderungen."
+  },
+  "update_types": [
+    "core",
+    "webspam_links"
+  ],
+  "start": "2005-05-01",
+  "end": null,
+  "date_precision": "month",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "share_of_queries": null
+  },
+  "impact": {
+    "score": 2,
+    "confidence": "low",
+    "basis": "ranking_volatility",
+    "notes": {
+      "en": "Several weeks of ranking changes discussed in forums; no quantitative data.",
+      "de": "Mehrere Wochen Ranking-Veränderungen, die in Foren diskutiert wurden; keine quantitativen Daten."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.seroundtable.com/archives/002027.html",
+      "publisher": "Search Engine Roundtable (quoting GoogleGuy, Google)",
+      "title": "Google Provides \"Weather Update\" for Bourbon",
+      "type": "operator_rep",
+      "published": "2005-06-01",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://www.seroundtable.com/archives/002047.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Last Wave of Bourbon Google Updates",
+      "type": "news",
+      "published": null,
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://battellemedia.com/archives/2005/06/google_update_bourbon/amp",
+      "publisher": "John Battelle's Searchblog",
+      "title": "Google Update Bourbon",
+      "type": "news",
+      "published": null,
+      "accessed": "2026-10-08"
+    }
+  ],
+  "tags": [
+    "historic"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "id": "2015-04-16-yahoo-bing-deal-non-exclusive",
+  "kind": "announcement",
+  "engines": [
+    "yahoo"
+  ],
+  "confirmation": "official",
+  "name": "Microsoft–Yahoo search deal becomes non-exclusive",
+  "summary": {
+    "en": "Microsoft and Yahoo amended their 2009 search agreement: Yahoo still had to show Bing results and ads on the majority of its desktop search traffic, but the deal became non-exclusive for mobile and the remaining desktop traffic. This allowed Yahoo to source part of its results elsewhere; later in 2015 it signed a supplementary search deal with Google.",
+    "de": "Microsoft und Yahoo änderten ihre Suchvereinbarung von 2009: Yahoo musste weiterhin auf dem Großteil des Desktop-Suchtraffics Bing-Ergebnisse und -Anzeigen zeigen, für Mobile und den restlichen Desktop-Traffic wurde der Vertrag aber nicht-exklusiv. Damit konnte Yahoo einen Teil seiner Ergebnisse anderweitig beziehen; später im Jahr 2015 schloss Yahoo zusätzlich einen Suchvertrag mit Google."
+  },
+  "update_types": [
+    "retrieval_source"
+  ],
+  "start": "2015-04-16",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": null,
+    "confidence": "low",
+    "basis": "editorial",
+    "notes": {
+      "en": "Changed which back end could serve Yahoo results, especially on mobile; the actual share of non-Bing results was never published.",
+      "de": "Änderte, welches Backend Yahoo-Ergebnisse liefern durfte, vor allem mobil; der tatsächliche Anteil von Nicht-Bing-Ergebnissen wurde nie veröffentlicht."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://techcrunch.com/2015/04/16/microsoft-and-yahoo-renew-search-allian/",
+      "publisher": "TechCrunch",
+      "title": "Microsoft and Yahoo renew search alliance",
+      "type": "news",
+      "published": "2015-04-16",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://www.theverge.com/2015/10/20/9577519/yahoo-google-search-deal",
+      "publisher": "The Verge",
+      "type": "news",
+      "published": "2015-10-20",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "related": [
+    "2009-07-29-microsoft-yahoo-search-alliance"
+  ],
+  "tags": [
+    "search-partnership",
+    "powered-by"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

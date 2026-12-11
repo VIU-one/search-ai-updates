@@ -1,0 +1,68 @@
+{
+  "id": "2024-12-26-chatgpt-outage",
+  "kind": "official_incident",
+  "engines": [
+    "chatgpt"
+  ],
+  "confirmation": "official",
+  "name": "ChatGPT, API and Sora outage (December 26, 2024)",
+  "summary": {
+    "en": "A power failure at a cloud provider data center region caused high error rates for ChatGPT, the API and Sora from about 10:40 PST on December 26, 2024. Most services recovered by 15:11 PST, ChatGPT only in the evening (around 18:20 PST, fully by about 20:16 PST).",
+    "de": "Ein Stromausfall in einer Rechenzentrumsregion eines Cloud-Anbieters führte ab etwa 10:40 Uhr PST am 26. Dezember 2024 zu hohen Fehlerraten bei ChatGPT, API und Sora. Die meisten Dienste liefen ab 15:11 Uhr PST wieder, ChatGPT erst am Abend (gegen 18:20 Uhr, vollständig gegen 20:16 Uhr PST)."
+  },
+  "update_types": [
+    "serving"
+  ],
+  "start": "2024-12-26",
+  "end": "2024-12-27",
+  "start_time": "2024-12-26T18:40:00Z",
+  "end_time": "2024-12-27T04:16:00Z",
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "ai_answers"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 2,
+    "confidence": "high",
+    "basis": "availability",
+    "notes": {
+      "en": "Global disruption of ChatGPT for several hours (roughly 8–9 hours until full recovery).",
+      "de": "Globale Störung von ChatGPT über mehrere Stunden (rund 8–9 Stunden bis zur vollständigen Erholung)."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://status.openai.com/incidents/6bwlxnvdncnm",
+      "publisher": "OpenAI Status",
+      "title": "High error rates for ChatGPT, APIs, and Sora",
+      "type": "official",
+      "published": "2024-12-26",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "status_incident": {
+    "provider": "openai_status",
+    "id": "6bwlxnvdncnm",
+    "url": "https://status.openai.com/incidents/6bwlxnvdncnm"
+  },
+  "tags": [
+    "outage"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

@@ -1,0 +1,90 @@
+{
+  "id": "2019-06-03-june-2019-core-update",
+  "kind": "official_update",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "official",
+  "name": "June 2019 core update",
+  "summary": {
+    "en": "First core update that Google pre-announced, on 2 June 2019, a day before release. It went live on 3 June and finished on 8 June. Some large news publishers publicly reported strong traffic drops.",
+    "de": "Erstes Core Update, das Google vorab ankündigte – am 2. Juni 2019, einen Tag vor dem Start. Es ging am 3. Juni live und war am 8. Juni abgeschlossen. Einige große Nachrichtenportale meldeten öffentlich starke Traffic-Verluste."
+  },
+  "update_types": [
+    "core"
+  ],
+  "start": "2019-06-03",
+  "end": "2019-06-08",
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 3,
+    "confidence": "medium",
+    "basis": "ranking_volatility",
+    "affected_verticals": [
+      "news_publishing",
+      "ymyl"
+    ],
+    "notes": {
+      "en": "Trackers and the SEO community saw broad volatility; the overlap with the site diversity change made attribution harder.",
+      "de": "Tracker und SEO-Community sahen breite Volatilität; die Überschneidung mit der Site-Diversity-Änderung erschwerte die Zuordnung."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://twitter.com/searchliaison/status/1135275028834947073",
+      "publisher": "Google SearchLiaison (X)",
+      "title": "Google SearchLiaison pre-announces the June 2019 Core Update",
+      "type": "official",
+      "published": "2019-06-02",
+      "accessed": "2026-10-08",
+      "quote": "Tomorrow, we are releasing a broad core algorithm update, as we do several times per year. It is called the June 2019 Core Update."
+    },
+    {
+      "url": "https://twitter.com/searchliaison/status/1135592634691362816",
+      "publisher": "Google SearchLiaison (X)",
+      "title": "June 2019 Core Update is live",
+      "type": "official",
+      "published": "2019-06-03",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://searchengineland.com/google-begins-rolling-out-june-2019-core-update-317741",
+      "publisher": "Search Engine Land",
+      "title": "Google begins rolling out June 2019 core update",
+      "type": "news",
+      "published": "2019-06-03",
+      "accessed": "2026-10-09"
+    },
+    {
+      "url": "https://searchengineland.com/google-june-2019-core-update-finished-rolling-out-on-june-8-318028",
+      "publisher": "Search Engine Land",
+      "title": "Google June 2019 core update finished rolling out on June 8",
+      "type": "news",
+      "published": "2019-06-11",
+      "accessed": "2026-10-09"
+    }
+  ],
+  "related": [
+    "2019-06-04-site-diversity-change"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-09"
+  }
+}

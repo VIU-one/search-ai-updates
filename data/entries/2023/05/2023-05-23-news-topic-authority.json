@@ -1,0 +1,64 @@
+{
+  "id": "2023-05-23-news-topic-authority",
+  "kind": "announcement",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "official",
+  "name": "News topic authority system explained",
+  "summary": {
+    "en": "Google described for the first time its topic authority system, which helps identify publications with expertise on a specific subject or location for news queries in Search and Google News. Signals named include how notable a source is for a topic or place, how often its original reporting is cited by others, and its reputation for quality reporting.",
+    "de": "Google beschrieb erstmals sein Topic-Authority-System, das bei Nachrichtenanfragen in der Suche und in Google News Publikationen mit Expertise zu einem Thema oder Ort erkennt. Genannte Signale sind u. a. die Bekanntheit einer Quelle für ein Thema oder einen Ort, wie oft ihre Originalberichterstattung von anderen zitiert wird, und ihr Ruf für hochwertige Berichterstattung."
+  },
+  "update_types": [
+    "news",
+    "content_quality"
+  ],
+  "start": "2023-05-23",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "web_search",
+      "news"
+    ],
+    "verticals": [
+      "news_publishing"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 1,
+    "confidence": "medium",
+    "basis": "editorial",
+    "notes": {
+      "en": "Google said the system had already been in use for years; the post explained existing behaviour rather than launching a change.",
+      "de": "Laut Google war das System bereits seit Jahren im Einsatz; der Beitrag erklärte bestehendes Verhalten, statt eine Änderung einzuführen."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://developers.google.com/search/blog/2023/05/understanding-news-topic-authority",
+      "publisher": "Google Search Central Blog",
+      "title": "Understanding news topic authority",
+      "type": "official",
+      "published": "2023-05-23",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "tags": [
+    "topic-authority",
+    "news"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

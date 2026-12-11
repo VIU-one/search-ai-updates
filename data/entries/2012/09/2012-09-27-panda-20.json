@@ -1,0 +1,84 @@
+{
+  "id": "2012-09-27-panda-20",
+  "kind": "official_update",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "confirmed_later",
+  "name": "Panda update 20",
+  "aka": [
+    "Panda #20"
+  ],
+  "summary": {
+    "en": "Panda algorithm update (not just a data refresh) that went live mainly on 27 September 2012 and settled over the following days, overlapping with the EMD update. Google said it noticeably affected about 2.4% of English queries and about 0.5% in other languages such as French and Spanish.",
+    "de": "Panda-Algorithmus-Update (nicht nur ein Daten-Refresh), das hauptsächlich am 27. September 2012 live ging und sich in den Folgetagen einpendelte, zeitgleich mit dem EMD-Update. Laut Google waren etwa 2,4 % der englischsprachigen Suchanfragen spürbar betroffen, in anderen Sprachen wie Französisch und Spanisch etwa 0,5 %."
+  },
+  "update_types": [
+    "content_quality"
+  ],
+  "systems": [
+    "panda"
+  ],
+  "start": "2012-09-27",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "share_of_queries": "~2.4% of English queries"
+  },
+  "impact": {
+    "score": 3,
+    "confidence": "medium",
+    "basis": "ranking_volatility",
+    "notes": {
+      "en": "Largest Panda change in months; its effects mixed with the simultaneous EMD update.",
+      "de": "Größte Panda-Änderung seit Monaten; ihre Effekte vermischten sich mit dem gleichzeitigen EMD-Update."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.seroundtable.com/google-panda-20-15789.html",
+      "publisher": "Search Engine Roundtable (quoting Matt Cutts)",
+      "title": "20th Google Panda Algorithm Update: Fairly Major",
+      "type": "operator_rep",
+      "published": "2012-10-04",
+      "accessed": "2026-10-08",
+      "quote": "This is actually a Panda algorithm update, not just a data update."
+    },
+    {
+      "url": "https://searchengineland.com/google-panda-update-20-released-2-4-of-english-queries-impacted-135291",
+      "publisher": "Search Engine Land",
+      "title": "Google Panda Update 20 Released, 2.4% Of English Queries Impacted",
+      "type": "news",
+      "published": "2012-10-03",
+      "accessed": "2026-10-09"
+    },
+    {
+      "url": "https://www.seroundtable.com/google-two-updates-15782.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Google: There Was Another Update At The Same Time As The EMD Update (Panda 20)",
+      "type": "news",
+      "published": null,
+      "accessed": "2026-10-08"
+    }
+  ],
+  "related": [
+    "2012-09-28-emd-update",
+    "2012-09-18-panda-3-9-2"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-09"
+  }
+}

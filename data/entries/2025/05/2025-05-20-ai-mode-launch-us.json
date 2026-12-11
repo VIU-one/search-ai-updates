@@ -1,0 +1,72 @@
+{
+  "id": "2025-05-20-ai-mode-launch-us",
+  "kind": "announcement",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "official",
+  "name": "AI Mode rolls out to everyone in the US",
+  "summary": {
+    "en": "At Google I/O 2025 Google began rolling out AI Mode to all users in the US as a separate tab, and said AI Overviews were available in more than 200 countries and territories and over 40 languages.",
+    "de": "Auf der Google I/O 2025 begann Google, AI Mode für alle Nutzer in den USA als eigenen Tab auszurollen, und gab an, dass AI Overviews in mehr als 200 Ländern und Gebieten sowie über 40 Sprachen verfügbar sind."
+  },
+  "update_types": [
+    "ai_search"
+  ],
+  "start": "2025-05-20",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "ai_mode",
+      "ai_overviews",
+      "web_search"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": [
+      "en"
+    ],
+    "regions": [
+      "US"
+    ]
+  },
+  "impact": {
+    "score": null,
+    "confidence": "high",
+    "basis": "editorial",
+    "notes": {
+      "en": "Major product launch; impact shows mainly in traffic and CTR, not in ranking volatility.",
+      "de": "Großer Produktstart; Wirkung vor allem bei Traffic und CTR, nicht in der Ranking-Volatilität."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://blog.google/products/search/google-search-ai-mode-update/",
+      "publisher": "The Keyword (Google blog)",
+      "title": "AI Mode in Google Search: Updates from Google I/O 2025",
+      "type": "official",
+      "published": "2025-05-20",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "related": [
+    "2025-03-05-ai-mode-labs"
+  ],
+  "tags": [
+    "ai-mode",
+    "ai-overviews",
+    "generative-ai"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

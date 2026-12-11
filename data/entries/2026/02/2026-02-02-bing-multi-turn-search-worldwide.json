@@ -1,0 +1,73 @@
+{
+  "id": "2026-02-02-bing-multi-turn-search-worldwide",
+  "kind": "official_update",
+  "engines": [
+    "bing"
+  ],
+  "confirmation": "official",
+  "name": "Bing multi-turn search available worldwide",
+  "summary": {
+    "en": "Bing's multi-turn search, which lets users type follow-up queries at the bottom of the results page while keeping the context of earlier turns, was rolled out worldwide after an earlier US launch. Microsoft's head of search Jordi Ribas announced it.",
+    "de": "Bings Multi-Turn-Suche, bei der Nutzer Folgefragen unten auf der Ergebnisseite eingeben und der Kontext früherer Anfragen erhalten bleibt, wurde nach einem früheren US-Start weltweit ausgerollt. Microsofts Suchchef Jordi Ribas kündigte es an."
+  },
+  "update_types": [
+    "ai_search",
+    "serp_features"
+  ],
+  "start": "2026-02-02",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "web_search",
+      "ai_answers"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 1,
+    "confidence": "low",
+    "basis": "editorial",
+    "notes": {
+      "en": "Encourages conversational follow-ups within Bing; effect on clicks to sites not measured.",
+      "de": "Fördert dialogartige Folgefragen in Bing; Auswirkung auf Klicks zu Websites nicht gemessen."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://x.com/JordiRib1/status/2018381010547667210",
+      "publisher": "Jordi Ribas on X",
+      "type": "operator_rep",
+      "published": "2026-02-02",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://www.seroundtable.com/bing-multi-turn-search-worldwide-40861.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Bing Multi-Turn Search Rolls Out Worldwide",
+      "type": "news",
+      "published": "2026-02-03",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "related": [
+    "2025-04-04-copilot-search-bing"
+  ],
+  "tags": [
+    "multi-turn"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

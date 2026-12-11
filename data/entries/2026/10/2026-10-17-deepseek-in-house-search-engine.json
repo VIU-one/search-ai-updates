@@ -1,0 +1,76 @@
+{
+  "id": "2026-10-17-deepseek-in-house-search-engine",
+  "kind": "official_update",
+  "engines": [
+    "deepseek"
+  ],
+  "confirmation": "official",
+  "name": "DeepSeek search runs on an in-house search engine",
+  "summary": {
+    "en": "In its changelog of October 17, 2026 DeepSeek stated that web search in its chat product and API is powered by an in-house DeepSeek search engine, described as AI-native and as filtering SEO spam, GEO manipulation and low-quality AI-generated content, and it opened search and fetch APIs to developers. It did not say when the switch to its own engine took place. On the same day the web and app models were updated to DeepSeek-V4.1-Flash-1017.",
+    "de": "In seinem Changelog vom 17. Oktober 2026 erklärte DeepSeek, dass die Websuche in seinem Chat-Produkt und in der API auf einer eigenen DeepSeek-Suchmaschine beruht, die als „AI-native“ beschrieben wird und SEO-Spam, GEO-Manipulation und minderwertige KI-Inhalte herausfiltern soll; zugleich wurden Such- und Fetch-APIs für Entwickler geöffnet. Wann der Wechsel auf die eigene Suchmaschine erfolgte, sagte DeepSeek nicht. Am selben Tag wurden die Modelle in Web und App auf DeepSeek-V4.1-Flash-1017 aktualisiert."
+  },
+  "update_types": [
+    "retrieval_source",
+    "model_release"
+  ],
+  "start": "2026-10-17",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "ai_answers",
+      "web_search"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": null,
+    "confidence": "low",
+    "basis": "editorial",
+    "notes": {
+      "en": "DeepSeek names its own index as the source of web results and explicitly targets SEO and GEO manipulation; there is no public data on which sites it prefers.",
+      "de": "DeepSeek nennt einen eigenen Index als Quelle der Web-Ergebnisse und richtet sich ausdrücklich gegen SEO- und GEO-Manipulation; öffentliche Daten dazu, welche Websites bevorzugt werden, gibt es nicht."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://api-docs.deepseek.com/updates",
+      "publisher": "DeepSeek API Docs",
+      "title": "Change Log: Opening up the in-house search API",
+      "type": "official",
+      "published": "2026-10-17",
+      "accessed": "2026-12-08",
+      "quote": "DeepSeek's web and API search capabilities are powered by our in-house DeepSeek search engine"
+    },
+    {
+      "url": "https://api-docs.deepseek.com/news/news261017/",
+      "publisher": "DeepSeek API Docs",
+      "title": "DeepSeek-V4.1-Flash-1017: Wish-Driven Programming Made Real",
+      "type": "official",
+      "published": "2026-10-17",
+      "accessed": "2026-12-08"
+    }
+  ],
+  "related": [
+    "2026-04-24-deepseek-v4-preview"
+  ],
+  "tags": [
+    "search-backend",
+    "deepseek-v4-1"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-12-08"
+  },
+  "meta": {
+    "created": "2026-12-08",
+    "updated": "2026-12-08"
+  }
+}

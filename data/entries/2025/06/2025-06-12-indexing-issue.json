@@ -1,0 +1,87 @@
+{
+  "id": "2025-06-12-indexing-issue",
+  "kind": "official_incident",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "official",
+  "name": "Fresh content indexing issue (June 2025)",
+  "summary": {
+    "en": "For several hours on June 12, 2025, fresh content was indexed more slowly than usual. Google reported the issue only after it had been fixed; it fell on the same day as a widespread Google Cloud outage.",
+    "de": "Am 12. Juni 2025 wurden neue Inhalte für einige Stunden langsamer als üblich indexiert. Google meldete das Problem erst nach der Behebung; es fiel auf denselben Tag wie ein großer Google-Cloud-Ausfall."
+  },
+  "update_types": [
+    "indexing"
+  ],
+  "start": "2025-06-12",
+  "start_time": "2025-06-12T23:54:00Z",
+  "end": "2025-06-13",
+  "end_time": "2025-06-13T05:15:00Z",
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "status_updates": [
+    {
+      "time": "2025-06-13T07:15:00Z",
+      "status": "Available",
+      "text": "We fixed the issue with indexing fresh content. There will be no more updates."
+    },
+    {
+      "time": "2025-06-13T07:15:00Z",
+      "status": "Disruption",
+      "text": "There was an issue with indexing fresh content in Google Search. Sites may have experienced slower than usual indexing times."
+    }
+  ],
+  "scope": {
+    "surfaces": [
+      "web_search",
+      "news"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 1,
+    "confidence": "low",
+    "basis": "editorial",
+    "affected_verticals": [
+      "news_publishing"
+    ],
+    "notes": {
+      "en": "Brief indexing delay with little coverage; no ranking effect reported.",
+      "de": "Kurze Indexierungsverzögerung mit wenig Berichterstattung; keine Rankingeffekte gemeldet."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://status.search.google.com/incidents/rX6zGEp9vJJxxrY16g4A",
+      "publisher": "Google Search Status Dashboard",
+      "title": "Google Search is experiencing an indexing issue",
+      "type": "official",
+      "published": "2025-06-12",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "status_incident": {
+    "provider": "google_search_status",
+    "id": "rX6zGEp9vJJxxrY16g4A",
+    "url": "https://status.search.google.com/incidents/rX6zGEp9vJJxxrY16g4A"
+  },
+  "related": [
+    "2025-06-12-lens-discover-voice-serving-issue"
+  ],
+  "tags": [
+    "indexing-delay"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

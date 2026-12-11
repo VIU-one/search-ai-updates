@@ -1,0 +1,74 @@
+{
+  "id": "2026-05-19-gemini-3-5-flash-default",
+  "kind": "official_update",
+  "engines": [
+    "gemini",
+    "google"
+  ],
+  "confirmation": "official",
+  "name": "Gemini 3.5 Flash becomes default in Gemini app and AI Mode",
+  "summary": {
+    "en": "At Google I/O 2026, Google released Gemini 3.5 Flash and made it the default model for the Gemini app and for AI Mode in Google Search globally. Release notes from July 21, 2026 list a further model, Gemini 3.6 Flash, as selectable in the app.",
+    "de": "Auf der Google I/O 2026 veröffentlichte Google Gemini 3.5 Flash und machte es weltweit zum Standardmodell der Gemini-App und des AI Mode in der Google-Suche. Die Release Notes vom 21. Juli 2026 nennen mit Gemini 3.6 Flash ein weiteres, in der App wählbares Modell."
+  },
+  "update_types": [
+    "model_release"
+  ],
+  "start": "2026-05-19",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "ai_answers",
+      "ai_mode"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": null,
+    "confidence": "low",
+    "basis": "editorial",
+    "notes": {
+      "en": "Same default model in the Gemini app and AI Mode; no public AI-visibility data on citation shifts yet.",
+      "de": "Gleiches Standardmodell in Gemini-App und AI Mode; noch keine öffentlichen AI-Visibility-Daten zu veränderten Quellenangaben."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-3-5/",
+      "publisher": "The Keyword (Google blog)",
+      "title": "Gemini 3.5: frontier intelligence with action",
+      "type": "official",
+      "published": "2026-05-19",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://gemini.google/release-notes/",
+      "publisher": "Gemini Apps release notes",
+      "title": "Gemini Apps' release updates & improvements",
+      "type": "official",
+      "published": null,
+      "accessed": "2026-10-08"
+    }
+  ],
+  "tags": [
+    "gemini-3-5",
+    "default-model",
+    "google-io",
+    "ai-mode"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

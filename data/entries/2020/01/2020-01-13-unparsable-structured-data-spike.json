@@ -1,0 +1,64 @@
+{
+  "id": "2020-01-13-unparsable-structured-data-spike",
+  "kind": "reporting_issue",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "official",
+  "name": "Search Console: spike in unparsable structured data errors",
+  "summary": {
+    "en": "An internal misconfiguration produced a temporary spike in unparsable structured data errors from January 13 to 16, 2020. Google said these errors could be ignored.",
+    "de": "Eine interne Fehlkonfiguration erzeugte vom 13. bis 16. Januar 2020 einen vorübergehenden Anstieg bei Fehlern zu nicht parsbaren strukturierten Daten. Laut Google konnten diese Fehler ignoriert werden."
+  },
+  "update_types": [
+    "search_console"
+  ],
+  "start": "2020-01-13",
+  "end": "2020-01-16",
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "search_console"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 0,
+    "confidence": "high",
+    "basis": "reporting_only",
+    "notes": {
+      "en": "Affects reporting, not rankings. Only issue counts, item counts or labels in a single Search Console report shift; performance charts are not affected.",
+      "de": "Betrifft das Reporting, nicht die Rankings. Es verschieben sich nur Problem- oder Elementzahlen bzw. Labels in einem einzelnen Search-Console-Bericht; Leistungsdiagramme sind nicht betroffen."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://support.google.com/webmasters/answer/6211453?hl=en",
+      "publisher": "Google Search Console Help",
+      "title": "Data anomalies in Search Console",
+      "type": "official",
+      "published": null,
+      "accessed": "2026-10-08",
+      "archive_url": "https://web.archive.org/web/20201202195217/https://support.google.com/webmasters/answer/6211453?hl=en"
+    }
+  ],
+  "tags": [
+    "rich-results-report",
+    "structured-data",
+    "data-anomaly"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

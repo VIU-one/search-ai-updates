@@ -1,0 +1,60 @@
+{
+  "id": "2011-04-02-bing-ranking-update",
+  "kind": "observation",
+  "engines": [
+    "bing"
+  ],
+  "confirmation": "unconfirmed",
+  "name": "Bing ranking update (April 2011)",
+  "summary": {
+    "en": "SEOs on WebmasterWorld saw Bing rankings fluctuating strongly over the weekend of 2–3 April 2011 while overall traffic stayed roughly the same. Microsoft did not comment.",
+    "de": "SEOs auf WebmasterWorld sahen am Wochenende 2./3. April 2011 stark schwankende Bing-Rankings bei etwa gleichbleibendem Gesamt-Traffic. Microsoft äußerte sich nicht."
+  },
+  "update_types": [
+    "core"
+  ],
+  "start": "2011-04-02",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 1,
+    "confidence": "low",
+    "basis": "ranking_volatility",
+    "notes": {
+      "en": "Only a few forum reports; impact on Bing traffic unclear.",
+      "de": "Nur wenige Forenberichte; Auswirkung auf Bing-Traffic unklar."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.seroundtable.com/bing-update-april2011-13214.html",
+      "publisher": "Search Engine Roundtable",
+      "type": "news",
+      "published": "2011-04-04",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "tags": [
+    "bing-ranking"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

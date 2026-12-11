@@ -1,0 +1,78 @@
+{
+  "id": "2025-04-17-ai-overviews-ctr-studies",
+  "kind": "observation",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "unconfirmed",
+  "name": "Studies link AI Overviews to lower organic click-through rates (2025)",
+  "summary": {
+    "en": "An Ahrefs study published in April 2025 found that the top-ranking page earned about a third fewer clicks on informational keywords that showed an AI Overview. In July 2025 Pew Research reported that users who saw an AI summary clicked a traditional result in 8% of visits versus 15% without one. Google disputed such conclusions.",
+    "de": "Eine im April 2025 veröffentlichte Ahrefs-Studie ergab, dass die bestplatzierte Seite bei informationalen Keywords mit AI Overview rund ein Drittel weniger Klicks erhielt. Im Juli 2025 berichtete Pew Research, dass Nutzer mit KI-Zusammenfassung in 8 % der Besuche auf ein klassisches Ergebnis klickten, ohne Zusammenfassung in 15 %. Google bestritt solche Schlussfolgerungen."
+  },
+  "update_types": [
+    "ai_search"
+  ],
+  "start": "2025-04-17",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "unknown",
+  "scope": {
+    "surfaces": [
+      "web_search",
+      "ai_overviews"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": [
+      "US"
+    ]
+  },
+  "impact": {
+    "score": null,
+    "confidence": "medium",
+    "basis": "editorial",
+    "notes": {
+      "en": "Not a ranking event but a structural traffic effect; two independent studies point the same way, though they are correlational.",
+      "de": "Kein Ranking-Ereignis, sondern ein struktureller Traffic-Effekt; zwei unabhängige Studien weisen in dieselbe Richtung, sind aber korrelativ."
+    },
+    "affected_verticals": [
+      "news_publishing",
+      "education",
+      "small_publishers"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://ahrefs.com/blog/ai-overviews-reduce-clicks/",
+      "publisher": "Ahrefs",
+      "title": "AI Overviews Reduce Clicks by 34.5%",
+      "type": "study",
+      "published": "2025-04-17",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://www.pewresearch.org/short-reads/2025/07/22/google-users-are-less-likely-to-click-on-links-when-an-ai-summary-appears-in-the-results/",
+      "publisher": "Pew Research Center",
+      "title": "Google users are less likely to click on links when an AI summary appears in the results",
+      "type": "study",
+      "published": "2025-07-22",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "tags": [
+    "ai-overviews",
+    "ctr"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

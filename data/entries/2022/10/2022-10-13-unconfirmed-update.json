@@ -1,0 +1,72 @@
+{
+  "id": "2022-10-13-unconfirmed-update",
+  "kind": "unconfirmed_update",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "unconfirmed",
+  "name": "Unconfirmed ranking update (mid-October 2022)",
+  "summary": {
+    "en": "Around Thursday 13 October 2022 SEO chatter and tracking tools indicated an unannounced ranking update, a week before the October 2022 spam update. Google did not confirm it.",
+    "de": "Um Donnerstag, den 13. Oktober 2022, deuteten Diskussionen unter SEOs und Tracking-Tools auf ein nicht angekündigtes Ranking-Update hin, eine Woche vor dem October 2022 Spam Update. Google bestätigte es nicht."
+  },
+  "update_types": [
+    "other"
+  ],
+  "start": "2022-10-13",
+  "end": "2022-10-14",
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 1,
+    "confidence": "low",
+    "basis": "ranking_volatility",
+    "notes": {
+      "en": "Short spike in several trackers; poorly documented beyond weekly recaps.",
+      "de": "Kurzer Ausschlag in mehreren Trackern; über Wochenrückblicke hinaus kaum dokumentiert."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.seroundtable.com/video-10-14-2022-34255.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Search News Buzz Video Recap (October 14, 2022)",
+      "type": "news",
+      "published": "2022-10-14",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://www.seroundtable.com/november-2022-google-webmaster-report-34339.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "November 2022 Google Webmaster Report",
+      "type": "news",
+      "published": "2022-11-02",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "related": [
+    "2022-10-19-october-2022-spam-update"
+  ],
+  "tags": [
+    "seroundtable"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

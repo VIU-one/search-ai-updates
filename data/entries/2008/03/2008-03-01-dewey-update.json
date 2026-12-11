@@ -1,0 +1,71 @@
+{
+  "id": "2008-03-01-dewey-update",
+  "kind": "unconfirmed_update",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "unconfirmed",
+  "name": "Dewey update",
+  "aka": [
+    "Dewey"
+  ],
+  "summary": {
+    "en": "Ranking changes from late March into April 2008 that webmasters noticed as clearly different results between Google data centers. Matt Cutts asked for examples via the spam report form with the keyword 'dewey', which gave the update its name; Google did not say what had changed.",
+    "de": "Ranking-Veränderungen von Ende März bis in den April 2008, die Webmaster als deutlich unterschiedliche Ergebnisse zwischen Google-Rechenzentren bemerkten. Matt Cutts bat über das Spam-Report-Formular um Beispiele mit dem Stichwort „dewey“, was dem Update seinen Namen gab; was sich änderte, sagte Google nicht."
+  },
+  "update_types": [
+    "core"
+  ],
+  "start": "2008-03-01",
+  "end": null,
+  "date_precision": "month",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "share_of_queries": null
+  },
+  "impact": {
+    "score": 2,
+    "confidence": "low",
+    "basis": "ranking_volatility",
+    "notes": {
+      "en": "Noticeable enough for Google to collect feedback, but no data on its extent.",
+      "de": "Auffällig genug, dass Google Feedback sammelte, aber keine Daten zum Umfang."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://seroundtable.com/archives/016754.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Google's Cutts Asking for Feedback on March/April '08 Update (The \"Dewey\" Update)",
+      "type": "news",
+      "published": "2008-04-02",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://seroundtable.com/archives/016775.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Webmasters Report April 2008 Google SERP Updates",
+      "type": "news",
+      "published": null,
+      "accessed": "2026-10-08"
+    }
+  ],
+  "tags": [
+    "historic"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

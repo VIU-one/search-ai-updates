@@ -1,0 +1,73 @@
+{
+  "id": "2025-11-12-chatgpt-gpt-5-1-default",
+  "kind": "official_update",
+  "engines": [
+    "chatgpt"
+  ],
+  "confirmation": "official",
+  "name": "GPT-5.1 in ChatGPT",
+  "summary": {
+    "en": "OpenAI released GPT-5.1 Instant and GPT-5.1 Thinking, rolling out first to paid and then to free and logged-out users as the new default. GPT-5.1 Instant was described as warmer and able to decide on its own when to reason before answering.",
+    "de": "OpenAI veröffentlichte GPT-5.1 Instant und GPT-5.1 Thinking, zunächst für zahlende, dann für kostenlose und nicht eingeloggte Nutzer als neuer Standard. GPT-5.1 Instant soll freundlicher formulieren und selbst entscheiden, wann es vor der Antwort nachdenkt."
+  },
+  "update_types": [
+    "model_release"
+  ],
+  "start": "2025-11-12",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "ai_answers"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 1,
+    "confidence": "low",
+    "basis": "editorial",
+    "notes": {
+      "en": "Incremental default model update; no public evidence of changed citation patterns.",
+      "de": "Inkrementelles Update des Standardmodells; keine öffentlichen Belege für veränderte Zitiermuster."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://openai.com/index/gpt-5-1/",
+      "publisher": "OpenAI",
+      "title": "GPT-5.1: A smarter, more conversational ChatGPT",
+      "type": "official",
+      "published": "2025-11-12",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+      "publisher": "OpenAI Help Center",
+      "title": "ChatGPT release notes: GPT-5.1",
+      "type": "official",
+      "published": "2025-11-12",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "related": [
+    "2025-08-07-chatgpt-gpt-5-default"
+  ],
+  "tags": [
+    "gpt-5-1",
+    "default-model"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

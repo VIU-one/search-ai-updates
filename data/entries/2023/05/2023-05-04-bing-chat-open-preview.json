@@ -1,0 +1,67 @@
+{
+  "id": "2023-05-04-bing-chat-open-preview",
+  "kind": "official_update",
+  "engines": [
+    "copilot",
+    "bing"
+  ],
+  "confirmation": "official",
+  "name": "Bing Chat drops waitlist (open preview)",
+  "summary": {
+    "en": "Microsoft removed the waitlist for the new Bing: anyone signed in with a Microsoft account could use Bing Chat in open preview. It also announced richer visual answers (charts, images), Image Creator in chat in 100+ languages, and chat history.",
+    "de": "Microsoft entfernte die Warteliste für das neue Bing: Jeder mit Microsoft-Konto konnte Bing Chat in der offenen Vorschau nutzen. Angekündigt wurden außerdem visuellere Antworten (Diagramme, Bilder), Image Creator im Chat in über 100 Sprachen und ein Chat-Verlauf."
+  },
+  "update_types": [
+    "market_launch",
+    "product_launch"
+  ],
+  "start": "2023-05-04",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "ai_answers"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 1,
+    "confidence": "medium",
+    "basis": "editorial",
+    "notes": {
+      "en": "Broader availability, but Bing's small search share kept chat referrals marginal.",
+      "de": "Breitere Verfügbarkeit; wegen Bings geringem Suchmarktanteil blieben Chat-Referrals aber marginal."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://blogs.microsoft.com/blog/2023/05/04/announcing-the-next-wave-of-ai-innovation-with-microsoft-bing-and-edge/",
+      "publisher": "Official Microsoft Blog",
+      "title": "Announcing the next wave of AI innovation with Microsoft Bing and Edge",
+      "type": "official",
+      "published": "2023-05-04",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "related": [
+    "2023-02-07-bing-chat-launch"
+  ],
+  "tags": [
+    "bing-chat",
+    "waitlist"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

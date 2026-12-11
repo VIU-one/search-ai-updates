@@ -1,0 +1,79 @@
+{
+  "id": "2025-06-24-ai-mode-india",
+  "kind": "announcement",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "official",
+  "name": "AI Mode launches in India",
+  "summary": {
+    "en": "India became the first market outside the US to get AI Mode: Google launched it on 24 June 2025 as an English-language Search Labs experiment, and opened it to everyone in India without Labs sign-up in early July 2025.",
+    "de": "Indien war der erste Markt außerhalb der USA mit AI Mode: Google startete es am 24. Juni 2025 als englischsprachiges Search-Labs-Experiment und öffnete es Anfang Juli 2025 für alle Nutzer in Indien ohne Labs-Anmeldung."
+  },
+  "update_types": [
+    "ai_search",
+    "market_launch"
+  ],
+  "start": "2025-06-24",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "ai_mode"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": [
+      "en"
+    ],
+    "regions": [
+      "IN"
+    ]
+  },
+  "impact": {
+    "score": null,
+    "confidence": "medium",
+    "basis": "editorial",
+    "notes": {
+      "en": "First international expansion of AI Mode; relevant for traffic from India, not for rankings directly.",
+      "de": "Erste internationale Ausweitung von AI Mode; relevant für Traffic aus Indien, nicht direkt für Rankings."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://blog.google/intl/en-in/products/google-search-introducing-ai-mode-in-india/",
+      "publisher": "The Keyword (Google India blog)",
+      "title": "Google Search: Introducing AI Mode in India",
+      "type": "official",
+      "published": "2025-06-24",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://searchengineland.com/google-ai-mode-now-available-in-india-457411",
+      "publisher": "Search Engine Land",
+      "title": "Google AI Mode now available in India",
+      "type": "news",
+      "published": "2025-06-24",
+      "accessed": "2026-10-09"
+    }
+  ],
+  "related": [
+    "2025-05-20-ai-mode-launch-us",
+    "2025-07-28-ai-mode-uk"
+  ],
+  "tags": [
+    "ai-mode",
+    "india"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-09"
+  }
+}

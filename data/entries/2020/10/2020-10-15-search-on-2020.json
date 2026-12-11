@@ -1,0 +1,74 @@
+{
+  "id": "2020-10-15-search-on-2020",
+  "kind": "announcement",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "official",
+  "name": "Search On 2020: BERT on almost all English queries",
+  "summary": {
+    "en": "At its Search On event Google said BERT was now used for almost every English query, up from about 10% of US English queries at launch, and announced a new neural spelling model, passage-based ranking (expected to affect about 7% of queries) and subtopic-based diversification of results.",
+    "de": "Auf dem Event Search On erklärte Google, BERT werde nun bei fast jeder englischen Suchanfrage eingesetzt (zum Start rund 10 % der US-englischen Anfragen), und kündigte ein neues neuronales Rechtschreibmodell, Passage Ranking (für etwa 7 % der Anfragen) sowie eine Diversifizierung der Ergebnisse nach Unterthemen an."
+  },
+  "update_types": [
+    "query_understanding"
+  ],
+  "start": "2020-10-15",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": [
+      "en"
+    ],
+    "regions": "global"
+  },
+  "impact": {
+    "score": null,
+    "confidence": "low",
+    "basis": "editorial"
+  },
+  "sources": [
+    {
+      "url": "https://blog.google/products/search/search-on/",
+      "publisher": "Google Blog",
+      "title": "How AI is powering a more helpful Google",
+      "type": "official",
+      "published": "2020-10-15",
+      "accessed": "2026-10-08",
+      "quote": "BERT is now used in almost every query in English."
+    },
+    {
+      "url": "https://www.seroundtable.com/google-search-announcements-30279.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Google Search Announcements: BERT, Passages & Subtopic Indexing & More",
+      "type": "news",
+      "published": "2020-10-16",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "related": [
+    "2019-10-21-bert",
+    "2021-02-10-passage-ranking",
+    "2020-11-01-subtopics-ranking"
+  ],
+  "tags": [
+    "bert",
+    "search-on"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

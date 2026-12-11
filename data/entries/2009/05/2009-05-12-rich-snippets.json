@@ -1,0 +1,60 @@
+{
+  "id": "2009-05-12-rich-snippets",
+  "kind": "announcement",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "official",
+  "name": "Rich snippets introduced",
+  "aka": [
+    "hCard support"
+  ],
+  "summary": {
+    "en": "Google introduced rich snippets: using microformats and RDFa markup (for example hCard and reviews), result snippets could show extra details such as ratings and author or contact information. It was the start of structured-data-based result enhancements.",
+    "de": "Google führte Rich Snippets ein: Mithilfe von Microformats- und RDFa-Auszeichnungen (etwa hCard und Bewertungen) konnten Snippets zusätzliche Angaben wie Bewertungen sowie Autor- oder Kontaktinformationen zeigen. Das war der Beginn strukturierter Daten als Grundlage für erweiterte Suchergebnisse."
+  },
+  "update_types": [
+    "serp_features"
+  ],
+  "start": "2009-05-12",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "share_of_queries": null
+  },
+  "impact": {
+    "score": 1,
+    "confidence": "low",
+    "basis": "editorial",
+    "notes": {
+      "en": "Affected the appearance and click-through of results, not rankings.",
+      "de": "Betraf Darstellung und Klickrate, nicht die Rankings."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://developers.google.com/search/blog/2009/05/introducing-rich-snippets",
+      "publisher": "Google Search Central Blog (Webmaster Central)",
+      "title": "Introducing Rich Snippets",
+      "type": "official",
+      "published": "2009-05-12",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

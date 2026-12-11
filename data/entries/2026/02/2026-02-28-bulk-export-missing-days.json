@@ -1,0 +1,63 @@
+{
+  "id": "2026-02-28-bulk-export-missing-days",
+  "kind": "reporting_issue",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "official",
+  "name": "Search Console: bulk data export missing two days",
+  "summary": {
+    "en": "Because of a technical issue, February 28 and March 1, 2026 are missing from Search Console bulk data exports (BigQuery) for some properties. Google said the data will not be recovered.",
+    "de": "Wegen eines technischen Problems fehlen der 28. Februar und 1. März 2026 bei manchen Properties im Bulk-Datenexport der Search Console (BigQuery). Laut Google werden die Daten nicht wiederhergestellt."
+  },
+  "update_types": [
+    "search_console"
+  ],
+  "start": "2026-02-28",
+  "end": "2026-03-01",
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "search_console"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 1,
+    "confidence": "high",
+    "basis": "reporting_only",
+    "notes": {
+      "en": "Affects reporting, not rankings. Only BigQuery bulk exports show a two-day gap; the Search Console interface is not affected.",
+      "de": "Betrifft das Reporting, nicht die Rankings. Nur BigQuery-Bulk-Exporte zeigen eine zweitägige Lücke; die Oberfläche der Search Console ist nicht betroffen."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://support.google.com/webmasters/answer/6211453?hl=en",
+      "publisher": "Google Search Console Help",
+      "title": "Data anomalies in Search Console",
+      "type": "official",
+      "published": null,
+      "accessed": "2026-10-08"
+    }
+  ],
+  "tags": [
+    "bulk-export",
+    "data-loss",
+    "data-anomaly"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

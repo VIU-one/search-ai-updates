@@ -1,0 +1,66 @@
+{
+  "id": "2008-08-25-google-suggest",
+  "kind": "official_update",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "official",
+  "name": "Google Suggest on Google.com",
+  "aka": [
+    "Google Suggest",
+    "Autocomplete"
+  ],
+  "summary": {
+    "en": "Google rolled out query suggestions (Google Suggest, later autocomplete) on the Google.com homepage after years in Google Labs: while typing, users saw a list of suggested queries. This began to steer which queries people actually searched for.",
+    "de": "Google führte Suchvorschläge (Google Suggest, später Autocomplete) nach Jahren in den Google Labs auf der Google.com-Startseite ein: Beim Tippen sahen Nutzer eine Liste vorgeschlagener Suchanfragen. Das begann zu beeinflussen, welche Suchanfragen tatsächlich gestellt wurden."
+  },
+  "update_types": [
+    "serp_features",
+    "product_launch",
+    "query_understanding"
+  ],
+  "start": "2008-08-25",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "share_of_queries": null
+  },
+  "impact": {
+    "score": 1,
+    "confidence": "low",
+    "basis": "editorial",
+    "notes": {
+      "en": "Changed query behaviour over time rather than rankings directly.",
+      "de": "Veränderte mit der Zeit das Suchverhalten, nicht direkt die Rankings."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://googleblog.blogspot.com/2008/08/at-loss-for-words.html",
+      "publisher": "Official Google Blog",
+      "title": "At a loss for words?",
+      "type": "official",
+      "published": "2008-08-25",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "tags": [
+    "historic"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "id": "2011-11-21-bing-ranking-update",
+  "kind": "observation",
+  "engines": [
+    "bing"
+  ],
+  "confirmation": "unconfirmed",
+  "name": "Bing ranking update (November 2011)",
+  "summary": {
+    "en": "A WebmasterWorld member reported major Bing shake-ups, and Search Engine Roundtable saw about double its usual weekday Bing traffic on 21 November 2011. Bing did not confirm an update.",
+    "de": "Ein WebmasterWorld-Mitglied meldete starke Umwälzungen in Bing, und Search Engine Roundtable verzeichnete am 21. November 2011 etwa doppelt so viel Bing-Traffic wie an üblichen Werktagen. Bing bestätigte kein Update."
+  },
+  "update_types": [
+    "core"
+  ],
+  "start": "2011-11-21",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 1,
+    "confidence": "low",
+    "basis": "ranking_volatility",
+    "notes": {
+      "en": "Only a few forum reports; impact on Bing traffic unclear.",
+      "de": "Nur wenige Forenberichte; Auswirkung auf Bing-Traffic unklar."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.seroundtable.com/bing-update-14354.html",
+      "publisher": "Search Engine Roundtable",
+      "type": "news",
+      "published": "2011-11-22",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "tags": [
+    "bing-ranking"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

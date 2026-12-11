@@ -1,0 +1,80 @@
+{
+  "id": "2025-01-20-unconfirmed-volatility",
+  "kind": "unconfirmed_update",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "unconfirmed",
+  "name": "Unconfirmed ranking volatility (late January 2025)",
+  "summary": {
+    "en": "Volatility rose around 20 January, again from 24 to 26 January and on 29–30 January 2025. The readings are harder to interpret than usual because Google's mid-January change requiring JavaScript disrupted several rank-tracking tools at the same time. Google did not confirm an update.",
+    "de": "Die Volatilität stieg um den 20. Januar, erneut vom 24. bis 26. Januar und am 29./30. Januar 2025. Die Werte sind schwerer zu deuten als üblich, weil Googles JavaScript-Pflicht ab Mitte Januar zeitgleich mehrere Ranking-Tracker störte. Google bestätigte kein Update."
+  },
+  "update_types": [
+    "other"
+  ],
+  "start": "2025-01-20",
+  "end": "2025-01-30",
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 2,
+    "confidence": "low",
+    "basis": "ranking_volatility",
+    "notes": {
+      "en": "Many trackers spiked, but tool data was partly affected by Google's anti-scraping changes, so confidence is low.",
+      "de": "Viele Tracker schlugen aus, die Tool-Daten waren aber teils von Googles Maßnahmen gegen Scraping beeinträchtigt; daher geringe Sicherheit."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.seroundtable.com/google-search-ranking-volatility-heats-up-38780.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Google Search Ranking Volatility Heated Starting On Jan 20th",
+      "type": "news",
+      "published": "2025-01-22",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://www.seroundtable.com/google-search-ranking-volatility-spikes-38803.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Google Search Ranking Volatility Spiked Friday Jan 24 Through Weekend",
+      "type": "news",
+      "published": "2025-01-27",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://www.seroundtable.com/google-search-ranking-volatility-january-29-30th-38827.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Google Search Ranking Volatility Heats Up January 29 & 30th",
+      "type": "news",
+      "published": "2025-01-30",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "related": [
+    "2025-01-15-javascript-required-rank-trackers"
+  ],
+  "tags": [
+    "seroundtable"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "id": "2024-12-13-more-frequent-core-updates",
+  "kind": "observation",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "official",
+  "name": "Google says core updates will come more often (December 2024)",
+  "summary": {
+    "en": "At Search Central Live in Zurich in December 2024, a Google representative said core updates would become more frequent. In practice only one confirmed core update shipped in the first half of 2025, while unconfirmed volatility kept appearing between official updates.",
+    "de": "Auf der Search Central Live in Zürich im Dezember 2024 sagte ein Google-Vertreter, Core Updates würden künftig häufiger kommen. Tatsächlich gab es im ersten Halbjahr 2025 nur ein bestätigtes Core Update, während zwischen den offiziellen Updates weiterhin unbestätigte Volatilität auftrat."
+  },
+  "update_types": [
+    "core"
+  ],
+  "start": "2024-12-13",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "unknown",
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": null,
+    "confidence": "medium",
+    "basis": "editorial",
+    "notes": {
+      "en": "A statement about update cadence, not a ranking event; useful context for reading unconfirmed volatility.",
+      "de": "Eine Aussage zur Update-Frequenz, kein Ranking-Ereignis; hilfreicher Kontext für unbestätigte Volatilität."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.seroundtable.com/google-core-updates-more-often-38569.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Google To Have More Core Updates, More Often",
+      "type": "news",
+      "published": "2024-12-13",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://www.seroundtable.com/google-core-updates-more-often-nada-39660.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Google's More Core Updates, More Often Seem To Not Be Happening",
+      "type": "news",
+      "published": "2025-06-26",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "tags": [
+    "googler-statement"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

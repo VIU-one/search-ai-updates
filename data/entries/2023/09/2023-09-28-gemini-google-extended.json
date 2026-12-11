@@ -1,0 +1,74 @@
+{
+  "id": "2023-09-28-gemini-google-extended",
+  "kind": "announcement",
+  "engines": [
+    "gemini"
+  ],
+  "confirmation": "official",
+  "name": "Google-Extended robots.txt token introduced",
+  "summary": {
+    "en": "Google introduced Google-Extended, a robots.txt product token (no separate crawler) that lets publishers decide whether content crawled by Google may be used to improve Bard and the Vertex AI generative APIs. Google stated that it has no effect on inclusion or ranking in Google Search.",
+    "de": "Google führte Google-Extended ein, ein robots.txt-Produkt-Token (kein eigener Crawler), mit dem Publisher festlegen, ob von Google gecrawlte Inhalte zur Verbesserung von Bard und der generativen Vertex-AI-APIs genutzt werden dürfen. Laut Google hat es keinen Einfluss auf Aufnahme oder Ranking in der Google-Suche."
+  },
+  "update_types": [
+    "crawler_bots"
+  ],
+  "start": "2023-09-28",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "ai_answers"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 1,
+    "confidence": "high",
+    "basis": "editorial",
+    "notes": {
+      "en": "Important publisher control for Gemini/Bard, but it does not cover AI Overviews or AI Mode, so blocking it has no direct Search traffic effect.",
+      "de": "Wichtige Publisher-Steuerung für Gemini/Bard; sie gilt aber nicht für AI Overviews oder AI Mode, ein Blockieren wirkt sich daher nicht direkt auf den Such-Traffic aus."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://blog.google/innovation-and-ai/products/an-update-on-web-publisher-controls/",
+      "publisher": "The Keyword (Google blog)",
+      "title": "An update on web publisher controls",
+      "type": "official",
+      "published": "2023-09-28",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://searchengineland.com/google-extended-crawler-432636",
+      "publisher": "Search Engine Land",
+      "title": "Google introduces Google-Extended to let you block Bard, Vertex AI via robots.txt",
+      "type": "news",
+      "published": "2023-09-28",
+      "accessed": "2026-10-09"
+    }
+  ],
+  "related": [
+    "2025-04-25-gemini-google-extended-grounding"
+  ],
+  "tags": [
+    "google-extended",
+    "robots-txt",
+    "ai-training"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-09"
+  }
+}

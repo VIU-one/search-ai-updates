@@ -1,0 +1,84 @@
+{
+  "id": "2025-10-07-unconfirmed-volatility",
+  "kind": "unconfirmed_update",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "unconfirmed",
+  "name": "Unconfirmed ranking volatility (October 2025)",
+  "summary": {
+    "en": "Trackers and site owners reported ranking movement on 7–8 October, a stronger wave around 15–17 October (peaking on 16 October) and another around 28 October 2025. Reports mentioned news publishers and local service landing pages. Readings came shortly after the num=100 change forced tools to rebuild their data collection. Google did not confirm an update.",
+    "de": "Tracker und Betreiber meldeten Ranking-Bewegungen am 7./8. Oktober, eine stärkere Welle um den 15.–17. Oktober (Höhepunkt am 16.) und eine weitere um den 28. Oktober 2025. Genannt wurden News-Publisher und lokale Service-Landingpages. Die Werte fielen in die Zeit, in der Tools nach dem Wegfall von num=100 ihre Datenerhebung umbauten. Google bestätigte kein Update."
+  },
+  "update_types": [
+    "other"
+  ],
+  "start": "2025-10-07",
+  "end": "2025-10-28",
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 2,
+    "confidence": "low",
+    "basis": "ranking_volatility",
+    "notes": {
+      "en": "Most trackers spiked around 16 October, but tool methodology changes after the num=100 removal reduce confidence.",
+      "de": "Die meisten Tracker schlugen um den 16. Oktober aus; methodische Umstellungen der Tools nach dem Wegfall von num=100 mindern die Sicherheit."
+    },
+    "affected_verticals": [
+      "news_publishing",
+      "local_business"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.seroundtable.com/google-search-ranking-volatility-heated-40234.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Google Search Ranking Volatility Heats Up October 7th & 8th",
+      "type": "news",
+      "published": "2025-10-09",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://www.seroundtable.com/google-search-ranking-volatility-40286.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Google Search Ranking Volatility Heats Up From October 15th To 17th",
+      "type": "news",
+      "published": "2025-10-19",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://www.seroundtable.com/google-search-ranking-volatility-october-28-40339.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Google Search Ranking Volatility Around October 28th - Halloween Update",
+      "type": "news",
+      "published": "2025-10-29",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "related": [
+    "2025-09-10-num100-parameter-removed"
+  ],
+  "tags": [
+    "seroundtable"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

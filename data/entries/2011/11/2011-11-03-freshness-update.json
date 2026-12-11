@@ -1,0 +1,69 @@
+{
+  "id": "2011-11-03-freshness-update",
+  "kind": "official_update",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "official",
+  "name": "Freshness update",
+  "aka": [
+    "Freshness"
+  ],
+  "summary": {
+    "en": "Google announced an improvement to its freshness algorithm, built on the Caffeine indexing system, to show more recent results for searches where timeliness matters, such as recent events, hot topics and regularly recurring events. Google said it affected roughly 35% of searches.",
+    "de": "Google kündigte eine Verbesserung seines Freshness-Algorithmus an, der auf dem Caffeine-Index aufbaut und bei zeitkritischen Suchen – aktuelle Ereignisse, Trendthemen, regelmäßig wiederkehrende Ereignisse – aktuellere Ergebnisse zeigen soll. Laut Google betraf das rund 35 % der Suchanfragen."
+  },
+  "update_types": [
+    "other"
+  ],
+  "systems": [
+    "freshness"
+  ],
+  "start": "2011-11-03",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "share_of_queries": "~35% of searches"
+  },
+  "impact": {
+    "score": 3,
+    "confidence": "low",
+    "basis": "ranking_volatility",
+    "affected_verticals": [
+      "news_publishing"
+    ],
+    "notes": {
+      "en": "Very large share of queries by Google's figure, but the change was gradual and mostly visible for news-driven queries; little hard volatility data.",
+      "de": "Laut Google sehr hoher Anteil betroffener Suchanfragen, die Änderung war aber graduell und vor allem bei nachrichtengetriebenen Suchen sichtbar; kaum belastbare Volatilitätsdaten."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://search.googleblog.com/2011/11/giving-you-fresher-more-recent-search.html",
+      "publisher": "Google Inside Search Blog",
+      "title": "Giving you fresher, more recent search results",
+      "type": "official",
+      "published": "2011-11-03",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "related": [
+    "2010-06-08-caffeine"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

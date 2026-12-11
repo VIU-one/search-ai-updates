@@ -1,0 +1,64 @@
+{
+  "id": "2020-03-23-bing-covid-specialannouncement-schema",
+  "kind": "announcement",
+  "engines": [
+    "bing"
+  ],
+  "confirmation": "official",
+  "name": "Bing supports SpecialAnnouncement markup for COVID-19",
+  "summary": {
+    "en": "Bing began using schema.org SpecialAnnouncement markup for COVID-19 information: case statistics from official government sites, business and school updates (shown as labels on web and local results) and testing-centre details.",
+    "de": "Bing begann, schema.org-SpecialAnnouncement-Markup für COVID-19-Informationen zu nutzen: Fallzahlen offizieller Behördenseiten, Hinweise von Unternehmen und Schulen (als Label in Web- und lokalen Ergebnissen) sowie Angaben zu Testzentren."
+  },
+  "update_types": [
+    "serp_features"
+  ],
+  "start": "2020-03-23",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "web_search",
+      "local_maps"
+    ],
+    "verticals": [
+      "health",
+      "local_business"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 0,
+    "confidence": "medium",
+    "basis": "editorial",
+    "notes": {
+      "en": "Narrow, temporary rich-result feature.",
+      "de": "Enges, temporäres Rich-Result-Feature."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://blogs.bing.com/webmaster/2020/3/Bing-adopts-schema-org-mark-up-for-Special-Announcements-about-COVID-19/",
+      "publisher": "Bing Webmaster Blog",
+      "title": "Bing adopts schema.org mark-up for Special Announcements about COVID-19",
+      "type": "official",
+      "published": "2020-03-23",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "tags": [
+    "structured-data",
+    "covid-19"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "id": "2012-11-21-panda-22",
+  "kind": "official_update",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "confirmed_later",
+  "name": "Panda update 22",
+  "aka": [
+    "Panda #22"
+  ],
+  "summary": {
+    "en": "Panda data refresh around 21 November 2012, confirmed by Google about a week later without a prior announcement; Google said about 0.8% of English queries were impacted.",
+    "de": "Panda-Daten-Refresh um den 21. November 2012, den Google etwa eine Woche später ohne vorherige Ankündigung bestätigte; laut Google waren etwa 0,8 % der englischsprachigen Suchanfragen betroffen."
+  },
+  "update_types": [
+    "content_quality"
+  ],
+  "systems": [
+    "panda"
+  ],
+  "start": "2012-11-21",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "share_of_queries": "~0.8% of English queries"
+  },
+  "impact": {
+    "score": 1,
+    "confidence": "low",
+    "basis": "ranking_volatility",
+    "notes": {
+      "en": "Small data refresh.",
+      "de": "Kleiner Daten-Refresh."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.seroundtable.com/google-panda-22-confirmed-16017.html",
+      "publisher": "Search Engine Roundtable (Google statement)",
+      "title": "Official Google Panda #22 Update: November 21",
+      "type": "operator_rep",
+      "published": "2012-11-30",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://searchengineland.com/confirmed-google-panda-refresh-22-happened-on-november-21st-141098",
+      "publisher": "Search Engine Land",
+      "title": "Confirmed: Google Panda Refresh #22 On November 21st; 0.8% Of Queries Impacted",
+      "type": "news",
+      "published": "2012-11-30",
+      "accessed": "2026-10-09"
+    }
+  ],
+  "related": [
+    "2012-11-05-panda-21",
+    "2012-12-21-panda-23"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-09"
+  }
+}

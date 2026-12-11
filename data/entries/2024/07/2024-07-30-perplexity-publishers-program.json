@@ -1,0 +1,74 @@
+{
+  "id": "2024-07-30-perplexity-publishers-program",
+  "kind": "announcement",
+  "engines": [
+    "perplexity"
+  ],
+  "confirmation": "official",
+  "name": "Perplexity Publishers' Program",
+  "summary": {
+    "en": "Perplexity launched a publishers' program with partners such as Time, Der Spiegel, Fortune and WordPress.com. Partners were promised a share of ad revenue when their content is cited in answers that carry ads, plus API and Enterprise Pro access.",
+    "de": "Perplexity startete ein Publisher-Programm mit Partnern wie Time, Der Spiegel, Fortune und WordPress.com. Den Partnern wurde eine Beteiligung an Werbeerlösen zugesagt, wenn ihre Inhalte in Antworten mit Anzeigen zitiert werden, dazu API- und Enterprise-Pro-Zugang."
+  },
+  "update_types": [
+    "citation_behavior",
+    "ads_monetization"
+  ],
+  "start": "2024-07-30",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "ai_answers"
+    ],
+    "verticals": [
+      "news_publishing"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 1,
+    "confidence": "low",
+    "basis": "editorial",
+    "notes": {
+      "en": "Monetisation deal for a small set of publishers; no documented change in citation share for partners.",
+      "de": "Monetarisierungsdeal für wenige Publisher; keine dokumentierte Veränderung des Zitationsanteils der Partner."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.semafor.com/article/07/30/2024/perplexity-announces-revenue-sharing-deal-with-publishers",
+      "publisher": "Semafor",
+      "title": "Perplexity announces revenue-sharing deal with publishers",
+      "type": "news",
+      "published": "2024-07-30",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://www.thedrum.com/news/2024/07/30/perplexity-partners-with-time-fortune-others-new-publishers-program",
+      "publisher": "The Drum",
+      "title": "Perplexity partners with Time, Fortune & others in new publishers program",
+      "type": "news",
+      "published": "2024-07-30",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "related": [
+    "2024-11-12-perplexity-sponsored-questions-ads"
+  ],
+  "tags": [
+    "publishers",
+    "revenue-share"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

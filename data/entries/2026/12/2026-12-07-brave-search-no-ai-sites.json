@@ -1,0 +1,64 @@
+{
+  "id": "2026-12-07-brave-search-no-ai-sites",
+  "kind": "official_update",
+  "engines": [
+    "brave"
+  ],
+  "confirmation": "official",
+  "name": "Brave Search sites without AI answers and with strict Safe Search",
+  "summary": {
+    "en": "On December 7, 2026 Brave launched three dedicated Brave Search sites: noai.search.brave.com with AI answers turned off, safe.search.brave.com with Safe Search set to Strict, and school.search.brave.com with both. The settings are locked on these sites; Brave plans to offer them as default-engine options in a future browser release.",
+    "de": "Am 7. Dezember 2026 startete Brave drei eigene Brave-Search-Seiten: noai.search.brave.com mit abgeschalteten KI-Antworten, safe.search.brave.com mit Safe Search auf „Strikt“ und school.search.brave.com mit beidem. Die Einstellungen sind dort fest; Brave will die Seiten in einer künftigen Browser-Version als Standardsuchmaschine wählbar machen."
+  },
+  "update_types": [
+    "product_launch",
+    "ai_search"
+  ],
+  "start": "2026-12-07",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "web_search",
+      "ai_answers"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 0,
+    "confidence": "medium",
+    "basis": "editorial",
+    "notes": {
+      "en": "Niche option aimed at schools and families; the no-AI site shows classic results without AI summaries.",
+      "de": "Nischenangebot für Schulen und Familien; die No-AI-Seite zeigt klassische Ergebnisse ohne KI-Zusammenfassungen."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://brave.com/blog/search-subdomains/",
+      "publisher": "Brave",
+      "title": "Brave Search now offers new sites with no-AI, Safe Search, and school-safe defaults, giving schools and families better control over their AI experience",
+      "type": "official",
+      "published": "2026-12-07",
+      "accessed": "2026-12-08",
+      "quote": "Brave Search now offers dedicated sites for searching without AI, with Strict Safe Search, or both"
+    }
+  ],
+  "tags": [
+    "ai-opt-out"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-12-08"
+  },
+  "meta": {
+    "created": "2026-12-08",
+    "updated": "2026-12-08"
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "id": "2024-05-23-bing-outage",
+  "kind": "official_incident",
+  "engines": [
+    "bing"
+  ],
+  "confirmation": "official",
+  "name": "Bing outage (Bing API, Copilot, partner engines)",
+  "summary": {
+    "en": "A failure in Microsoft's search platform made Bing.com return blank pages or HTTP 429 errors for hours and also broke services depending on Bing, including Copilot, DuckDuckGo results and ChatGPT's web search. Microsoft confirmed the problem and later attributed it to an internal service-to-service call; full restoration was reported after roughly a day, with most services back much earlier.",
+    "de": "Ein Fehler in Microsofts Suchplattform führte dazu, dass Bing.com stundenlang leere Seiten oder HTTP-429-Fehler lieferte; auch von Bing abhängige Dienste fielen aus, darunter Copilot, die Ergebnisse von DuckDuckGo und die Websuche von ChatGPT. Microsoft bestätigte das Problem und führte es später auf einen internen Service-Aufruf zurück; die vollständige Wiederherstellung wurde nach etwa einem Tag gemeldet, die meisten Dienste liefen deutlich früher wieder."
+  },
+  "update_types": [
+    "serving"
+  ],
+  "start": "2024-05-23",
+  "end": "2024-05-24",
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "web_search",
+      "ai_answers"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 2,
+    "confidence": "medium",
+    "basis": "availability",
+    "notes": {
+      "en": "Several hours of unavailability across Bing and Bing-powered engines, mainly in Europe and Asia during the morning; no lasting ranking effect.",
+      "de": "Mehrstündiger Ausfall von Bing und Bing-basierten Suchmaschinen, vor allem morgens in Europa und Asien; keine dauerhafte Ranking-Wirkung."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-copilot-fixed-worldwide-after-24-hour-outage/",
+      "publisher": "BleepingComputer",
+      "title": "Microsoft Copilot fixed worldwide after 24 hour outage",
+      "type": "operator_rep",
+      "published": "2024-05-24",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://www.windowscentral.com/software-apps/copilot-bing-and-other-microsoft-services-are-down-and-chatgpt-cant-search-the-web",
+      "publisher": "Windows Central",
+      "title": "Copilot, Bing, and other Microsoft services are down and ChatGPT can't search the web",
+      "type": "news",
+      "published": "2024-05-23",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "tags": [
+    "outage",
+    "bing-api"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

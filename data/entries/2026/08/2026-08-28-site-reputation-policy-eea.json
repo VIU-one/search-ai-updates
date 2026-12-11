@@ -1,0 +1,70 @@
+{
+  "id": "2026-08-28-site-reputation-policy-eea",
+  "kind": "announcement",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "official",
+  "name": "Site reputation policy enforcement changed in the EEA",
+  "summary": {
+    "en": "Following discussions with the European Commission, Google changed how site reputation manual actions work from August 30, 2026: outside the EEA they still demote the affected section, while for users in the EEA the manual action no longer applies and the section may instead be ranked independently of the host site over time.",
+    "de": "Nach Gesprächen mit der EU-Kommission änderte Google ab dem 30. August 2026 die Wirkung manueller Maßnahmen wegen Site Reputation Abuse: Außerhalb des EWR wird der betroffene Bereich weiterhin abgewertet, für Nutzer im EWR greift die Maßnahme nicht mehr; der Bereich kann stattdessen mit der Zeit unabhängig von der Host-Website ranken."
+  },
+  "update_types": [
+    "site_reputation",
+    "manual_actions",
+    "spam"
+  ],
+  "start": "2026-08-28",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "large_brands",
+      "news_publishing",
+      "affiliate"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": null,
+    "confidence": "high",
+    "basis": "editorial",
+    "notes": {
+      "en": "Enforcement change with regional differences; relevant for publishers hosting third-party sections, especially in EU markets.",
+      "de": "Geänderte Durchsetzung mit regionalen Unterschieden; relevant für Publisher mit Fremdinhalte-Bereichen, besonders in EU-Märkten."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://developers.google.com/search/blog/2026/08/update-site-reputation-policy",
+      "publisher": "Google Search Central Blog",
+      "title": "Update to the Site Reputation Policy",
+      "type": "official",
+      "published": "2026-08-28",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "related": [
+    "2024-11-19-site-reputation-abuse-clarification"
+  ],
+  "tags": [
+    "site-reputation-abuse",
+    "eea",
+    "dma"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

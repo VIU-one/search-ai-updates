@@ -1,0 +1,73 @@
+{
+  "id": "2019-12-09-bert-70-languages",
+  "kind": "official_update",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "official",
+  "name": "BERT expands to over 70 languages",
+  "summary": {
+    "en": "Google announced that BERT was rolling out to Search in more than 70 languages, after launching in US English in October 2019. Google said the share of affected queries varied by language but was broadly similar to the one-in-ten figure for US English.",
+    "de": "Google kündigte an, dass BERT nach dem Start in US-Englisch im Oktober 2019 nun in mehr als 70 Sprachen in der Suche ausgerollt wird. Der Anteil betroffener Suchanfragen variiere je Sprache, liege aber grob im Bereich der zehn Prozent wie im US-Englischen."
+  },
+  "update_types": [
+    "query_understanding"
+  ],
+  "systems": [
+    "bert"
+  ],
+  "start": "2019-12-09",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 1,
+    "confidence": "low",
+    "basis": "ranking_volatility",
+    "notes": {
+      "en": "No notable tracker volatility was reported for the international launch.",
+      "de": "Für den internationalen Start wurde keine nennenswerte Tracker-Volatilität gemeldet."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://twitter.com/searchliaison/status/1204152378292867074",
+      "publisher": "Google SearchLiaison (X)",
+      "title": "BERT rolling out to over 70 languages",
+      "type": "official",
+      "published": "2019-12-09",
+      "accessed": "2026-10-08",
+      "quote": "BERT, our new way for Google Search to better understand language, is now rolling out to over 70 languages worldwide."
+    },
+    {
+      "url": "https://www.seroundtable.com/google-bert-international-28656.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Google BERT Now International Working With Over 70 Languages",
+      "type": "news",
+      "published": "2019-12-09",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "related": [
+    "2019-10-21-bert"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

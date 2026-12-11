@@ -1,0 +1,95 @@
+{
+  "id": "2026-01-06-unconfirmed-volatility",
+  "kind": "unconfirmed_update",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "unconfirmed",
+  "name": "Unconfirmed ranking volatility (January 2026)",
+  "summary": {
+    "en": "January 2026 saw an unusually dense series of unconfirmed ranking waves (around 6, 12, 15–16, 21, 26–27 and 29–30 January), the later ones described as very heated across most trackers. Several B2B and SaaS brands lost large parts of their visibility, many of them heavy publishers of self-promotional 'best of' listicles. Asked about it, John Mueller said he had no insights or updates to share.",
+    "de": "Im Januar 2026 gab es eine ungewöhnlich dichte Folge unbestätigter Ranking-Wellen (um den 6., 12., 15./16., 21., 26./27. und 29./30. Januar); die späteren wurden in den meisten Trackern als sehr stark beschrieben. Mehrere B2B- und SaaS-Marken verloren große Teile ihrer Sichtbarkeit, viele davon mit zahlreichen selbstbewerbenden „Best of“-Listicles. John Mueller sagte auf Nachfrage, er habe keine Erkenntnisse oder Updates mitzuteilen."
+  },
+  "update_types": [
+    "other"
+  ],
+  "start": "2026-01-06",
+  "end": "2026-01-30",
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 3,
+    "confidence": "medium",
+    "basis": "ranking_volatility",
+    "notes": {
+      "en": "Most trackers were very heated late in the month and SISTRIX-based case studies showed 29–49% visibility losses for several brands; Google neither confirmed nor denied.",
+      "de": "Gegen Monatsende waren die meisten Tracker stark erhöht, SISTRIX-basierte Fallstudien zeigten Sichtbarkeitsverluste von 29–49 % bei mehreren Marken; Google bestätigte nichts und dementierte nichts."
+    },
+    "affected_verticals": [
+      "software_saas",
+      "affiliate"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.seroundtable.com/google-search-ranking-volatility-january-15-40777.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Google Search Ranking Volatility Hits January 15-16",
+      "type": "news",
+      "published": "2026-01-16",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://www.seroundtable.com/google-search-ranking-volatility-remains-heated-40828.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Google Search Ranking Volatility Remains Super Heated",
+      "type": "news",
+      "published": "2026-01-27",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://www.seroundtable.com/google-search-ranking-volatility-heated-40846.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Google Search Ranking Volatility Super Heated January 29 & 30",
+      "type": "news",
+      "published": "2026-01-30",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://www.seroundtable.com/recent-google-search-ranking-volatility-share-40858.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Google On Recent Google Search Ranking Volatility - No Insights To Share",
+      "type": "news",
+      "published": "2026-02-02",
+      "accessed": "2026-10-08",
+      "quote": "I understand the desire to learn more about search, but unfortunately I don't have any insights / updates to share."
+    }
+  ],
+  "related": [
+    "2025-12-11-december-2025-core-update",
+    "2026-01-20-self-promotional-listicles"
+  ],
+  "tags": [
+    "listicles",
+    "seroundtable"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

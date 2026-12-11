@@ -1,0 +1,73 @@
+{
+  "id": "2018-07-24-chrome-http-not-secure",
+  "kind": "announcement",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "official",
+  "name": "Chrome marks all HTTP pages as \"Not secure\"",
+  "aka": [
+    "Chrome 68"
+  ],
+  "summary": {
+    "en": "With Chrome 68, released in July 2018, Google's browser began labelling every HTTP page as \"Not secure\" in the address bar. It was the last step of a gradual plan: earlier releases had flagged HTTP pages with password or card fields (2017) and pages with any form input or in Incognito mode (Chrome 62, October 2017).",
+    "de": "Mit Chrome 68 (Juli 2018) begann Googles Browser, jede HTTP-Seite in der Adressleiste als „Nicht sicher“ zu kennzeichnen. Es war der letzte Schritt eines schrittweisen Plans: Frühere Versionen hatten HTTP-Seiten mit Passwort- oder Kartenfeldern (2017) sowie Seiten mit Formulareingaben oder im Inkognito-Modus (Chrome 62, Oktober 2017) markiert."
+  },
+  "update_types": [
+    "https_security"
+  ],
+  "start": "2018-07-24",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 1,
+    "confidence": "medium",
+    "basis": "editorial",
+    "notes": {
+      "en": "Not a ranking change, but it pushed most remaining sites to migrate to HTTPS.",
+      "de": "Keine Ranking-Änderung, bewegte aber die meisten verbleibenden Sites zur Umstellung auf HTTPS."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://blog.chromium.org/2018/02/a-secure-web-is-here-to-stay.html",
+      "publisher": "Chromium Blog (Google Chrome team)",
+      "title": "A secure web is here to stay",
+      "type": "operator_rep",
+      "published": "2018-02-08",
+      "accessed": "2026-10-08",
+      "quote": "Beginning in July 2018 with the release of Chrome 68, Chrome will mark all HTTP sites as \"not secure\"."
+    },
+    {
+      "url": "https://security.googleblog.com/2017/04/next-steps-toward-more-connection.html",
+      "publisher": "Google Security Blog",
+      "title": "Next steps toward more connection security",
+      "type": "official",
+      "published": "2017-04-27",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "related": [
+    "2014-08-06-https-ranking-signal"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

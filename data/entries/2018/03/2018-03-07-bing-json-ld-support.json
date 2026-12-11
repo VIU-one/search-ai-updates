@@ -1,0 +1,71 @@
+{
+  "id": "2018-03-07-bing-json-ld-support",
+  "kind": "announcement",
+  "engines": [
+    "bing"
+  ],
+  "confirmation": "official",
+  "name": "Bing supports JSON-LD structured data",
+  "summary": {
+    "en": "Bing began supporting schema.org markup in JSON-LD format in search; previously only Microdata and RDFa were documented. JSON-LD validation was added to the Bing Webmaster Tools markup validator in June 2018.",
+    "de": "Bing begann, schema.org-Markup im JSON-LD-Format in der Suche zu unterstützen; zuvor waren nur Microdata und RDFa dokumentiert. Im Juni 2018 kam JSON-LD-Validierung im Markup-Validator der Bing Webmaster Tools hinzu."
+  },
+  "update_types": [
+    "serp_features",
+    "webmaster_tools"
+  ],
+  "start": "2018-03-07",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 1,
+    "confidence": "low",
+    "basis": "editorial",
+    "notes": {
+      "en": "Made Google-style JSON-LD markup usable for Bing rich results.",
+      "de": "Machte Googles bevorzugtes JSON-LD-Markup für Bing Rich Results nutzbar."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.seroundtable.com/bing-supports-json-ld-for-schema-25359.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Bing Now Supports JSON-LD For Schema",
+      "type": "news",
+      "published": "2018-03-07",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://www.seroundtable.com/bing-amp-viewer-json-ld-25891.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "New Bing AMP Viewer & JSON-LD In Bing Webmaster Tools",
+      "type": "news",
+      "published": "2018-06-13",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "tags": [
+    "structured-data",
+    "json-ld"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

@@ -1,0 +1,98 @@
+{
+  "id": "2025-06-12-lens-discover-voice-serving-issue",
+  "kind": "official_incident",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "official",
+  "name": "Google Lens, Discover and Voice Search serving issue (June 2025)",
+  "summary": {
+    "en": "On June 12, 2025, Google Lens, Discover and Voice Search failed for some users for several hours; the incident coincided with a widespread Google Cloud outage that day. Google declared it fixed early on June 13.",
+    "de": "Am 12. Juni 2025 funktionierten Google Lens, Discover und die Sprachsuche für einige Nutzer mehrere Stunden lang nicht; der Vorfall fiel mit einem großen Google-Cloud-Ausfall zusammen. Am frühen 13. Juni meldete Google die Behebung."
+  },
+  "update_types": [
+    "serving"
+  ],
+  "start": "2025-06-12",
+  "start_time": "2025-06-12T18:00:00Z",
+  "end": "2025-06-12",
+  "end_time": "2025-06-12T20:30:00Z",
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "status_updates": [
+    {
+      "time": "2025-06-12T20:16:00Z",
+      "status": "Disruption",
+      "text": "There's an ongoing issue with serving Google Lens, Discover, and Voice Search results that's affecting some users. We're working on identifying the root cause. The next update will be within 12 hours."
+    },
+    {
+      "time": "2025-06-13T06:44:00Z",
+      "status": "Available",
+      "text": "We fixed the issue with serving in Google Lens, Discover, and Voice Search. There will be no more updates."
+    }
+  ],
+  "scope": {
+    "surfaces": [
+      "discover",
+      "images",
+      "web_search"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 1,
+    "confidence": "low",
+    "basis": "editorial",
+    "affected_verticals": [
+      "news_publishing"
+    ],
+    "notes": {
+      "en": "Temporary loss of Discover traffic for some publishers; no ranking changes.",
+      "de": "Vorübergehender Verlust von Discover-Traffic für einige Publisher; keine Rankingänderungen."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://status.search.google.com/incidents/wNcefVMLpVGGoFLzgMEg",
+      "publisher": "Google Search Status Dashboard",
+      "title": "There's an ongoing issue with serving Google Lens, Discover, and Voice Search.",
+      "type": "official",
+      "published": "2025-06-12",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://www.searchenginejournal.com/google-outage-disrupts-lens-discover-voice-search-results/548939/",
+      "publisher": "Search Engine Journal",
+      "title": "Google outage disrupts Lens, Discover, Voice Search results",
+      "type": "news",
+      "published": null,
+      "accessed": "2026-10-08"
+    }
+  ],
+  "status_incident": {
+    "provider": "google_search_status",
+    "id": "wNcefVMLpVGGoFLzgMEg",
+    "url": "https://status.search.google.com/incidents/wNcefVMLpVGGoFLzgMEg"
+  },
+  "related": [
+    "2025-06-12-indexing-issue"
+  ],
+  "tags": [
+    "outage",
+    "google-lens",
+    "discover"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

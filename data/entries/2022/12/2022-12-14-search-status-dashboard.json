@@ -1,0 +1,69 @@
+{
+  "id": "2022-12-14-search-status-dashboard",
+  "kind": "announcement",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "official",
+  "name": "Google Search Status Dashboard launched",
+  "summary": {
+    "en": "Google launched the Search Status Dashboard to report widespread crawling, indexing and serving incidents, replacing ad-hoc notices on social media. Google later also used it to log ranking updates, and it became the main official record for update start and end dates.",
+    "de": "Google startete das Search Status Dashboard, um weitreichende Störungen beim Crawling, bei der Indexierung und bei der Auslieferung zu melden, statt wie bisher über soziale Medien. Später protokollierte Google dort auch Ranking-Updates; es wurde zur wichtigsten offiziellen Quelle für Start- und Enddaten von Updates."
+  },
+  "update_types": [
+    "webmaster_tools"
+  ],
+  "start": "2022-12-14",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 0,
+    "confidence": "high",
+    "basis": "editorial",
+    "notes": {
+      "en": "Communication tool only; no effect on rankings.",
+      "de": "Reines Kommunikationswerkzeug; keine Auswirkung auf Rankings."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://developers.google.com/search/blog/2022/12/status-dashboard",
+      "publisher": "Google Search Central Blog",
+      "title": "Introducing the Google Search Status Dashboard",
+      "type": "official",
+      "published": "2022-12-14",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://www.searchenginejournal.com/google-shares-more-information-about-search-status-dashboard/474343/",
+      "publisher": "Search Engine Journal",
+      "title": "Google shares more information about Search Status Dashboard",
+      "type": "news",
+      "published": null,
+      "accessed": "2026-10-08"
+    }
+  ],
+  "tags": [
+    "status-dashboard"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

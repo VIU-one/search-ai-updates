@@ -1,0 +1,79 @@
+{
+  "id": "2017-03-07-fred",
+  "kind": "official_update",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "confirmed_later",
+  "name": "Fred",
+  "summary": {
+    "en": "A significant unnamed quality update hit many content-heavy sites from about 7–8 March 2017. Gary Illyes later confirmed on X that there had been an update and said it targeted practices covered by Google's webmaster guidelines; the community name \"Fred\" came from a joke by Illyes.",
+    "de": "Ein deutliches, unbenanntes Qualitäts-Update traf ab etwa 7./8. März 2017 viele content-lastige Websites. Gary Illyes bestätigte später auf X, dass es ein Update gab, und verwies auf Praktiken aus den Webmaster-Richtlinien; der Community-Name „Fred“ geht auf einen Scherz von Illyes zurück."
+  },
+  "update_types": [
+    "content_quality"
+  ],
+  "start": "2017-03-07",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 3,
+    "confidence": "medium",
+    "basis": "ranking_volatility",
+    "affected_verticals": [
+      "affiliate",
+      "small_publishers"
+    ],
+    "notes": {
+      "en": "Industry reports described heavy traffic losses for ad-heavy, thin content and affiliate sites.",
+      "de": "Branchenberichte beschrieben starke Traffic-Verluste bei werbelastigen Seiten mit dünnem Content und Affiliate-Seiten."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://twitter.com/methode/status/845282306206007296",
+      "publisher": "Gary Illyes, Google (X)",
+      "title": "Gary Illyes: Obviously there was an update",
+      "type": "operator_rep",
+      "published": "2017-03-24",
+      "accessed": "2026-10-08",
+      "quote": "Obviously there was an update. Why would we deny that"
+    },
+    {
+      "url": "https://www.seroundtable.com/google-confirm-fred-algorithm-update-23603.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Google Confirmed The Fred Algorithm Update",
+      "type": "news",
+      "published": "2017-03-24",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://searchengineland.com/google-search-leads-wont-let-us-talk-fred-update-271874",
+      "publisher": "Search Engine Land",
+      "title": "Google: Our search leads won't let us talk about the Fred update",
+      "type": "news",
+      "published": "2017-03-23",
+      "accessed": "2026-10-09"
+    }
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-09"
+  }
+}

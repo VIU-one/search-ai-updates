@@ -1,0 +1,64 @@
+{
+  "id": "2019-12-03-rich-result-url-text-errors",
+  "kind": "reporting_issue",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "official",
+  "name": "Search Console: RDFa/microdata URL-vs-text errors reported",
+  "summary": {
+    "en": "Rich result reports began flagging RDFa or microdata markup that tags a URL where a text value is expected (typically itemprop on a link). Affected sites could see new errors across rich result types.",
+    "de": "Die Rich-Result-Berichte melden seitdem RDFa- oder Microdata-Markup als Fehler, bei dem eine URL statt eines erwarteten Textwerts ausgezeichnet wird (typisch: itemprop an einem Link). Betroffene Websites sehen ggf. neue Fehler über mehrere Rich-Result-Typen hinweg."
+  },
+  "update_types": [
+    "search_console"
+  ],
+  "start": "2019-12-03",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "search_console"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 0,
+    "confidence": "high",
+    "basis": "reporting_only",
+    "notes": {
+      "en": "Affects reporting, not rankings. Only issue counts, item counts or labels in a single Search Console report shift; performance charts are not affected.",
+      "de": "Betrifft das Reporting, nicht die Rankings. Es verschieben sich nur Problem- oder Elementzahlen bzw. Labels in einem einzelnen Search-Console-Bericht; Leistungsdiagramme sind nicht betroffen."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://support.google.com/webmasters/answer/6211453?hl=en",
+      "publisher": "Google Search Console Help",
+      "title": "Data anomalies in Search Console",
+      "type": "official",
+      "published": null,
+      "accessed": "2026-10-08",
+      "archive_url": "https://web.archive.org/web/20201202195217/https://support.google.com/webmasters/answer/6211453?hl=en"
+    }
+  ],
+  "tags": [
+    "rich-results-report",
+    "structured-data",
+    "data-anomaly"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

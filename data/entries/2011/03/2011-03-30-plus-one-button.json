@@ -1,0 +1,72 @@
+{
+  "id": "2011-03-30-plus-one-button",
+  "kind": "announcement",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "official",
+  "name": "+1 button in search results",
+  "aka": [
+    "Google +1"
+  ],
+  "summary": {
+    "en": "Google introduced the +1 button next to organic results and ads, letting signed-in users publicly recommend results; their contacts could see these recommendations in their own searches. The +1 button for websites followed on 1 June 2011.",
+    "de": "Google führte den +1-Button neben organischen Ergebnissen und Anzeigen ein, mit dem angemeldete Nutzer Ergebnisse öffentlich empfehlen konnten; ihre Kontakte sahen diese Empfehlungen in eigenen Suchen. Der +1-Button für Websites folgte am 1. Juni 2011."
+  },
+  "update_types": [
+    "serp_features",
+    "product_launch"
+  ],
+  "start": "2011-03-30",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "share_of_queries": null
+  },
+  "impact": {
+    "score": 0,
+    "confidence": "low",
+    "basis": "editorial",
+    "notes": {
+      "en": "Social annotations in results; Google only said it might use +1 data as a quality signal.",
+      "de": "Soziale Annotationen in den Ergebnissen; Google sagte nur, +1-Daten eventuell als Qualitätssignal zu nutzen."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://googleblog.blogspot.com/2011/03/1s-right-recommendations-right-when-you.html",
+      "publisher": "Official Google Blog",
+      "title": "+1's: the right recommendations right when you want them—in your search results",
+      "type": "official",
+      "published": "2011-03-30",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://searchengineland.com/its-here-google-1-buttons-for-websites-79394",
+      "publisher": "Search Engine Land",
+      "title": "It's Here: Google +1 Buttons For Websites",
+      "type": "news",
+      "published": "2011-06-01",
+      "accessed": "2026-10-09"
+    }
+  ],
+  "related": [
+    "2012-01-10-search-plus-your-world"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-09"
+  }
+}

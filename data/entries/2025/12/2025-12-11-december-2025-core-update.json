@@ -1,0 +1,113 @@
+{
+  "id": "2025-12-11-december-2025-core-update",
+  "kind": "official_update",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "official",
+  "name": "December 2025 core update",
+  "summary": {
+    "en": "A regular core update announced with up to three weeks of rollout; it finished after 18 days with notable waves around December 13 and 20. News publishers were especially affected, many losing visibility in both Search and Discover.",
+    "de": "Ein reguläres Core Update mit angekündigten bis zu drei Wochen Rollout; nach 18 Tagen war es abgeschlossen, mit deutlichen Wellen um den 13. und 20. Dezember. Besonders betroffen waren News-Publisher, von denen viele in Suche und Discover an Sichtbarkeit verloren."
+  },
+  "update_types": [
+    "core"
+  ],
+  "start": "2025-12-11",
+  "start_time": "2025-12-11T17:25:00Z",
+  "end": "2025-12-29",
+  "end_time": "2025-12-29T19:00:00Z",
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "status_updates": [
+    {
+      "time": "2025-12-11T17:25:48Z",
+      "status": "SERVICE_INFORMATION",
+      "text": "Released the December 2025 core update <https://developers.google.com/search/updates/core-updates>. The rollout may take up to 3 weeks to complete."
+    },
+    {
+      "time": "2025-12-29T19:05:33Z",
+      "status": "AVAILABLE",
+      "text": "The rollout was complete as of December 29, 2025."
+    }
+  ],
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 3,
+    "confidence": "medium",
+    "basis": "ranking_volatility",
+    "affected_verticals": [
+      "news_publishing"
+    ],
+    "notes": {
+      "en": "Broad tracker volatility in waves; SISTRIX reported more than two-thirds of major UK news sites losing visibility, and India-based publishers dropped in US results.",
+      "de": "Breite Volatilität in mehreren Wellen; laut SISTRIX verloren mehr als zwei Drittel der großen britischen News-Websites Sichtbarkeit, und indische Publisher fielen in US-Ergebnissen."
+    },
+    "tracker_readings": [
+      {
+        "tracker": "SISTRIX",
+        "date": "2025-12-11",
+        "value": 3.54,
+        "scale": "Update Radar index",
+        "source_url": "https://ppc.land/british-news-publishers-face-brutal-rankings-collapse-in-google-update/"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://status.search.google.com/incidents/DsirqJ1gpPRgVQeccPRv",
+      "publisher": "Google Search Status Dashboard",
+      "title": "December 2025 core update",
+      "type": "official",
+      "published": "2025-12-11",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://developers.google.com/search/updates/core-updates",
+      "publisher": "Google Search Central",
+      "title": "Google Search core updates",
+      "type": "official",
+      "published": null,
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://gsqi.com/marketing-blog/google-december-2025-broad-core-update-analysis-findings",
+      "publisher": "GSQi (Glenn Gabe)",
+      "title": "Google's December 2025 broad core update: analysis and findings",
+      "type": "study",
+      "published": null,
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://ppc.land/british-news-publishers-face-brutal-rankings-collapse-in-google-update/",
+      "publisher": "PPC Land",
+      "title": "British news publishers face brutal rankings collapse in Google update",
+      "type": "news",
+      "published": "2026-01-07",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "status_incident": {
+    "provider": "google_search_status",
+    "id": "DsirqJ1gpPRgVQeccPRv",
+    "url": "https://status.search.google.com/incidents/DsirqJ1gpPRgVQeccPRv"
+  },
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

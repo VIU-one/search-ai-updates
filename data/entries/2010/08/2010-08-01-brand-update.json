@@ -1,0 +1,73 @@
+{
+  "id": "2010-08-01-brand-update",
+  "kind": "official_update",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "official",
+  "name": "More results from the same domain (brand update)",
+  "aka": [
+    "Brand update",
+    "Domain crowding change 2010"
+  ],
+  "summary": {
+    "en": "Google changed its result display so that, for queries showing strong interest in a particular site, many more pages from that one domain could appear on the first results page. The industry called it the 'brand update' because brand searches were often dominated by a single site.",
+    "de": "Google änderte die Ergebnisdarstellung so, dass bei Suchanfragen mit klarem Interesse an einer bestimmten Website deutlich mehr Seiten derselben Domain auf der ersten Ergebnisseite erscheinen konnten. Die Branche nannte es „Brand Update“, weil Markensuchen oft von einer einzigen Website dominiert wurden."
+  },
+  "update_types": [
+    "serp_features",
+    "query_understanding"
+  ],
+  "start": "2010-08-01",
+  "end": null,
+  "date_precision": "month",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "share_of_queries": null
+  },
+  "impact": {
+    "score": 2,
+    "confidence": "low",
+    "basis": "editorial",
+    "affected_verticals": [
+      "large_brands"
+    ],
+    "notes": {
+      "en": "Pushed other sites off page one for navigational and brand queries.",
+      "de": "Verdrängte bei navigationalen und Marken-Suchanfragen andere Websites von Seite eins."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://searchengineland.com/google-now-showing-3-or-more-results-from-same-domain-49066",
+      "publisher": "Search Engine Land (Google statement)",
+      "title": "Official: Google Now Lets One Domain Dominate Search Results",
+      "type": "operator_rep",
+      "published": "2010-08-20",
+      "accessed": "2026-10-09"
+    },
+    {
+      "url": "https://searchengineland.com/google-search-results-dominated-by-one-domain-49025",
+      "publisher": "Search Engine Land",
+      "title": "Google Search Results Dominated By One Domain",
+      "type": "news",
+      "published": "2010-08-19",
+      "accessed": "2026-10-09"
+    }
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-09"
+  }
+}

@@ -1,0 +1,79 @@
+{
+  "id": "2026-10-09-gemini-free-tier-auto-flash-lite",
+  "kind": "official_update",
+  "engines": [
+    "gemini"
+  ],
+  "confirmation": "official",
+  "name": "Gemini app: free users default to Auto with Flash-Lite",
+  "summary": {
+    "en": "From October 9, 2026 Google changed model access in the Gemini app for users without an AI subscription: Auto became the default, most prompts are answered by Flash-Lite, and only prompts that need deeper reasoning may be routed to Flash or Pro. With smart model selection turned off, free chats use Flash-Lite throughout. Google AI Plus users were to be told by email when the change applies to them.",
+    "de": "Seit dem 9. Oktober 2026 gilt in der Gemini App ein geänderter Modellzugang für Nutzer ohne KI-Abo: Auto wurde zur Voreinstellung, die meisten Prompts beantwortet Flash-Lite, und nur Prompts mit höherem Reasoning-Bedarf können an Flash oder Pro gehen. Ist die smarte Modellauswahl ausgeschaltet, nutzen kostenlose Chats durchgehend Flash-Lite. Nutzer von Google AI Plus sollten per E-Mail erfahren, wann die Änderung für sie gilt."
+  },
+  "update_types": [
+    "model_release"
+  ],
+  "start": "2026-10-09",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "unknown",
+  "scope": {
+    "surfaces": [
+      "ai_answers"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": null,
+    "confidence": "low",
+    "basis": "editorial",
+    "notes": {
+      "en": "Changes the default model for most free users of the Gemini app; there is no public data on changed answers or citations, so no score.",
+      "de": "Ändert das Standardmodell für die meisten kostenlosen Nutzer der Gemini App; öffentliche Daten zu veränderten Antworten oder Quellenangaben fehlen, daher kein Score."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://support.google.com/gemini/answer/17004136",
+      "publisher": "Gemini Apps Help (Google)",
+      "title": "Changes to Gemini model access and limits",
+      "type": "official",
+      "published": null,
+      "accessed": "2026-12-08",
+      "quote": "These changes will start to take effect for users without an AI subscription on October 9th."
+    },
+    {
+      "url": "https://dataphoenix.info/news/google-gemini-model-access-changes-october-2026",
+      "publisher": "Data Phoenix",
+      "title": "Google to start limiting free Gemini users to Flash-Lite on October 9",
+      "type": "news",
+      "published": "2026-10-05",
+      "accessed": "2026-12-08"
+    },
+    {
+      "url": "https://arwriterai.com/en/blog/gemini-free-tier-model-limits-october-2026/",
+      "publisher": "ARWriter AI",
+      "title": "Gemini Free Tier Loses Flash and Pro on October 9: Google's New Limits",
+      "type": "news",
+      "published": "2026-10-04",
+      "accessed": "2026-12-08"
+    }
+  ],
+  "tags": [
+    "default-model",
+    "free-tier"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-12-08"
+  },
+  "meta": {
+    "created": "2026-12-08",
+    "updated": "2026-12-08"
+  }
+}

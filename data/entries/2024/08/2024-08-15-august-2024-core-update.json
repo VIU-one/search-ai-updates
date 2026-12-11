@@ -1,0 +1,99 @@
+{
+  "id": "2024-08-15-august-2024-core-update",
+  "kind": "official_update",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "official",
+  "name": "August 2024 core update",
+  "summary": {
+    "en": "Core update that, according to Google, took into account feedback from creators and aimed to better surface useful content, including from small and independent sites, and to better reflect improvements sites had made. It rolled out over 19 days; its first days overlapped with an unrelated ranking bug.",
+    "de": "Core Update, das laut Google Feedback von Website-Betreibern berücksichtigte, nützliche Inhalte auch von kleinen und unabhängigen Websites besser sichtbar machen und Verbesserungen von Websites besser erkennen sollte. Der Rollout dauerte 19 Tage; die ersten Tage überschnitten sich mit einem davon unabhängigen Ranking-Bug."
+  },
+  "update_types": [
+    "core"
+  ],
+  "start": "2024-08-15",
+  "start_time": "2024-08-15T14:58:00Z",
+  "end": "2024-09-03",
+  "end_time": "2024-09-03T19:00:00Z",
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "status_updates": [
+    {
+      "time": "2024-08-15T14:58:00Z",
+      "status": "Informational",
+      "text": "Released <https://developers.google.com/search/blog/2024/08/august-2024-core-update> the August 2024 core update <https://developers.google.com/search/updates/core-updates>. The rollout may take up to a month to complete."
+    },
+    {
+      "time": "2024-09-03T19:03:00Z",
+      "status": "Available",
+      "text": "The rollout was complete as of September 3, 2024."
+    }
+  ],
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 4,
+    "confidence": "high",
+    "basis": "ranking_volatility",
+    "affected_verticals": [
+      "small_publishers"
+    ],
+    "notes": {
+      "en": "Data providers rated it very volatile; Similarweb reported its highest fluctuation level since 2021. Some sites hit in 2023 saw partial recoveries, though many did not.",
+      "de": "Datenanbieter stuften es als sehr volatil ein; Similarweb meldete die höchsten Schwankungen seit 2021. Einige 2023 abgestrafte Websites erholten sich teilweise, viele jedoch nicht."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://status.search.google.com/incidents/gVx6b2o78zke7GrMidGy",
+      "publisher": "Google Search Status Dashboard",
+      "title": "August 2024 core update",
+      "type": "official",
+      "published": "2024-08-15",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://developers.google.com/search/blog/2024/08/august-2024-core-update",
+      "publisher": "Google Search Central Blog",
+      "title": "What to know about our August 2024 core update",
+      "type": "official",
+      "published": "2024-08-15",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://searchengineland.com/data-providers-google-august-2024-core-update-was-very-volatile-446597",
+      "publisher": "Search Engine Land",
+      "title": "Data providers: Google August 2024 core update was very volatile",
+      "type": "news",
+      "published": "2024-09-16",
+      "accessed": "2026-10-09"
+    }
+  ],
+  "status_incident": {
+    "provider": "google_search_status",
+    "id": "gVx6b2o78zke7GrMidGy",
+    "url": "https://status.search.google.com/incidents/gVx6b2o78zke7GrMidGy"
+  },
+  "related": [
+    "2024-08-16-ranking-issue"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-09"
+  }
+}

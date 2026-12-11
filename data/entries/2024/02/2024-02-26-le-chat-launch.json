@@ -1,0 +1,62 @@
+{
+  "id": "2024-02-26-le-chat-launch",
+  "kind": "official_update",
+  "engines": [
+    "le_chat"
+  ],
+  "confirmation": "official",
+  "name": "Mistral Le Chat launch (beta)",
+  "summary": {
+    "en": "Mistral AI launched Le Chat, a multilingual chat assistant based on its own models, as a free beta, alongside an enterprise version. At launch it had no web search.",
+    "de": "Mistral AI startete Le Chat, einen mehrsprachigen Chat-Assistenten auf Basis eigener Modelle, als kostenlose Beta, dazu eine Enterprise-Version. Zum Start gab es keine Websuche."
+  },
+  "update_types": [
+    "product_launch"
+  ],
+  "start": "2024-02-26",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "ai_answers"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 0,
+    "confidence": "medium",
+    "basis": "editorial",
+    "notes": {
+      "en": "No web search or citations at launch, so no visibility or referral effect.",
+      "de": "Zum Start ohne Websuche und Quellenlinks, daher keine Wirkung auf Sichtbarkeit oder Referrals."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://mistral.ai/news/le-chat-mistral",
+      "publisher": "Mistral AI",
+      "title": "Le Chat",
+      "type": "official",
+      "published": "2024-02-26",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "tags": [
+    "launch",
+    "europe"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

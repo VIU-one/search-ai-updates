@@ -1,0 +1,64 @@
+{
+  "id": "2022-03-04-unconfirmed-update",
+  "kind": "unconfirmed_update",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "unconfirmed",
+  "name": "Unconfirmed ranking update (early March 2022)",
+  "summary": {
+    "en": "On 4–5 March 2022, a day after the page experience update for desktop finished rolling out, SEO chatter rose and virtually all trackers showed a clear jump in volatility. An earlier spike on 24 February fell within the desktop rollout. Google did not confirm an update.",
+    "de": "Am 4./5. März 2022, einen Tag nach Abschluss des Page Experience Updates für Desktop, nahm die Diskussion unter SEOs zu, und praktisch alle Tracker zeigten einen deutlichen Anstieg der Volatilität. Ein früherer Ausschlag am 24. Februar fiel noch in den Desktop-Rollout. Google bestätigte kein Update."
+  },
+  "update_types": [
+    "other"
+  ],
+  "start": "2022-03-04",
+  "end": "2022-03-05",
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 2,
+    "confidence": "low",
+    "basis": "ranking_volatility",
+    "notes": {
+      "en": "Broad but short tracker spike with mixed traffic reports.",
+      "de": "Breiter, aber kurzer Tracker-Ausschlag mit gemischten Traffic-Berichten."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.seroundtable.com/google-search-ranking-algorithm-update-march4-33035.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Google Search Ranking Algorithm Update On March 4th - Unconfirmed",
+      "type": "news",
+      "published": "2022-03-06",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "related": [
+    "2022-02-22-page-experience-update-for-desktop"
+  ],
+  "tags": [
+    "seroundtable"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

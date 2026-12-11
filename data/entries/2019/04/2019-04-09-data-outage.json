@@ -1,0 +1,80 @@
+{
+  "id": "2019-04-09-data-outage",
+  "kind": "reporting_issue",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "official",
+  "name": "Search Console data outage (April 2019)",
+  "summary": {
+    "en": "Search Console had a data outage from April 9 to 25, 2019 that affected every report except the Performance report. Google filled the gap with the values from April 26. The outage coincided with Google's April 2019 indexing bug, so index data for this window is unreliable.",
+    "de": "Vom 9. bis 25. April 2019 hatte die Search Console einen Datenausfall, der alle Berichte außer dem Leistungsbericht betraf. Google füllte die Lücke mit den Werten vom 26. April. Der Ausfall fiel mit dem Indexierungsfehler von April 2019 zusammen, Indexdaten für diesen Zeitraum sind daher nicht verlässlich."
+  },
+  "update_types": [
+    "search_console"
+  ],
+  "start": "2019-04-09",
+  "end": "2019-04-25",
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "search_console"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 2,
+    "confidence": "high",
+    "basis": "reporting_only",
+    "notes": {
+      "en": "Affects reporting, not rankings. Coverage, enhancement and other non-performance reports show flat or copied values for about two weeks.",
+      "de": "Betrifft das Reporting, nicht die Rankings. Abdeckungs-, Erweiterungs- und weitere Berichte (außer Leistung) zeigen etwa zwei Wochen lang flache bzw. kopierte Werte."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://support.google.com/webmasters/answer/6211453?hl=en",
+      "publisher": "Google Search Console Help",
+      "title": "Data anomalies in Search Console",
+      "type": "official",
+      "published": null,
+      "accessed": "2026-10-08",
+      "archive_url": "https://web.archive.org/web/20191102002943/https://support.google.com/webmasters/answer/6211453?hl=en"
+    },
+    {
+      "url": "https://developers.google.com/search/blog/2019/08/when-indexing-goes-wrong-how-google",
+      "publisher": "Google Search Central Blog",
+      "title": "When indexing goes wrong: how Google Search recovered from indexing issues and lessons learned since",
+      "type": "official",
+      "published": "2019-08-08",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://searchengineland.com/some-april-google-search-console-data-lost-manual-actions-disappeared-316204",
+      "publisher": "Search Engine Land",
+      "title": "Some April Google Search Console data lost, manual actions disappeared",
+      "type": "news",
+      "published": "2019-05-01",
+      "accessed": "2026-10-09"
+    }
+  ],
+  "tags": [
+    "outage",
+    "index-coverage",
+    "data-anomaly"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-09"
+  }
+}

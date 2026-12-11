@@ -1,0 +1,83 @@
+{
+  "id": "2012-07-24-panda-3-9",
+  "kind": "official_update",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "official",
+  "name": "Panda update 3.9",
+  "aka": [
+    "Panda 3.9",
+    "Panda #17"
+  ],
+  "summary": {
+    "en": "Google announced a new Panda data refresh rolling out on the evening of 24 July 2012, changing about 1% of search results enough to notice.",
+    "de": "Google kündigte einen neuen Panda-Daten-Refresh an, der am Abend des 24. Juli 2012 ausgerollt wurde und etwa 1 % der Suchergebnisse spürbar veränderte."
+  },
+  "update_types": [
+    "content_quality"
+  ],
+  "systems": [
+    "panda"
+  ],
+  "start": "2012-07-24",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "share_of_queries": "~1% of search results"
+  },
+  "impact": {
+    "score": 1,
+    "confidence": "low",
+    "basis": "ranking_volatility",
+    "notes": {
+      "en": "Data refresh with about 1% impact according to Google.",
+      "de": "Daten-Refresh mit laut Google etwa 1 % Auswirkung."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://twitter.com/google/status/227901862706298880",
+      "publisher": "Google (@google) on Twitter",
+      "type": "official",
+      "published": "2012-07-24",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://www.seroundtable.com/google-panda-39-official-15480.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Official: Google Panda 3.9 Refresh Live (July 24, 2012)",
+      "type": "news",
+      "published": "2012-07-25",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://searchengineland.com/google-panda-update-3-9-128529",
+      "publisher": "Search Engine Land",
+      "title": "Google Pushing Out Panda Update 3.9 Tonight",
+      "type": "news",
+      "published": "2012-07-24",
+      "accessed": "2026-10-09"
+    }
+  ],
+  "related": [
+    "2012-06-25-panda-3-8",
+    "2012-08-20-panda-3-9-1"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-09"
+  }
+}

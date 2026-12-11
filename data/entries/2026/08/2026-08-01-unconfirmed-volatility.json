@@ -1,0 +1,85 @@
+{
+  "id": "2026-08-01-unconfirmed-volatility",
+  "kind": "unconfirmed_update",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "unconfirmed",
+  "name": "Unconfirmed ranking volatility (early August 2026)",
+  "summary": {
+    "en": "From 1 August 2026 trackers and chatter pointed to a sizeable unannounced update, with renewed spikes around 5–6 August and 12–13 August. Reports mentioned Discover traffic swings, finance spam resurfacing and e-commerce changes. Google did not confirm it; the August 2026 spam update was announced later, on 18 August.",
+    "de": "Ab dem 1. August 2026 deuteten Tracker und Community-Berichte auf ein größeres unangekündigtes Update hin, mit erneuten Ausschlägen um den 5./6. und 12./13. August. Berichte nannten schwankenden Discover-Traffic, wieder auftauchenden Spam im Finanzbereich und Veränderungen im E-Commerce. Google bestätigte nichts; das August 2026 Spam Update wurde erst am 18. August angekündigt."
+  },
+  "update_types": [
+    "other"
+  ],
+  "start": "2026-08-01",
+  "end": "2026-08-13",
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 2,
+    "confidence": "medium",
+    "basis": "ranking_volatility",
+    "notes": {
+      "en": "Three spikes within two weeks across most trackers and an aggregate volatility chart; sector reports are anecdotal.",
+      "de": "Drei Ausschläge innerhalb von zwei Wochen in den meisten Trackern und einem aggregierten Volatilitätsdiagramm; Branchenangaben sind anekdotisch."
+    },
+    "affected_verticals": [
+      "finance",
+      "ecommerce"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.seroundtable.com/google-search-ranking-volatility-august-1-41811.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Google Search Ranking Volatility Hits August 1st & Heats Up Into August 3rd",
+      "type": "news",
+      "published": "2026-08-03",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://www.seroundtable.com/google-search-ranking-volatility-heated-41830.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Google Search Ranking Volatility Heats Up Into August 5th & 6th",
+      "type": "news",
+      "published": "2026-08-06",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://www.seroundtable.com/google-search-ranking-volatility-spikes-41869.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Google Search Ranking Volatility Spikes On August 12-13",
+      "type": "news",
+      "published": "2026-08-13",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "related": [
+    "2026-08-18-august-2026-spam-update",
+    "2026-08-19-no-rollout-before-announcement"
+  ],
+  "tags": [
+    "seroundtable"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

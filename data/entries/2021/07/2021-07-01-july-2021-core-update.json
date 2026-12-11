@@ -1,0 +1,94 @@
+{
+  "id": "2021-07-01-july-2021-core-update",
+  "kind": "official_update",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "official",
+  "name": "July 2021 core update",
+  "summary": {
+    "en": "Second part of the two-part core release announced in June, carrying the improvements that were not ready for the June 2021 core update. It ran from 1 to 12 July 2021.",
+    "de": "Zweiter Teil des im Juni angekündigten zweiteiligen Core-Releases mit den Verbesserungen, die für das June 2021 Core Update noch nicht fertig waren. Es lief vom 1. bis 12. Juli 2021."
+  },
+  "update_types": [
+    "core"
+  ],
+  "start": "2021-07-01",
+  "end": "2021-07-12",
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 3,
+    "confidence": "medium",
+    "basis": "ranking_volatility",
+    "notes": {
+      "en": "Movement appeared quickly after launch; data providers rated it somewhat smaller than the June update.",
+      "de": "Bewegungen zeigten sich schnell nach dem Start; Datenanbieter bewerteten es als etwas kleiner als das Juni-Update."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://twitter.com/searchliaison/status/1410629484911349761",
+      "publisher": "Google SearchLiaison (X)",
+      "title": "July 2021 Core Update now rolling out",
+      "type": "official",
+      "published": "2021-07-01",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://twitter.com/searchliaison/status/1414633935695323149",
+      "publisher": "Google SearchLiaison (X)",
+      "title": "July 2021 core update effectively complete",
+      "type": "official",
+      "published": "2021-07-12",
+      "accessed": "2026-10-08",
+      "quote": "The July 2021 core update rollout is now effectively complete."
+    },
+    {
+      "url": "https://searchengineland.com/google-july-2021-core-update-rolling-out-now-350176",
+      "publisher": "Search Engine Land",
+      "title": "Google July 2021 core update rolling out now",
+      "type": "news",
+      "published": "2021-07-01",
+      "accessed": "2026-10-09"
+    },
+    {
+      "url": "https://searchengineland.com/googles-july-2021-core-update-rolled-out-quickly-here-is-what-the-data-providers-saw-350243",
+      "publisher": "Search Engine Land",
+      "title": "Google's July 2021 core update rolled out quickly; here is what the data providers saw",
+      "type": "news",
+      "published": "2021-07-07",
+      "accessed": "2026-10-09"
+    },
+    {
+      "url": "https://searchengineland.com/google-july-2021-core-update-is-finished-rolling-out-350380",
+      "publisher": "Search Engine Land",
+      "title": "Google July 2021 core update is finished rolling out",
+      "type": "news",
+      "published": "2021-07-12",
+      "accessed": "2026-10-09"
+    }
+  ],
+  "related": [
+    "2021-06-02-june-2021-core-update"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-09"
+  }
+}

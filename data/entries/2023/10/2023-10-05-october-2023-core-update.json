@@ -1,0 +1,121 @@
+{
+  "id": "2023-10-05-october-2023-core-update",
+  "kind": "official_update",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "official",
+  "name": "October 2023 core update",
+  "summary": {
+    "en": "Broad core update released October 5, 2023 and completed October 19, 2023, one day after the October 2023 spam update started. A bug in how it was applied to Discover was only fixed on October 31.",
+    "de": "Breites Core Update, gestartet am 5. Oktober 2023 und am 19. Oktober 2023 abgeschlossen, einen Tag nach Beginn des Oktober 2023 Spam Updates. Ein Fehler bei der Anwendung auf Discover wurde erst am 31. Oktober behoben."
+  },
+  "update_types": [
+    "core"
+  ],
+  "start": "2023-10-05",
+  "end": "2023-10-19",
+  "start_time": "2023-10-05T16:00:00Z",
+  "end_time": "2023-10-19T15:00:00Z",
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global",
+    "share_of_queries": null
+  },
+  "impact": {
+    "score": 3,
+    "confidence": "medium",
+    "basis": "ranking_volatility",
+    "affected_verticals": [
+      "finance",
+      "ecommerce",
+      "entertainment"
+    ],
+    "notes": {
+      "en": "Semrush Sensor peaked at 7.9 around October 10, lower than the August 2023 and November 2023 core updates; overlap with the spam update blurs attribution.",
+      "de": "Der Semrush Sensor erreichte um den 10. Oktober 7,9 – weniger als bei den Core Updates im August und November 2023; die Überschneidung mit dem Spam Update erschwert die Zuordnung."
+    },
+    "tracker_readings": [
+      {
+        "tracker": "Semrush Sensor",
+        "date": "2023-10-10",
+        "value": 7.9,
+        "scale": "0-10",
+        "source_url": "https://searchengineland.com/data-providers-google-november-2023-core-update-was-more-volatile-than-the-october-2023-core-update-435494"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://status.search.google.com/incidents/VKyoS53ULWzSp8BoDxqk",
+      "publisher": "Google Search Status Dashboard",
+      "title": "October 2023 core update",
+      "type": "official",
+      "published": "2023-10-05",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://developers.google.com/search/updates/core-updates",
+      "publisher": "Google Search Central",
+      "title": "Google Search's core updates and your website",
+      "type": "official",
+      "published": null,
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://www.semrush.com/blog/october-2023-google-algorithm/",
+      "publisher": "Semrush Blog",
+      "title": "October 2023 Google core update",
+      "type": "tool",
+      "published": "2023-11-06",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://searchengineland.com/data-providers-on-the-google-october-2023-core-and-spam-update-433697",
+      "publisher": "Search Engine Land",
+      "title": "Data providers on the Google October 2023 core and spam update",
+      "type": "news",
+      "published": "2023-10-25",
+      "accessed": "2026-10-09"
+    }
+  ],
+  "status_incident": {
+    "provider": "google_search_status",
+    "id": "VKyoS53ULWzSp8BoDxqk",
+    "url": "https://status.search.google.com/incidents/VKyoS53ULWzSp8BoDxqk"
+  },
+  "status_updates": [
+    {
+      "time": "2023-10-05T15:54:00Z",
+      "status": "Informational",
+      "text": "Released the October 2023 core update <https://developers.google.com/search/updates/core-updates>. The rollout may take up to 2 weeks to complete."
+    },
+    {
+      "time": "2023-10-19T15:08:00Z",
+      "status": "Available",
+      "text": "The rollout was complete as of October 19, 2023."
+    }
+  ],
+  "related": [
+    "2023-10-04-october-2023-spam-update",
+    "2023-10-05-discover-ranking-bug",
+    "2023-10-05-indexing-issue"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-09"
+  }
+}

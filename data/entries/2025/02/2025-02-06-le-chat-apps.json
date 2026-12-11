@@ -1,0 +1,69 @@
+{
+  "id": "2025-02-06-le-chat-apps",
+  "kind": "official_update",
+  "engines": [
+    "le_chat"
+  ],
+  "confirmation": "official",
+  "name": "The all new Le Chat: mobile apps and Flash Answers",
+  "summary": {
+    "en": "Mistral released Le Chat apps for iOS and Android, a Pro tier, and Flash Answers for very fast responses. Answers combine model knowledge with web search, news (including AFP) and other sources.",
+    "de": "Mistral veröffentlichte Le-Chat-Apps für iOS und Android, einen Pro-Tarif und Flash Answers für sehr schnelle Antworten. Die Antworten kombinieren Modellwissen mit Websuche, Nachrichten (u. a. AFP) und weiteren Quellen."
+  },
+  "update_types": [
+    "product_launch"
+  ],
+  "start": "2025-02-06",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "ai_answers"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 1,
+    "confidence": "low",
+    "basis": "editorial",
+    "notes": {
+      "en": "Brief download surge, especially in France; Le Chat's share of AI referrals stayed small.",
+      "de": "Kurzer Download-Schub, vor allem in Frankreich; Le Chats Anteil an KI-Referrals blieb klein."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://mistral.ai/news/all-new-le-chat",
+      "publisher": "Mistral AI",
+      "title": "The all new le Chat: Your AI assistant for life and work",
+      "type": "official",
+      "published": "2025-02-06",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://www.computerworld.com/article/3819932/mistral-releases-its-ai-assistant-le-chat-for-ios-and-android.html",
+      "publisher": "Computerworld",
+      "title": "Mistral releases its AI assistant Le Chat for iOS and Android",
+      "type": "news",
+      "published": null,
+      "accessed": "2026-10-08"
+    }
+  ],
+  "tags": [
+    "mobile-app"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

@@ -1,0 +1,80 @@
+{
+  "id": "2025-06-18-pre-core-volatility",
+  "kind": "unconfirmed_update",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "unconfirmed",
+  "name": "Unconfirmed ranking volatility before the June 2025 core update",
+  "summary": {
+    "en": "In the two weeks before the June 2025 core update, trackers rose on 18 June, 25–26 June and especially on Saturday 28 June 2025. Google did not confirm an update; the official core update followed on 30 June.",
+    "de": "In den zwei Wochen vor dem June 2025 Core Update stiegen die Tracker am 18. Juni, am 25./26. Juni und besonders am Samstag, 28. Juni 2025. Google bestätigte kein Update; das offizielle Core Update folgte am 30. Juni."
+  },
+  "update_types": [
+    "other"
+  ],
+  "start": "2025-06-18",
+  "end": "2025-06-28",
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 2,
+    "confidence": "medium",
+    "basis": "ranking_volatility",
+    "notes": {
+      "en": "Several moderate spikes in multiple trackers shortly before an official core update.",
+      "de": "Mehrere mittlere Ausschläge in verschiedenen Trackern kurz vor einem offiziellen Core Update."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.seroundtable.com/google-search-ranking-volatility-39611.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Google Search Ranking Volatility Heats Up June 18th",
+      "type": "news",
+      "published": "2025-06-18",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://www.seroundtable.com/google-search-ranking-volatility-39662.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Google Search Ranking Volatility Rumbles On June 25 & 26",
+      "type": "news",
+      "published": "2025-06-26",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://www.seroundtable.com/google-search-ranking-volatility-39674.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Heated Google Search Ranking Volatility On Saturday June 28th",
+      "type": "news",
+      "published": "2025-06-29",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "related": [
+    "2025-06-30-june-2025-core-update"
+  ],
+  "tags": [
+    "seroundtable"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

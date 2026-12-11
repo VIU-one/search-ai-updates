@@ -1,0 +1,82 @@
+{
+  "id": "2020-10-14-request-indexing-disabled",
+  "kind": "reporting_issue",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "official",
+  "name": "Search Console: 'Request Indexing' temporarily disabled",
+  "summary": {
+    "en": "Google disabled the 'Request Indexing' feature of the URL Inspection tool on October 14, 2020 for infrastructure changes. Regular crawling and indexing continued; the feature returned on December 22, 2020.",
+    "de": "Google deaktivierte am 14. Oktober 2020 die Funktion „Indexierung beantragen“ im URL-Prüftool wegen Infrastrukturänderungen. Normales Crawling und Indexieren liefen weiter; die Funktion kam am 22. Dezember 2020 zurück."
+  },
+  "update_types": [
+    "search_console"
+  ],
+  "start": "2020-10-14",
+  "end": "2020-12-22",
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "search_console"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 0,
+    "confidence": "high",
+    "basis": "reporting_only",
+    "notes": {
+      "en": "Tool outage, not a data anomaly in charts. Rankings and normal indexing were not affected.",
+      "de": "Ausfall eines Tools, keine Datenanomalie in Diagrammen. Rankings und normale Indexierung waren nicht betroffen."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://support.google.com/webmasters/answer/6211453?hl=en",
+      "publisher": "Google Search Console Help",
+      "title": "Data anomalies in Search Console",
+      "type": "official",
+      "published": null,
+      "accessed": "2026-10-08",
+      "archive_url": "https://web.archive.org/web/20240602010539/https://support.google.com/webmasters/answer/6211453?hl=en"
+    },
+    {
+      "url": "https://www.seroundtable.com/google-suspends-request-indexing-30271.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Google Suspends Request Indexing Feature While It Has Indexing Issues",
+      "type": "news",
+      "published": "2020-10-15",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://www.seroundtable.com/google-request-indexing-tool-back-30646.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Google Request Indexing Tool Back After 69 Day Outage",
+      "type": "news",
+      "published": "2020-12-23",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "tags": [
+    "url-inspection",
+    "data-anomaly"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  },
+  "related": [
+    "2020-09-01-indexing-bugs"
+  ]
+}

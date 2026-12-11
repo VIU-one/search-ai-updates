@@ -1,0 +1,68 @@
+{
+  "id": "2025-07-31-bing-sitemaps-ai-search",
+  "kind": "announcement",
+  "engines": [
+    "bing"
+  ],
+  "confirmation": "official",
+  "name": "Bing: sitemaps and lastmod matter more in AI-powered search",
+  "summary": {
+    "en": "Bing published guidance that XML sitemaps with accurate lastmod dates are key for visibility in AI-powered search, since Bing uses them to decide what to recrawl. It recommended submitting full sitemaps in Bing Webmaster Tools, listing them in robots.txt and using IndexNow for immediate change notifications.",
+    "de": "Bing veröffentlichte Hinweise, dass XML-Sitemaps mit korrekten lastmod-Angaben für die Sichtbarkeit in KI-gestützter Suche entscheidend sind, da Bing daran das erneute Crawlen ausrichtet. Empfohlen wurden vollständige Sitemaps in den Bing Webmaster Tools, ein Eintrag in der robots.txt und IndexNow für sofortige Änderungsmeldungen."
+  },
+  "update_types": [
+    "crawling",
+    "indexing",
+    "ai_search"
+  ],
+  "start": "2025-07-31",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 0,
+    "confidence": "medium",
+    "basis": "editorial",
+    "notes": {
+      "en": "Guidance reinforcing earlier lastmod advice; no system change.",
+      "de": "Hinweise, die frühere lastmod-Empfehlungen bekräftigen; keine Systemänderung."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://blogs.bing.com/webmaster/July-2025/Keeping-Content-Discoverable-with-Sitemaps-in-AI-Powered-Search",
+      "publisher": "Bing Webmaster Blog",
+      "title": "Keeping Content Discoverable with Sitemaps in AI Powered Search",
+      "type": "official",
+      "published": "2025-07-31",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "related": [
+    "2023-02-01-bing-sitemap-lastmod-crawl-scheduling"
+  ],
+  "tags": [
+    "sitemaps",
+    "lastmod",
+    "indexnow"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

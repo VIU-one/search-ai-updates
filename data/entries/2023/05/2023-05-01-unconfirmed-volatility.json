@@ -1,0 +1,89 @@
+{
+  "id": "2023-05-01-unconfirmed-volatility",
+  "kind": "unconfirmed_update",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "unconfirmed",
+  "name": "Unconfirmed ranking volatility (May 2023)",
+  "summary": {
+    "en": "After the April 2023 reviews update ended, May 2023 brought repeated unannounced ranking swings: around 1–2 May, 5 May, around Google I/O (10–12 May), 17 May and 22–23 May. Google did not confirm any of them.",
+    "de": "Nach dem Ende des Reviews Updates vom April 2023 brachte der Mai 2023 wiederholt unangekündigte Ranking-Schwankungen: um den 1./2. Mai, 5. Mai, rund um die Google I/O (10.–12. Mai), 17. Mai und 22./23. Mai. Google bestätigte keine davon."
+  },
+  "update_types": [
+    "other"
+  ],
+  "start": "2023-05-01",
+  "end": "2023-05-23",
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 2,
+    "confidence": "medium",
+    "basis": "ranking_volatility",
+    "notes": {
+      "en": "Search Engine Roundtable reported five distinct spikes with several trackers elevated each time; no single wave reached core-update levels.",
+      "de": "Search Engine Roundtable berichtete über fünf separate Ausschläge mit jeweils mehreren erhöhten Trackern; keine Welle erreichte Core-Update-Niveau."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.seroundtable.com/unconfirmed-google-search-ranking-algorithm-update-35328.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "May 1st & 2nd Google Search Ranking Algorithm Update - Unconfirmed",
+      "type": "news",
+      "published": "2023-05-03",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://www.seroundtable.com/google-i-o-search-algorithm-ranking-update-35378.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Google I/O Search Algorithm Ranking Update - Unconfirmed",
+      "type": "news",
+      "published": "2023-05-12",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://www.seroundtable.com/google-search-algorithm-ranking-volatility-35414.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Google Search Algorithm Ranking Volatility Around May 17th (Unconfirmed)",
+      "type": "news",
+      "published": "2023-05-18",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://www.seroundtable.com/google-search-algorithm-ranking-volatility-35445.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Google Search Algorithm Ranking Volatility May 22 & 23 - Not Confirmed",
+      "type": "news",
+      "published": "2023-05-25",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "related": [
+    "2023-04-12-april-2023-reviews-update",
+    "2023-06-06-unconfirmed-volatility"
+  ],
+  "tags": [
+    "seroundtable"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

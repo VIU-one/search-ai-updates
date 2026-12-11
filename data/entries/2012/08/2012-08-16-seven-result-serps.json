@@ -1,0 +1,70 @@
+{
+  "id": "2012-08-16-seven-result-serps",
+  "kind": "observation",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "confirmed_later",
+  "name": "Seven organic results on some result pages",
+  "aka": [
+    "7-result SERPs",
+    "Search shrinkage",
+    "Organic 7-pack"
+  ],
+  "summary": {
+    "en": "From mid-August 2012 Google showed only seven organic results instead of ten on many result pages, mainly for navigational queries where the top result had sitelinks; one tracker estimated about 18–20% of result pages. Google said it was experimenting with the number of results per page and with showing multiple results from one site.",
+    "de": "Ab Mitte August 2012 zeigte Google auf vielen Ergebnisseiten nur sieben statt zehn organische Ergebnisse, vor allem bei navigationalen Suchanfragen mit Sitelinks beim ersten Treffer; ein Tracker schätzte etwa 18–20 % der Ergebnisseiten. Google sagte, man experimentiere mit der Zahl der Ergebnisse pro Seite und mit mehreren Ergebnissen einer Website."
+  },
+  "update_types": [
+    "serp_features"
+  ],
+  "start": "2012-08-16",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "share_of_queries": null
+  },
+  "impact": {
+    "score": 2,
+    "confidence": "low",
+    "basis": "ranking_volatility",
+    "notes": {
+      "en": "Fewer page-one slots for affected queries pushed positions 8–10 to page two.",
+      "de": "Weniger Plätze auf Seite eins bei betroffenen Suchanfragen verdrängten die Positionen 8–10 auf Seite zwei."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://searchengineland.com/7-new-10-google-showing-fewer-results-131006",
+      "publisher": "Search Engine Land (Google statement)",
+      "title": "7 Is The New 10? Google Showing Fewer Results & More From Same Domain",
+      "type": "operator_rep",
+      "published": "2012-08-20",
+      "accessed": "2026-10-09"
+    },
+    {
+      "url": "https://www.seroundtable.com/seven-google-results-15594.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Google May Only Showing Seven Search Results",
+      "type": "news",
+      "published": "2012-08-21",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-09"
+  }
+}

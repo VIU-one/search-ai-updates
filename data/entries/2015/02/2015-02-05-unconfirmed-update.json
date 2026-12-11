@@ -1,0 +1,78 @@
+{
+  "id": "2015-02-05-unconfirmed-update",
+  "kind": "unconfirmed_update",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "unconfirmed",
+  "name": "Unconfirmed ranking update (early February 2015)",
+  "summary": {
+    "en": "Around 4–5 February 2015 webmasters and trackers reported a significant ranking change. Google said it was continuously making tweaks without a specific update to announce, and that the change was not related to Panda or Penguin. Searchmetrics data pointed to e-commerce and brand-related queries.",
+    "de": "Um den 4./5. Februar 2015 meldeten Webmaster und Tracker eine deutliche Ranking-Änderung. Google sprach von laufenden Anpassungen ohne konkretes Update und erklärte, die Änderung habe nichts mit Panda oder Penguin zu tun. Daten von Searchmetrics deuteten auf E-Commerce- und markenbezogene Suchanfragen."
+  },
+  "update_types": [
+    "core"
+  ],
+  "start": "2015-02-05",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "unknown",
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 2,
+    "confidence": "low",
+    "basis": "ranking_volatility",
+    "affected_verticals": [
+      "ecommerce"
+    ],
+    "notes": {
+      "en": "Several reports and one tool analysis described notable shifts, mainly for commercial queries.",
+      "de": "Mehrere Berichte und eine Tool-Analyse beschrieben spürbare Verschiebungen, vor allem bei kommerziellen Suchanfragen."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.seroundtable.com/google-update-was-19826.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "That Google Update Was Not Panda Or Penguin Says Google",
+      "type": "news",
+      "published": "2015-02-06",
+      "accessed": "2026-10-08",
+      "quote": "as usual, we're continuing to make tweaks, but we don't have a specific \"update\" to announce."
+    },
+    {
+      "url": "https://www.seroundtable.com/google-ecommerce-update-19832.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Last Week's Unconfirmed Google Update: Did It Target E-Commerce Keywords?",
+      "type": "news",
+      "published": "2015-02-09",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "http://blog.searchmetrics.com/us/2015/02/08/google-brand-ecommerce-update-causing-fluctuations/",
+      "publisher": "Searchmetrics",
+      "title": "Google brand/e-commerce update causing fluctuations",
+      "type": "tool",
+      "published": "2015-02-08",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

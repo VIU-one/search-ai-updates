@@ -1,0 +1,75 @@
+{
+  "id": "2026-08-17-favicon-display-bug",
+  "kind": "official_incident",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "official",
+  "name": "Favicons missing from search results (August 2026)",
+  "summary": {
+    "en": "From around 17 August 2026 many sites showed Google's generic globe icon instead of their own favicon in search results. Google's Rajan Patel confirmed on 21 August that the problem was on Google's side; a fix rolled out over the following days and was reported complete around 23 August.",
+    "de": "Ab etwa 17. August 2026 zeigten viele Websites in den Suchergebnissen Googles generisches Globus-Symbol statt ihres eigenen Favicons. Googles Rajan Patel bestätigte am 21. August, dass das Problem bei Google lag; ein Fix wurde in den folgenden Tagen ausgerollt und um den 23. August als abgeschlossen gemeldet."
+  },
+  "update_types": [
+    "serving",
+    "serp_features"
+  ],
+  "start": "2026-08-17",
+  "end": "2026-08-23",
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 0,
+    "confidence": "medium",
+    "basis": "editorial",
+    "notes": {
+      "en": "Visual snippet bug; no reports of ranking effects.",
+      "de": "Visueller Snippet-Fehler; keine Berichte über Ranking-Effekte."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.seroundtable.com/google-search-favicons-breaking-41904.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Spike In Complaints On Favicons Disappearing From Google Search",
+      "type": "operator_rep",
+      "published": "2026-08-20",
+      "accessed": "2026-10-08",
+      "quote": "\"It's an issue on our end.\" (Rajan Patel, Google)"
+    },
+    {
+      "url": "https://searchengineland.com/google-working-on-fix-for-broken-favicons-in-google-search-485665",
+      "publisher": "Search Engine Land",
+      "title": "Google working on fix for broken favicons in Google Search",
+      "type": "news",
+      "published": "2026-08-21",
+      "accessed": "2026-10-09"
+    }
+  ],
+  "related": [
+    "2026-08-18-august-2026-spam-update"
+  ],
+  "tags": [
+    "favicons",
+    "bug"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-09"
+  }
+}

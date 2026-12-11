@@ -1,0 +1,97 @@
+{
+  "id": "2025-06-30-june-2025-core-update",
+  "kind": "official_update",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "official",
+  "name": "June 2025 core update",
+  "summary": {
+    "en": "A regular core update that rolled out over about 17 days. Several sites hit by the 2023 helpful content update reported partial recoveries, while volatility continued well after the official end.",
+    "de": "Ein reguläres Core Update mit rund 17 Tagen Rollout. Einige vom Helpful Content Update 2023 getroffene Websites meldeten teilweise Erholungen; die Volatilität hielt auch nach dem offiziellen Ende an."
+  },
+  "update_types": [
+    "core"
+  ],
+  "start": "2025-06-30",
+  "start_time": "2025-06-30T14:30:00Z",
+  "end": "2025-07-17",
+  "end_time": "2025-07-17T08:00:00Z",
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "status_updates": [
+    {
+      "time": "2025-06-30T14:34:00Z",
+      "status": "Informational",
+      "text": "Released the June 2025 core update <https://developers.google.com/search/updates/core-updates>. The rollout may take up to 3 weeks to complete."
+    },
+    {
+      "time": "2025-07-17T08:18:00Z",
+      "status": "Available",
+      "text": "The rollout was complete as of July 17, 2025."
+    }
+  ],
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 4,
+    "confidence": "medium",
+    "basis": "ranking_volatility",
+    "affected_verticals": [
+      "health",
+      "finance"
+    ],
+    "notes": {
+      "en": "Data providers called it a big update: Similarweb rated it the most volatile since August 2024 with a peak around July 11, and Semrush found over 16% of new top-10 URLs had not been in the top 20 before.",
+      "de": "Datenanbieter sprachen von einem großen Update: Similarweb sah die höchste Volatilität seit August 2024 mit Spitze um den 11. Juli, und laut Semrush stammten über 16 % der neuen Top-10-URLs nicht aus den vorherigen Top 20."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://status.search.google.com/incidents/riq1AuqETW46NfBCe5NT",
+      "publisher": "Google Search Status Dashboard",
+      "title": "June 2025 core update",
+      "type": "official",
+      "published": "2025-06-30",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://developers.google.com/search/updates/core-updates",
+      "publisher": "Google Search Central",
+      "title": "Google Search core updates",
+      "type": "official",
+      "published": null,
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://searchengineland.com/data-providers-google-june-2025-core-update-was-a-big-update-459226",
+      "publisher": "Search Engine Land",
+      "title": "Data providers: Google June 2025 core update was a big update",
+      "type": "news",
+      "published": "2025-07-22",
+      "accessed": "2026-10-09"
+    }
+  ],
+  "status_incident": {
+    "provider": "google_search_status",
+    "id": "riq1AuqETW46NfBCe5NT",
+    "url": "https://status.search.google.com/incidents/riq1AuqETW46NfBCe5NT"
+  },
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-09"
+  }
+}

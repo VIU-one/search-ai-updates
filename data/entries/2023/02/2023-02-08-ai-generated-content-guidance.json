@@ -1,0 +1,63 @@
+{
+  "id": "2023-02-08-ai-generated-content-guidance",
+  "kind": "announcement",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "official",
+  "name": "Guidance on AI-generated content",
+  "summary": {
+    "en": "Google stated that it rewards helpful, high-quality content regardless of whether it is produced by people or AI, while using AI mainly to manipulate rankings remains a spam policy violation.",
+    "de": "Google stellte klar, dass hilfreiche, hochwertige Inhalte belohnt werden, unabhängig davon, ob sie von Menschen oder KI erstellt wurden; KI-Einsatz vor allem zur Ranking-Manipulation bleibt ein Verstoß gegen die Spam-Richtlinien."
+  },
+  "update_types": [
+    "content_quality",
+    "spam"
+  ],
+  "start": "2023-02-08",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": null,
+    "confidence": "medium",
+    "basis": "editorial",
+    "notes": {
+      "en": "Policy guidance; no direct volatility.",
+      "de": "Richtlinien-Klarstellung; keine direkte Volatilität."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://developers.google.com/search/blog/2023/02/google-search-and-ai-content",
+      "publisher": "Google Search Central Blog",
+      "title": "Google Search's guidance about AI-generated content",
+      "type": "official",
+      "published": "2023-02-08",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "tags": [
+    "ai-content",
+    "guidelines"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

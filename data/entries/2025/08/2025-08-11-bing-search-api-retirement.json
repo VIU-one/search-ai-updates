@@ -1,0 +1,71 @@
+{
+  "id": "2025-08-11-bing-search-api-retirement",
+  "kind": "official_update",
+  "engines": [
+    "bing"
+  ],
+  "confirmation": "official",
+  "name": "Bing Search APIs retired",
+  "summary": {
+    "en": "Microsoft retired the public Bing Search APIs on 11 August 2025 (announced 15 May 2025) and pointed customers to \"Grounding with Bing Search\" in Azure AI Agents. Smaller search engines and tools built on the API lost access; partners with separate long-standing agreements, such as DuckDuckGo, were reported not to be immediately affected.",
+    "de": "Microsoft stellte die öffentlichen Bing Search APIs am 11. August 2025 ein (angekündigt am 15. Mai 2025) und verwies auf „Grounding with Bing Search“ in Azure AI Agents. Kleinere Suchmaschinen und Tools, die auf der API aufbauten, verloren den Zugang; Partner mit eigenen langjährigen Verträgen wie DuckDuckGo waren laut Berichten nicht unmittelbar betroffen."
+  },
+  "update_types": [
+    "retrieval_source"
+  ],
+  "start": "2025-08-11",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 1,
+    "confidence": "low",
+    "basis": "editorial",
+    "notes": {
+      "en": "Changed the search back end landscape for small engines and AI tools; no effect on Bing's own rankings.",
+      "de": "Veränderte die Backend-Landschaft für kleine Suchmaschinen und KI-Tools; kein Effekt auf Bings eigene Rankings."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://learn.microsoft.com/en-us/lifecycle/announcements/bing-search-api-retirement",
+      "publisher": "Microsoft Learn",
+      "title": "Bing Search APIs Retiring on August 11, 2025",
+      "type": "official",
+      "published": "2025-05-15",
+      "accessed": "2026-10-08",
+      "quote": "Any existing instances of Bing Search APIs will be decommissioned completely, and the product will no longer be available to be used or new customer signup."
+    },
+    {
+      "url": "https://www.theregister.com/2025/05/15/bing_search_apis_retired/",
+      "publisher": "The Register",
+      "title": "Microsoft set to pull the plug on Bing Search APIs in favor of AI alternative",
+      "type": "news",
+      "published": "2025-05-15",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "tags": [
+    "bing-api",
+    "powered-by"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

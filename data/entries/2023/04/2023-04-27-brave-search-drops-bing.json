@@ -1,0 +1,77 @@
+{
+  "id": "2023-04-27-brave-search-drops-bing",
+  "kind": "official_update",
+  "engines": [
+    "brave"
+  ],
+  "confirmation": "official",
+  "name": "Brave Search drops Bing (100% own index for web results)",
+  "summary": {
+    "en": "Brave removed its last calls to the Bing API, so all default web results in Brave Search now come from its own index; Bing had previously supplied about 7% of query results. Brave cited sharp Bing API price increases as a reason. Own image and video search followed in August 2023.",
+    "de": "Brave entfernte die letzten Aufrufe der Bing-API, sodass alle Standard-Webergebnisse in Brave Search aus dem eigenen Index stammen; zuvor lieferte Bing etwa 7 % der Ergebnisse. Als Grund nannte Brave stark gestiegene Preise der Bing-API. Eine eigene Bilder- und Videosuche folgte im August 2023."
+  },
+  "update_types": [
+    "retrieval_source",
+    "infrastructure"
+  ],
+  "start": "2023-04-27",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "web_search",
+      "images",
+      "video"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 1,
+    "confidence": "medium",
+    "basis": "editorial",
+    "notes": {
+      "en": "Completed Brave's independence from Bing; affects visibility only in Brave Search, which has a small market share.",
+      "de": "Schloss Braves Unabhängigkeit von Bing ab; betrifft die Sichtbarkeit nur in Brave Search mit geringem Marktanteil."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://brave.com/blog/search-independence/",
+      "publisher": "Brave",
+      "title": "Brave Search removes last remnant of Bing from search results page",
+      "type": "official",
+      "published": "2023-04-27",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://techcrunch.com/2023/08/03/privacy-focused-brave-search-launches-its-own-image-and-video-search",
+      "publisher": "TechCrunch",
+      "title": "Privacy-focused Brave Search launches its own image and video search",
+      "type": "news",
+      "published": "2023-08-03",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "related": [
+    "2021-06-22-brave-search-beta-launch"
+  ],
+  "tags": [
+    "independent-index",
+    "powered-by",
+    "bing-api"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

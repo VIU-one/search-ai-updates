@@ -1,0 +1,91 @@
+{
+  "id": "2023-01-03-unconfirmed-volatility",
+  "kind": "unconfirmed_update",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "unconfirmed",
+  "name": "Unconfirmed ranking volatility (January 2023)",
+  "summary": {
+    "en": "After the December 2022 helpful content and link spam updates finished on 12 January 2023, rank trackers and SEO forums reported several unannounced ranking shifts: around 3–4, 14, 18 and 26 January. The 26 January wave was reported to hit product review sites in particular. Google did not confirm an update.",
+    "de": "Nach dem Abschluss des Helpful Content und des Link Spam Updates vom Dezember 2022 am 12. Januar 2023 meldeten Ranking-Tracker und SEO-Foren mehrere unangekündigte Ranking-Verschiebungen: um den 3./4., 14., 18. und 26. Januar. Die Welle am 26. Januar soll vor allem Produkttest-Websites getroffen haben. Google bestätigte kein Update."
+  },
+  "update_types": [
+    "other"
+  ],
+  "start": "2023-01-03",
+  "end": "2023-01-27",
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 2,
+    "confidence": "medium",
+    "basis": "ranking_volatility",
+    "notes": {
+      "en": "Search Engine Roundtable documented four separate spikes in one month, each backed by several trackers and heavy forum chatter; no single wave stood out as a major update.",
+      "de": "Search Engine Roundtable dokumentierte vier separate Ausschläge in einem Monat, jeweils gestützt durch mehrere Tracker und viele Forenberichte; keine einzelne Welle stach als großes Update hervor."
+    },
+    "affected_verticals": [
+      "product_reviews"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.seroundtable.com/google-search-ranking-algorithm-update-34682.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Google Search Ranking Algorithm Update Signals On January 3rd & 4th",
+      "type": "news",
+      "published": "2023-01-04",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://www.seroundtable.com/saturday-weekend-google-search-ranking-algorithm-update-34750.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Weekend Google Search Ranking Algorithm Update - Saturday, January 14",
+      "type": "news",
+      "published": "2023-01-16",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://www.seroundtable.com/google-search-ranking-algorithm-update-on-january-18th-34768.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Google Search Ranking Algorithm Update On Wednesday?",
+      "type": "news",
+      "published": "2023-01-19",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://www.seroundtable.com/unconfirmed-google-product-reviews-update-on-january-26th-34820.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Unconfirmed Google Update Impacting Product Reviews Sites On Thursday, January 26th?",
+      "type": "news",
+      "published": "2023-01-30",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "related": [
+    "2023-02-03-unconfirmed-volatility"
+  ],
+  "tags": [
+    "seroundtable"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

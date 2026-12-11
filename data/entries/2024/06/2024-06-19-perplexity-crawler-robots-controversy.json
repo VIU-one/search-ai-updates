@@ -1,0 +1,73 @@
+{
+  "id": "2024-06-19-perplexity-crawler-robots-controversy",
+  "kind": "observation",
+  "engines": [
+    "perplexity"
+  ],
+  "confirmation": "unconfirmed",
+  "name": "Reports: Perplexity fetches pages despite robots.txt blocks",
+  "summary": {
+    "en": "Wired and developer Robb Knight reported that Perplexity retrieved and summarised pages from sites that blocked PerplexityBot in robots.txt, apparently via an undeclared user agent and IP addresses not in its published list. Perplexity attributed part of it to third-party crawlers and user-triggered fetches.",
+    "de": "Wired und der Entwickler Robb Knight berichteten, dass Perplexity Seiten abrief und zusammenfasste, obwohl die Websites PerplexityBot per robots.txt gesperrt hatten – offenbar über einen nicht deklarierten User Agent und nicht veröffentlichte IP-Adressen. Perplexity verwies teils auf Drittanbieter-Crawler und nutzerausgelöste Abrufe."
+  },
+  "update_types": [
+    "crawler_bots"
+  ],
+  "start": "2024-06-19",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "ai_answers"
+    ],
+    "verticals": [
+      "news_publishing"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 1,
+    "confidence": "medium",
+    "basis": "editorial",
+    "notes": {
+      "en": "No direct traffic effect, but it showed that a robots.txt block does not reliably keep content out of Perplexity answers.",
+      "de": "Keine direkte Trafficwirkung, zeigte aber, dass eine robots.txt-Sperre Inhalte nicht zuverlässig aus Perplexity-Antworten heraushält."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.wired.com/story/perplexity-is-a-bullshit-machine/",
+      "publisher": "Wired",
+      "title": "Perplexity Is a Bullshit Machine",
+      "type": "news",
+      "published": "2024-06-19",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://rknight.me/blog/perplexity-ai-is-lying-about-its-user-agent/",
+      "publisher": "Robb Knight",
+      "title": "Perplexity AI Is Lying about Their User Agent",
+      "type": "community",
+      "published": "2024-06-15",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "related": [
+    "2025-08-04-perplexity-cloudflare-stealth-crawling"
+  ],
+  "tags": [
+    "robots-txt",
+    "perplexitybot"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

@@ -1,0 +1,91 @@
+{
+  "id": "2024-12-12-google-lens-serving-issue",
+  "kind": "official_incident",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "official",
+  "name": "Google Lens serving issue (December 2024)",
+  "summary": {
+    "en": "Google Lens failed to return results for all users on December 12, 2024. Google mitigated the problem within about an hour and declared it fixed the next day.",
+    "de": "Google Lens lieferte am 12. Dezember 2024 für alle Nutzer keine Ergebnisse. Google milderte das Problem innerhalb etwa einer Stunde ab und meldete es am Folgetag als behoben."
+  },
+  "update_types": [
+    "serving"
+  ],
+  "start": "2024-12-12",
+  "start_time": "2024-12-12T13:38:00Z",
+  "end": "2024-12-13",
+  "end_time": "2024-12-13T13:53:00Z",
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "status_updates": [
+    {
+      "time": "2024-12-12T14:46:00Z",
+      "status": "Disruption",
+      "text": "There's an ongoing issue with serving Google Lens results that's affecting all users. We're working on identifying the root cause. Next update will be within 12 hours."
+    },
+    {
+      "time": "2024-12-12T15:16:00Z",
+      "status": "Disruption",
+      "text": "We've identified the issue with serving in Google Lens and we're working on a fix. Next update will be within 12 hours."
+    },
+    {
+      "time": "2024-12-12T15:35:00Z",
+      "status": "Disruption",
+      "text": "The issue with serving in Google Lens has been mitigated and our systems are becoming stable, but we're still working on a fix. Next update will be within 24 hours."
+    },
+    {
+      "time": "2024-12-13T13:52:00Z",
+      "status": "Available",
+      "text": "We fixed the issue with serving in Google Lens. There will be no more updates."
+    }
+  ],
+  "scope": {
+    "surfaces": [
+      "images"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 0,
+    "confidence": "medium",
+    "basis": "editorial",
+    "notes": {
+      "en": "Outage of a visual search feature without effect on web rankings.",
+      "de": "Ausfall einer visuellen Suchfunktion ohne Einfluss auf Web-Rankings."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://status.search.google.com/incidents/kdTQ3CitewEHCy5vuhTD",
+      "publisher": "Google Search Status Dashboard",
+      "title": "Google Lens is experiencing a serving issue",
+      "type": "official",
+      "published": "2024-12-12",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "status_incident": {
+    "provider": "google_search_status",
+    "id": "kdTQ3CitewEHCy5vuhTD",
+    "url": "https://status.search.google.com/incidents/kdTQ3CitewEHCy5vuhTD"
+  },
+  "tags": [
+    "google-lens",
+    "outage"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

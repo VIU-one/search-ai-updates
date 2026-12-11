@@ -1,0 +1,31 @@
+name: Report an update / volatility
+description: You noticed an update or volatility in a search or AI engine and don't want to open a PR yourself.
+labels: [suggestion]
+body:
+  - type: dropdown
+    id: engine
+    attributes:
+      label: Engine
+      options: [Google, Bing, ChatGPT, Gemini, Perplexity, Copilot, Claude, Other]
+    validations: { required: true }
+  - type: input
+    id: dates
+    attributes: { label: "Start (and end) date", placeholder: "2026-10-07 – ?" }
+    validations: { required: true }
+  - type: dropdown
+    id: kind
+    attributes:
+      label: Kind
+      options: [Official update, Official incident, Reporting issue (Search Console / Bing WMT), Unconfirmed update, Observation, Announcement]
+    validations: { required: true }
+  - type: textarea
+    id: what
+    attributes: { label: "What happened? (own words)" }
+    validations: { required: true }
+  - type: textarea
+    id: sources
+    attributes: { label: Public sources (URLs), description: "Google statements, articles, public tracker pages." }
+    validations: { required: true }
+  - type: input
+    id: verticals
+    attributes: { label: Affected verticals (optional), placeholder: "health, ecommerce, …" }

@@ -1,0 +1,80 @@
+{
+  "id": "2012-05-25-penguin-1-1",
+  "kind": "official_update",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "official",
+  "name": "Penguin data refresh (May 2012)",
+  "aka": [
+    "Penguin 1.1",
+    "Penguin 2 (SEL numbering)"
+  ],
+  "summary": {
+    "en": "Matt Cutts announced the first data refresh of the Penguin webspam algorithm on 25 May 2012, affecting less than 0.1% of English searches. Some sites hit in April recovered, others were newly affected.",
+    "de": "Matt Cutts kündigte am 25. Mai 2012 den ersten Daten-Refresh des Penguin-Webspam-Algorithmus an, der weniger als 0,1 % der englischsprachigen Suchen betraf. Einige im April betroffene Websites erholten sich, andere wurden neu getroffen."
+  },
+  "update_types": [
+    "webspam_links",
+    "spam"
+  ],
+  "systems": [
+    "penguin"
+  ],
+  "start": "2012-05-25",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": [
+      "en"
+    ],
+    "share_of_queries": "<0.1% of English searches"
+  },
+  "impact": {
+    "score": 1,
+    "confidence": "low",
+    "basis": "ranking_volatility",
+    "notes": {
+      "en": "Small refresh by Google's figure; mattered mainly for sites waiting to recover from Penguin.",
+      "de": "Laut Google kleiner Refresh; vor allem relevant für Websites, die auf eine Penguin-Erholung warteten."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.seroundtable.com/google-penguin-11-15206.html",
+      "publisher": "Search Engine Roundtable (quoting Matt Cutts)",
+      "title": "Official: Google Pushing Out A Penguin Update",
+      "type": "operator_rep",
+      "published": "2012-05-26",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://searchengineland.com/google-pushes-first-penguin-algorithm-update-122518",
+      "publisher": "Search Engine Land",
+      "title": "Google Releases Penguin Update 2",
+      "type": "news",
+      "published": "2012-05-26",
+      "accessed": "2026-10-09"
+    }
+  ],
+  "related": [
+    "2012-04-24-penguin",
+    "2012-10-05-penguin-3"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-09"
+  }
+}

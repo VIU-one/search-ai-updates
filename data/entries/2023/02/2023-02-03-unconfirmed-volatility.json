@@ -1,0 +1,81 @@
+{
+  "id": "2023-02-03-unconfirmed-volatility",
+  "kind": "unconfirmed_update",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "unconfirmed",
+  "name": "Unconfirmed ranking volatility (February 2023)",
+  "summary": {
+    "en": "In the first half of February 2023, before the February 2023 product reviews update, rank trackers and webmaster forums showed three further waves of unannounced ranking movement: around 3–4 February, 8–9 February and 14 February. Google did not confirm an update.",
+    "de": "In der ersten Februarhälfte 2023, vor dem Product Reviews Update vom Februar 2023, zeigten Ranking-Tracker und Webmaster-Foren drei weitere Wellen unangekündigter Ranking-Bewegungen: um den 3./4., 8./9. und 14. Februar. Google bestätigte kein Update."
+  },
+  "update_types": [
+    "other"
+  ],
+  "start": "2023-02-03",
+  "end": "2023-02-15",
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 2,
+    "confidence": "medium",
+    "basis": "ranking_volatility",
+    "notes": {
+      "en": "Several trackers (e.g. Semrush, Mozcast, Accuranker, Algoroo) swung together with strong forum chatter, but the waves were short.",
+      "de": "Mehrere Tracker (u. a. Semrush, Mozcast, Accuranker, Algoroo) schlugen zusammen mit vielen Forenberichten aus, die Wellen waren jedoch kurz."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.seroundtable.com/february-4th-google-search-ranking-algorithm-update-34859.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Unconfirmed Google Search Ranking Algorithm Update On February 4th",
+      "type": "news",
+      "published": "2023-02-06",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://www.seroundtable.com/february-8th-9th-google-search-ranking-algorithm-update-34884.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "February 8th/9th Google Search Ranking Algorithm Update (Unconfirmed)",
+      "type": "news",
+      "published": "2023-02-10",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://www.seroundtable.com/google-search-ranking-algorithm-update-around-february-14th-34912.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Another Unconfirmed Google Search Ranking Algorithm Update Around February 14th",
+      "type": "news",
+      "published": "2023-02-15",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "related": [
+    "2023-01-03-unconfirmed-volatility",
+    "2023-02-21-february-2023-product-reviews-update"
+  ],
+  "tags": [
+    "seroundtable"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

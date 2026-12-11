@@ -1,0 +1,76 @@
+{
+  "id": "2012-06-27-bing-disavow-links-tool",
+  "kind": "official_update",
+  "engines": [
+    "bing"
+  ],
+  "confirmation": "official",
+  "name": "Bing Webmaster Tools Disavow Links tool",
+  "summary": {
+    "en": "Bing added a Disavow Links tool to Bing Webmaster Tools, letting site owners flag pages, folders or domains linking to them as untrusted. It launched a few months before Google's equivalent.",
+    "de": "Bing ergänzte die Bing Webmaster Tools um ein Disavow-Links-Tool, mit dem Website-Betreiber verlinkende Seiten, Ordner oder Domains als nicht vertrauenswürdig markieren konnten. Es startete einige Monate vor Googles Pendant."
+  },
+  "update_types": [
+    "webmaster_tools",
+    "webspam_links"
+  ],
+  "start": "2012-06-27",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "webmaster_tools"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 0,
+    "confidence": "medium",
+    "basis": "editorial",
+    "notes": {
+      "en": "Tooling for link-penalty recovery; no direct ranking change.",
+      "de": "Werkzeug zur Bereinigung von Link-Problemen; keine direkte Ranking-Änderung."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.bing.com/community/site_blogs/b/webmaster/archive/2012/06/27/disavow-links-you-don-t-trust.aspx",
+      "publisher": "Bing Webmaster Blog",
+      "title": "Disavow links you don't trust",
+      "type": "official",
+      "published": "2012-06-27",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://www.seroundtable.com/bing-disavow-links-tool-15370.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Bing Launches Disavow Links Tool Before Google",
+      "type": "news",
+      "published": "2012-06-29",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "related": [
+    "2023-09-21-bing-disavow-tool-retired"
+  ],
+  "tags": [
+    "bing-webmaster-tools",
+    "disavow",
+    "links",
+    "needs-source-check"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

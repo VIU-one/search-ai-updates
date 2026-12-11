@@ -1,0 +1,69 @@
+{
+  "id": "2024-04-17-brave-answer-with-ai",
+  "kind": "official_update",
+  "engines": [
+    "brave"
+  ],
+  "confirmation": "official",
+  "name": "Brave Search \"Answer with AI\"",
+  "summary": {
+    "en": "Brave rolled out \"Answer with AI\", AI-generated answers grounded in its own search results with source citations, shown by default for informational, question-like queries and available on demand otherwise. Brave estimated that about a third of queries trigger an answer; it launched in English, French, German, Italian and Spanish.",
+    "de": "Brave führte „Answer with AI“ ein: KI-generierte Antworten auf Basis der eigenen Suchergebnisse mit Quellenangaben, standardmäßig bei informationalen, fragenartigen Suchanfragen und sonst auf Abruf. Laut Brave löst etwa ein Drittel der Anfragen eine Antwort aus; Start auf Englisch, Französisch, Deutsch, Italienisch und Spanisch."
+  },
+  "update_types": [
+    "ai_search",
+    "product_launch"
+  ],
+  "start": "2024-04-17",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "web_search",
+      "ai_answers"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": [
+      "en",
+      "fr",
+      "de",
+      "it",
+      "es"
+    ],
+    "regions": "global"
+  },
+  "impact": {
+    "score": 1,
+    "confidence": "low",
+    "basis": "editorial",
+    "notes": {
+      "en": "AI answers above organic results on a sizeable share of Brave queries; Brave's small market share limits the overall impact.",
+      "de": "KI-Antworten über den organischen Ergebnissen bei einem erheblichen Teil der Brave-Anfragen; der geringe Marktanteil begrenzt die Gesamtwirkung."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://brave.com/blog/answer-with-ai/",
+      "publisher": "Brave",
+      "title": "Brave Unveils New Privacy-Focused AI Answer Engine, Set to Handle Nearly 10 Billion Annual Queries",
+      "type": "official",
+      "published": "2024-04-17",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "tags": [
+    "ai-answers"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

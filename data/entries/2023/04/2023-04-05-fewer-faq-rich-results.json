@@ -1,0 +1,65 @@
+{
+  "id": "2023-04-05-fewer-faq-rich-results",
+  "kind": "reporting_issue",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "official",
+  "name": "Search Console: fewer FAQ rich results shown",
+  "summary": {
+    "en": "Google Search intentionally started showing fewer FAQ rich results, so FAQ search appearance metrics in the Performance report can decline from this date.",
+    "de": "Google Search zeigt seitdem bewusst weniger FAQ-Rich-Results; die Kennzahlen zur Darstellung „FAQ“ im Leistungsbericht können ab diesem Datum sinken."
+  },
+  "update_types": [
+    "search_console"
+  ],
+  "start": "2023-04-05",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "search_console",
+      "web_search"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 1,
+    "confidence": "high",
+    "basis": "reporting_only",
+    "notes": {
+      "en": "Reflects an intentional SERP change rather than a logging error; visible mainly in the FAQ search appearance filter.",
+      "de": "Spiegelt eine bewusste SERP-Änderung wider, keinen Logging-Fehler; sichtbar vor allem im Filter für die Darstellung „FAQ“."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://support.google.com/webmasters/answer/6211453?hl=en",
+      "publisher": "Google Search Console Help",
+      "title": "Data anomalies in Search Console",
+      "type": "official",
+      "published": null,
+      "accessed": "2026-10-08",
+      "archive_url": "https://web.archive.org/web/20240602010539/https://support.google.com/webmasters/answer/6211453?hl=en"
+    }
+  ],
+  "tags": [
+    "performance-report",
+    "faq",
+    "data-anomaly"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

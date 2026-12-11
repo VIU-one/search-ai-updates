@@ -1,0 +1,66 @@
+{
+  "id": "2020-09-25-discover-web-stories-shown-less",
+  "kind": "reporting_issue",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "official",
+  "name": "Search Console: fewer Web Stories impressions in Discover",
+  "summary": {
+    "en": "Web Stories were shown less often in Discover from September 25 to 28, 2020, so the Discover performance report shows fewer impressions and clicks for this content type in that window.",
+    "de": "Web Stories wurden vom 25. bis 28. September 2020 seltener in Discover ausgespielt; der Discover-Leistungsbericht zeigt in diesem Zeitraum daher weniger Impressionen und Klicks für diesen Inhaltstyp."
+  },
+  "update_types": [
+    "search_console"
+  ],
+  "start": "2020-09-25",
+  "end": "2020-09-28",
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "search_console",
+      "discover"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 1,
+    "confidence": "high",
+    "basis": "reporting_only",
+    "notes": {
+      "en": "Unlike pure logging errors, this reflected fewer actual Web Story impressions in Discover; it is listed by Google as a known data anomaly. Only Web Stories publishers were affected.",
+      "de": "Anders als reine Logging-Fehler spiegelt dies tatsächlich weniger Web-Story-Impressionen in Discover wider; Google führt es als bekannte Datenanomalie. Betroffen waren nur Publisher mit Web Stories."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://support.google.com/webmasters/answer/6211453?hl=en",
+      "publisher": "Google Search Console Help",
+      "title": "Data anomalies in Search Console",
+      "type": "official",
+      "published": null,
+      "accessed": "2026-10-08",
+      "archive_url": "https://web.archive.org/web/20201202195217/https://support.google.com/webmasters/answer/6211453?hl=en"
+    }
+  ],
+  "tags": [
+    "performance-report",
+    "discover",
+    "web-stories",
+    "data-anomaly"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

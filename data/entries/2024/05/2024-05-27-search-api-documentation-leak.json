@@ -1,0 +1,78 @@
+{
+  "id": "2024-05-27-search-api-documentation-leak",
+  "kind": "observation",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "official",
+  "name": "Google Search internal API documentation leak",
+  "summary": {
+    "en": "Rand Fishkin (SparkToro) and Mike King (iPullRank) published analyses of more than 2,500 pages of leaked internal Google Content Warehouse API documentation listing thousands of attributes, including click-based (NavBoost), Chrome and site-level signals. Google confirmed on 29 May 2024 that the documents were authentic but warned against drawing conclusions from out-of-context, outdated or incomplete information. It is unclear which attributes are used in ranking and how they are weighted.",
+    "de": "Rand Fishkin (SparkToro) und Mike King (iPullRank) veröffentlichten Analysen von über 2.500 Seiten geleakter interner Google-API-Dokumentation (Content Warehouse) mit Tausenden Attributen, darunter klickbasierte (NavBoost), Chrome- und Site-Level-Signale. Google bestätigte am 29. Mai 2024 die Echtheit der Dokumente, warnte aber vor Schlüssen aus aus dem Zusammenhang gerissenen, veralteten oder unvollständigen Informationen. Welche Attribute tatsächlich ins Ranking einfließen und wie sie gewichtet werden, ist unklar."
+  },
+  "update_types": [
+    "other"
+  ],
+  "start": "2024-05-27",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 0,
+    "confidence": "high",
+    "basis": "editorial",
+    "notes": {
+      "en": "No ranking change; a major industry event that reshaped the discussion about clicks, site authority and Google's public statements.",
+      "de": "Keine Ranking-Änderung; ein großes Branchenereignis, das die Diskussion über Klicks, Site-Autorität und Googles öffentliche Aussagen prägte."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://sparktoro.com/blog/an-anonymous-source-shared-thousands-of-leaked-google-search-api-documents-with-me-everyone-in-seo-should-see-them/",
+      "publisher": "SparkToro",
+      "title": "An Anonymous Source Shared Thousands of Leaked Google Search API Documents with Me; Everyone in SEO Should See Them",
+      "type": "community",
+      "published": "2024-05-27",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://ipullrank.com/google-algo-leak",
+      "publisher": "iPullRank",
+      "title": "Secrets from the Algorithm: Google Search's Internal Engineering Documentation Has Leaked",
+      "type": "community",
+      "published": "2024-05-27",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://www.theverge.com/2024/5/29/24167407/google-search-algorithm-documents-leak-confirmation",
+      "publisher": "The Verge",
+      "title": "Google confirms the leaked Search documents are real",
+      "type": "operator_rep",
+      "published": "2024-05-29",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "tags": [
+    "leak",
+    "navboost"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

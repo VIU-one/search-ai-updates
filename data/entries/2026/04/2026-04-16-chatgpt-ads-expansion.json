@@ -1,0 +1,78 @@
+{
+  "id": "2026-04-16-chatgpt-ads-expansion",
+  "kind": "official_update",
+  "engines": [
+    "chatgpt"
+  ],
+  "confirmation": "official",
+  "name": "ChatGPT ads expand to Australia, New Zealand and Canada",
+  "summary": {
+    "en": "OpenAI began rolling out ads for Free and Go users in Australia, New Zealand and Canada, the first markets outside the US. The UK followed from June 4, 2026.",
+    "de": "OpenAI begann, Anzeigen für Free- und Go-Nutzer in Australien, Neuseeland und Kanada auszurollen – die ersten Märkte außerhalb der USA. Großbritannien folgte ab 4. Juni 2026."
+  },
+  "update_types": [
+    "ads_monetization",
+    "market_launch"
+  ],
+  "start": "2026-04-16",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "ai_answers"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": [
+      "AU",
+      "NZ",
+      "CA",
+      "GB"
+    ]
+  },
+  "impact": {
+    "score": 1,
+    "confidence": "low",
+    "basis": "editorial",
+    "notes": {
+      "en": "Geographic expansion of ads; no measured effect on organic referrals.",
+      "de": "Geografische Ausweitung der Anzeigen; kein gemessener Effekt auf organische Referrals."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+      "publisher": "OpenAI Help Center",
+      "title": "ChatGPT release notes: Rolling out ads in Australia, New Zealand, and Canada",
+      "type": "official",
+      "published": "2026-04-16",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+      "publisher": "OpenAI Help Center",
+      "title": "ChatGPT release notes: Rolling out ads in the UK",
+      "type": "official",
+      "published": "2026-06-04",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "related": [
+    "2026-02-09-chatgpt-ads-test-us"
+  ],
+  "tags": [
+    "ads"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

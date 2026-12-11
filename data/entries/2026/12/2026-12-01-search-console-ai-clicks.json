@@ -1,0 +1,103 @@
+{
+  "id": "2026-12-01-search-console-ai-clicks",
+  "kind": "announcement",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "official",
+  "name": "Search Console adds clicks and CTR for AI Overviews and AI Mode",
+  "summary": {
+    "en": "From December 1, 2026 Search Console's generative AI performance reports show clicks and average CTR for AI Overviews, AI Mode and generative AI in Discover for sites globally, in addition to impressions. Google also announced AI query groups with impression share in the Insights report, generative AI reporting for platform properties such as YouTube, Instagram, TikTok and X, and automatically created property groups, all rolling out gradually.",
+    "de": "Seit dem 1. Dezember 2026 zeigen die Leistungsberichte zu generativer KI in der Search Console weltweit neben Impressionen auch Klicks und durchschnittliche CTR für AI Overviews, AI Mode und generative KI in Discover. Google kündigte außerdem KI-Suchanfragegruppen mit Impression Share im Insights-Bericht, KI-Reporting für Plattform-Properties wie YouTube, Instagram, TikTok und X sowie automatisch erstellte Property-Gruppen an – jeweils mit schrittweisem Rollout."
+  },
+  "update_types": [
+    "search_console",
+    "ai_search"
+  ],
+  "start": "2026-12-01",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "rolling_out",
+  "scope": {
+    "surfaces": [
+      "search_console",
+      "ai_overviews",
+      "ai_mode",
+      "discover"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": null,
+    "confidence": "medium",
+    "basis": "editorial",
+    "notes": {
+      "en": "Reporting change without ranking effect, but the first official click data for Google's AI features. Google says half of the sites with AI-feature impressions see a higher CTR there than in Search overall; first samples shared by SEOs showed much lower CTRs than in classic web search.",
+      "de": "Reporting-Änderung ohne Ranking-Effekt, aber die ersten offiziellen Klickdaten zu Googles KI-Funktionen. Laut Google hat die Hälfte der Websites mit Impressionen in KI-Funktionen dort eine höhere CTR als in der Suche insgesamt; erste von SEOs geteilte Stichproben zeigten deutlich niedrigere CTRs als in der klassischen Websuche."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://developers.google.com/search/blog/2026/12/search-generative-ai-insights",
+      "publisher": "Google Search Central Blog",
+      "title": "Deeper insights into your Search generative AI and property group performance in Search Console",
+      "type": "official",
+      "published": "2026-12-01",
+      "accessed": "2026-12-08"
+    },
+    {
+      "url": "https://blog.google/products-and-platforms/products/search/discovery-updates-insights/",
+      "publisher": "The Keyword (Google blog)",
+      "title": "Build your audience and measure performance with new Search updates",
+      "type": "official",
+      "published": "2026-12-01",
+      "accessed": "2026-12-08",
+      "quote": "Starting today, sites globally can see clicks and click-through rates from Search AI features"
+    },
+    {
+      "url": "https://www.seroundtable.com/google-search-console-generative-ai-data-42650.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Google Search Console Generative Al Click, Query & Impression Share Data",
+      "type": "news",
+      "published": "2026-12-01",
+      "accessed": "2026-12-08"
+    },
+    {
+      "url": "https://www.searchenginejournal.com/google-search-console-ai-overviews-ai-mode-clicks/599547/",
+      "publisher": "Search Engine Journal",
+      "title": "Google Breaks Out AI Overview & AI Mode Clicks In Search Console",
+      "type": "news",
+      "published": "2026-12-01",
+      "accessed": "2026-12-08"
+    },
+    {
+      "url": "https://www.seroundtable.com/google-ai-mode-ai-overview-ctr-42658.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Google AI Mode & AI Overview Click Through Rates Aren't All Bad",
+      "type": "news",
+      "published": "2026-12-02",
+      "accessed": "2026-12-08"
+    }
+  ],
+  "related": [
+    "2026-06-03-generative-ai-performance-reports"
+  ],
+  "tags": [
+    "generative-ai-report",
+    "search-console",
+    "ai-clicks"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-12-08"
+  },
+  "meta": {
+    "created": "2026-12-08",
+    "updated": "2026-12-08"
+  }
+}

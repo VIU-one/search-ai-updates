@@ -1,0 +1,77 @@
+{
+  "id": "2026-11-02-ai-overviews-majority-germany",
+  "kind": "observation",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "unconfirmed",
+  "name": "AI Overviews appear for more than half of German keywords (SISTRIX)",
+  "summary": {
+    "en": "According to SISTRIX, Google has shown AI Overviews for more than 50% of the keywords it tracks in Germany since November 2, 2026, and for 57.9% on November 6. The share had passed 30% on July 10 and 40% on September 11, 2026.",
+    "de": "Laut SISTRIX zeigt Google seit dem 2. November 2026 bei mehr als 50 % der in Deutschland beobachteten Keywords AI Overviews, am 6. November bei 57,9 %. Die Marke von 30 % wurde am 10. Juli, die von 40 % am 11. September 2026 überschritten."
+  },
+  "update_types": [
+    "ai_search"
+  ],
+  "start": "2026-11-02",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "unknown",
+  "scope": {
+    "surfaces": [
+      "ai_overviews"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": [
+      "de"
+    ],
+    "regions": [
+      "DE"
+    ]
+  },
+  "impact": {
+    "score": 3,
+    "confidence": "medium",
+    "basis": "ai_visibility",
+    "notes": {
+      "en": "AI Overviews now sit above the organic results for the majority of tracked German keywords, after their reach roughly doubled since July 2026. The figure comes from one tool's keyword set, and click effects depend on the query type.",
+      "de": "AI Overviews stehen nun bei der Mehrheit der beobachteten deutschen Keywords über den organischen Ergebnissen; ihre Reichweite hat sich seit Juli 2026 etwa verdoppelt. Die Zahl stammt aus dem Keyword-Set eines Tools, und die Klickeffekte hängen von der Art der Suchanfrage ab."
+    },
+    "tracker_readings": [
+      {
+        "tracker": "SISTRIX",
+        "date": "2026-11-06",
+        "value": 57.9,
+        "scale": "% of tracked German keywords with an AI Overview",
+        "source_url": "https://www.sistrix.de/news/ai-overviews-jetzt-bei-ueber-50-der-keywords/"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.sistrix.de/news/ai-overviews-jetzt-bei-ueber-50-der-keywords/",
+      "publisher": "SISTRIX",
+      "title": "AI Overviews jetzt bei über 50 % der Keywords",
+      "type": "tool",
+      "published": "2026-11-06",
+      "accessed": "2026-12-08",
+      "quote": "Seit dem 2. November zeigt Google in Deutschland bei mehr als der Hälfte der Keywords AI Overviews."
+    }
+  ],
+  "tags": [
+    "ai-overviews",
+    "germany",
+    "sistrix"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-12-08"
+  },
+  "meta": {
+    "created": "2026-12-08",
+    "updated": "2026-12-08"
+  }
+}

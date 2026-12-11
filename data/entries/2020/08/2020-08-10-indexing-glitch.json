@@ -1,0 +1,87 @@
+{
+  "id": "2020-08-10-indexing-glitch",
+  "kind": "official_incident",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "official",
+  "name": "Indexing system glitch (August 2020)",
+  "summary": {
+    "en": "On the afternoon of 10 August 2020 (US time) Google search results became erratic for several hours, with irrelevant pages, repeated domains and long-established pages dropping sharply, and trackers spiking. Google said a problem in its indexing systems was responsible and that it was fixed the same night.",
+    "de": "Am Nachmittag des 10. August 2020 (US-Zeit) waren die Google-Suchergebnisse mehrere Stunden lang fehlerhaft: irrelevante Seiten, mehrfach erscheinende Domains und stark abstürzende etablierte Seiten; die Tracker schlugen aus. Google nannte ein Problem in seinen Indexierungssystemen als Ursache, das noch in derselben Nacht behoben wurde."
+  },
+  "update_types": [
+    "indexing",
+    "serving"
+  ],
+  "start": "2020-08-10",
+  "end": "2020-08-11",
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 3,
+    "confidence": "medium",
+    "basis": "ranking_volatility",
+    "notes": {
+      "en": "Very sharp but short disruption of global results lasting only hours; rankings returned to their previous state afterwards.",
+      "de": "Sehr starke, aber nur stundenlange Störung der weltweiten Ergebnisse; die Rankings kehrten danach in den vorherigen Zustand zurück."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://x.com/googlesearchc/status/1293212810474921985",
+      "publisher": "Google Search Central (X)",
+      "title": "Google on the 10 August 2020 indexing issue",
+      "type": "official",
+      "published": "2020-08-11",
+      "accessed": "2026-10-08",
+      "quote": "On Monday we detected an issue with our indexing systems that affected Google search results."
+    },
+    {
+      "url": "https://www.seroundtable.com/google-update-was-glitch-bug-29923.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "That Massive Google Update Was Glitch & Bug - Search Results Back To Normal",
+      "type": "news",
+      "published": "2020-08-11",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://www.seroundtable.com/google-indexing-system-failure-29934.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Google: An Indexing System Failure Caused The Search Results Glitch",
+      "type": "news",
+      "published": "2020-08-12",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://searchengineland.com/google-search-bug-caused-by-issue-with-its-indexing-systems-338988",
+      "publisher": "Search Engine Land",
+      "title": "Google Search bug caused by issue with its 'indexing systems'",
+      "type": "news",
+      "published": "2020-08-11",
+      "accessed": "2026-10-09"
+    }
+  ],
+  "tags": [
+    "indexing-bug"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-09"
+  }
+}

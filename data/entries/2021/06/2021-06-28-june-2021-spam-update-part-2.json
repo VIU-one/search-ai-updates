@@ -1,0 +1,99 @@
+{
+  "id": "2021-06-28-june-2021-spam-update-part-2",
+  "kind": "official_update",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "official",
+  "name": "June 2021 spam update (part 2)",
+  "summary": {
+    "en": "Second part of the June 2021 spam update, released and completed on 28 June 2021.",
+    "de": "Zweiter Teil des June 2021 Spam Updates, am 28. Juni 2021 gestartet und abgeschlossen."
+  },
+  "update_types": [
+    "spam"
+  ],
+  "start": "2021-06-28",
+  "end": "2021-06-28",
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "status_updates": [
+    {
+      "time": "2023-03-22T13:23:00Z",
+      "status": "Informational",
+      "text": "Released the first part of the June 2021 spam update . The rollout completed the same day."
+    }
+  ],
+  "scope": {
+    "surfaces": [
+      "web_search",
+      "images"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 1,
+    "confidence": "low",
+    "basis": "ranking_volatility",
+    "notes": {
+      "en": "Trackers showed even less change than after the first part.",
+      "de": "Tracker zeigten noch weniger Veränderung als nach dem ersten Teil."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://status.search.google.com/incidents/hPHsygfNsCazcqZWPzBX",
+      "publisher": "Google Search Status Dashboard",
+      "title": "June 2021 spam update",
+      "type": "official",
+      "published": "2021-06-28",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://twitter.com/searchliaison/status/1409576349715427332",
+      "publisher": "Google SearchLiaison (X)",
+      "title": "Second part of spam update",
+      "type": "official",
+      "published": "2021-06-28",
+      "accessed": "2026-10-08",
+      "quote": "The second part of our spam update has has begun today, and it will also conclude later today, unless we share otherwise."
+    },
+    {
+      "url": "https://www.seroundtable.com/google-search-spam-update-part-two-31674.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Google Search Spam Algorithm Update Part Two Released On June 28th",
+      "type": "news",
+      "published": "2021-06-28",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://searchengineland.com/part-two-of-google-search-spam-update-on-june-28-349949",
+      "publisher": "Search Engine Land",
+      "title": "Part two of Google Search spam update on June 28 rolling out",
+      "type": "news",
+      "published": "2021-06-28",
+      "accessed": "2026-10-09"
+    }
+  ],
+  "status_incident": {
+    "provider": "google_search_status",
+    "id": "hPHsygfNsCazcqZWPzBX",
+    "url": "https://status.search.google.com/incidents/hPHsygfNsCazcqZWPzBX"
+  },
+  "related": [
+    "2021-06-23-june-2021-spam-update"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-09"
+  }
+}

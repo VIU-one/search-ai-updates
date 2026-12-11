@@ -1,0 +1,66 @@
+{
+  "id": "2024-03-21-bing-webmaster-tools-indexnow-insights",
+  "kind": "official_update",
+  "engines": [
+    "bing"
+  ],
+  "confirmation": "official",
+  "name": "Bing Webmaster Tools: Top Insights and IndexNow Insights",
+  "summary": {
+    "en": "Announced at Pubcon, Bing Webmaster Tools added \"Top Insights\" (prioritised issues such as important pages missing from sitemaps, thin content and crawl errors) and \"IndexNow Insights\" (indexing status of submitted URLs and important URLs not reported via IndexNow), plus a redesigned navigation. Bing also said updated and deleted content submitted via IndexNow is now crawled faster.",
+    "de": "Auf der Pubcon angekündigt: Die Bing Webmaster Tools erhielten „Top Insights“ (priorisierte Probleme wie fehlende wichtige Seiten in Sitemaps, Thin Content und Crawl-Fehler) und „IndexNow Insights“ (Indexierungsstatus eingereichter URLs und wichtige, nicht per IndexNow gemeldete URLs) sowie eine neue Navigation. Laut Bing werden über IndexNow gemeldete geänderte und gelöschte Inhalte nun schneller gecrawlt."
+  },
+  "update_types": [
+    "webmaster_tools",
+    "indexing"
+  ],
+  "start": "2024-03-21",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "webmaster_tools"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 0,
+    "confidence": "medium",
+    "basis": "editorial",
+    "notes": {
+      "en": "Tooling update; no direct ranking effect.",
+      "de": "Tool-Update; kein direkter Ranking-Effekt."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://blogs.bing.com/webmaster/March-2024/Evolving-SEO-Fresh-New-Features-and-Updates-for-Website-Owners-Announced-at-Pubcon",
+      "publisher": "Bing Webmaster Blog",
+      "title": "Evolving SEO: Fresh New Features and Updates for Website Owners Announced at Pubcon",
+      "type": "official",
+      "published": "2024-03-21",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "related": [
+    "2021-10-18-bing-indexnow-launch"
+  ],
+  "tags": [
+    "bing-webmaster-tools",
+    "indexnow"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

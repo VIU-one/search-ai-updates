@@ -1,0 +1,84 @@
+{
+  "id": "2022-10-22-unconfirmed-volatility",
+  "kind": "unconfirmed_update",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "unconfirmed",
+  "name": "Unconfirmed ranking volatility (late October 2022)",
+  "summary": {
+    "en": "A day after Google declared the October 2022 spam update complete, trackers showed larger swings on 22 October 2022, followed by another wave on 28–29 October. In the second wave several news publishers hit by the September 2022 core update recovered strongly, which observers read as a correction. Google confirmed nothing.",
+    "de": "Einen Tag nachdem Google das October 2022 Spam Update für abgeschlossen erklärt hatte, zeigten Tracker am 22. Oktober 2022 größere Ausschläge, gefolgt von einer weiteren Welle am 28./29. Oktober. In der zweiten Welle erholten sich mehrere vom September 2022 Core Update getroffene News-Publisher deutlich, was Beobachter als Korrektur deuteten. Google bestätigte nichts."
+  },
+  "update_types": [
+    "other"
+  ],
+  "start": "2022-10-22",
+  "end": "2022-10-29",
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 2,
+    "confidence": "medium",
+    "basis": "ranking_volatility",
+    "affected_verticals": [
+      "news_publishing"
+    ],
+    "notes": {
+      "en": "Two distinct tracker spikes within a week, with documented recoveries of large news sites.",
+      "de": "Zwei deutliche Tracker-Ausschläge innerhalb einer Woche, mit dokumentierten Erholungen großer News-Websites."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.seroundtable.com/google-search-ranking-algorithm-update-oct-22-34289.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Google Search Ranking Algorithm Update On October 22, A Day After The Spam Update Finished.",
+      "type": "news",
+      "published": "2022-10-24",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://www.seroundtable.com/november-2022-google-webmaster-report-34339.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "November 2022 Google Webmaster Report",
+      "type": "news",
+      "published": "2022-11-02",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://www.gsqi.com/marketing-blog/google-december-2025-broad-core-update-analysis-findings/",
+      "publisher": "GSQi (Glenn Gabe)",
+      "title": "December 2025 broad core update analysis (retrospective on the October 2022 news publisher recoveries)",
+      "type": "community",
+      "published": null,
+      "accessed": "2026-10-08"
+    }
+  ],
+  "related": [
+    "2022-10-19-october-2022-spam-update",
+    "2022-09-12-september-2022-core-update"
+  ],
+  "tags": [
+    "seroundtable"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

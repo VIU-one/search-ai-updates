@@ -1,0 +1,72 @@
+{
+  "id": "2025-01-05-local-ranking-volatility",
+  "kind": "unconfirmed_update",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "unconfirmed",
+  "name": "Unconfirmed local ranking update (January 2025)",
+  "summary": {
+    "en": "Around 5–6 January 2025 many businesses dropped sharply in Google's local pack and Maps rankings, with some formerly top-three listings falling into the teens; practitioners noted odd results such as closed businesses ranking. Many rankings recovered within days or weeks, so several local SEOs suspected a bug rather than an update. Google did not comment.",
+    "de": "Um den 5./6. Januar 2025 fielen viele Unternehmen im Local Pack und in Google Maps stark ab, manche Top-3-Einträge rutschten in die Zehner-Positionen; Praktiker bemerkten auffällige Ergebnisse wie gut rankende geschlossene Betriebe. Viele Rankings erholten sich innerhalb von Tagen oder Wochen, weshalb mehrere Local-SEOs eher einen Bug als ein Update vermuteten. Google äußerte sich nicht."
+  },
+  "update_types": [
+    "local"
+  ],
+  "start": "2025-01-05",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "local_maps"
+    ],
+    "verticals": [
+      "local_business"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 2,
+    "confidence": "medium",
+    "basis": "ranking_volatility",
+    "notes": {
+      "en": "Widespread local ranking drops reported by several independent local SEO practitioners and outlets, largely reversed later.",
+      "de": "Breite lokale Ranking-Verluste, gemeldet von mehreren unabhängigen Local-SEO-Praktikern und Medien, später größtenteils zurückgenommen."
+    },
+    "affected_verticals": [
+      "local_business"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.seroundtable.com/january-2025-google-local-ranking-update-38685.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "January 2025 Google Local Ranking Update (Unconfirmed Bug)",
+      "type": "news",
+      "published": "2025-01-06",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://rankmath.com/google-update/unconfirmed-local-update-jan-2025/",
+      "publisher": "Rank Math",
+      "title": "Unconfirmed Google Local Ranking Update (Jan 2025)",
+      "type": "news",
+      "published": null,
+      "accessed": "2026-10-08"
+    }
+  ],
+  "tags": [
+    "local"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

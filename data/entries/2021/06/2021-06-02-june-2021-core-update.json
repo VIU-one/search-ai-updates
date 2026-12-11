@@ -1,0 +1,86 @@
+{
+  "id": "2021-06-02-june-2021-core-update",
+  "kind": "official_update",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "official",
+  "name": "June 2021 core update",
+  "summary": {
+    "en": "First part of a two-part core release: Google said some planned improvements were not ready, so the rest would follow as the July 2021 core update, and warned that a small share of changes could reverse. It ran from 2 to 12 June 2021.",
+    "de": "Erster Teil eines zweiteiligen Core-Releases: Laut Google waren einige geplante Verbesserungen noch nicht fertig und sollten mit dem July 2021 Core Update folgen; ein kleiner Teil der Änderungen könne sich daher wieder umkehren. Es lief vom 2. bis 12. Juni 2021."
+  },
+  "update_types": [
+    "core"
+  ],
+  "start": "2021-06-02",
+  "end": "2021-06-12",
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 3,
+    "confidence": "medium",
+    "basis": "ranking_volatility",
+    "notes": {
+      "en": "Slow start, with most movement from about 5 June; data providers judged it larger than the July update.",
+      "de": "Langsamer Start, die meisten Bewegungen ab etwa dem 5. Juni; Datenanbieter hielten es für größer als das Juli-Update."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://twitter.com/searchliaison/status/1400135428909371398",
+      "publisher": "Google SearchLiaison (X)",
+      "title": "Google SearchLiaison announces June 2021 Core Update",
+      "type": "official",
+      "published": "2021-06-02",
+      "accessed": "2026-10-08",
+      "quote": "Later today, we are releasing a broad core update, as we do several times per year. It is called the June 2021 Core Update."
+    },
+    {
+      "url": "https://twitter.com/searchliaison/status/1404828388141928451",
+      "publisher": "Google SearchLiaison (X)",
+      "title": "June 2021 Core Update rollout complete",
+      "type": "official",
+      "published": "2021-06-15",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://searchengineland.com/google-june-2021-core-update-finished-rolling-out-june-12th-349632",
+      "publisher": "Search Engine Land",
+      "title": "Google June 2021 core update finished rolling out June 12th",
+      "type": "news",
+      "published": "2021-06-15",
+      "accessed": "2026-10-09"
+    },
+    {
+      "url": "https://searchengineland.com/googles-june-2021-core-update-was-slow-to-roll-out-here-is-what-the-data-providers-saw-349349",
+      "publisher": "Search Engine Land",
+      "title": "Google's June 2021 core update was slow to roll out; here is what the data providers saw",
+      "type": "news",
+      "published": "2021-06-08",
+      "accessed": "2026-10-09"
+    }
+  ],
+  "related": [
+    "2021-07-01-july-2021-core-update"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-09"
+  }
+}

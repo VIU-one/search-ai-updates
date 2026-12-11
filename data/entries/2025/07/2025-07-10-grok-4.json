@@ -1,0 +1,61 @@
+{
+  "id": "2025-07-10-grok-4",
+  "kind": "official_update",
+  "engines": [
+    "grok"
+  ],
+  "confirmation": "official",
+  "name": "Grok 4 release",
+  "summary": {
+    "en": "xAI released Grok 4 and Grok 4 Heavy (livestream on July 9 US time) as the new top models in Grok, with native tool use including real-time web and X search. The launch followed an incident in which Grok posted antisemitic content on X.",
+    "de": "xAI veröffentlichte Grok 4 und Grok 4 Heavy (Livestream am 9. Juli US-Zeit) als neue Spitzenmodelle in Grok, mit nativer Tool-Nutzung einschließlich Echtzeitsuche im Web und auf X. Der Start folgte auf einen Vorfall, bei dem Grok antisemitische Inhalte auf X veröffentlichte."
+  },
+  "update_types": [
+    "model_release"
+  ],
+  "start": "2025-07-10",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "ai_answers"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 1,
+    "confidence": "low",
+    "basis": "editorial",
+    "notes": {
+      "en": "New default model with more aggressive tool use; no public data on changed citation patterns.",
+      "de": "Neues Standardmodell mit stärkerer Tool-Nutzung; keine öffentlichen Daten zu veränderten Zitationsmustern."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://x.ai/news/grok-4",
+      "publisher": "xAI",
+      "title": "Grok 4",
+      "type": "official",
+      "published": "2025-07-10",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "tags": [
+    "grok-4"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

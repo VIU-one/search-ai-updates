@@ -1,0 +1,75 @@
+{
+  "id": "2011-11-18-panda-3-1",
+  "kind": "official_update",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "official",
+  "name": "Panda update 3.1",
+  "aka": [
+    "Panda 3.1",
+    "Panda #9"
+  ],
+  "summary": {
+    "en": "Google tweeted that it had pushed a minor Panda data refresh on 18 November 2011, affecting less than 1% of searches. Google later said there would be no further Panda updates until after the holidays.",
+    "de": "Google teilte per Tweet mit, am 18. November 2011 einen kleinen Panda-Daten-Refresh ausgerollt zu haben, der weniger als 1 % der Suchanfragen betraf. Später kündigte Google an, bis nach den Feiertagen keine weiteren Panda-Updates zu veröffentlichen."
+  },
+  "update_types": [
+    "content_quality"
+  ],
+  "systems": [
+    "panda"
+  ],
+  "start": "2011-11-18",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "share_of_queries": "<1% of searches"
+  },
+  "impact": {
+    "score": 1,
+    "confidence": "low",
+    "basis": "ranking_volatility",
+    "notes": {
+      "en": "Data refresh described by Google as minor.",
+      "de": "Daten-Refresh, von Google als klein bezeichnet."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.seroundtable.com/google-panda-31-14348.html",
+      "publisher": "Search Engine Roundtable (Google tweet)",
+      "title": "Google Panda Update : Panda 3.1 on November 18",
+      "type": "operator_rep",
+      "published": null,
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://searchengineland.com/minor-google-panda-update-on-november-18th-101891",
+      "publisher": "Search Engine Land",
+      "title": "Google Panda Update 3.1: \"Minor\" One Made Live On November 18th",
+      "type": "news",
+      "published": "2011-11-21",
+      "accessed": "2026-10-09"
+    }
+  ],
+  "related": [
+    "2011-10-05-panda-flux"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-09"
+  }
+}

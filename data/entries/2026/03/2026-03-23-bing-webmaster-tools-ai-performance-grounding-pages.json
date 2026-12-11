@@ -1,0 +1,76 @@
+{
+  "id": "2026-03-23-bing-webmaster-tools-ai-performance-grounding-pages",
+  "kind": "official_update",
+  "engines": [
+    "bing"
+  ],
+  "confirmation": "official",
+  "name": "Bing Webmaster Tools AI Performance links grounding queries to pages",
+  "summary": {
+    "en": "The AI Performance report in Bing Webmaster Tools connected its Grounding Queries and Pages views, so site owners can see which pages were cited for a grounding query and which queries cite a given page.",
+    "de": "Der AI-Performance-Bericht in den Bing Webmaster Tools verknüpfte die Ansichten Grounding Queries und Pages, sodass Website-Betreiber sehen, welche Seiten für eine Grounding-Anfrage zitiert wurden und welche Anfragen eine bestimmte Seite zitieren."
+  },
+  "update_types": [
+    "webmaster_tools",
+    "citation_behavior"
+  ],
+  "start": "2026-03-23",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "webmaster_tools"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 0,
+    "confidence": "medium",
+    "basis": "reporting_only",
+    "notes": {
+      "en": "Reporting enhancement only.",
+      "de": "Nur eine Reporting-Erweiterung."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://about.ads.microsoft.com/en/blog/post/march-2026/the-ai-performance-dashboard-your-view-into-where-your-brand-appears-across-the-ai-web",
+      "publisher": "Microsoft Advertising Blog",
+      "title": "The AI Performance dashboard: your view into where your brand appears across the AI web",
+      "type": "official",
+      "published": "2026-03-23",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://www.seroundtable.com/bing-webmaster-tools-ai-performance-more-41103.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Bing Webmaster Tools AI Performance Reports Add Grounding Queries To Pages",
+      "type": "news",
+      "published": "2026-03-24",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "related": [
+    "2026-02-10-bing-webmaster-tools-ai-performance-report",
+    "2026-06-16-bing-webmaster-tools-ai-intents-topics"
+  ],
+  "tags": [
+    "bing-webmaster-tools",
+    "ai-performance",
+    "grounding"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

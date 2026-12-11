@@ -1,0 +1,88 @@
+{
+  "id": "2019-09-24-september-2019-core-update",
+  "kind": "official_update",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "official",
+  "name": "September 2019 core update",
+  "summary": {
+    "en": "Broad core update pre-announced and launched by Google on 24 September 2019, expected to take a few days to roll out across data centers.",
+    "de": "Broad Core Update, das Google am 24. September 2019 vorab ankündigte und am selben Tag startete; der Rollout über die Rechenzentren sollte einige Tage dauern."
+  },
+  "update_types": [
+    "core"
+  ],
+  "start": "2019-09-24",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 3,
+    "confidence": "medium",
+    "basis": "ranking_volatility",
+    "affected_verticals": [
+      "health",
+      "finance",
+      "ymyl"
+    ],
+    "notes": {
+      "en": "Data providers rated it weaker than the June 2019 update, with the strongest effects in health and finance.",
+      "de": "Datenanbieter bewerteten es als schwächer als das Juni-2019-Update; am stärksten betroffen waren Gesundheit und Finanzen."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://twitter.com/searchliaison/status/1176473923833225221",
+      "publisher": "Google SearchLiaison (X)",
+      "title": "Google SearchLiaison announces the September 2019 Core Update",
+      "type": "official",
+      "published": "2019-09-24",
+      "accessed": "2026-10-08",
+      "quote": "Later today, we are releasing a broad core algorithm update, as we do several times per year. It is called the September 2019 Core Update."
+    },
+    {
+      "url": "https://twitter.com/searchliaison/status/1176555933364887552",
+      "publisher": "Google SearchLiaison (X)",
+      "title": "September 2019 Core Update is live",
+      "type": "official",
+      "published": "2019-09-24",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://www.seroundtable.com/google-september-2019-core-update-later-today-28267.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Google To Release September 2019 Core Update Later Today",
+      "type": "news",
+      "published": "2019-09-24",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://searchengineland.com/google-september-2019-core-update-to-roll-out-later-today-322523",
+      "publisher": "Search Engine Land",
+      "title": "Google September 2019 core update to roll-out later today",
+      "type": "news",
+      "published": "2019-09-24",
+      "accessed": "2026-10-09"
+    }
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-09"
+  }
+}

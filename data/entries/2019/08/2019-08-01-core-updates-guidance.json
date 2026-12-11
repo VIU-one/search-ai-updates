@@ -1,0 +1,55 @@
+{
+  "id": "2019-08-01-core-updates-guidance",
+  "kind": "announcement",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "official",
+  "name": "Google publishes guidance on core updates",
+  "summary": {
+    "en": "Google published a Search Central blog post explaining what core updates are and how site owners should assess their content afterwards, including a list of quality questions. Later core update announcements linked to this guidance.",
+    "de": "Google veröffentlichte einen Search-Central-Blogpost, der erklärt, was Core Updates sind und wie Website-Betreiber ihre Inhalte danach bewerten sollten, inklusive eines Fragenkatalogs zur Qualität. Spätere Core-Update-Ankündigungen verwiesen auf diese Hinweise."
+  },
+  "update_types": [
+    "core",
+    "content_quality"
+  ],
+  "start": "2019-08-01",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "announced",
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": null,
+    "confidence": "low",
+    "basis": "editorial"
+  },
+  "sources": [
+    {
+      "url": "https://developers.google.com/search/blog/2019/08/core-updates",
+      "publisher": "Google Search Central Blog",
+      "title": "What site owners should know about Google's core updates",
+      "type": "official",
+      "published": "2019-08-01",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

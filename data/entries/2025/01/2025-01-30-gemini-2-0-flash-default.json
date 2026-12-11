@@ -1,0 +1,70 @@
+{
+  "id": "2025-01-30-gemini-2-0-flash-default",
+  "kind": "official_update",
+  "engines": [
+    "gemini"
+  ],
+  "confirmation": "official",
+  "name": "Gemini 2.0 Flash becomes the default model in the Gemini app",
+  "summary": {
+    "en": "Google switched the Gemini app (web and mobile) to Gemini 2.0 Flash as the default model for all users; 1.5 Flash and 1.5 Pro remained available for a few weeks. Image generation moved to Imagen 3 at the same time.",
+    "de": "Google stellte die Gemini-App (Web und mobil) für alle Nutzer auf Gemini 2.0 Flash als Standardmodell um; 1.5 Flash und 1.5 Pro blieben noch einige Wochen verfügbar. Gleichzeitig wechselte die Bildgenerierung zu Imagen 3."
+  },
+  "update_types": [
+    "model_release"
+  ],
+  "start": "2025-01-30",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "ai_answers"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": null,
+    "confidence": "low",
+    "basis": "editorial",
+    "notes": {
+      "en": "Default model change for all users; no public AI-visibility or referral data tied to this switch.",
+      "de": "Wechsel des Standardmodells für alle Nutzer; keine öffentlichen AI-Visibility- oder Referral-Daten zu diesem Wechsel."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://blog.google/feed/gemini-app-model-update-january-2025/",
+      "publisher": "The Keyword (Google blog)",
+      "title": "The Gemini app is now powered by Gemini 2.0 Flash.",
+      "type": "official",
+      "published": "2025-01-30",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://gemini.google/release-notes/",
+      "publisher": "Gemini Apps release notes",
+      "title": "Gemini Apps' release updates & improvements",
+      "type": "official",
+      "published": null,
+      "accessed": "2026-10-08"
+    }
+  ],
+  "tags": [
+    "gemini-2-0",
+    "default-model"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

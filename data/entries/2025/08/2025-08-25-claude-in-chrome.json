@@ -1,0 +1,63 @@
+{
+  "id": "2025-08-25-claude-in-chrome",
+  "kind": "official_update",
+  "engines": [
+    "claude"
+  ],
+  "confirmation": "official",
+  "name": "Claude in Chrome (research preview)",
+  "summary": {
+    "en": "Anthropic began piloting Claude in Chrome, a browser extension that lets Claude read pages, click and fill in forms in a side panel, with 1,000 Max subscribers. It opened to all Max users in November 2025 and to Pro, Team and Enterprise plans in December 2025.",
+    "de": "Anthropic startete mit 1.000 Max-Abonnenten einen Pilot von Claude in Chrome, einer Browser-Erweiterung, mit der Claude in einer Seitenleiste Seiten liest, klickt und Formulare ausfüllt. Im November 2025 folgte die Öffnung für alle Max-Nutzer, im Dezember 2025 für Pro-, Team- und Enterprise-Tarife."
+  },
+  "update_types": [
+    "product_launch"
+  ],
+  "start": "2025-08-25",
+  "end": "2025-12-18",
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "ai_browser"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 1,
+    "confidence": "low",
+    "basis": "editorial",
+    "notes": {
+      "en": "Adds agent-driven visits that look like regular Chrome traffic; volume is small and not measurable separately.",
+      "de": "Bringt agentengesteuerte Besuche, die wie normaler Chrome-Traffic aussehen; das Volumen ist klein und nicht separat messbar."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://claude.com/blog/claude-for-chrome",
+      "publisher": "Claude Blog (Anthropic)",
+      "title": "Piloting Claude in Chrome",
+      "type": "official",
+      "published": "2025-08-25",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "tags": [
+    "ai-browser",
+    "agent",
+    "chrome-extension"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

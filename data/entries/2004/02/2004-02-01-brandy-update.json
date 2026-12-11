@@ -1,0 +1,76 @@
+{
+  "id": "2004-02-01-brandy-update",
+  "kind": "unconfirmed_update",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "unconfirmed",
+  "name": "Brandy update",
+  "aka": [
+    "Brandy"
+  ],
+  "summary": {
+    "en": "Google update in mid-February 2004 that coincided with a large expansion of the index; Sergey Brin said at the time that Google had made several significant algorithm changes within two weeks. SEOs associated it with better handling of synonyms (often called LSI), more weight on anchor-text relevance and link 'neighbourhoods', and some sites lost after Austin returned.",
+    "de": "Google-Update Mitte Februar 2004, das mit einer starken Vergrößerung des Index zusammenfiel; Sergey Brin sagte damals, Google habe binnen zwei Wochen mehrere wichtige Algorithmus-Änderungen vorgenommen. SEOs verbanden es mit besserer Synonym-Erkennung (oft „LSI“ genannt), mehr Gewicht für Ankertext-Relevanz und Link-„Nachbarschaften“; manche nach Austin verlorene Websites kehrten zurück."
+  },
+  "update_types": [
+    "core",
+    "query_understanding",
+    "indexing"
+  ],
+  "start": "2004-02-01",
+  "end": null,
+  "date_precision": "month",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "share_of_queries": null
+  },
+  "impact": {
+    "score": 2,
+    "confidence": "low",
+    "basis": "ranking_volatility",
+    "notes": {
+      "en": "Described as a broad change, partly reversing Austin; the LSI explanation is SEO speculation.",
+      "de": "Als breite Änderung beschrieben, die Austin teilweise korrigierte; die LSI-Erklärung ist SEO-Spekulation."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.sitepoint.com/brandy-google-update/",
+      "publisher": "SitePoint",
+      "title": "How To Beat Google's 'Brandy' Update",
+      "type": "news",
+      "published": null,
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Timeline_of_Google_Search",
+      "publisher": "Wikipedia",
+      "title": "Timeline of Google Search",
+      "type": "community",
+      "published": null,
+      "accessed": "2026-10-08"
+    }
+  ],
+  "related": [
+    "2004-01-23-austin-update"
+  ],
+  "tags": [
+    "historic"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

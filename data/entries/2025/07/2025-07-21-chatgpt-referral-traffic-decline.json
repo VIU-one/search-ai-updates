@@ -1,0 +1,62 @@
+{
+  "id": "2025-07-21-chatgpt-referral-traffic-decline",
+  "kind": "observation",
+  "engines": [
+    "chatgpt"
+  ],
+  "confirmation": "unconfirmed",
+  "name": "ChatGPT referral traffic decline (from July 21, 2025)",
+  "summary": {
+    "en": "Profound reported that ChatGPT referral traffic in its dataset fell by about 52% from July 21 to late August 2025, while citations concentrated on answer-oriented sites such as Reddit and Wikipedia. Other site owners did not see the decline; OpenAI did not comment.",
+    "de": "Profound meldete, dass der ChatGPT-Referral-Traffic in seinem Datensatz vom 21. Juli bis Ende August 2025 um rund 52 % sank, während sich Zitate auf antwortorientierte Seiten wie Reddit und Wikipedia konzentrierten. Andere Website-Betreiber sahen den Rückgang nicht; OpenAI äußerte sich nicht."
+  },
+  "update_types": [
+    "citation_behavior"
+  ],
+  "start": "2025-07-21",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "unknown",
+  "scope": {
+    "surfaces": [
+      "ai_answers"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 2,
+    "confidence": "low",
+    "basis": "referral_traffic",
+    "notes": {
+      "en": "One large tool dataset showed a sharp drop, but it was not confirmed across other sites.",
+      "de": "Ein großer Tool-Datensatz zeigte einen deutlichen Rückgang, der sich auf anderen Websites aber nicht bestätigte."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.seroundtable.com/openai-chatgpt-52-less-referral-traffic-39977.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "OpenAI ChatGPT Sending 52% Less Referral Traffic",
+      "type": "news",
+      "published": "2025-08-21",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "tags": [
+    "referral-traffic",
+    "profound"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

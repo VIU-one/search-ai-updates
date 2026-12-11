@@ -1,0 +1,84 @@
+{
+  "id": "2013-03-14-panda-25",
+  "kind": "unconfirmed_update",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "unconfirmed",
+  "name": "Panda refresh #25 (not confirmed)",
+  "aka": [
+    "Panda 25"
+  ],
+  "summary": {
+    "en": "Matt Cutts said at SMX West that a Panda refresh was imminent and that Panda would afterwards be updated continuously as part of indexing rather than as announced refreshes. Ranking changes consistent with a Panda refresh were reported from 14–15 March 2013, but Google said it would no longer confirm individual Panda updates.",
+    "de": "Matt Cutts kündigte auf der SMX West einen unmittelbar bevorstehenden Panda-Refresh an und sagte, Panda werde danach fortlaufend im Rahmen der Indexierung aktualisiert statt in angekündigten Refreshes. Ab dem 14./15. März 2013 wurden Ranking-Änderungen gemeldet, die zu einem Panda-Refresh passen; Google erklärte jedoch, einzelne Panda-Updates nicht mehr zu bestätigen."
+  },
+  "update_types": [
+    "content_quality"
+  ],
+  "systems": [
+    "panda"
+  ],
+  "start": "2013-03-14",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "unknown",
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 2,
+    "confidence": "low",
+    "basis": "ranking_volatility",
+    "notes": {
+      "en": "Forum reports showed both drops and recoveries; without confirmation and with little tracker data from that time, the size is uncertain.",
+      "de": "Forenberichte zeigten Verluste wie Erholungen; ohne Bestätigung und mit wenig Tracker-Daten aus dieser Zeit ist die Größe unsicher."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.seroundtable.com/google-panda-25-16506.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Google's Final Manual Panda Refresh Here? #25",
+      "type": "news",
+      "published": "2013-03-15",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://www.seroundtable.com/google-panda-update-rolling-16495.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Google's Panda Update Graduates To Rolling Update",
+      "type": "news",
+      "published": "2013-03-14",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "http://searchengineland.com/google-were-unlikely-to-confirm-current-or-future-panda-updates-151728",
+      "publisher": "Search Engine Land",
+      "title": "Google: We're Unlikely To Confirm Current Or Future Panda Updates",
+      "type": "news",
+      "published": "2013-03-15",
+      "accessed": "2026-10-09"
+    }
+  ],
+  "related": [
+    "2013-01-22-panda-24",
+    "2013-07-18-panda-softer-update"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-09"
+  }
+}

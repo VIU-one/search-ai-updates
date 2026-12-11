@@ -1,0 +1,62 @@
+{
+  "id": "2025-04-29-meta-ai-app",
+  "kind": "official_update",
+  "engines": [
+    "meta_ai"
+  ],
+  "confirmation": "official",
+  "name": "Meta AI standalone app",
+  "summary": {
+    "en": "Meta launched a standalone Meta AI app built on Llama 4, with voice conversations, a Discover feed of shared prompts and web search for recommendations and topic deep dives. It replaced the Meta View companion app for Meta's AI glasses.",
+    "de": "Meta veröffentlichte eine eigenständige Meta-AI-App auf Basis von Llama 4 mit Sprachdialogen, einem Discover-Feed geteilter Prompts und Websuche für Empfehlungen und vertiefende Recherchen. Sie ersetzte die Meta-View-App für Metas KI-Brillen."
+  },
+  "update_types": [
+    "product_launch"
+  ],
+  "start": "2025-04-29",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "ai_answers"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 1,
+    "confidence": "low",
+    "basis": "editorial",
+    "notes": {
+      "en": "Separate app with web search, but small share of AI referrals compared with ChatGPT or Perplexity.",
+      "de": "Eigene App mit Websuche, aber geringer Anteil an KI-Referrals im Vergleich zu ChatGPT oder Perplexity."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://about.fb.com/news/2025/04/introducing-meta-ai-app-new-way-access-ai-assistant/",
+      "publisher": "Meta Newsroom",
+      "title": "Introducing the Meta AI App: A New Way to Access Your AI Assistant",
+      "type": "official",
+      "published": "2025-04-29",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "tags": [
+    "mobile-app",
+    "llama-4"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

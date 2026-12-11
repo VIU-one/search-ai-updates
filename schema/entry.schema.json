@@ -1,0 +1,450 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/VIU-one/search-ai-updates/schema/entry.schema.json",
+  "title": "Search & AI Updates entry",
+  "description": "One file per entry under data/entries/YYYY/MM/<id>.json. Enum values are defined in schema/taxonomy.json and checked by scripts/build.py.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "id",
+    "kind",
+    "engines",
+    "confirmation",
+    "name",
+    "summary",
+    "update_types",
+    "start",
+    "rollout_status",
+    "scope",
+    "impact",
+    "sources",
+    "review",
+    "meta"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}-[a-z0-9-]+$",
+      "description": "<start date>-<slug>; equals the file name without .json."
+    },
+    "kind": {
+      "type": "string",
+      "description": "taxonomy.kind"
+    },
+    "engines": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "string"
+      },
+      "description": "taxonomy.engine — the engine(s) directly affected, main one first, e.g. ['google'] or ['chatgpt']. Engines powered by these (taxonomy powered_by) are derived automatically as engines_indirect in dist/."
+    },
+    "confirmation": {
+      "type": "string",
+      "description": "taxonomy.confirmation"
+    },
+    "name": {
+      "type": "string",
+      "description": "Canonical English name. For official updates exactly the operator's name, e.g. 'March 2024 core update'."
+    },
+    "aka": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Other names used in the industry, e.g. 'Medic', 'Florida'."
+    },
+    "summary": {
+      "type": "object",
+      "required": [
+        "en",
+        "de"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "en": {
+          "type": "string",
+          "maxLength": 600
+        },
+        "de": {
+          "type": "string",
+          "maxLength": 700
+        }
+      },
+      "description": "1-3 sentences in our own words. No copied text."
+    },
+    "update_types": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "string"
+      },
+      "description": "taxonomy.update_type"
+    },
+    "systems": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Named Google systems involved, free text lowercase, e.g. 'panda', 'spambrain', 'helpful-content-system'."
+    },
+    "start": {
+      "type": "string",
+      "format": "date",
+      "description": "First day (UTC) of rollout or of observed volatility."
+    },
+    "end": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "format": "date",
+      "description": "Last day (UTC); null if ongoing or unknown."
+    },
+    "start_time": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "format": "date-time",
+      "description": "Exact UTC timestamp if known (dashboard)."
+    },
+    "end_time": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "format": "date-time"
+    },
+    "date_precision": {
+      "type": "string",
+      "enum": [
+        "day",
+        "month",
+        "year"
+      ],
+      "default": "day",
+      "description": "Use month/year for old updates without exact dates."
+    },
+    "rollout_status": {
+      "type": "string",
+      "description": "taxonomy.rollout_status"
+    },
+    "scope": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "surfaces",
+        "verticals"
+      ],
+      "properties": {
+        "surfaces": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "string"
+          },
+          "description": "taxonomy.surface"
+        },
+        "verticals": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "string"
+          },
+          "description": "taxonomy.vertical — which sites the update targets / was reported to hit. ['all'] for broad updates."
+        },
+        "languages": {
+          "oneOf": [
+            {
+              "const": "all"
+            },
+            {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            }
+          ],
+          "description": "'all' or ISO 639-1 codes, e.g. ['en']."
+        },
+        "regions": {
+          "oneOf": [
+            {
+              "const": "global"
+            },
+            {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            }
+          ],
+          "description": "'global' or ISO 3166-1 alpha-2 codes."
+        },
+        "share_of_queries": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "If Google stated it, e.g. '~10% of English queries'."
+        }
+      }
+    },
+    "impact": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "score",
+        "confidence",
+        "basis"
+      ],
+      "properties": {
+        "score": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 0,
+          "maximum": 5,
+          "description": "Our editorial estimate 0-5 of how strongly visibility/traffic was affected (see taxonomy.impact_score and impact.basis). null = not assessed yet."
+        },
+        "confidence": {
+          "type": "string",
+          "description": "taxonomy.confidence"
+        },
+        "basis": {
+          "type": "string",
+          "description": "taxonomy.impact_basis — what the score measures: ranking_volatility, ai_visibility, referral_traffic, reporting_only, availability, editorial."
+        },
+        "affected_verticals": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "description": "taxonomy.vertical — where volatility/losses were reported to be strongest."
+        },
+        "notes": {
+          "type": "object",
+          "properties": {
+            "en": {
+              "type": "string"
+            },
+            "de": {
+              "type": "string"
+            }
+          },
+          "description": "Short rationale in our words, e.g. 'Semrush Sensor peaked at 9.x; strong reports in health'."
+        },
+        "tracker_readings": {
+          "type": "array",
+          "description": "Individual public tracker values cited as facts with source. Only occasional readings — never bulk-copy a tracker's dataset.",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "tracker",
+              "date",
+              "source_url"
+            ],
+            "properties": {
+              "tracker": {
+                "type": "string",
+                "description": "e.g. 'Semrush Sensor', 'MozCast', 'SISTRIX', 'Advanced Web Ranking', 'Algoroo', 'Accuranker Grump', 'Mangools', 'Similarweb'."
+              },
+              "date": {
+                "type": "string",
+                "format": "date"
+              },
+              "value": {
+                "type": [
+                  "string",
+                  "number",
+                  "null"
+                ]
+              },
+              "scale": {
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "description": "e.g. '0-10', '°F'"
+              },
+              "source_url": {
+                "type": "string",
+                "format": "uri"
+              }
+            }
+          }
+        }
+      }
+    },
+    "sources": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "url",
+          "publisher",
+          "type"
+        ],
+        "properties": {
+          "url": {
+            "type": "string",
+            "format": "uri"
+          },
+          "publisher": {
+            "type": "string",
+            "description": "e.g. 'Google Search Status Dashboard', 'Search Engine Roundtable'."
+          },
+          "title": {
+            "type": "string"
+          },
+          "type": {
+            "type": "string",
+            "description": "taxonomy.source_type — 'official' only for the operator's own domains/accounts (taxonomy.engine.*.official_domains)."
+          },
+          "published": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "format": "date"
+          },
+          "accessed": {
+            "type": "string",
+            "format": "date"
+          },
+          "archive_url": {
+            "type": "string",
+            "format": "uri",
+            "description": "Optional web.archive.org copy."
+          },
+          "quote": {
+            "type": "string",
+            "maxLength": 300,
+            "description": "Optional short verbatim quote (citation right). Max 300 chars, never more than 1-2 sentences."
+          }
+        }
+      }
+    },
+    "status_incident": {
+      "type": [
+        "object",
+        "null"
+      ],
+      "required": [
+        "provider",
+        "id"
+      ],
+      "properties": {
+        "provider": {
+          "type": "string",
+          "description": "e.g. 'google_search_status', 'openai_status', 'anthropic_status'"
+        },
+        "id": {
+          "type": "string"
+        },
+        "url": {
+          "type": "string",
+          "format": "uri"
+        }
+      },
+      "description": "Reference to the operator's status page incident (used for de-duplication and sync)."
+    },
+    "status_updates": {
+      "type": "array",
+      "description": "Timeline of official status messages (dashboard), Google's own words — short factual notices.",
+      "items": {
+        "type": "object",
+        "required": [
+          "time",
+          "text"
+        ],
+        "properties": {
+          "time": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "status": {
+            "type": "string"
+          },
+          "text": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "related": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "ids of related entries (e.g. an unconfirmed spike during a core update)."
+    },
+    "tags": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Free-form lowercase tags. Promote frequent tags to taxonomy categories."
+    },
+    "review": {
+      "type": "object",
+      "required": [
+        "status"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "status": {
+          "type": "string",
+          "description": "taxonomy.review_status"
+        },
+        "by": {
+          "type": "string",
+          "description": "GitHub handle or 'searchviu'."
+        },
+        "date": {
+          "type": "string",
+          "format": "date"
+        }
+      }
+    },
+    "meta": {
+      "type": "object",
+      "required": [
+        "created",
+        "updated"
+      ],
+      "properties": {
+        "created": {
+          "type": "string",
+          "format": "date"
+        },
+        "updated": {
+          "type": "string",
+          "format": "date"
+        },
+        "draft": {
+          "type": "boolean",
+          "description": "Drafts are validated but not exported to dist/."
+        },
+        "contributors": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "translated": {
+          "enum": [
+            "en",
+            "de"
+          ],
+          "description": "Which summary language is a (machine) translation of the other."
+        }
+      }
+    }
+  }
+}

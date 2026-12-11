@@ -1,0 +1,63 @@
+{
+  "id": "2025-08-29-bing-webmaster-tools-sitemap-index-coverage-missing",
+  "kind": "reporting_issue",
+  "engines": [
+    "bing"
+  ],
+  "confirmation": "confirmed_later",
+  "name": "Bing Webmaster Tools: sitemap index coverage missing",
+  "summary": {
+    "en": "The index coverage view for some submitted sitemaps was missing in Bing Webmaster Tools. Bing's Fabrice Canel said the team would review it; users reported the report working again from 9 September 2025.",
+    "de": "In den Bing Webmaster Tools fehlte für einige eingereichte Sitemaps die Ansicht zur Indexabdeckung. Fabrice Canel von Bing sagte eine Prüfung durch das Team zu; ab dem 9. September 2025 funktionierte der Bericht laut Nutzern wieder."
+  },
+  "update_types": [
+    "webmaster_tools"
+  ],
+  "start": "2025-08-29",
+  "end": "2025-09-09",
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "webmaster_tools"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 0,
+    "confidence": "medium",
+    "basis": "reporting_only",
+    "notes": {
+      "en": "Reporting gap only; indexing itself was not reported as affected.",
+      "de": "Nur eine Lücke im Reporting; die Indexierung selbst war laut Berichten nicht betroffen."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.seroundtable.com/bing-webmaster-tools-sitemaps-index-coverage-missing-40016.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Bing Webmaster Tools Sitemaps Index Coverage Button Missing For Some",
+      "type": "operator_rep",
+      "published": "2025-08-29",
+      "accessed": "2026-10-08",
+      "quote": "the team will review this quickly"
+    }
+  ],
+  "tags": [
+    "bing-webmaster-tools",
+    "sitemaps"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

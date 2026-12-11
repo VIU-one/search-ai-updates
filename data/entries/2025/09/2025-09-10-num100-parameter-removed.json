@@ -1,0 +1,81 @@
+{
+  "id": "2025-09-10-num100-parameter-removed",
+  "kind": "observation",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "official",
+  "name": "Google stops supporting the num=100 results parameter (September 2025)",
+  "summary": {
+    "en": "Around 10–12 September 2025 Google stopped honouring the num=100 URL parameter that showed 100 results per page. Rank trackers that relied on it broke, and many Search Console properties saw desktop impressions fall and average position rise, likely because bot-driven deep-page impressions disappeared. Google said the parameter was never formally supported.",
+    "de": "Um den 10.–12. September 2025 hörte Google auf, den URL-Parameter num=100 (100 Ergebnisse pro Seite) zu unterstützen. Darauf basierende Ranking-Tracker funktionierten nicht mehr, und viele Search-Console-Properties sahen sinkende Desktop-Impressionen bei steigender durchschnittlicher Position – vermutlich, weil Bot-Impressionen auf hinteren Seiten wegfielen. Google erklärte, der Parameter sei nie offiziell unterstützt worden."
+  },
+  "update_types": [
+    "search_console",
+    "other"
+  ],
+  "start": "2025-09-10",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "unknown",
+  "scope": {
+    "surfaces": [
+      "web_search",
+      "search_console"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 1,
+    "confidence": "high",
+    "basis": "editorial",
+    "notes": {
+      "en": "Rankings themselves were unaffected, but impressions and position data changed for most sites (one analysis of ~320 properties: 87.7% lost impressions).",
+      "de": "Die Rankings selbst blieben unverändert, aber Impressionen und Positionsdaten änderten sich für die meisten Websites (eine Analyse von ca. 320 Properties: 87,7 % mit weniger Impressionen)."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.seroundtable.com/google-search-console-reporting-off-40106.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Google Search Console Reporting Change Since 100 Results Broke",
+      "type": "news",
+      "published": "2025-09-15",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://searchengineland.com/google-search-confirms-it-does-not-support-the-results-per-page-parameter-462244",
+      "publisher": "Search Engine Land",
+      "title": "Google Search confirms it does not support the results per page parameter",
+      "type": "news",
+      "published": "2025-09-18",
+      "accessed": "2026-10-09"
+    },
+    {
+      "url": "https://www.seroundtable.com/google-search-console-data-num-block-40143.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Google Search Console Impressions Drop Impact With Google Blocking Bots",
+      "type": "news",
+      "published": "2025-09-22",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "tags": [
+    "num100",
+    "rank-tracking",
+    "search-console"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-09"
+  }
+}

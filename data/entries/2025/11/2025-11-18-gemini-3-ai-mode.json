@@ -1,0 +1,80 @@
+{
+  "id": "2025-11-18-gemini-3-ai-mode",
+  "kind": "official_update",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "official",
+  "name": "Gemini 3 comes to AI Mode",
+  "summary": {
+    "en": "On Gemini 3's launch day Google made Gemini 3 Pro available in AI Mode for Google AI Pro and Ultra subscribers in the US via the 'Thinking' option. Google said Gemini 3 improves query fan-out so more related searches run in parallel and more web content can be found, and that it can build generative layouts and small interactive tools; automatic routing of hard questions in AI Mode and AI Overviews to the frontier model was announced for the following weeks.",
+    "de": "Am Starttag von Gemini 3 machte Google Gemini 3 Pro in AI Mode für Google-AI-Pro- und Ultra-Abonnenten in den USA über die Option 'Thinking' verfügbar. Laut Google verbessert Gemini 3 das Query Fan-out, sodass mehr verwandte Suchen parallel laufen und mehr Webinhalte gefunden werden, und kann generative Layouts sowie kleine interaktive Tools erzeugen; die automatische Weiterleitung schwieriger Fragen in AI Mode und AI Overviews an das Frontier-Modell wurde für die folgenden Wochen angekündigt."
+  },
+  "update_types": [
+    "ai_search",
+    "model_release"
+  ],
+  "start": "2025-11-18",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "ai_mode",
+      "ai_overviews"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": [
+      "en"
+    ],
+    "regions": [
+      "US"
+    ]
+  },
+  "impact": {
+    "score": null,
+    "confidence": "low",
+    "basis": "editorial",
+    "notes": {
+      "en": "Initially limited to paying US subscribers; effects on citations and traffic were not measured at launch.",
+      "de": "Zunächst auf zahlende US-Abonnenten beschränkt; Effekte auf Zitierungen und Traffic wurden zum Start nicht gemessen."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://blog.google/products/search/gemini-3-search-ai-mode/",
+      "publisher": "The Keyword (Google blog)",
+      "title": "Google Search with Gemini 3: Our most intelligent search yet",
+      "type": "official",
+      "published": "2025-11-18",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://www.searchenginejournal.com/google-brings-gemini-3-to-searchs-ai-mode/561376/",
+      "publisher": "Search Engine Journal",
+      "title": "Google Brings Gemini 3 To Search's AI Mode",
+      "type": "news",
+      "published": "2025-11-18",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "related": [
+    "2025-11-18-gemini-3-app",
+    "2025-05-20-ai-mode-launch-us"
+  ],
+  "tags": [
+    "ai-mode",
+    "gemini-3"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

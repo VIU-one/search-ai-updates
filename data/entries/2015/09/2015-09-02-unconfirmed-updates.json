@@ -1,0 +1,69 @@
+{
+  "id": "2015-09-02-unconfirmed-updates",
+  "kind": "unconfirmed_update",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "unconfirmed",
+  "name": "Unconfirmed ranking updates (September 2015)",
+  "summary": {
+    "en": "Glenn Gabe documented strong movement on 2 and 16 September 2015, with sites previously affected by Panda or the May 2015 quality update rising or falling sharply; webmaster forums also reported fluctuations in mid-September. Google did not confirm an update; Panda 4.2 was still rolling out at the time.",
+    "de": "Glenn Gabe dokumentierte starke Bewegungen am 2. und 16. September 2015; zuvor von Panda oder dem Quality Update im Mai 2015 betroffene Sites stiegen oder fielen deutlich. Auch Webmaster-Foren meldeten Mitte September Schwankungen. Google bestätigte kein Update; Panda 4.2 rollte zu der Zeit noch aus."
+  },
+  "update_types": [
+    "content_quality"
+  ],
+  "start": "2015-09-02",
+  "end": "2015-09-16",
+  "date_precision": "day",
+  "rollout_status": "unknown",
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 2,
+    "confidence": "low",
+    "basis": "ranking_volatility",
+    "notes": {
+      "en": "Strong for some quality-affected sites, but tracker signals were mixed.",
+      "de": "Für einige qualitätsbetroffene Sites stark, die Tracker-Signale waren aber gemischt."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.gsqi.com/marketing-blog/google-algorithm-updates-september-2015/",
+      "publisher": "GSQI (Glenn Gabe)",
+      "title": "Analysis and Findings From The September 2015 Google Algorithm Updates (9/2 and 9/16)",
+      "type": "community",
+      "published": "2015-10-07",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://www.seroundtable.com/google-ranking-shuffle-20931.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Google Web Search Ranking Fluctuations In Mid-September?",
+      "type": "news",
+      "published": "2015-09-22",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "related": [
+    "2015-07-18-panda-4-2"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

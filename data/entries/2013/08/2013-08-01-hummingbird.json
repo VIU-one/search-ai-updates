@@ -1,0 +1,69 @@
+{
+  "id": "2013-08-01-hummingbird",
+  "kind": "official_update",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "official",
+  "name": "Hummingbird",
+  "summary": {
+    "en": "A rewrite of Google's overall search algorithm, designed to better understand the meaning of whole queries, especially longer conversational ones, rather than matching individual words. Google said it was made in August 2013; it was publicly announced on 26 September 2013 around Google's 15th birthday and was reported to affect about 90% of searches.",
+    "de": "Neuaufbau des gesamten Google-Suchalgorithmus, der die Bedeutung ganzer Suchanfragen – vor allem längerer, natürlich formulierter – besser verstehen soll, statt einzelne Wörter abzugleichen. Laut Google wurde die Änderung im August 2013 umgesetzt; öffentlich angekündigt wurde sie am 26. September 2013 zum 15. Geburtstag von Google, berichtet wurde von rund 90 % betroffener Suchanfragen."
+  },
+  "update_types": [
+    "query_understanding"
+  ],
+  "systems": [
+    "hummingbird"
+  ],
+  "start": "2013-08-01",
+  "end": null,
+  "date_precision": "month",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "share_of_queries": "~90% of searches (reported)"
+  },
+  "impact": {
+    "score": 2,
+    "confidence": "low",
+    "basis": "ranking_volatility",
+    "notes": {
+      "en": "Fundamental change under the hood, but it went live a month before the announcement without SEOs noticing unusual volatility.",
+      "de": "Grundlegende Änderung im Hintergrund, die aber einen Monat vor der Ankündigung live ging, ohne dass SEOs ungewöhnliche Volatilität bemerkten."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://developers.google.com/search/docs/appearance/ranking-systems-guide",
+      "publisher": "Google Search Central",
+      "title": "A guide to Google Search ranking systems",
+      "type": "official",
+      "published": null,
+      "accessed": "2026-10-08",
+      "quote": "This was a major improvement to our overall ranking systems made in August 2013."
+    },
+    {
+      "url": "https://searchengineland.com/google-hummingbird-172816",
+      "publisher": "Search Engine Land",
+      "title": "FAQ: All About The New Google \"Hummingbird\" Algorithm",
+      "type": "news",
+      "published": "2013-09-26",
+      "accessed": "2026-10-09"
+    }
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-09"
+  }
+}

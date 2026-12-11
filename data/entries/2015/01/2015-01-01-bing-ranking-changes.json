@@ -1,0 +1,60 @@
+{
+  "id": "2015-01-01-bing-ranking-changes",
+  "kind": "observation",
+  "engines": [
+    "bing"
+  ],
+  "confirmation": "unconfirmed",
+  "name": "Bing ranking changes (New Year 2015)",
+  "summary": {
+    "en": "A webmaster saw significant Bing ranking shifts on New Year's Day 2015; Bing told him his site had no penalty and that the algorithm is updated frequently. Bing trackers showed nothing out of the ordinary.",
+    "de": "Ein Webmaster sah an Neujahr 2015 deutliche Ranking-Verschiebungen in Bing; Bing teilte ihm mit, seine Website habe keine Abstrafung und der Algorithmus werde häufig aktualisiert. Bing-Tracker zeigten nichts Ungewöhnliches."
+  },
+  "update_types": [
+    "core"
+  ],
+  "start": "2015-01-01",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 0,
+    "confidence": "low",
+    "basis": "ranking_volatility",
+    "notes": {
+      "en": "Single report; trackers flat.",
+      "de": "Einzelner Bericht; Tracker unauffällig."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.seroundtable.com/bing-search-update-19657.html",
+      "publisher": "Search Engine Roundtable",
+      "type": "news",
+      "published": "2015-01-02",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "tags": [
+    "bing-ranking"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "id": "2020-09-09-bing-webmaster-tools-geo-targeting-removed",
+  "kind": "announcement",
+  "engines": [
+    "bing"
+  ],
+  "confirmation": "official",
+  "name": "Bing Webmaster Tools drops geo-targeting",
+  "summary": {
+    "en": "The geo-targeting setting of the old Bing Webmaster Tools was not carried over to the new portal. Bing's Fabrice Canel said this was intentional and that sites should signal country and language through HTML or HTTP header metadata instead.",
+    "de": "Die Geo-Targeting-Einstellung der alten Bing Webmaster Tools wurde nicht ins neue Portal übernommen. Bings Fabrice Canel sagte, das sei Absicht; Websites sollten Land und Sprache stattdessen über Metadaten im HTML oder HTTP-Header signalisieren."
+  },
+  "update_types": [
+    "webmaster_tools"
+  ],
+  "start": "2020-09-09",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "webmaster_tools"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 1,
+    "confidence": "medium",
+    "basis": "editorial",
+    "notes": {
+      "en": "International sites relying on the setting had to switch to on-page signals.",
+      "de": "Internationale Websites, die die Einstellung nutzten, mussten auf On-Page-Signale umstellen."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.seroundtable.com/bing-webmaster-tools-drops-geo-targeting-30085.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Bing Webmaster Tools Drops Geo-Targeting",
+      "type": "operator_rep",
+      "published": "2020-09-09",
+      "accessed": "2026-10-08",
+      "quote": "Meta data in HTML or HTTP Header is a best way adopted by most Search Engines — Fabrice Canel (Microsoft)"
+    }
+  ],
+  "related": [
+    "2020-02-19-bing-webmaster-tools-new-portal"
+  ],
+  "tags": [
+    "bing-webmaster-tools",
+    "international"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

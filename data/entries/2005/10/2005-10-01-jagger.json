@@ -1,0 +1,79 @@
+{
+  "id": "2005-10-01-jagger",
+  "kind": "official_update",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "official",
+  "name": "Jagger update",
+  "aka": [
+    "Jagger"
+  ],
+  "summary": {
+    "en": "Multi-stage update in autumn 2005 (referred to as Jagger1, Jagger2 and Jagger3) that Matt Cutts tracked publicly on his blog and asked webmasters to give feedback on. It was widely associated with devaluing low-quality and reciprocal or paid links and with canonicalisation changes; the rollout was winding down by mid-November 2005.",
+    "de": "Mehrstufiges Update im Herbst 2005 (Jagger1, Jagger2 und Jagger3), das Matt Cutts öffentlich in seinem Blog begleitete und zu dem er Feedback von Webmastern sammelte. Es wurde vor allem mit der Abwertung minderwertiger, reziproker oder gekaufter Links sowie mit Änderungen bei der Kanonisierung in Verbindung gebracht; Mitte November 2005 lief der Rollout aus."
+  },
+  "update_types": [
+    "webspam_links"
+  ],
+  "start": "2005-10-01",
+  "end": null,
+  "date_precision": "month",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "share_of_queries": null
+  },
+  "impact": {
+    "score": 3,
+    "confidence": "low",
+    "basis": "ranking_volatility",
+    "notes": {
+      "en": "Long, heavily discussed rollout with many reported ranking swings in webmaster forums; no quantitative data available.",
+      "de": "Langer, stark diskutierter Rollout mit vielen gemeldeten Ranking-Schwankungen in Webmaster-Foren; keine quantitativen Daten verfügbar."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.mattcutts.com/blog/update-jagger-contacting-google/",
+      "publisher": "Matt Cutts (Google), mattcutts.com",
+      "title": "Update Jagger: Contacting Google",
+      "type": "operator_rep",
+      "published": null,
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://www.mattcutts.com/blog/jagger-winding-down/",
+      "publisher": "Matt Cutts (Google), mattcutts.com",
+      "title": "Jagger winding down",
+      "type": "operator_rep",
+      "published": "2005-11-10",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://www.seroundtable.com/archives/002777.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Confirmation that Jagger is Done to Almost Done",
+      "type": "news",
+      "published": "2005-11-10",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "tags": [
+    "historic"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

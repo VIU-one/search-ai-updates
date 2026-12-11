@@ -1,0 +1,67 @@
+{
+  "id": "2024-08-01-local-organic-deduplication",
+  "kind": "observation",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "unconfirmed",
+  "name": "Organic result dropped when the same URL ranks in the local pack",
+  "summary": {
+    "en": "Local SEOs observed that when a business's website URL appears in the local pack, Google may remove that same URL from the first page of organic results. Joy Hawkins called it a 'diversity update'; it was widely discussed in February 2025 but likely began around August 2024. Google has not confirmed it.",
+    "de": "Local-SEOs beobachteten, dass Google eine URL aus der ersten Seite der organischen Ergebnisse entfernen kann, wenn dieselbe URL bereits im Local Pack erscheint. Joy Hawkins nannte das „Diversity Update“; breit diskutiert wurde es im Februar 2025, begonnen hat es aber vermutlich um August 2024. Google hat es nicht bestätigt."
+  },
+  "update_types": [
+    "local",
+    "serp_features"
+  ],
+  "start": "2024-08-01",
+  "end": null,
+  "date_precision": "month",
+  "rollout_status": "unknown",
+  "scope": {
+    "surfaces": [
+      "web_search",
+      "local_maps"
+    ],
+    "verticals": [
+      "local_business"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 1,
+    "confidence": "low",
+    "basis": "editorial",
+    "notes": {
+      "en": "Affects local businesses whose profile links the same page that ranks organically; not consistent in tests.",
+      "de": "Betrifft lokale Unternehmen, deren Profil auf dieselbe organisch rankende Seite verlinkt; in Tests nicht durchgängig reproduzierbar."
+    },
+    "affected_verticals": [
+      "local_business"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.seroundtable.com/google-diversity-local-update-38929.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Google Local Update Drops Organic Listing When Local Listing Is Present",
+      "type": "news",
+      "published": "2025-02-19",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "tags": [
+    "local-pack",
+    "diversity"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

@@ -1,0 +1,82 @@
+{
+  "id": "2025-05-08-unconfirmed-volatility",
+  "kind": "unconfirmed_update",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "unconfirmed",
+  "name": "Unconfirmed ranking volatility (May 2025, around Google I/O)",
+  "summary": {
+    "en": "Ranking volatility spiked on 8 May, 12–13 May, 16 May and again on 20–21 May 2025 around Google I/O, where AI Mode was rolled out in the US. Reports mentioned tech news and review sites losing Discover and News traffic. Google did not confirm a ranking update.",
+    "de": "Die Ranking-Volatilität stieg am 8. Mai, 12./13. Mai, 16. Mai und erneut am 20./21. Mai 2025 rund um die Google I/O, auf der AI Mode in den USA ausgerollt wurde. Berichte nannten Tech-News- und Testseiten mit Verlusten bei Discover und News. Google bestätigte kein Ranking-Update."
+  },
+  "update_types": [
+    "other"
+  ],
+  "start": "2025-05-08",
+  "end": "2025-05-21",
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 2,
+    "confidence": "medium",
+    "basis": "ranking_volatility",
+    "notes": {
+      "en": "Many trackers heated on several days within two weeks; impact on niches is anecdotal.",
+      "de": "Viele Tracker an mehreren Tagen innerhalb von zwei Wochen erhöht; Aussagen zu Branchen beruhen auf Einzelberichten."
+    },
+    "affected_verticals": [
+      "news_publishing",
+      "product_reviews"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.seroundtable.com/google-search-ranking-volatility-39383.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Google Search Ranking Volatility Spiked Thursday - May 8th",
+      "type": "news",
+      "published": "2025-05-08",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://www.seroundtable.com/google-search-ranking-volatility-may-12-13-39402.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Google Search Ranking Volatility Spiked - May 12 & 13",
+      "type": "news",
+      "published": "2025-05-13",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://www.seroundtable.com/google-i-o-2025-search-ranking-volatility-39454.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Google I/O 2025 Search Ranking Volatility Heats Up",
+      "type": "news",
+      "published": "2025-05-21",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "tags": [
+    "google-io",
+    "seroundtable"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

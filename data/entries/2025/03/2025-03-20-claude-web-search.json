@@ -1,0 +1,77 @@
+{
+  "id": "2025-03-20-claude-web-search",
+  "kind": "official_update",
+  "engines": [
+    "claude"
+  ],
+  "confirmation": "official",
+  "name": "Claude can now search the web",
+  "summary": {
+    "en": "Anthropic added web search to Claude as a feature preview for paid users in the US. Claude decides when to search and shows inline citations to the sources it used; the search results matched Brave Search, which Anthropic had added as a subprocessor.",
+    "de": "Anthropic ergänzte Claude um eine Websuche, zunächst als Vorschau für zahlende Nutzer in den USA. Claude entscheidet selbst, wann gesucht wird, und zeigt Inline-Quellenangaben; die Treffer entsprachen Brave Search, das Anthropic als Unterauftragsverarbeiter aufgenommen hatte."
+  },
+  "update_types": [
+    "retrieval_source",
+    "product_launch",
+    "citation_behavior"
+  ],
+  "start": "2025-03-20",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "ai_answers"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": [
+      "US"
+    ]
+  },
+  "impact": {
+    "score": 2,
+    "confidence": "medium",
+    "basis": "editorial",
+    "notes": {
+      "en": "First time Claude cited and linked web pages, making claude.ai a (small) referral source; visibility depends on Brave's index rather than Google's or Bing's.",
+      "de": "Erstmals zitierte und verlinkte Claude Webseiten, claude.ai wurde damit zu einer (kleinen) Referral-Quelle; die Sichtbarkeit hängt vom Brave-Index ab, nicht von Google oder Bing."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://claude.com/blog/web-search",
+      "publisher": "Claude Blog (Anthropic)",
+      "title": "Claude can now search the web",
+      "type": "official",
+      "published": "2025-03-20",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://simonwillison.net/2025/Mar/21/anthropic-use-brave/",
+      "publisher": "Simon Willison",
+      "title": "Anthropic Trust Center: Brave Search added as a subprocessor",
+      "type": "community",
+      "published": "2025-03-21",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "related": [
+    "2025-05-27-claude-web-search-global"
+  ],
+  "tags": [
+    "web-search",
+    "brave-search"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

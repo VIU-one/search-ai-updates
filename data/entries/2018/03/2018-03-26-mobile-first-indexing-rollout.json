@@ -1,0 +1,60 @@
+{
+  "id": "2018-03-26-mobile-first-indexing-rollout",
+  "kind": "announcement",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "official",
+  "name": "Mobile-first indexing rollout begins",
+  "summary": {
+    "en": "After about 18 months of testing Google started migrating sites that follow its best practices to mobile-first indexing, meaning the mobile version of a page is used for indexing and ranking. Site owners were notified in Search Console when their site was moved.",
+    "de": "Nach rund 18 Monaten Tests begann Google, Websites, die den Best Practices folgen, auf Mobile-First-Indexierung umzustellen; damit wird die mobile Version einer Seite für Indexierung und Ranking genutzt. Website-Betreiber wurden in der Search Console über die Umstellung informiert."
+  },
+  "update_types": [
+    "mobile",
+    "indexing"
+  ],
+  "start": "2018-03-26",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "announced",
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": null,
+    "confidence": "low",
+    "basis": "editorial"
+  },
+  "sources": [
+    {
+      "url": "https://developers.google.com/search/blog/2018/03/rolling-out-mobile-first-indexing",
+      "publisher": "Google Search Central Blog",
+      "title": "Rolling out mobile-first indexing",
+      "type": "official",
+      "published": "2018-03-26",
+      "accessed": "2026-10-08",
+      "quote": "Today we're announcing that after a year and a half of careful experimentation and testing, we've started migrating sites that follow the best practices for mobile-first indexing."
+    }
+  ],
+  "related": [
+    "2016-11-04-mobile-first-indexing-experiments",
+    "2019-05-28-mobile-first-indexing-default-new-sites"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

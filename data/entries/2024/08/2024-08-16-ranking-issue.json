@@ -1,0 +1,109 @@
+{
+  "id": "2024-08-16-ranking-issue",
+  "kind": "official_incident",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "official",
+  "name": "Google Search ranking issue (August 2024)",
+  "summary": {
+    "en": "A ranking bug that affected a large number of search results one day after the August 2024 core update began. Google stated it was unrelated to the core update; it was fixed on August 20, 2024. Ranking changes from these days should not be attributed to the core update.",
+    "de": "Ein Ranking-Bug, der einen Tag nach dem Start des August 2024 Core Updates eine große Zahl von Suchergebnissen betraf. Laut Google hatte er nichts mit dem Core Update zu tun; behoben wurde er am 20. August 2024. Rankingänderungen aus diesen Tagen sollten nicht dem Core Update zugeschrieben werden."
+  },
+  "update_types": [
+    "serving"
+  ],
+  "start": "2024-08-16",
+  "start_time": "2024-08-16T00:15:00Z",
+  "end": "2024-08-20",
+  "end_time": "2024-08-20T11:30:00Z",
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "status_updates": [
+    {
+      "time": "2024-08-16T05:48:00Z",
+      "status": "Disruption",
+      "text": "There's an ongoing issue with ranking in Google Search that's affecting a large number of search results. We've identified the root cause and this issue is unrelated to the ongoing core update rollout. Next update will be within 12 hours."
+    },
+    {
+      "time": "2024-08-16T16:29:00Z",
+      "status": "Disruption",
+      "text": "We're still working on fixing the issue with ranking. Next update will be within 72 hours."
+    },
+    {
+      "time": "2024-08-19T10:21:00Z",
+      "status": "Disruption",
+      "text": "We're still working on fixing the issue with ranking. Next update will be within 48 hours."
+    },
+    {
+      "time": "2024-08-20T12:10:00Z",
+      "status": "Available",
+      "text": "We fixed the issue with ranking. There will be no more updates."
+    }
+  ],
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 3,
+    "confidence": "medium",
+    "basis": "editorial",
+    "notes": {
+      "en": "Broad, confirmed ranking disruption over about four days; it overlapped the core update and blurred tracker data (Moz could not separate the two).",
+      "de": "Breite, bestätigte Ranking-Störung über etwa vier Tage; sie überlagerte das Core Update und verzerrte Tracker-Daten (Moz konnte beides nicht trennen)."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://status.search.google.com/incidents/42XCLGtpuCZkzqe4dc6S",
+      "publisher": "Google Search Status Dashboard",
+      "title": "Ranking is experiencing an ongoing issue.",
+      "type": "official",
+      "published": "2024-08-16",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://searchengineland.com/google-search-ranking-bug-unrelated-to-the-core-update-445246",
+      "publisher": "Search Engine Land",
+      "title": "Google Search ranking bug unrelated to the core update",
+      "type": "news",
+      "published": "2024-08-16",
+      "accessed": "2026-10-09"
+    },
+    {
+      "url": "https://searchengineland.com/data-providers-google-august-2024-core-update-was-very-volatile-446597",
+      "publisher": "Search Engine Land",
+      "title": "Data providers: Google August 2024 core update was very volatile",
+      "type": "news",
+      "published": "2024-09-16",
+      "accessed": "2026-10-09"
+    }
+  ],
+  "status_incident": {
+    "provider": "google_search_status",
+    "id": "42XCLGtpuCZkzqe4dc6S",
+    "url": "https://status.search.google.com/incidents/42XCLGtpuCZkzqe4dc6S"
+  },
+  "related": [
+    "2024-08-15-august-2024-core-update"
+  ],
+  "tags": [
+    "ranking-bug"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-09"
+  }
+}

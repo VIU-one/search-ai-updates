@@ -1,0 +1,80 @@
+{
+  "id": "2025-02-26-pre-core-volatility",
+  "kind": "unconfirmed_update",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "unconfirmed",
+  "name": "Unconfirmed ranking volatility before the March 2025 core update",
+  "summary": {
+    "en": "Chatter rose on 26–27 February 2025 and trackers turned clearly heated from 1 March to about 6 March, a week before the March 2025 core update was announced. Asked by Glenn Gabe, Google said movement before the announcement was not caused by that core update.",
+    "de": "Ab dem 26./27. Februar 2025 nahmen die Diskussionen zu, vom 1. bis etwa 6. März zeigten die Tracker deutlich erhöhte Werte – eine Woche vor der Ankündigung des March 2025 Core Updates. Auf Nachfrage von Glenn Gabe erklärte Google, Bewegungen vor der Ankündigung stammten nicht von diesem Core Update."
+  },
+  "update_types": [
+    "other"
+  ],
+  "start": "2025-02-26",
+  "end": "2025-03-06",
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 2,
+    "confidence": "medium",
+    "basis": "ranking_volatility",
+    "notes": {
+      "en": "All of about a dozen trackers shown were heated in early March; Google explicitly separated this from the core update but did not name another update.",
+      "de": "Alle rund ein Dutzend gezeigten Tracker waren Anfang März erhöht; Google grenzte das ausdrücklich vom Core Update ab, nannte aber kein anderes Update."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.seroundtable.com/google-search-ranking-volatility-march-1-39009.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Early March Google Search Ranking Volatility",
+      "type": "news",
+      "published": "2025-03-05",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://www.seroundtable.com/google-search-ranking-volatility-chatter-spikes-38979.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Google Search Ranking Volatility Chatter Spiking Feb 26th & 27th",
+      "type": "news",
+      "published": "2025-02-27",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://www.seroundtable.com/pre-google-march-2025-core-update-39084.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Google Confirms Volatility Prior To March 2025 Core Update Was Not That Core Update",
+      "type": "news",
+      "published": "2025-03-19",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "related": [
+    "2025-03-13-march-2025-core-update"
+  ],
+  "tags": [
+    "seroundtable"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

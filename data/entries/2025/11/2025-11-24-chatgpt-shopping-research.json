@@ -1,0 +1,71 @@
+{
+  "id": "2025-11-24-chatgpt-shopping-research",
+  "kind": "official_update",
+  "engines": [
+    "chatgpt"
+  ],
+  "confirmation": "official",
+  "name": "Shopping research in ChatGPT",
+  "summary": {
+    "en": "OpenAI introduced shopping research, an interactive mode that asks clarifying questions, researches products across the web and returns a personalized buyer's guide. It rolled out to logged-in users on all plans on web and mobile.",
+    "de": "OpenAI führte Shopping Research ein, einen interaktiven Modus, der Rückfragen stellt, Produkte im Web recherchiert und einen personalisierten Kaufratgeber erstellt. Der Rollout erfolgte für eingeloggte Nutzer aller Tarife im Web und mobil."
+  },
+  "update_types": [
+    "product_launch"
+  ],
+  "start": "2025-11-24",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "ai_answers",
+      "shopping"
+    ],
+    "verticals": [
+      "ecommerce",
+      "product_reviews"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 1,
+    "confidence": "low",
+    "basis": "editorial",
+    "notes": {
+      "en": "New product discovery surface relevant for retailers and review sites; no measured traffic effect.",
+      "de": "Neue Fläche für Produktsuche, relevant für Händler und Testportale; kein gemessener Traffic-Effekt."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://openai.com/index/chatgpt-shopping-research/",
+      "publisher": "OpenAI",
+      "title": "Introducing shopping research in ChatGPT",
+      "type": "official",
+      "published": "2025-11-24",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://www.seroundtable.com/shopping-research-assistant-in-chatgpt-40490.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "OpenAI Introduces Shopping Research Assistant In ChatGPT",
+      "type": "news",
+      "published": "2025-11-25",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "tags": [
+    "shopping"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

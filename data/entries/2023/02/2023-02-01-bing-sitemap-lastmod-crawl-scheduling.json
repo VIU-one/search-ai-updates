@@ -1,0 +1,71 @@
+{
+  "id": "2023-02-01-bing-sitemap-lastmod-crawl-scheduling",
+  "kind": "announcement",
+  "engines": [
+    "bing"
+  ],
+  "confirmation": "official",
+  "name": "Bing relies more on sitemap lastmod for crawl scheduling",
+  "summary": {
+    "en": "Bing announced that it was rebuilding its crawl scheduling to make more use of the lastmod date in XML sitemaps, so that changed pages get recrawled sooner and unchanged ones less often. Based on its own sitemap study, Bing asked site owners to set lastmod to the real modification date rather than the sitemap generation time; full rollout was planned by June 2023.",
+    "de": "Bing kündigte an, seine Crawl-Planung so umzubauen, dass das lastmod-Datum in XML-Sitemaps stärker genutzt wird: Geänderte Seiten werden früher, unveränderte seltener gecrawlt. Auf Basis einer eigenen Sitemap-Auswertung forderte Bing, lastmod auf das tatsächliche Änderungsdatum statt auf den Erstellungszeitpunkt der Sitemap zu setzen; der vollständige Rollout war bis Juni 2023 geplant."
+  },
+  "update_types": [
+    "crawling"
+  ],
+  "start": "2023-02-01",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 0,
+    "confidence": "medium",
+    "basis": "editorial",
+    "notes": {
+      "en": "Affects crawl freshness, not rankings directly; relevant for large sites with frequent updates.",
+      "de": "Betrifft die Crawl-Aktualität, nicht direkt Rankings; relevant für große Websites mit häufigen Änderungen."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://blogs.bing.com/webmaster/february-2023/The-Importance-of-Setting-the-lastmod-Tag-in-Your-Sitemap",
+      "publisher": "Bing Webmaster Blog",
+      "title": "The Importance of Setting the \"lastmod\" Tag in Your Sitemap",
+      "type": "official",
+      "published": "2023-02-01",
+      "accessed": "2026-10-08",
+      "quote": "We have already begun implementing these changes on a limited scale and plan to fully roll them out by June."
+    },
+    {
+      "url": "https://searchengineland.com/microsoft-bing-to-rely-more-on-lastmod-date-in-xml-sitemap-files-for-crawling-392491",
+      "publisher": "Search Engine Land",
+      "title": "Microsoft Bing to rely more on lastmod date in XML sitemap files for crawling",
+      "type": "news",
+      "published": "2023-02-01",
+      "accessed": "2026-10-09"
+    }
+  ],
+  "tags": [
+    "sitemaps",
+    "lastmod"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-09"
+  }
+}

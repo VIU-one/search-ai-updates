@@ -1,0 +1,63 @@
+{
+  "id": "2014-08-06-https-ranking-signal",
+  "kind": "official_update",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "official",
+  "name": "HTTPS as a ranking signal",
+  "summary": {
+    "en": "Google announced that it had started using HTTPS as a ranking signal after several months of tests. Google called it a very lightweight signal, affecting fewer than 1% of global queries and weighing less than signals such as high-quality content, and said it might strengthen it over time.",
+    "de": "Google gab bekannt, HTTPS nach mehrmonatigen Tests als Ranking-Signal zu nutzen. Google bezeichnete es als sehr schwaches Signal, das weniger als 1 % der Suchanfragen weltweit betrifft und weniger wiegt als z. B. hochwertige Inhalte, und deutete an, es später verstärken zu können."
+  },
+  "update_types": [
+    "https_security"
+  ],
+  "systems": [
+    "secure-sites"
+  ],
+  "start": "2014-08-06",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global",
+    "share_of_queries": "<1% of global queries"
+  },
+  "impact": {
+    "score": 1,
+    "confidence": "medium",
+    "basis": "ranking_volatility",
+    "notes": {
+      "en": "Negligible direct ranking volatility, but a strong push for the web-wide move to HTTPS.",
+      "de": "Kaum direkte Ranking-Volatilität, aber ein starker Anstoß für die webweite Umstellung auf HTTPS."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://developers.google.com/search/blog/2014/08/https-as-ranking-signal",
+      "publisher": "Google Search Central Blog",
+      "title": "HTTPS as a ranking signal",
+      "type": "official",
+      "published": "2014-08-06",
+      "accessed": "2026-10-08",
+      "quote": "For now it's only a very lightweight signal—affecting fewer than 1% of global queries"
+    }
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

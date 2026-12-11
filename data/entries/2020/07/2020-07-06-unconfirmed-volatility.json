@@ -1,0 +1,61 @@
+{
+  "id": "2020-07-06-unconfirmed-volatility",
+  "kind": "unconfirmed_update",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "unconfirmed",
+  "name": "Unconfirmed ranking volatility (July 2020)",
+  "summary": {
+    "en": "July 2020 saw several smaller unconfirmed ranking shifts reported by SEOs and trackers, around 6 July, 23–24 July and 31 July–1 August. Google did not confirm any of them.",
+    "de": "Im Juli 2020 meldeten SEOs und Tracker mehrere kleinere, unbestätigte Ranking-Verschiebungen, um den 6. Juli, am 23./24. Juli und vom 31. Juli bis 1. August. Google bestätigte keine davon."
+  },
+  "update_types": [
+    "other"
+  ],
+  "start": "2020-07-06",
+  "end": "2020-08-01",
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 1,
+    "confidence": "low",
+    "basis": "ranking_volatility",
+    "notes": {
+      "en": "Short, moderate spikes in some trackers; no broad winners or losers documented.",
+      "de": "Kurze, moderate Ausschläge in einigen Trackern; keine breiten Gewinner oder Verlierer dokumentiert."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.seroundtable.com/august-2020-google-webmaster-report-29895.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "August 2020 Google Webmaster Report",
+      "type": "news",
+      "published": "2020-08-05",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "tags": [
+    "seroundtable"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

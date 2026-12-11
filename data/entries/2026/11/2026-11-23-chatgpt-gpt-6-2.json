@@ -1,0 +1,74 @@
+{
+  "id": "2026-11-23-chatgpt-gpt-6-2",
+  "kind": "official_update",
+  "engines": [
+    "chatgpt"
+  ],
+  "confirmation": "official",
+  "name": "GPT-6.2 in ChatGPT",
+  "summary": {
+    "en": "On November 23, 2026 OpenAI began rolling out GPT-6.2 globally in ChatGPT's Chat tab for Plus, Pro, Business and Enterprise users. The release notes describe it as better at finding information online and at following detailed instructions. Free and Go plans were not mentioned. GPT-6.2 Astra and Sol had arrived in ChatGPT Work and Codex on November 17.",
+    "de": "Am 23. November 2026 begann OpenAI, GPT-6.2 weltweit im Chat-Tab von ChatGPT für Plus, Pro, Business und Enterprise auszurollen. Laut Release Notes findet es Informationen im Web besser und befolgt detaillierte Anweisungen genauer. Die Tarife Free und Go wurden nicht erwähnt. GPT-6.2 Astra und Sol waren am 17. November in ChatGPT Work und Codex gestartet."
+  },
+  "update_types": [
+    "model_release"
+  ],
+  "start": "2026-11-23",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "rolling_out",
+  "scope": {
+    "surfaces": [
+      "ai_answers",
+      "web_search"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": null,
+    "confidence": "low",
+    "basis": "editorial",
+    "notes": {
+      "en": "New model for paying plans with claimed improvements in web lookups; there is no public data on changed sources or citations, so no score.",
+      "de": "Neues Modell für zahlende Tarife mit angekündigten Verbesserungen bei der Websuche; öffentliche Daten zu veränderten Quellen oder Zitationen fehlen, daher kein Score."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+      "publisher": "OpenAI Help Center",
+      "title": "ChatGPT release notes: GPT-6.2, now in the chat tab",
+      "type": "official",
+      "published": "2026-11-23",
+      "accessed": "2026-12-08",
+      "quote": "GPT‑6.2 starts rolling out globally to ChatGPT Plus, Pro, Business and Enterprise tiers today in the Chat tab."
+    },
+    {
+      "url": "https://openai.com/index/introducing-gpt-6-2-astra-sol",
+      "publisher": "OpenAI",
+      "title": "Introducing GPT-6.2 Astra and Sol",
+      "type": "official",
+      "published": "2026-11-17",
+      "accessed": "2026-12-08"
+    }
+  ],
+  "related": [
+    "2026-10-07-chatgpt-gpt-6-intelligent-ui"
+  ],
+  "tags": [
+    "gpt-6-2"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-12-08"
+  },
+  "meta": {
+    "created": "2026-12-08",
+    "updated": "2026-12-08"
+  }
+}

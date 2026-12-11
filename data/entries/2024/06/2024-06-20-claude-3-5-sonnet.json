@@ -1,0 +1,62 @@
+{
+  "id": "2024-06-20-claude-3-5-sonnet",
+  "kind": "official_update",
+  "engines": [
+    "claude"
+  ],
+  "confirmation": "official",
+  "name": "Claude 3.5 Sonnet",
+  "summary": {
+    "en": "Anthropic released Claude 3.5 Sonnet as the new free model on claude.ai and the iOS app, with paid plans getting higher limits. The same launch introduced Artifacts, a side panel for generated code, documents and designs.",
+    "de": "Anthropic veröffentlichte Claude 3.5 Sonnet als neues kostenloses Modell auf claude.ai und in der iOS-App; zahlende Tarife erhielten höhere Limits. Mit demselben Launch kamen Artifacts, ein Seitenbereich für generierten Code, Dokumente und Designs."
+  },
+  "update_types": [
+    "model_release"
+  ],
+  "start": "2024-06-20",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "ai_answers"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 1,
+    "confidence": "low",
+    "basis": "editorial",
+    "notes": {
+      "en": "New default model for free users of the consumer app; no public AI visibility or referral data on changed citation patterns.",
+      "de": "Neues Standardmodell für Free-Nutzer der Consumer-App; keine öffentlichen Daten zu veränderten Zitationsmustern oder Referral-Traffic."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.anthropic.com/news/claude-3-5-sonnet",
+      "publisher": "Anthropic",
+      "title": "Claude 3.5 Sonnet",
+      "type": "official",
+      "published": "2024-06-20",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "tags": [
+    "claude-3-5-sonnet",
+    "artifacts"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

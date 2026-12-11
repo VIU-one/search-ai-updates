@@ -1,0 +1,66 @@
+{
+  "id": "2026-08-19-no-rollout-before-announcement",
+  "kind": "observation",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "official",
+  "name": "Google: updates are not rolled out before they are announced (August 2026)",
+  "summary": {
+    "en": "Responding to claims that Search Console data showed updates starting days before their announcement, John Mueller said Google does not roll updates out beforehand and tries to time announcements close to the actual start. Volatility seen shortly before an official update is therefore treated as a separate event.",
+    "de": "Auf Behauptungen, Search-Console-Daten zeigten den Beginn von Updates einige Tage vor deren Ankündigung, antwortete John Mueller, Google rolle Updates nicht vorab aus und versuche, die Ankündigung möglichst nah am tatsächlichen Start zu platzieren. Volatilität kurz vor einem offiziellen Update gilt daher als eigenes Ereignis."
+  },
+  "update_types": [
+    "other"
+  ],
+  "start": "2026-08-19",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "unknown",
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": null,
+    "confidence": "high",
+    "basis": "editorial",
+    "notes": {
+      "en": "A Googler statement, not a ranking event; supports keeping pre-announcement volatility as separate entries.",
+      "de": "Eine Aussage eines Google-Mitarbeiters, kein Ranking-Ereignis; stützt die Erfassung von Volatilität vor Ankündigungen als eigene Einträge."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.seroundtable.com/google-rollout-search-updates-announcement-41901.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Google: We Do Not Roll Out Updates Prior To The Announcement",
+      "type": "news",
+      "published": "2026-08-19",
+      "accessed": "2026-10-08",
+      "quote": "We don't roll them out beforehand. We try to get the announcement as close as possible to the actual"
+    }
+  ],
+  "related": [
+    "2026-08-01-unconfirmed-volatility",
+    "2026-08-18-august-2026-spam-update"
+  ],
+  "tags": [
+    "googler-statement"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

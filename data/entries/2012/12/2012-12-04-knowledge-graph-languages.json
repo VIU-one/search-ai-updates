@@ -1,0 +1,73 @@
+{
+  "id": "2012-12-04-knowledge-graph-languages",
+  "kind": "official_update",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "official",
+  "name": "Knowledge Graph expands to more languages",
+  "aka": [
+    "Knowledge Graph international"
+  ],
+  "summary": {
+    "en": "Google expanded the Knowledge Graph beyond English to Spanish, French, German, Portuguese, Japanese, Russian and Italian, bringing entity panels to these markets, including Germany.",
+    "de": "Google weitete den Knowledge Graph über Englisch hinaus auf Spanisch, Französisch, Deutsch, Portugiesisch, Japanisch, Russisch und Italienisch aus und brachte Entitäten-Panels damit auch in diese Märkte, darunter Deutschland."
+  },
+  "update_types": [
+    "serp_features",
+    "market_launch"
+  ],
+  "start": "2012-12-04",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": [
+      "es",
+      "fr",
+      "de",
+      "pt",
+      "ja",
+      "ru",
+      "it"
+    ],
+    "share_of_queries": null
+  },
+  "impact": {
+    "score": 1,
+    "confidence": "low",
+    "basis": "editorial",
+    "notes": {
+      "en": "New answer panels in non-English markets; little direct ranking effect.",
+      "de": "Neue Antwort-Panels in nicht-englischen Märkten; kaum direkte Ranking-Wirkung."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://search.googleblog.com/2012/12/get-smarter-answers-from-knowledge_4.html",
+      "publisher": "Google Inside Search blog",
+      "title": "Get smarter answers from the Knowledge Graph",
+      "type": "official",
+      "published": "2012-12-04",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "related": [
+    "2012-05-16-knowledge-graph"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

@@ -1,0 +1,95 @@
+{
+  "id": "2023-10-05-indexing-issue",
+  "kind": "official_incident",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "official",
+  "name": "Indexing issue (October 5, 2023)",
+  "aka": [
+    "Google Search is experiencing an indexing issue"
+  ],
+  "summary": {
+    "en": "Short indexing incident on October 5, 2023 (10:30–16:20 PDT) that delayed the appearance of newly published content in Google Search. It happened on the first day of the October 2023 core update.",
+    "de": "Kurze Indexierungsstörung am 5. Oktober 2023 (10:30–16:20 Uhr PDT), durch die neu veröffentlichte Inhalte verzögert in der Google-Suche erschienen. Sie fiel auf den ersten Tag des Oktober 2023 Core Updates."
+  },
+  "update_types": [
+    "indexing"
+  ],
+  "start": "2023-10-05",
+  "end": "2023-10-05",
+  "start_time": "2023-10-05T17:30:00Z",
+  "end_time": "2023-10-05T23:20:00Z",
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global",
+    "share_of_queries": null
+  },
+  "impact": {
+    "score": 1,
+    "confidence": "medium",
+    "basis": "editorial",
+    "affected_verticals": [
+      "news_publishing"
+    ],
+    "notes": {
+      "en": "Only fresh content published during a few hours was affected, which mattered mostly for news publishers.",
+      "de": "Betroffen waren nur in wenigen Stunden veröffentlichte neue Inhalte, relevant vor allem für News-Publisher."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://status.search.google.com/incidents/hJzAUmMsBkMsVpBBatXZ",
+      "publisher": "Google Search Status Dashboard",
+      "title": "Google Search is experiencing an indexing issue",
+      "type": "official",
+      "published": "2023-10-05",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://www.searchenginejournal.com/google-confirms-indexing-bug-new-content-delayed-in-search/497928/",
+      "publisher": "Search Engine Journal",
+      "title": "Google confirms indexing bug: new content delayed in search",
+      "type": "news",
+      "published": null,
+      "accessed": "2026-10-08"
+    }
+  ],
+  "status_incident": {
+    "provider": "google_search_status",
+    "id": "hJzAUmMsBkMsVpBBatXZ",
+    "url": "https://status.search.google.com/incidents/hJzAUmMsBkMsVpBBatXZ"
+  },
+  "status_updates": [
+    {
+      "time": "2023-10-05T23:49:00Z",
+      "status": "Disruption",
+      "text": "There's an ongoing issue that's delaying the indexing of newly published content. We're working on identifying the root cause."
+    },
+    {
+      "time": "2023-10-06T06:29:00Z",
+      "status": "Available",
+      "text": "This issue is now resolved. The issue lasted from 10:30AM PDT to 4:20PM PDT on October 5, 2023."
+    }
+  ],
+  "related": [
+    "2023-10-05-october-2023-core-update"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

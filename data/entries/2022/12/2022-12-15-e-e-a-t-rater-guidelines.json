@@ -1,0 +1,62 @@
+{
+  "id": "2022-12-15-e-e-a-t-rater-guidelines",
+  "kind": "announcement",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "official",
+  "name": "Quality Rater Guidelines add Experience (E-A-T becomes E-E-A-T)",
+  "summary": {
+    "en": "Google updated its Search Quality Rater Guidelines to add 'Experience' to E-A-T, creating E-E-A-T. Raters are asked whether content shows first-hand experience, with trust described as the most important element.",
+    "de": "Google ergänzte in den Search Quality Rater Guidelines E-A-T um „Experience“ (Erfahrung) zu E-E-A-T. Prüfer sollen bewerten, ob Inhalte auf eigener Erfahrung beruhen; Vertrauen wird als wichtigstes Element beschrieben."
+  },
+  "update_types": [
+    "content_quality"
+  ],
+  "start": "2022-12-15",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": null,
+    "confidence": "medium",
+    "basis": "editorial",
+    "notes": {
+      "en": "Guideline change for human raters; no direct ranking effect but strong influence on content strategy.",
+      "de": "Änderung der Richtlinien für menschliche Prüfer; keine direkte Ranking-Wirkung, aber großer Einfluss auf Content-Strategien."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://developers.google.com/search/blog/2022/12/google-raters-guidelines-e-e-a-t",
+      "publisher": "Google Search Central Blog",
+      "title": "Our latest update to the quality rater guidelines: E-A-T gets an extra E for Experience",
+      "type": "official",
+      "published": "2022-12-15",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "tags": [
+    "quality-rater-guidelines",
+    "e-e-a-t"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

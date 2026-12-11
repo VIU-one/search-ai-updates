@@ -1,0 +1,74 @@
+{
+  "id": "2012-03-10-over-optimization-penalty-announced",
+  "kind": "announcement",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "official",
+  "name": "'Over-optimization penalty' announced at SXSW",
+  "aka": [
+    "Over-optimization penalty"
+  ],
+  "summary": {
+    "en": "At a SXSW panel in March 2012, Matt Cutts said Google was working on a change, expected within weeks, to level the playing field for sites that are 'overly SEO'ed' compared with sites with better content. The change launched in April 2012 as the webspam algorithm later named Penguin.",
+    "de": "Auf einem SXSW-Panel im März 2012 sagte Matt Cutts, Google arbeite an einer Änderung, die binnen Wochen kommen und „über-optimierten“ Websites gegenüber solchen mit besseren Inhalten den Vorteil nehmen solle. Sie startete im April 2012 als Webspam-Algorithmus, der später Penguin genannt wurde."
+  },
+  "update_types": [
+    "webspam_links"
+  ],
+  "systems": [
+    "penguin"
+  ],
+  "start": "2012-03-10",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "share_of_queries": null
+  },
+  "impact": {
+    "score": null,
+    "confidence": "low",
+    "basis": "editorial",
+    "notes": {
+      "en": "Pre-announcement only; the impact belongs to the Penguin launch.",
+      "de": "Nur Vorankündigung; die Auswirkungen gehören zum Penguin-Start."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://searchengineland.com/too-much-seo-googles-working-on-an-over-optimization-penalty-for-that-115627",
+      "publisher": "Search Engine Land",
+      "title": "Too Much SEO? Google's Working On An \"Over-Optimization\" Penalty For That",
+      "type": "news",
+      "published": "2012-03-16",
+      "accessed": "2026-10-09"
+    },
+    {
+      "url": "https://www.seroundtable.com/google-over-seo-update-14887.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Cutts: Google To Target Overly SEO'ed Sites Within Weeks",
+      "type": "news",
+      "published": "2012-03-16",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "related": [
+    "2012-04-24-penguin"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-09"
+  }
+}

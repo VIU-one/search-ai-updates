@@ -1,0 +1,72 @@
+{
+  "id": "2019-12-01-disqus-comments-indexing-issue",
+  "kind": "official_incident",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "official",
+  "name": "Indexing issue with Disqus comments",
+  "summary": {
+    "en": "From late 2019 Google failed to index comments loaded via the Disqus commenting system on some sites. Google's Martin Splitt said on 20 June 2020 that the problem had been resolved for everyone, with comments being picked up again as pages were recrawled.",
+    "de": "Ab Ende 2019 indexierte Google auf manchen Websites keine Kommentare, die über das Kommentarsystem Disqus geladen wurden. Martin Splitt von Google erklärte am 20. Juni 2020, das Problem sei für alle behoben; die Kommentare würden beim erneuten Crawlen wieder erfasst."
+  },
+  "update_types": [
+    "indexing"
+  ],
+  "start": "2019-12-01",
+  "end": "2020-06-20",
+  "date_precision": "month",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 1,
+    "confidence": "low",
+    "basis": "editorial",
+    "notes": {
+      "en": "Only sites relying on Disqus comments for content and long-tail rankings were affected.",
+      "de": "Betroffen waren nur Websites, deren Inhalte und Longtail-Rankings auf Disqus-Kommentaren beruhten."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://twitter.com/g33konaut/status/1274377661951983624",
+      "publisher": "Martin Splitt (X)",
+      "title": "Martin Splitt on the Disqus indexing fix",
+      "type": "operator_rep",
+      "published": "2020-06-20",
+      "accessed": "2026-10-08",
+      "quote": "It's been resolved for everyone",
+      "archive_url": "https://web.archive.org/web/20200620162748/https://twitter.com/g33konaut/status/1274377661951983624"
+    },
+    {
+      "url": "https://www.seroundtable.com/google-fixes-disqus-indexing-issues-29665.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Google Fixed The Disqus Indexing Issues",
+      "type": "news",
+      "published": "2020-06-24",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "tags": [
+    "indexing-bug",
+    "javascript"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-09"
+  }
+}

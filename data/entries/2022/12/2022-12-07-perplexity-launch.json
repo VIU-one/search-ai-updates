@@ -1,0 +1,70 @@
+{
+  "id": "2022-12-07-perplexity-launch",
+  "kind": "announcement",
+  "engines": [
+    "perplexity"
+  ],
+  "confirmation": "official",
+  "name": "Perplexity answer engine launches",
+  "summary": {
+    "en": "Perplexity launched its conversational answer engine, which answers queries in natural language and cites the web sources it used. Shortly after, follow-up questions and better source handling were added.",
+    "de": "Perplexity startete seine dialogorientierte Antwortmaschine, die Suchanfragen in natürlicher Sprache beantwortet und die genutzten Webquellen zitiert. Kurz darauf kamen Folgefragen und eine bessere Quellenanzeige hinzu."
+  },
+  "update_types": [
+    "product_launch"
+  ],
+  "start": "2022-12-07",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "ai_answers"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 1,
+    "confidence": "low",
+    "basis": "editorial",
+    "notes": {
+      "en": "Starting point of Perplexity as a citation-based referral source; traffic was negligible at launch and grew over 2023–2024.",
+      "de": "Startpunkt von Perplexity als zitierende Referral-Quelle; der Traffic war zum Start vernachlässigbar und wuchs 2023–2024."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Perplexity_AI",
+      "publisher": "Wikipedia",
+      "title": "Perplexity AI",
+      "type": "community",
+      "published": null,
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://www.ivp.com/content/perplexity-where-knowledge-begins/",
+      "publisher": "IVP",
+      "title": "Perplexity: Where Knowledge Begins",
+      "type": "news",
+      "published": null,
+      "accessed": "2026-10-08"
+    }
+  ],
+  "tags": [
+    "answer-engine",
+    "launch"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

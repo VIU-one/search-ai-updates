@@ -1,0 +1,60 @@
+{
+  "id": "2010-11-18-bing-ranking-update",
+  "kind": "observation",
+  "engines": [
+    "bing"
+  ],
+  "confirmation": "unconfirmed",
+  "name": "Bing ranking update (November 2010)",
+  "summary": {
+    "en": "WebmasterWorld members suspected a Bing index or ranking change around 18 November 2010, with some older and newer sites jumping up the results. Microsoft did not comment.",
+    "de": "WebmasterWorld-Mitglieder vermuteten um den 18. November 2010 eine Index- oder Ranking-Änderung bei Bing; einige ältere und neuere Websites stiegen deutlich. Microsoft äußerte sich nicht."
+  },
+  "update_types": [
+    "core"
+  ],
+  "start": "2010-11-18",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 1,
+    "confidence": "low",
+    "basis": "ranking_volatility",
+    "notes": {
+      "en": "Only a few forum reports; impact on Bing traffic unclear.",
+      "de": "Nur wenige Forenberichte; Auswirkung auf Bing-Traffic unklar."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.seroundtable.com/archives/023297.html",
+      "publisher": "Search Engine Roundtable",
+      "type": "news",
+      "published": "2010-11-19",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "tags": [
+    "bing-ranking"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "id": "2025-04-28-chatgpt-shopping-search",
+  "kind": "official_update",
+  "engines": [
+    "chatgpt"
+  ],
+  "confirmation": "official",
+  "name": "Improved shopping in ChatGPT search",
+  "summary": {
+    "en": "OpenAI added shopping results to ChatGPT search: product carousels with images, prices, reviews and merchant links for queries with shopping intent, available to all users including free and logged-out. OpenAI said product results are organic and not ads.",
+    "de": "OpenAI ergänzte ChatGPT search um Shopping-Ergebnisse: Produktkarussells mit Bildern, Preisen, Bewertungen und Händlerlinks bei Kaufabsicht, für alle Nutzer inklusive Gratis- und nicht eingeloggter Nutzer. Laut OpenAI sind die Produktergebnisse organisch und keine Anzeigen."
+  },
+  "update_types": [
+    "product_launch",
+    "serp_features"
+  ],
+  "start": "2025-04-28",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "ai_answers",
+      "shopping"
+    ],
+    "verticals": [
+      "ecommerce"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 2,
+    "confidence": "medium",
+    "basis": "editorial",
+    "notes": {
+      "en": "Created a new product visibility surface in ChatGPT relevant for retailers; clicks shifted towards merchant links in the carousel.",
+      "de": "Schuf eine neue Produkt-Sichtbarkeitsfläche in ChatGPT, relevant für Händler; Klicks verlagerten sich auf Händlerlinks im Karussell."
+    },
+    "affected_verticals": [
+      "ecommerce"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://help.openai.com/en/articles/11128490-shopping-with-chatgpt-search",
+      "publisher": "OpenAI Help Center",
+      "title": "Shopping with ChatGPT Search",
+      "type": "official",
+      "published": null,
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://www.seroundtable.com/chatgpt-gains-shopping-search-features-39324.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "OpenAI's ChatGPT Search Gains Shopping Search Features",
+      "type": "news",
+      "published": "2025-04-29",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "tags": [
+    "shopping"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

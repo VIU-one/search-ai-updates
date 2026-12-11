@@ -1,0 +1,74 @@
+{
+  "id": "2016-06-01-unconfirmed-updates",
+  "kind": "unconfirmed_update",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "unconfirmed",
+  "name": "Unconfirmed ranking updates (June 2016)",
+  "summary": {
+    "en": "Ranking movement was reported throughout June 2016, with notable dates around 1, 8, 21 and 26 June; analysts saw it as another quality-related update with tremors, and webmasters discussed signs of an update. Google did not confirm it.",
+    "de": "Im Juni 2016 wurden durchgehend Ranking-Bewegungen gemeldet, mit auffälligen Daten um den 1., 8., 21. und 26. Juni; Analysten sahen darin ein weiteres qualitätsbezogenes Update mit Nachbeben, und Webmaster diskutierten Anzeichen eines Updates. Google bestätigte es nicht."
+  },
+  "update_types": [
+    "content_quality"
+  ],
+  "start": "2016-06-01",
+  "end": "2016-06-26",
+  "date_precision": "day",
+  "rollout_status": "unknown",
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 2,
+    "confidence": "low",
+    "basis": "ranking_volatility",
+    "notes": {
+      "en": "Strong swings for individual sites in several waves; overall evidence is mostly from analyst case studies.",
+      "de": "Starke Schwankungen einzelner Sites in mehreren Wellen; die Belege stammen überwiegend aus Fallstudien von Analysten."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.gsqi.com/marketing-blog/june-2016-google-algorithm-update/",
+      "publisher": "GSQI (Glenn Gabe)",
+      "title": "June 2016 Google Algorithm Update – Analysis and Findings",
+      "type": "community",
+      "published": "2016-06-28",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://www.seroundtable.com/google-algorithm-brew-22234.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Google Algorithm Update Brewing? We Got Early Some Chatter.",
+      "type": "news",
+      "published": "2016-06-14",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://www.seroundtable.com/google-update-chatter-22306.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Some Google Update Chatter : Potential Google Update",
+      "type": "news",
+      "published": "2016-06-28",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

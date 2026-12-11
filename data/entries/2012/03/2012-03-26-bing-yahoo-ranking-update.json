@@ -1,0 +1,60 @@
+{
+  "id": "2012-03-26-bing-yahoo-ranking-update",
+  "kind": "observation",
+  "engines": [
+    "bing"
+  ],
+  "confirmation": "unconfirmed",
+  "name": "Bing/Yahoo ranking update (March 2012)",
+  "summary": {
+    "en": "Webmasters in Bing and Yahoo forums reported a ranking update that seemed to hit lesser-known brands; traffic changes in Bing and Yahoo moved in parallel, as both used the Bing index. Microsoft did not comment.",
+    "de": "Webmaster in Bing- und Yahoo-Foren berichteten von einem Ranking-Update, das vor allem weniger bekannte Marken traf; Traffic-Änderungen in Bing und Yahoo verliefen parallel, da beide den Bing-Index nutzten. Microsoft äußerte sich nicht."
+  },
+  "update_types": [
+    "core"
+  ],
+  "start": "2012-03-26",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 1,
+    "confidence": "low",
+    "basis": "ranking_volatility",
+    "notes": {
+      "en": "Only a few forum reports; impact on Bing traffic unclear.",
+      "de": "Nur wenige Forenberichte; Auswirkung auf Bing-Traffic unklar."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.seroundtable.com/bing-search-update-14925.html",
+      "publisher": "Search Engine Roundtable",
+      "type": "news",
+      "published": "2012-03-26",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "tags": [
+    "bing-ranking"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

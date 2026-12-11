@@ -1,0 +1,68 @@
+{
+  "id": "2023-03-29-bing-chat-publisher-citations-ads",
+  "kind": "announcement",
+  "engines": [
+    "copilot",
+    "bing"
+  ],
+  "confirmation": "official",
+  "name": "Bing Chat: inline citations, publisher traffic and ads in chat",
+  "summary": {
+    "en": "Microsoft described how the new Bing should send traffic to publishers: citations linked inside the answer text, a source list below answers, and planned hover previews with more links from a publisher. It also announced it was testing ads in chat answers, with revenue sharing for publishers whose content contributed to a response.",
+    "de": "Microsoft beschrieb, wie das neue Bing Traffic an Publisher senden soll: im Antworttext verlinkte Quellenangaben, eine Quellenliste unter Antworten und geplante Hover-Vorschauen mit weiteren Links eines Publishers. Zudem kündigte Microsoft Tests von Anzeigen in Chat-Antworten an, mit Umsatzbeteiligung für Publisher, deren Inhalte zu einer Antwort beigetragen haben."
+  },
+  "update_types": [
+    "citation_behavior",
+    "ads_monetization"
+  ],
+  "start": "2023-03-29",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "ai_answers"
+    ],
+    "verticals": [
+      "news_publishing"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 1,
+    "confidence": "low",
+    "basis": "editorial",
+    "notes": {
+      "en": "First operator commitment to linking and revenue sharing in AI answers; Bing Chat referral volumes stayed low for most publishers.",
+      "de": "Erste Zusage eines Betreibers zu Verlinkung und Umsatzbeteiligung in KI-Antworten; die Bing-Chat-Referrals blieben für die meisten Publisher gering."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://blogs.bing.com/search/march_2023/Driving-more-traffic-and-value-to-publishers-from-the-new-Bing",
+      "publisher": "Bing Blogs",
+      "title": "Driving more traffic and value to publishers from the new Bing",
+      "type": "official",
+      "published": "2023-03-29",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "related": [
+    "2023-02-07-bing-chat-launch"
+  ],
+  "tags": [
+    "bing-chat",
+    "publishers",
+    "ads"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

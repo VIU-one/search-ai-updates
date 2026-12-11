@@ -1,0 +1,83 @@
+{
+  "id": "2012-07-17-panda-japanese-korean",
+  "kind": "official_update",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "official",
+  "name": "Panda launched for Japanese and Korean",
+  "aka": [
+    "Panda JK"
+  ],
+  "summary": {
+    "en": "Google rolled out the Panda algorithm for Japanese and Korean search results on 17 July 2012, about 17 months after the English launch; Google said fewer than 5% of queries in those languages were affected. These had been the remaining major languages without Panda apart from Chinese.",
+    "de": "Google rollte den Panda-Algorithmus am 17. Juli 2012 für japanische und koreanische Suchergebnisse aus, etwa 17 Monate nach dem Start auf Englisch; laut Google waren weniger als 5 % der Suchanfragen in diesen Sprachen betroffen. Abgesehen von Chinesisch waren das die letzten großen Sprachen ohne Panda."
+  },
+  "update_types": [
+    "content_quality"
+  ],
+  "systems": [
+    "panda"
+  ],
+  "start": "2012-07-17",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": [
+      "ja",
+      "ko"
+    ],
+    "regions": [
+      "JP",
+      "KR"
+    ],
+    "share_of_queries": "<5% of Japanese and Korean queries"
+  },
+  "impact": {
+    "score": 3,
+    "confidence": "low",
+    "basis": "ranking_volatility",
+    "notes": {
+      "en": "First Panda rollout for these markets with a sizeable share of queries affected; no impact elsewhere.",
+      "de": "Erster Panda-Rollout in diesen Märkten mit spürbarem Anteil betroffener Suchanfragen; keine Wirkung in anderen Sprachen."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.seroundtable.com/google-panda-japan-korea-15446.html",
+      "publisher": "Search Engine Roundtable (Google statement)",
+      "title": "Korea & Japan Get Google's Panda Algorithm",
+      "type": "operator_rep",
+      "published": "2012-07-18",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://searchengineland.com/google-panda-hits-japanese-korean-languages-127899",
+      "publisher": "Search Engine Land",
+      "title": "Google Panda Hits Japanese & Korean Languages",
+      "type": "news",
+      "published": "2012-07-18",
+      "accessed": "2026-10-09"
+    }
+  ],
+  "related": [
+    "2011-08-12-panda-international",
+    "2012-08-10-search-quality-86-changes"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-09"
+  }
+}

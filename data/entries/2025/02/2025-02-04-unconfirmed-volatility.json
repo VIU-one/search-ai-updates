@@ -1,0 +1,69 @@
+{
+  "id": "2025-02-04-unconfirmed-volatility",
+  "kind": "unconfirmed_update",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "unconfirmed",
+  "name": "Unconfirmed ranking volatility (early February 2025)",
+  "summary": {
+    "en": "Trackers and forum reports showed ranking movement on 4–5 February and again around 8–10 February 2025 (dubbed a 'Super Bowl update' by Search Engine Roundtable). Google did not confirm an update.",
+    "de": "Tracker und Foren-Berichte zeigten Ranking-Bewegungen am 4./5. Februar und erneut um den 8.–10. Februar 2025 (von Search Engine Roundtable „Super Bowl Update“ getauft). Google bestätigte kein Update."
+  },
+  "update_types": [
+    "other"
+  ],
+  "start": "2025-02-04",
+  "end": "2025-02-10",
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 2,
+    "confidence": "low",
+    "basis": "ranking_volatility",
+    "notes": {
+      "en": "Some trackers showed an uptick and forum chatter was loud, but no tool singled out a large spike.",
+      "de": "Einige Tracker zeigten einen Anstieg, die Foren-Diskussion war lebhaft, ein großer Ausschlag war aber nicht erkennbar."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.seroundtable.com/google-search-ranking-volatility-38859.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Google Search Ranking Volatility Hits February 4th & 5th",
+      "type": "news",
+      "published": "2025-02-05",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://www.seroundtable.com/google-super-bowl-lix-update-38882.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Google Super Bowl LIX Search Ranking Update",
+      "type": "news",
+      "published": "2025-02-10",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "tags": [
+    "seroundtable"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

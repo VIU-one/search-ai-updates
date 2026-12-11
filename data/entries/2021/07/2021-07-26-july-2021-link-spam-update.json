@@ -1,0 +1,86 @@
+{
+  "id": "2021-07-26-july-2021-link-spam-update",
+  "kind": "official_update",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "official",
+  "name": "July 2021 link spam update",
+  "summary": {
+    "en": "Algorithm update aimed at identifying and nullifying link spam more broadly across languages, announced alongside a reminder to qualify affiliate, sponsored and guest post links. It was expected to take two weeks but ran from 26 July to 24 August 2021.",
+    "de": "Algorithmus-Update, das Linkspam sprachübergreifend besser erkennen und entwerten soll; angekündigt zusammen mit der Erinnerung, Affiliate-, Sponsored- und Gastbeitrags-Links korrekt auszuzeichnen. Geplant waren zwei Wochen, tatsächlich lief es vom 26. Juli bis 24. August 2021."
+  },
+  "update_types": [
+    "link_spam"
+  ],
+  "start": "2021-07-26",
+  "end": "2021-08-24",
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 1,
+    "confidence": "low",
+    "basis": "ranking_volatility",
+    "affected_verticals": [
+      "affiliate"
+    ],
+    "notes": {
+      "en": "The long rollout overlapped with other unconfirmed fluctuations, so few ranking changes could be clearly attributed to it.",
+      "de": "Der lange Rollout überschnitt sich mit anderen unbestätigten Schwankungen, sodass sich nur wenige Ranking-Änderungen eindeutig zuordnen ließen."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://developers.google.com/search/blog/2021/07/link-tagging-and-link-spam-update",
+      "publisher": "Google Search Central Blog",
+      "title": "A reminder on qualifying links and our link spam update",
+      "type": "official",
+      "published": "2021-07-26",
+      "accessed": "2026-10-08",
+      "quote": "This algorithm update, which will rollout across the next two weeks, is even more effective at identifying and nullifying link spam more broadly, across multiple languages."
+    },
+    {
+      "url": "https://twitter.com/dannysullivan/status/1430226301974040578",
+      "publisher": "Danny Sullivan, Google (X)",
+      "title": "Link spam update complete",
+      "type": "operator_rep",
+      "published": "2021-08-24",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://www.seroundtable.com/google-link-spam-update-done-31980.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Google Link Spam Update Took Four Weeks To Roll Out",
+      "type": "news",
+      "published": null,
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://searchengineland.com/google-link-spam-update-done-rolling-out-351483",
+      "publisher": "Search Engine Land",
+      "title": "Google link spam update done rolling out",
+      "type": "news",
+      "published": "2021-08-24",
+      "accessed": "2026-10-09"
+    }
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-09"
+  }
+}

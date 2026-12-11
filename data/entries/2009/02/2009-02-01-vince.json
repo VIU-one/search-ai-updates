@@ -1,0 +1,74 @@
+{
+  "id": "2009-02-01-vince",
+  "kind": "official_update",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "official",
+  "name": "Vince change",
+  "aka": [
+    "Vince"
+  ],
+  "summary": {
+    "en": "Ranking change in early 2009 that SEOs noticed as large brands showing up more often for broad, generic queries. Matt Cutts confirmed it in a Webmaster Central video, called it a minor change rather than an update (internally named after the Googler who worked on it), and said it was about signals such as trust, authority and reputation rather than brands as such.",
+    "de": "Ranking-Änderung Anfang 2009, die SEOs daran bemerkten, dass große Marken bei generischen Suchanfragen häufiger auftauchten. Matt Cutts bestätigte sie in einem Webmaster-Central-Video, bezeichnete sie als kleine Änderung statt als Update (intern nach dem beteiligten Googler benannt) und betonte, es gehe um Signale wie Vertrauen, Autorität und Reputation und nicht um Marken an sich."
+  },
+  "update_types": [
+    "other"
+  ],
+  "start": "2009-02-01",
+  "end": null,
+  "date_precision": "month",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "share_of_queries": null
+  },
+  "impact": {
+    "score": 2,
+    "confidence": "low",
+    "basis": "ranking_volatility",
+    "affected_verticals": [
+      "large_brands"
+    ],
+    "notes": {
+      "en": "Google described it as affecting a relatively small number of queries; it was mostly noticed on short, competitive head terms.",
+      "de": "Google sprach von einer relativ kleinen Zahl betroffener Suchanfragen; sichtbar war es vor allem bei kurzen, umkämpften Head-Keywords."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.youtube.com/watch?v=LMfWPWUh5uU",
+      "publisher": "Google Search Central (YouTube)",
+      "title": "Is Google putting more weight on brands in rankings?",
+      "type": "operator_rep",
+      "published": null,
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://www.seroundtable.com/archives/019559.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Google Confirms Algorithm \"Change\" But Down Plays Brand Push",
+      "type": "news",
+      "published": "2009-03-05",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "tags": [
+    "brands"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

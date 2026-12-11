@@ -1,0 +1,96 @@
+{
+  "id": "2022-07-27-july-2022-product-reviews-update",
+  "kind": "official_update",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "official",
+  "name": "July 2022 product reviews update",
+  "summary": {
+    "en": "Fourth product reviews update for English-language product reviews, rolled out July 27 to August 2, 2022 — only six days, much faster than the announced two to three weeks.",
+    "de": "Viertes Product Reviews Update für englischsprachige Produkttests, ausgerollt vom 27. Juli bis 2. August 2022 – nur sechs Tage statt der angekündigten zwei bis drei Wochen."
+  },
+  "update_types": [
+    "reviews"
+  ],
+  "systems": [
+    "product-reviews-system"
+  ],
+  "start": "2022-07-27",
+  "end": "2022-08-02",
+  "start_time": "2022-07-27T07:00:00Z",
+  "end_time": "2022-08-02T07:00:00Z",
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "product_reviews",
+      "affiliate"
+    ],
+    "languages": [
+      "en"
+    ],
+    "regions": "global",
+    "share_of_queries": null
+  },
+  "impact": {
+    "score": 1,
+    "confidence": "medium",
+    "basis": "ranking_volatility",
+    "affected_verticals": [
+      "product_reviews",
+      "affiliate"
+    ],
+    "notes": {
+      "en": "Data providers saw very little aggregate volatility; Semrush called it very mild (sensor up only from about 1.8 to 2.7), though individual review sites could still be hit hard.",
+      "de": "Die Datenanbieter sahen kaum Gesamtvolatilität; Semrush nannte es sehr mild (Sensor nur von etwa 1,8 auf 2,7), einzelne Testseiten konnten aber dennoch stark betroffen sein."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://status.search.google.com/incidents/Xiid524od7fpCak86sNS",
+      "publisher": "Google Search Status Dashboard",
+      "title": "July 2022 product reviews update",
+      "type": "official",
+      "published": "2022-07-27",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://searchengineland.com/google-july-2022-product-reviews-update-had-very-little-ranking-volatility-say-data-providers-387061",
+      "publisher": "Search Engine Land",
+      "title": "Google July 2022 product reviews update had very little ranking volatility, say data providers",
+      "type": "news",
+      "published": "2022-08-10",
+      "accessed": "2026-10-09"
+    }
+  ],
+  "status_incident": {
+    "provider": "google_search_status",
+    "id": "Xiid524od7fpCak86sNS",
+    "url": "https://status.search.google.com/incidents/Xiid524od7fpCak86sNS"
+  },
+  "status_updates": [
+    {
+      "time": "2023-03-22T13:39:00Z",
+      "status": "Informational",
+      "text": "The rollout was complete as of August 2, 2022."
+    },
+    {
+      "time": "2023-03-22T13:39:00Z",
+      "status": "Informational",
+      "text": "Released the July 2022 product reviews update <https://developers.google.com/search/updates/product-reviews-update> for English-language product reviews."
+    }
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-09"
+  }
+}

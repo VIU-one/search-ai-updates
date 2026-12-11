@@ -1,0 +1,72 @@
+{
+  "id": "2024-07-25-gemini-1-5-flash-related-links",
+  "kind": "official_update",
+  "engines": [
+    "gemini"
+  ],
+  "confirmation": "official",
+  "name": "Gemini free tier moves to 1.5 Flash, adds related-content links",
+  "summary": {
+    "en": "Google made Gemini 1.5 Flash the model for free Gemini users on web and mobile. In the same update, Gemini began showing links to related content for fact-seeking prompts (initially English prompts in some countries), reachable via a chip at the end of a paragraph.",
+    "de": "Google machte Gemini 1.5 Flash zum Modell für kostenlose Gemini-Nutzer im Web und mobil. Im selben Update begann Gemini, bei faktenorientierten Prompts Links zu weiterführenden Inhalten anzuzeigen (zunächst für englische Prompts in einigen Ländern), erreichbar über einen Chip am Absatzende."
+  },
+  "update_types": [
+    "model_release",
+    "citation_behavior"
+  ],
+  "start": "2024-07-25",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "ai_answers"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 1,
+    "confidence": "low",
+    "basis": "editorial",
+    "notes": {
+      "en": "First systematic outbound links in Gemini answers; referral volumes from Gemini stayed small.",
+      "de": "Erste systematische ausgehende Links in Gemini-Antworten; die Referral-Mengen aus Gemini blieben gering."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://blog.google/products-and-platforms/products/gemini/google-gemini-new-features-july-2024/",
+      "publisher": "The Keyword (Google blog)",
+      "title": "Gemini's big upgrade: Faster responses with 1.5 Flash, expanded access and more",
+      "type": "official",
+      "published": "2024-07-25",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://9to5google.com/2024/07/25/geminis-free-tier-is-now-powered-by-1-5-flash/",
+      "publisher": "9to5Google",
+      "title": "Gemini's free tier is now powered by 1.5 Flash",
+      "type": "news",
+      "published": "2024-07-25",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "tags": [
+    "gemini-1-5",
+    "citations",
+    "source-links"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

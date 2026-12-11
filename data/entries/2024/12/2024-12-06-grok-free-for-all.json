@@ -1,0 +1,64 @@
+{
+  "id": "2024-12-06-grok-free-for-all",
+  "kind": "announcement",
+  "engines": [
+    "grok"
+  ],
+  "confirmation": "official",
+  "name": "Grok available to all X users for free",
+  "summary": {
+    "en": "X opened Grok to all users, including free accounts, with usage limits. Standalone web and app versions followed in the next weeks, reaching worldwide availability in January 2025.",
+    "de": "X öffnete Grok für alle Nutzer, auch für kostenlose Konten, mit Nutzungslimits. In den folgenden Wochen kamen eigenständige Web- und App-Versionen hinzu, ab Januar 2025 weltweit verfügbar."
+  },
+  "update_types": [
+    "product_launch"
+  ],
+  "start": "2024-12-06",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "ai_answers"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 1,
+    "confidence": "low",
+    "basis": "editorial",
+    "notes": {
+      "en": "Broader reach for an assistant with web search; Grok's share of AI referrals remained small.",
+      "de": "Größere Reichweite für einen Assistenten mit Websuche; Groks Anteil an KI-Referrals blieb klein."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.theverge.com/2024/12/6/24314860/x-grok-ai-chatbot-available-all-users",
+      "publisher": "The Verge",
+      "title": "X's Grok AI chatbot is now available to all users",
+      "type": "news",
+      "published": "2024-12-06",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "related": [
+    "2024-11-16-grok-web-search"
+  ],
+  "tags": [
+    "free-tier"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

@@ -1,0 +1,85 @@
+{
+  "id": "2012-10-05-penguin-3",
+  "kind": "official_update",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "official",
+  "name": "Penguin data refresh (October 2012)",
+  "aka": [
+    "Penguin 1.2",
+    "Penguin 3 (SEL numbering)"
+  ],
+  "summary": {
+    "en": "Matt Cutts announced a Penguin data refresh on 5 October 2012 that noticeably affected about 0.3% of English queries (around 0.3–0.4% in Spanish, Italian and French). It was rolled out the same day, about four and a half months after the previous refresh.",
+    "de": "Matt Cutts kündigte am 5. Oktober 2012 einen Penguin-Daten-Refresh an, der etwa 0,3 % der englischsprachigen Suchanfragen spürbar betraf (rund 0,3–0,4 % auf Spanisch, Italienisch und Französisch). Er wurde am selben Tag ausgerollt, etwa viereinhalb Monate nach dem vorherigen Refresh."
+  },
+  "update_types": [
+    "webspam_links",
+    "spam"
+  ],
+  "systems": [
+    "penguin"
+  ],
+  "start": "2012-10-05",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "share_of_queries": "~0.3% of English queries"
+  },
+  "impact": {
+    "score": 1,
+    "confidence": "low",
+    "basis": "ranking_volatility",
+    "notes": {
+      "en": "Small refresh by Google's numbers; few recoveries were reported.",
+      "de": "Laut Google kleiner Refresh; es wurden nur wenige Erholungen berichtet."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://twitter.com/mattcutts/status/254335294063656960",
+      "publisher": "Matt Cutts (Google) on Twitter",
+      "type": "operator_rep",
+      "published": "2012-10-05",
+      "accessed": "2026-10-08",
+      "quote": "Weather report: Penguin data refresh coming today. 0.3% of English queries noticeably affected."
+    },
+    {
+      "url": "https://www.seroundtable.com/google-penguin-3-15802.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Google Released 3rd Penguin Update: Not Jarring Or Jolting",
+      "type": "news",
+      "published": "2012-10-08",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://searchengineland.com/google-penguin-update-3-135527",
+      "publisher": "Search Engine Land",
+      "title": "Google Penguin Update 3 Released, Impacts 0.3% Of English-Language Queries",
+      "type": "news",
+      "published": "2012-10-05",
+      "accessed": "2026-10-09"
+    }
+  ],
+  "related": [
+    "2012-05-25-penguin-1-1",
+    "2012-04-24-penguin"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-09"
+  }
+}

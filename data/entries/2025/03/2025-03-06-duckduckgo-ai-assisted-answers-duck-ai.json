@@ -1,0 +1,69 @@
+{
+  "id": "2025-03-06-duckduckgo-ai-assisted-answers-duck-ai",
+  "kind": "official_update",
+  "engines": [
+    "duckduckgo"
+  ],
+  "confirmation": "official",
+  "name": "DuckDuckGo expands AI-assisted answers; Duck.ai out of beta",
+  "summary": {
+    "en": "DuckDuckGo expanded its AI-assisted answers in search: they now draw on sources across the web rather than mainly Wikipedia, appear for English queries outside the US, and can be set to show more often, never or only on demand. At the same time its anonymous chatbot service Duck.ai left beta.",
+    "de": "DuckDuckGo baute die KI-gestützten Antworten in der Suche aus: Sie stützen sich nun auf Quellen aus dem ganzen Web statt vor allem auf Wikipedia, erscheinen auch bei englischen Suchanfragen außerhalb der USA und lassen sich auf häufiger, nie oder nur auf Abruf stellen. Gleichzeitig verließ der anonyme Chatbot-Dienst Duck.ai die Beta."
+  },
+  "update_types": [
+    "ai_search",
+    "product_launch"
+  ],
+  "start": "2025-03-06",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "web_search",
+      "ai_answers"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": [
+      "en"
+    ],
+    "regions": "global"
+  },
+  "impact": {
+    "score": 1,
+    "confidence": "low",
+    "basis": "editorial",
+    "notes": {
+      "en": "AI answers now cite a wider set of websites, but they appear only on a minority of DuckDuckGo queries.",
+      "de": "KI-Antworten zitieren nun ein breiteres Spektrum an Websites, erscheinen aber nur bei einem kleineren Teil der DuckDuckGo-Anfragen."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://spreadprivacy.com/ai-feature-upgrade/",
+      "publisher": "DuckDuckGo (Spread Privacy)",
+      "title": "Private, Useful, and Optional AI: DuckDuckGo offers free access to popular AI chatbots at Duck.ai and expands AI-assisted answers on its search engine",
+      "type": "official",
+      "published": "2025-03-06",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "related": [
+    "2023-03-08-duckduckgo-duckassist-launch"
+  ],
+  "tags": [
+    "ai-answers",
+    "duck-ai"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

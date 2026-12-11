@@ -1,0 +1,85 @@
+{
+  "id": "2026-02-02-unconfirmed-volatility",
+  "kind": "unconfirmed_update",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "unconfirmed",
+  "name": "Unconfirmed ranking volatility (February–early March 2026)",
+  "summary": {
+    "en": "A new, strong wave of web search volatility began on 2 February 2026 and flared up again on 10 February and around 15 February, staying elevated into early March. It overlapped the February 2026 Discover core update, which officially affected only Discover. Some observers suspected an unannounced reviews-system or smaller core update; Google declined to comment.",
+    "de": "Am 2. Februar 2026 begann eine neue, starke Welle an Volatilität in der Websuche, die am 10. und um den 15. Februar erneut aufflammte und bis Anfang März erhöht blieb. Sie überschnitt sich mit dem February 2026 Discover Core Update, das offiziell nur Discover betraf. Einige Beobachter vermuteten ein unangekündigtes Reviews- oder kleineres Core Update; Google wollte sich nicht äußern."
+  },
+  "update_types": [
+    "other"
+  ],
+  "start": "2026-02-02",
+  "end": "2026-03-10",
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 3,
+    "confidence": "medium",
+    "basis": "ranking_volatility",
+    "notes": {
+      "en": "Most trackers heated for weeks with clear losers among affiliate and listicle-heavy sites; web-search effects are separate from the official Discover-only update.",
+      "de": "Die meisten Tracker waren wochenlang erhöht, mit klaren Verlierern bei Affiliate- und Listicle-lastigen Websites; die Effekte in der Websuche sind vom offiziellen, nur Discover betreffenden Update zu trennen."
+    },
+    "affected_verticals": [
+      "affiliate",
+      "product_reviews"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.seroundtable.com/google-search-ranking-volatility-40877.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Google Search Ranking Volatility Heats Up Big Time Starting On February 2nd",
+      "type": "news",
+      "published": "2026-02-04",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://www.seroundtable.com/google-search-ranking-volatility-remains-heated-40927.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Google Search Ranking Volatility Remains Heated Through The Weekend",
+      "type": "news",
+      "published": "2026-02-15",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://www.seroundtable.com/google-search-ranking-volatility-heated-41053.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Google Search Ranking Volatility Still Heated",
+      "type": "news",
+      "published": "2026-03-10",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "related": [
+    "2026-01-06-unconfirmed-volatility",
+    "2026-02-05-february-2026-discover-update"
+  ],
+  "tags": [
+    "seroundtable"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

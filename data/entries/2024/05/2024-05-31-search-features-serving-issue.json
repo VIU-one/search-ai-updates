@@ -1,0 +1,95 @@
+{
+  "id": "2024-05-31-search-features-serving-issue",
+  "kind": "official_incident",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "official",
+  "name": "Serving issue with some Search features (May 2024)",
+  "summary": {
+    "en": "Google confirmed a serving problem with some Search features that was fixed within hours on May 31, 2024. On the same morning Google News, the News tab and Discover returned errors or no fresh news for many users; Google said some results on News, Discover and other products were briefly affected.",
+    "de": "Google bestätigte ein Auslieferungsproblem bei einigen Suchfunktionen, das am 31. Mai 2024 innerhalb weniger Stunden behoben war. Am selben Morgen zeigten Google News, der News-Tab und Discover bei vielen Nutzern Fehler oder keine aktuellen Nachrichten; laut Google waren Ergebnisse in News, Discover und anderen Produkten kurzzeitig betroffen."
+  },
+  "update_types": [
+    "serving"
+  ],
+  "start": "2024-05-31",
+  "start_time": "2024-05-31T02:36:00Z",
+  "end": "2024-05-31",
+  "end_time": "2024-05-31T15:27:00Z",
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "status_updates": [
+    {
+      "time": "2024-05-31T13:47:00Z",
+      "status": "Disruption",
+      "text": "There's an ongoing issue with serving some features in Google Search. We've identified the issue and we're working on a fix. Next update will be within 12 hours."
+    },
+    {
+      "time": "2024-05-31T15:29:00Z",
+      "status": "Available",
+      "text": "We fixed the issue with serving certain search features. There will be no more updates."
+    }
+  ],
+  "scope": {
+    "surfaces": [
+      "news",
+      "discover",
+      "web_search"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 1,
+    "confidence": "medium",
+    "basis": "editorial",
+    "affected_verticals": [
+      "news_publishing"
+    ],
+    "notes": {
+      "en": "Short outage of news surfaces with temporary traffic loss for publishers; no ranking changes.",
+      "de": "Kurzer Ausfall der News-Oberflächen mit vorübergehenden Trafficverlusten für Publisher; keine Rankingänderungen."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://status.search.google.com/incidents/6xK73KdB1GVcQc2kRtEm",
+      "publisher": "Google Search Status Dashboard",
+      "title": "There's an ongoing issue with serving some features in Google Search.",
+      "type": "official",
+      "published": "2024-05-31",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://www.androidauthority.com/google-discover-google-news-service-outage-3447784/",
+      "publisher": "Android Authority",
+      "title": "Google Discover and Google News service outage",
+      "type": "news",
+      "published": "2024-05-31",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "status_incident": {
+    "provider": "google_search_status",
+    "id": "6xK73KdB1GVcQc2kRtEm",
+    "url": "https://status.search.google.com/incidents/6xK73KdB1GVcQc2kRtEm"
+  },
+  "tags": [
+    "outage",
+    "google-news",
+    "discover"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

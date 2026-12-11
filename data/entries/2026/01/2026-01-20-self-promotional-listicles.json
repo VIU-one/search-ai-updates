@@ -1,0 +1,78 @@
+{
+  "id": "2026-01-20-self-promotional-listicles",
+  "kind": "observation",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "unconfirmed",
+  "name": "Sites with self-promotional listicles lose visibility (2026)",
+  "summary": {
+    "en": "From mid-January 2026 several B2B and SaaS brands lost roughly 30–50% of their Google visibility; many had published hundreds of 'best of' listicles ranking their own product first. Further hits were reported in February and March 2026. Google did not confirm a targeted change and some agencies saw no general crackdown.",
+    "de": "Ab Mitte Januar 2026 verloren mehrere B2B- und SaaS-Marken rund 30–50 % ihrer Google-Sichtbarkeit; viele hatten Hunderte „Best of“-Listicles veröffentlicht, in denen das eigene Produkt auf Platz 1 stand. Weitere Verluste wurden im Februar und März 2026 gemeldet. Google bestätigte keine gezielte Änderung, und manche Agenturen sahen kein generelles Vorgehen."
+  },
+  "update_types": [
+    "content_quality",
+    "reviews"
+  ],
+  "start": "2026-01-20",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "unknown",
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "software_saas"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 2,
+    "confidence": "medium",
+    "basis": "editorial",
+    "notes": {
+      "en": "Clear losses for a group of SaaS sites in SISTRIX data, but the listicle link is a correlation found by SEOs, not a Google statement.",
+      "de": "Deutliche Verluste einer Gruppe von SaaS-Websites in SISTRIX-Daten; der Zusammenhang mit Listicles ist eine von SEOs gefundene Korrelation, keine Aussage von Google."
+    },
+    "affected_verticals": [
+      "software_saas"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.searchenginejournal.com/is-google-finally-cracking-down-on-self-promotional-listicles",
+      "publisher": "Search Engine Journal",
+      "title": "Is Google Finally Cracking Down On Self-Promotional Listicles?",
+      "type": "study",
+      "published": "2026-02-05",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://www.seroundtable.com/is-google-algorithm-the-hitting-llm-tactic-of-self-promotional-listicles-41071.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Is Google Hitting Self-Promotional Listicles Hard Again?",
+      "type": "news",
+      "published": "2026-03-13",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "related": [
+    "2026-01-06-unconfirmed-volatility",
+    "2026-02-02-unconfirmed-volatility"
+  ],
+  "tags": [
+    "listicles",
+    "llm-seo"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "id": "2015-09-18-repeated-violations-warning",
+  "kind": "announcement",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "official",
+  "name": "Stricter handling of repeated guideline violations",
+  "summary": {
+    "en": "Google warned that sites which violate the webmaster guidelines again after a successful reconsideration request may find later reconsideration harder and may face further manual action.",
+    "de": "Google warnte, dass Sites, die nach einem erfolgreichen Antrag auf erneute Überprüfung wieder gegen die Webmaster-Richtlinien verstoßen, eine spätere Überprüfung schwerer haben und weitere manuelle Maßnahmen riskieren."
+  },
+  "update_types": [
+    "manual_actions"
+  ],
+  "start": "2015-09-18",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 0,
+    "confidence": "medium",
+    "basis": "editorial",
+    "notes": {
+      "en": "A policy clarification without a ranking change of its own.",
+      "de": "Eine Klarstellung der Richtlinien ohne eigene Ranking-Änderung."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://developers.google.com/search/blog/2015/09/repeated-violations-of-webmaster",
+      "publisher": "Google Search Central Blog",
+      "title": "Repeated violations of Webmaster Guidelines",
+      "type": "official",
+      "published": "2015-09-18",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

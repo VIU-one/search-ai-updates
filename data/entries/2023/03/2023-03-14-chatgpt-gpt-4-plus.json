@@ -1,0 +1,72 @@
+{
+  "id": "2023-03-14-chatgpt-gpt-4-plus",
+  "kind": "official_update",
+  "engines": [
+    "chatgpt"
+  ],
+  "confirmation": "official",
+  "name": "GPT-4 in ChatGPT Plus",
+  "summary": {
+    "en": "OpenAI released GPT-4 and made it available to ChatGPT Plus subscribers as an optional model with a usage cap. The free tier stayed on GPT-3.5.",
+    "de": "OpenAI veröffentlichte GPT-4 und stellte es ChatGPT-Plus-Abonnenten als optional wählbares Modell mit Nutzungsobergrenze bereit. Die Gratisversion blieb bei GPT-3.5."
+  },
+  "update_types": [
+    "model_release"
+  ],
+  "start": "2023-03-14",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "ai_answers"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 1,
+    "confidence": "low",
+    "basis": "editorial",
+    "notes": {
+      "en": "Paid-only model at a time when ChatGPT had no web access, so no direct effect on referrals or citations.",
+      "de": "Nur für zahlende Nutzer und zu einer Zeit ohne Webzugriff in ChatGPT, daher kein direkter Effekt auf Referrals oder Quellenangaben."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://openai.com/index/gpt-4-research/",
+      "publisher": "OpenAI",
+      "title": "GPT-4",
+      "type": "official",
+      "published": "2023-03-14",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+      "publisher": "OpenAI Help Center",
+      "title": "ChatGPT release notes",
+      "type": "official",
+      "published": "2023-03-14",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "related": [
+    "2022-11-30-chatgpt-launch"
+  ],
+  "tags": [
+    "gpt-4"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

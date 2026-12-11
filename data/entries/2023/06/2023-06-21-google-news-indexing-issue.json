@@ -1,0 +1,116 @@
+{
+  "id": "2023-06-21-google-news-indexing-issue",
+  "kind": "official_incident",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "official",
+  "name": "Google News indexing issue",
+  "aka": [
+    "Google News indexing is experiencing an ongoing issue"
+  ],
+  "summary": {
+    "en": "Indexing bug in Google News that, from around June 21, 2023, caused many publishers to lose most of their Google News traffic. Google acknowledged it on July 10, deployed a fix on July 12 and declared it resolved on July 14.",
+    "de": "Indexierungsfehler in Google News, durch den viele Publisher ab etwa 21. Juni 2023 einen Großteil ihres Google-News-Traffics verloren. Google bestätigte ihn am 10. Juli, spielte am 12. Juli einen Fix ein und meldete am 14. Juli die Behebung."
+  },
+  "update_types": [
+    "indexing",
+    "news"
+  ],
+  "start": "2023-06-21",
+  "end": "2023-07-14",
+  "start_time": "2023-06-21T07:00:00Z",
+  "end_time": "2023-07-14T21:06:00Z",
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "news"
+    ],
+    "verticals": [
+      "news_publishing"
+    ],
+    "languages": "all",
+    "regions": "global",
+    "share_of_queries": null
+  },
+  "impact": {
+    "score": 3,
+    "confidence": "medium",
+    "basis": "editorial",
+    "affected_verticals": [
+      "news_publishing"
+    ],
+    "notes": {
+      "en": "Not a ranking update, but news sites reported steep Google News traffic losses for about three weeks; Google said all sites were affected.",
+      "de": "Kein Ranking-Update, aber News-Seiten meldeten rund drei Wochen lang starke Traffic-Verluste aus Google News; laut Google waren alle Websites betroffen."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://status.search.google.com/incidents/QfKM8nXdV39zGE5w2eH1",
+      "publisher": "Google Search Status Dashboard",
+      "title": "Google News indexing is experiencing an ongoing issue",
+      "type": "official",
+      "published": "2023-06-21",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://searchengineland.com/google-confirms-bug-with-google-news-impacting-publisher-traffic-429249",
+      "publisher": "Search Engine Land",
+      "title": "Google confirms bug with Google News impacting publisher traffic",
+      "type": "news",
+      "published": "2023-07-10",
+      "accessed": "2026-10-09"
+    },
+    {
+      "url": "https://searchengineland.com/google-fixes-google-news-indexing-bug-429474",
+      "publisher": "Search Engine Land",
+      "title": "Google fixes Google News indexing bug",
+      "type": "news",
+      "published": "2023-07-14",
+      "accessed": "2026-10-09"
+    }
+  ],
+  "status_incident": {
+    "provider": "google_search_status",
+    "id": "QfKM8nXdV39zGE5w2eH1",
+    "url": "https://status.search.google.com/incidents/QfKM8nXdV39zGE5w2eH1"
+  },
+  "status_updates": [
+    {
+      "time": "2023-07-10T20:01:00Z",
+      "status": "Disruption",
+      "text": "There's an ongoing issue with indexing in Google News that's affecting all sites. Sites may be experiencing a decrease in traffic from Google News. We're working on identifying the root cause. Next update will be within 24 hours."
+    },
+    {
+      "time": "2023-07-11T20:31:00Z",
+      "status": "Disruption",
+      "text": "We've identified the issue with indexing and have been working on a fix. Next update will be within 24 hours."
+    },
+    {
+      "time": "2023-07-12T17:41:00Z",
+      "status": "Disruption",
+      "text": "We've identified the issue with News indexing and have implemented a fix. We're monitoring the situation to confirm that this resolves the issue. Next update will be within 24 hours."
+    },
+    {
+      "time": "2023-07-14T06:01:00Z",
+      "status": "Disruption",
+      "text": "We've identified the issue with News indexing and have implemented a fix. We're monitoring the situation to confirm that this resolves the issue. Next update will be within 24 hours."
+    },
+    {
+      "time": "2023-07-14T21:06:00Z",
+      "status": "Available",
+      "text": "We fixed the issue with News indexing. There will be no more updates."
+    }
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-09"
+  }
+}

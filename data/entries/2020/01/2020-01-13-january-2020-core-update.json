@@ -1,0 +1,110 @@
+{
+  "id": "2020-01-13-january-2020-core-update",
+  "kind": "official_update",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "official",
+  "name": "January 2020 core update",
+  "summary": {
+    "en": "Broad core update announced by Google on 13 January 2020 and rolled out globally; Google said it was mostly done by 16 January, which its status dashboard later recorded as the completion date.",
+    "de": "Broad Core Update, das Google am 13. Januar 2020 ankündigte und global ausrollte; laut Google war es am 16. Januar weitgehend abgeschlossen, was das Status-Dashboard später als Enddatum festhielt."
+  },
+  "update_types": [
+    "core"
+  ],
+  "start": "2020-01-13",
+  "end": "2020-01-16",
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "status_updates": [
+    {
+      "time": "2023-03-22T13:10:00Z",
+      "status": "Informational",
+      "text": "Released the January 2020 core update."
+    },
+    {
+      "time": "2023-03-22T13:10:00Z",
+      "status": "Informational",
+      "text": "The rollout was complete as of January 16, 2020."
+    }
+  ],
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 3,
+    "confidence": "medium",
+    "basis": "ranking_volatility",
+    "affected_verticals": [
+      "ymyl"
+    ],
+    "notes": {
+      "en": "Several trackers showed strong movement during the first days; YMYL niches were again frequently mentioned.",
+      "de": "Mehrere Tracker zeigten in den ersten Tagen starke Bewegungen; YMYL-Nischen wurden erneut häufig genannt."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://status.search.google.com/incidents/83SMkJB19GPof44zYoXQ",
+      "publisher": "Google Search Status Dashboard",
+      "title": "January 2020 core update",
+      "type": "official",
+      "published": "2020-01-13",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://twitter.com/searchliaison/status/1216766991882567680",
+      "publisher": "Google SearchLiaison (X)",
+      "title": "January 2020 Core Update is live",
+      "type": "official",
+      "published": "2020-01-13",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://twitter.com/searchliaison/status/1217813393689673728",
+      "publisher": "Google SearchLiaison (X)",
+      "title": "January 2020 Core Update mostly done",
+      "type": "official",
+      "published": "2020-01-16",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://searchengineland.com/google-january-2020-core-update-almost-done-rolling-out-327669",
+      "publisher": "Search Engine Land",
+      "title": "Google January 2020 core update almost done rolling out",
+      "type": "news",
+      "published": "2020-01-16",
+      "accessed": "2026-10-09"
+    },
+    {
+      "url": "https://www.seroundtable.com/google-january-2020-core-update-28832.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Google January 2020 Core Update Is Live & It Feels Big",
+      "type": "news",
+      "published": null,
+      "accessed": "2026-10-08"
+    }
+  ],
+  "status_incident": {
+    "provider": "google_search_status",
+    "id": "83SMkJB19GPof44zYoXQ",
+    "url": "https://status.search.google.com/incidents/83SMkJB19GPof44zYoXQ"
+  },
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-09"
+  }
+}

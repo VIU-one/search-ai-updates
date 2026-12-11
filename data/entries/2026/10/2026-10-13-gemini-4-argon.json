@@ -1,0 +1,85 @@
+{
+  "id": "2026-10-13-gemini-4-argon",
+  "kind": "official_update",
+  "engines": [
+    "gemini",
+    "google"
+  ],
+  "confirmation": "official",
+  "name": "Gemini 4 Argon in the Gemini app and AI Mode",
+  "summary": {
+    "en": "Google released Gemini 4 Argon, the first model of the Gemini 4 generation and its flagship for complex tasks, on October 13, 2026. It rolled out globally to Google AI Pro and Ultra subscribers in the Gemini app and in AI Mode in Search. Google did not say that it became a default model.",
+    "de": "Google veröffentlichte am 13. Oktober 2026 Gemini 4 Argon, das erste Modell der Gemini-4-Generation und sein Flaggschiff für komplexe Aufgaben. Es wurde weltweit für Abonnenten von Google AI Pro und Ultra in der Gemini App und im AI Mode der Suche ausgerollt. Dass es zum Standardmodell wurde, sagte Google nicht."
+  },
+  "update_types": [
+    "model_release",
+    "ai_search"
+  ],
+  "start": "2026-10-13",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "ai_answers",
+      "ai_mode"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": null,
+    "confidence": "low",
+    "basis": "editorial",
+    "notes": {
+      "en": "Subscriber-only model; no public data on changed answers or citations, so no score.",
+      "de": "Modell nur für Abonnenten; keine öffentlichen Daten zu veränderten Antworten oder Quellenangaben, daher kein Score."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-argon/",
+      "publisher": "The Keyword (Google blog)",
+      "title": "Gemini 4 Argon: Built to solve your hardest problems",
+      "type": "official",
+      "published": "2026-10-13",
+      "accessed": "2026-12-08",
+      "quote": "Try it starting today in the Gemini app and AI Mode in Search if you're a Google AI Ultra or Pro subscriber."
+    },
+    {
+      "url": "https://gemini.google/release-notes/",
+      "publisher": "Gemini Apps release notes",
+      "title": "Gemini 4 Argon (release note of 2026.10.13)",
+      "type": "official",
+      "published": "2026-10-13",
+      "accessed": "2026-12-08"
+    },
+    {
+      "url": "https://www.seroundtable.com/google-ai-mode-gemini-4-argon-42289.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Gemini 4 Argon In Google Search Via AI Mode",
+      "type": "news",
+      "published": "2026-10-13",
+      "accessed": "2026-12-08"
+    }
+  ],
+  "related": [
+    "2026-11-12-gemini-4-hydrogen-search"
+  ],
+  "tags": [
+    "gemini-4",
+    "ai-mode"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-12-08"
+  },
+  "meta": {
+    "created": "2026-12-08",
+    "updated": "2026-12-08"
+  }
+}

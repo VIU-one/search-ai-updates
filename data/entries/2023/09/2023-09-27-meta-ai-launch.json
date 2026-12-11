@@ -1,0 +1,68 @@
+{
+  "id": "2023-09-27-meta-ai-launch",
+  "kind": "official_update",
+  "engines": [
+    "meta_ai"
+  ],
+  "confirmation": "official",
+  "name": "Meta AI assistant launch (US beta)",
+  "summary": {
+    "en": "Meta introduced the Meta AI assistant in WhatsApp, Messenger and Instagram as a US-only beta, built on Llama 2. Meta said the assistant got real-time information through a search partnership with Bing.",
+    "de": "Meta stellte den Assistenten Meta AI in WhatsApp, Messenger und Instagram als reine US-Beta auf Basis von Llama 2 vor. Laut Meta bezog der Assistent aktuelle Informationen über eine Suchpartnerschaft mit Bing."
+  },
+  "update_types": [
+    "product_launch",
+    "retrieval_source"
+  ],
+  "start": "2023-09-27",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "ai_answers"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": [
+      "en"
+    ],
+    "regions": [
+      "US"
+    ]
+  },
+  "impact": {
+    "score": 0,
+    "confidence": "medium",
+    "basis": "editorial",
+    "notes": {
+      "en": "Small US beta; answers rarely linked out, so no measurable referral traffic.",
+      "de": "Kleine US-Beta; Antworten verlinkten selten nach außen, daher kein messbarer Referral-Traffic."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://about.fb.com/news/2023/09/introducing-ai-powered-assistants-characters-and-creative-tools/",
+      "publisher": "Meta Newsroom",
+      "title": "Introducing New AI Experiences Across Our Family of Apps and Devices",
+      "type": "official",
+      "published": "2023-09-27",
+      "accessed": "2026-10-08",
+      "quote": "Meta AI has access to real-time information through our search partnership with Bing"
+    }
+  ],
+  "tags": [
+    "bing",
+    "launch"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

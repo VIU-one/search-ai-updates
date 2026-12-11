@@ -1,0 +1,78 @@
+{
+  "id": "2026-08-14-gemini-3-7-flash-ai-mode",
+  "kind": "official_update",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "official",
+  "name": "Gemini 3.7 Flash selectable in AI Mode",
+  "summary": {
+    "en": "A day after the model's release, Google added Gemini 3.7 Flash to AI Mode as a selectable model for Google AI Pro and Ultra subscribers worldwide, in English. It was not made the default. On 2 September 2026 Google followed with Gemini 3.8 Flash for the same subscribers.",
+    "de": "Einen Tag nach dem Release des Modells fügte Google Gemini 3.7 Flash als auswählbares Modell in AI Mode für Google-AI-Pro- und Ultra-Abonnenten weltweit hinzu, auf Englisch. Es wurde nicht zum Standardmodell. Am 2. September 2026 folgte Gemini 3.8 Flash für dieselben Abonnenten."
+  },
+  "update_types": [
+    "ai_search",
+    "model_release"
+  ],
+  "start": "2026-08-14",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "ai_mode"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": [
+      "en"
+    ],
+    "regions": "global"
+  },
+  "impact": {
+    "score": null,
+    "confidence": "low",
+    "basis": "editorial",
+    "notes": {
+      "en": "Opt-in model for paying subscribers only; the default AI Mode answers were unchanged.",
+      "de": "Optional wählbares Modell nur für zahlende Abonnenten; die Standard-Antworten in AI Mode blieben unverändert."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://searchenginejournal.com/google-brings-gemini-3-7-flash-to-ai-mode-in-search/585923",
+      "publisher": "Search Engine Journal",
+      "title": "Google Brings Gemini 3.7 Flash To AI Mode In Search",
+      "type": "operator_rep",
+      "published": "2026-08-14",
+      "accessed": "2026-10-08",
+      "quote": "The model is \"better at following instructions + understanding your intent, so you get even more helpful responses.\" (Robby Stein, Google)"
+    },
+    {
+      "url": "https://www.seroundtable.com/google-search-ai-mode-gemini-38-42009.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Google Search Using Gemini 3.8 Flash In AI Mode",
+      "type": "news",
+      "published": "2026-09-02",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "related": [
+    "2026-05-19-gemini-3-5-flash-default",
+    "2026-09-03-ai-mode-missing-citations"
+  ],
+  "tags": [
+    "ai-mode",
+    "gemini"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

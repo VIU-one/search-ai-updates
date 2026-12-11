@@ -1,0 +1,60 @@
+{
+  "id": "2009-07-27-bing-ranking-update",
+  "kind": "observation",
+  "engines": [
+    "bing"
+  ],
+  "confirmation": "unconfirmed",
+  "name": "Bing ranking update (July 2009)",
+  "summary": {
+    "en": "Webmasters in several forums reported sharp ranking shifts in Bing, with some sites gaining and others losing strong positions, about two months after Bing's launch. Microsoft did not comment.",
+    "de": "Webmaster in mehreren Foren berichteten etwa zwei Monate nach dem Bing-Start von deutlichen Ranking-Verschiebungen: Manche Websites stiegen, andere verloren starke Positionen. Microsoft äußerte sich nicht."
+  },
+  "update_types": [
+    "core"
+  ],
+  "start": "2009-07-27",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 1,
+    "confidence": "low",
+    "basis": "ranking_volatility",
+    "notes": {
+      "en": "Forum reports only, no tracker data; early Bing index was still volatile.",
+      "de": "Nur Forenberichte, keine Tracker-Daten; der frühe Bing-Index war noch volatil."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.seroundtable.com/archives/020456.html",
+      "publisher": "Search Engine Roundtable",
+      "type": "news",
+      "published": "2009-07-27",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "tags": [
+    "bing-ranking"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

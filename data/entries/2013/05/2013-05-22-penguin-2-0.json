@@ -1,0 +1,78 @@
+{
+  "id": "2013-05-22-penguin-2-0",
+  "kind": "official_update",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "official",
+  "name": "Penguin 2.0",
+  "aka": [
+    "Penguin 4"
+  ],
+  "summary": {
+    "en": "Next generation of the Penguin webspam algorithm, rolled out on 22 May 2013 for English and other languages. Matt Cutts said it was an updated algorithm rather than a data refresh, affected about 2.3% of English-US queries noticeably and hit more heavily spammed languages harder.",
+    "de": "Nächste Generation des Penguin-Webspam-Algorithmus, am 22. Mai 2013 für Englisch und weitere Sprachen ausgerollt. Laut Matt Cutts handelte es sich um einen überarbeiteten Algorithmus statt eines Daten-Refreshs; spürbar betroffen waren etwa 2,3 % der englischsprachigen US-Suchanfragen, stärker verspammte Sprachen stärker."
+  },
+  "update_types": [
+    "webspam_links",
+    "link_spam"
+  ],
+  "systems": [
+    "penguin"
+  ],
+  "start": "2013-05-22",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global",
+    "share_of_queries": "~2.3% of English-US queries"
+  },
+  "impact": {
+    "score": 4,
+    "confidence": "medium",
+    "basis": "ranking_volatility",
+    "notes": {
+      "en": "Second-generation Penguin looked deeper into sites' link profiles and caused widespread losses for link-reliant sites.",
+      "de": "Die zweite Penguin-Generation prüfte Linkprofile gründlicher und führte zu breiten Verlusten bei linkabhängigen Websites."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.mattcutts.com/blog/penguin-2-0-rolled-out-today/",
+      "publisher": "Matt Cutts (Google), mattcutts.com",
+      "title": "Penguin 2.0 rolled out today",
+      "type": "operator_rep",
+      "published": "2013-05-22",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://searchengineland.com/penguin-4-with-penguin-2-0-generation-spam-fighting-is-now-live-160544",
+      "publisher": "Search Engine Land",
+      "title": "Penguin 4, With Penguin 2.0 Generation Spam-Fighting, Is Now Live",
+      "type": "news",
+      "published": "2013-05-22",
+      "accessed": "2026-10-09"
+    }
+  ],
+  "related": [
+    "2012-04-24-penguin",
+    "2013-10-04-penguin-2-1"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-09"
+  }
+}

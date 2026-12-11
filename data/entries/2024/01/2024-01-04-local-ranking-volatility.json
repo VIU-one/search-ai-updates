@@ -1,0 +1,77 @@
+{
+  "id": "2024-01-04-local-ranking-volatility",
+  "kind": "unconfirmed_update",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "unconfirmed",
+  "name": "Unconfirmed local ranking update (January 2024)",
+  "summary": {
+    "en": "On 4 January 2024 BrightLocal's Local RankFlux tracker showed an unusually high reading and local SEOs reported ranking shifts in the local pack, with a second flux spike on 9 January. Google did not confirm a local update; the 'openness' change confirmed weeks earlier was discussed as a possible factor.",
+    "de": "Am 4. Januar 2024 zeigte der Tracker Local RankFlux von BrightLocal einen ungewöhnlich hohen Wert, und Local-SEOs meldeten Verschiebungen im Local Pack, mit einem zweiten Ausschlag am 9. Januar. Google bestätigte kein lokales Update; die wenige Wochen zuvor bestätigte 'Openness'-Änderung wurde als möglicher Faktor diskutiert."
+  },
+  "update_types": [
+    "local"
+  ],
+  "start": "2024-01-04",
+  "end": "2024-01-09",
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "local_maps"
+    ],
+    "verticals": [
+      "local_business"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 2,
+    "confidence": "medium",
+    "basis": "ranking_volatility",
+    "notes": {
+      "en": "A record reading on the main local tracker plus practitioner reports; no change visible in organic web trackers.",
+      "de": "Ein Rekordwert beim wichtigsten Local-Tracker plus Praxisberichte; keine Veränderung bei organischen Web-Trackern."
+    },
+    "affected_verticals": [
+      "local_business"
+    ],
+    "tracker_readings": [
+      {
+        "tracker": "BrightLocal Local RankFlux",
+        "date": "2024-01-04",
+        "value": 5.92,
+        "scale": "0-10",
+        "source_url": "https://www.seroundtable.com/google-local-ranking-algorithm-update-jan4-36671.html"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.seroundtable.com/google-local-ranking-algorithm-update-jan4-36671.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Google Local Ranking Algorithm Update On January 4th (Unconfirmed)",
+      "type": "news",
+      "published": "2024-01-08",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "related": [
+    "2023-11-01-local-openness-signal"
+  ],
+  "tags": [
+    "local",
+    "brightlocal"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

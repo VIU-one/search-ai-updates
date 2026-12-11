@@ -1,0 +1,74 @@
+{
+  "id": "2015-11-02-app-install-interstitials",
+  "kind": "official_update",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "official",
+  "name": "Demotion of pages with app install interstitials",
+  "aka": [
+    "App install interstitial penalty"
+  ],
+  "summary": {
+    "en": "Pages that show an app install interstitial hiding much of the content after a click from mobile search stopped being considered mobile-friendly. Google announced the change on 1 September 2015 and it took effect in early November, affecting mobile rankings.",
+    "de": "Seiten, die nach einem Klick aus der mobilen Suche ein App-Installations-Interstitial zeigen, das einen Großteil des Inhalts verdeckt, galten nicht mehr als mobilfreundlich. Google kündigte das am 1. September 2015 an; Anfang November trat es mit Wirkung auf die mobilen Rankings in Kraft."
+  },
+  "update_types": [
+    "mobile",
+    "page_experience"
+  ],
+  "start": "2015-11-02",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 1,
+    "confidence": "medium",
+    "basis": "editorial",
+    "notes": {
+      "en": "Affected only sites using full-page app install prompts; Google later broadened the approach with the 2017 intrusive interstitials update.",
+      "de": "Betraf nur Sites mit ganzseitigen App-Installationsaufforderungen; 2017 weitete Google den Ansatz mit dem Interstitial-Update aus."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://developers.google.com/search/blog/2015/09/mobile-friendly-web-pages-using-app",
+      "publisher": "Google Search Central Blog",
+      "title": "Mobile-friendly web pages using app banners",
+      "type": "official",
+      "published": "2015-09-01",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://www.seroundtable.com/google-app-install-interstitial-penalty-21131.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Google: The App Install Interstitial Penalty Is Now Live",
+      "type": "news",
+      "published": "2015-11-03",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "related": [
+    "2015-04-21-mobile-friendly-update",
+    "2017-01-10-mobile-intrusive-interstitials"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

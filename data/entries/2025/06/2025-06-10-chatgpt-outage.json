@@ -1,0 +1,76 @@
+{
+  "id": "2025-06-10-chatgpt-outage",
+  "kind": "official_incident",
+  "engines": [
+    "chatgpt"
+  ],
+  "confirmation": "official",
+  "name": "ChatGPT, API and Sora elevated error rates (June 10, 2025)",
+  "summary": {
+    "en": "OpenAI reported elevated error rates and latency across ChatGPT, the API and Sora on June 10, 2025. The incident lasted from early morning until late evening UTC; ChatGPT conversations, search, voice mode and other features were affected.",
+    "de": "OpenAI meldete am 10. Juni 2025 erhöhte Fehlerraten und Latenzen bei ChatGPT, API und Sora. Der Vorfall dauerte vom frühen Morgen bis zum späten Abend (UTC); betroffen waren u. a. Unterhaltungen, Suche und Voice Mode in ChatGPT."
+  },
+  "update_types": [
+    "serving"
+  ],
+  "start": "2025-06-10",
+  "end": "2025-06-10",
+  "start_time": "2025-06-10T06:36:00Z",
+  "end_time": "2025-06-10T22:00:00Z",
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "ai_answers"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 3,
+    "confidence": "medium",
+    "basis": "availability",
+    "notes": {
+      "en": "Partial but global outage lasting roughly 15 hours, one of the longest ChatGPT disruptions.",
+      "de": "Teilweiser, aber globaler Ausfall über rund 15 Stunden, eine der längsten ChatGPT-Störungen."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://status.openai.com/incidents/01JXCAW3K3JAE0EP56AEZ7CBG3",
+      "publisher": "OpenAI Status",
+      "title": "Elevated error rates",
+      "type": "official",
+      "published": "2025-06-10",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://community.openai.com/t/elevated-error-rates-for-apis-chatgpt-and-sora-june-10th-2025/1283836",
+      "publisher": "OpenAI Developer Community",
+      "title": "Elevated error rates for APIs, ChatGPT and Sora - June 10th, 2025",
+      "type": "community",
+      "published": "2025-06-10",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "status_incident": {
+    "provider": "openai_status",
+    "id": "01JXCAW3K3JAE0EP56AEZ7CBG3",
+    "url": "https://status.openai.com/incidents/01JXCAW3K3JAE0EP56AEZ7CBG3"
+  },
+  "tags": [
+    "outage"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "id": "2025-02-27-chatgpt-gpt-4-5-preview",
+  "kind": "official_update",
+  "engines": [
+    "chatgpt"
+  ],
+  "confirmation": "official",
+  "name": "GPT-4.5 research preview in ChatGPT",
+  "summary": {
+    "en": "OpenAI released GPT-4.5 as a research preview, first for ChatGPT Pro and the following week for Plus and Team users. It was an optional model in the picker, not the default.",
+    "de": "OpenAI veröffentlichte GPT-4.5 als Research Preview, zunächst für ChatGPT Pro und in der Folgewoche für Plus- und Team-Nutzer. Es war ein optional wählbares Modell, nicht der Standard."
+  },
+  "update_types": [
+    "model_release"
+  ],
+  "start": "2025-02-27",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "ai_answers"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 0,
+    "confidence": "medium",
+    "basis": "editorial",
+    "notes": {
+      "en": "Opt-in model for paying users only; no measurable effect on visibility or referrals.",
+      "de": "Optional wählbares Modell nur für zahlende Nutzer; kein messbarer Effekt auf Sichtbarkeit oder Referrals."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://openai.com/index/introducing-gpt-4-5/",
+      "publisher": "OpenAI",
+      "title": "Introducing GPT-4.5",
+      "type": "official",
+      "published": "2025-02-27",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "tags": [
+    "gpt-4-5"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "id": "2025-07-19-post-core-volatility",
+  "kind": "unconfirmed_update",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "unconfirmed",
+  "name": "Extended ranking volatility after the June 2025 core update (July–August 2025)",
+  "summary": {
+    "en": "Two days after the June 2025 core update completed on 17 July, volatility jumped again (19 July) and stayed elevated for weeks, with further peaks around 24–27 July, 1 August, 6 August and 10 August 2025. Some observers reported reversals of core update movements. Google did not confirm a further update.",
+    "de": "Zwei Tage nach Abschluss des June 2025 Core Updates am 17. Juli stieg die Volatilität erneut (19. Juli) und blieb wochenlang erhöht, mit weiteren Spitzen um den 24.–27. Juli, 1. August, 6. August und 10. August 2025. Einige Beobachter berichteten von Rückdrehungen der Core-Update-Bewegungen. Google bestätigte kein weiteres Update."
+  },
+  "update_types": [
+    "other"
+  ],
+  "start": "2025-07-19",
+  "end": "2025-08-11",
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 3,
+    "confidence": "medium",
+    "basis": "ranking_volatility",
+    "notes": {
+      "en": "Trackers stayed heated for more than three weeks after an official rollout ended; scored 3 for duration.",
+      "de": "Die Tracker blieben nach dem Ende eines offiziellen Rollouts über drei Wochen erhöht; Score 3 wegen der Dauer."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.seroundtable.com/google-search-ranking-volatility-heated-39794.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Google Search Ranking Volatility Very Heated Days After Core Update Completed",
+      "type": "news",
+      "published": "2025-07-20",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://www.seroundtable.com/google-search-ranking-volatility-heated-weekend-39834.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Google Search Ranking Volatility Was Heated This Weekend - Reversals?",
+      "type": "news",
+      "published": "2025-07-28",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://www.seroundtable.com/google-search-ranking-volatility-shakes-up-39916.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Google Search Ranking Volatility Shakes Up",
+      "type": "news",
+      "published": "2025-08-11",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "related": [
+    "2025-06-30-june-2025-core-update"
+  ],
+  "tags": [
+    "reversals",
+    "seroundtable"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

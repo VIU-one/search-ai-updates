@@ -1,0 +1,75 @@
+{
+  "id": "2022-02-01-performance-logging-issue",
+  "kind": "reporting_issue",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "official",
+  "name": "Search Console: Search, Discover and News logging issue (February 2022)",
+  "summary": {
+    "en": "A logging issue affected performance data for Search, Discover and Google News from February 1 to 3, 2022, so reports can show discrepancies for these days. Rankings and user behaviour were not affected.",
+    "de": "Ein Logging-Problem betraf vom 1. bis 3. Februar 2022 die Leistungsdaten für Suche, Discover und Google News; die Berichte können für diese Tage Abweichungen zeigen. Rankings und Nutzerverhalten waren nicht betroffen."
+  },
+  "update_types": [
+    "search_console"
+  ],
+  "start": "2022-02-01",
+  "end": "2022-02-03",
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "search_console",
+      "web_search",
+      "discover",
+      "news"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 2,
+    "confidence": "high",
+    "basis": "reporting_only",
+    "notes": {
+      "en": "Affects reporting, not rankings. Causes a noticeable dip or jump in Search Console performance charts for many affected properties.",
+      "de": "Betrifft das Reporting, nicht die Rankings. Führt bei vielen betroffenen Properties zu einer deutlichen Delle oder einem Sprung in den Leistungsdiagrammen der Search Console."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://support.google.com/webmasters/answer/6211453?hl=en",
+      "publisher": "Google Search Console Help",
+      "title": "Data anomalies in Search Console",
+      "type": "official",
+      "published": null,
+      "accessed": "2026-10-08",
+      "archive_url": "https://web.archive.org/web/20240602010539/https://support.google.com/webmasters/answer/6211453?hl=en"
+    },
+    {
+      "url": "https://searchengineland.com/google-search-console-performance-reports-data-issue-may-impact-analytics-380041",
+      "publisher": "Search Engine Land",
+      "title": "Google Search Console performance reports data issue may impact analytics",
+      "type": "news",
+      "published": "2022-02-07",
+      "accessed": "2026-10-09"
+    }
+  ],
+  "tags": [
+    "performance-report",
+    "logging-error",
+    "data-anomaly"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-09"
+  }
+}

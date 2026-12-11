@@ -1,0 +1,79 @@
+{
+  "id": "2024-04-18-meta-ai-llama-3-web",
+  "kind": "official_update",
+  "engines": [
+    "meta_ai"
+  ],
+  "confirmation": "official",
+  "name": "Meta AI with Llama 3, meta.ai website and search bars",
+  "summary": {
+    "en": "Meta relaunched Meta AI on Llama 3, put it into the search bars of Facebook, Instagram, WhatsApp and Messenger, launched the meta.ai website and expanded English availability to more than a dozen countries outside the US. Meta AI could pull real-time information from the web.",
+    "de": "Meta stellte Meta AI auf Llama 3 um, integrierte den Assistenten in die Suchleisten von Facebook, Instagram, WhatsApp und Messenger, startete die Website meta.ai und weitete die englischsprachige Verfügbarkeit auf mehr als ein Dutzend Länder außerhalb der USA aus. Meta AI konnte aktuelle Informationen aus dem Web abrufen."
+  },
+  "update_types": [
+    "model_release",
+    "product_launch"
+  ],
+  "start": "2024-04-18",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "ai_answers"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": [
+      "en"
+    ],
+    "regions": [
+      "US",
+      "AU",
+      "CA",
+      "NZ",
+      "SG",
+      "ZA",
+      "NG",
+      "PK",
+      "GH",
+      "JM",
+      "MW",
+      "UG",
+      "ZM",
+      "ZW"
+    ]
+  },
+  "impact": {
+    "score": 1,
+    "confidence": "low",
+    "basis": "editorial",
+    "notes": {
+      "en": "Large reach through app search bars, but few outbound links; no EU availability yet.",
+      "de": "Große Reichweite über die Suchleisten der Apps, aber wenige ausgehende Links; noch keine Verfügbarkeit in der EU."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://about.fb.com/news/2024/04/meta-ai-assistant-built-with-llama-3/",
+      "publisher": "Meta Newsroom",
+      "title": "Meet Your New Assistant: Meta AI, Built With Llama 3",
+      "type": "official",
+      "published": "2024-04-18",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "tags": [
+    "llama-3"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

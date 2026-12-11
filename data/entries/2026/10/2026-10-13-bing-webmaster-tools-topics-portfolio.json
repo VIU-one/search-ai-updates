@@ -1,0 +1,66 @@
+{
+  "id": "2026-10-13-bing-webmaster-tools-topics-portfolio",
+  "kind": "official_update",
+  "engines": [
+    "bing"
+  ],
+  "confirmation": "official",
+  "name": "Topics Portfolio (beta) in Bing Webmaster Tools AI Performance",
+  "summary": {
+    "en": "Bing Webmaster Tools added Topics Portfolio as a beta feature in the AI Performance report. It groups the grounding queries for which a site is cited into AI-generated topics and shows topic size, the number of cited sites, queries and top opportunity queries, with citation volumes given as ranges. It appears only for sites with sufficient data.",
+    "de": "Die Bing Webmaster Tools haben im Bericht „AI Performance“ die Beta-Funktion „Topics Portfolio“ ergänzt. Sie fasst die Grounding-Suchanfragen, bei denen eine Website zitiert wird, zu KI-generierten Themen zusammen und zeigt Themengröße, Zahl der zitierten Websites, Suchanfragen und „Top Opportunity Queries“; Zitationsvolumen werden als Spannen angegeben. Sie erscheint nur für Websites mit ausreichend Daten."
+  },
+  "update_types": [
+    "webmaster_tools",
+    "citation_behavior"
+  ],
+  "start": "2026-10-13",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "rolling_out",
+  "scope": {
+    "surfaces": [
+      "webmaster_tools"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all"
+  },
+  "impact": {
+    "score": 0,
+    "confidence": "high",
+    "basis": "reporting_only",
+    "notes": {
+      "en": "Reporting feature without effect on rankings or citations.",
+      "de": "Reporting-Funktion ohne Auswirkung auf Rankings oder Zitationen."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://blogs.bing.com/webmaster/2026/10/introducing-topics-portfolio-beta-in-ai-performance/",
+      "publisher": "Bing Webmaster Blog",
+      "title": "Introducing Topics Portfolio (Beta) in AI Performance",
+      "type": "official",
+      "published": "2026-10-13",
+      "accessed": "2026-12-08",
+      "quote": "a new beta feature inside the AI Performance report in Bing Webmaster Tools."
+    }
+  ],
+  "related": [
+    "2026-06-16-bing-webmaster-tools-ai-intents-topics"
+  ],
+  "tags": [
+    "bing-webmaster-tools",
+    "ai-citations"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-12-08"
+  },
+  "meta": {
+    "created": "2026-12-08",
+    "updated": "2026-12-08"
+  }
+}

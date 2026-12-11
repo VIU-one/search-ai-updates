@@ -1,0 +1,89 @@
+{
+  "id": "2012-09-28-emd-update",
+  "kind": "official_update",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "official",
+  "name": "Exact-match domain (EMD) update",
+  "aka": [
+    "EMD update"
+  ],
+  "summary": {
+    "en": "Algorithm change that reduces the rankings of low-quality sites whose main asset is a domain name exactly matching a search query. Matt Cutts announced it on Twitter, said it affected 0.6% of English-US queries noticeably and was unrelated to Panda and Penguin.",
+    "de": "Algorithmus-Änderung, die minderwertige Websites abwertet, deren Hauptvorteil ein exakt zur Suchanfrage passender Domainname ist. Matt Cutts kündigte sie auf Twitter an; spürbar betroffen waren laut ihm 0,6 % der englischsprachigen US-Suchanfragen, ohne Zusammenhang mit Panda oder Penguin."
+  },
+  "update_types": [
+    "spam",
+    "content_quality"
+  ],
+  "systems": [
+    "exact-match-domain"
+  ],
+  "start": "2012-09-28",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": [
+      "en"
+    ],
+    "regions": [
+      "US"
+    ],
+    "share_of_queries": "0.6% of English-US queries"
+  },
+  "impact": {
+    "score": 2,
+    "confidence": "low",
+    "basis": "ranking_volatility",
+    "notes": {
+      "en": "Small share by Google's figure, but concentrated in niches with many keyword domains; it overlapped with a Panda refresh, which made attribution hard.",
+      "de": "Laut Google kleiner Anteil, aber konzentriert auf Nischen mit vielen Keyword-Domains; zeitgleich lief ein Panda-Refresh, was die Zuordnung erschwerte."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://twitter.com/mattcutts/status/251789327691042816",
+      "publisher": "Matt Cutts (Google) on Twitter",
+      "type": "operator_rep",
+      "published": "2012-09-28",
+      "accessed": "2026-10-08",
+      "quote": "New exact-match domain (EMD) algo affects 0.6% of English-US queries to a noticeable degree. Unrelated to Panda/Penguin."
+    },
+    {
+      "url": "https://developers.google.com/search/docs/appearance/ranking-systems-guide",
+      "publisher": "Google Search Central",
+      "title": "A guide to Google Search ranking systems",
+      "type": "official",
+      "published": null,
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://www.seroundtable.com/google-emd-update-15776.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Google EMD Update: Exact Match Domains No Longer Rank As Well",
+      "type": "news",
+      "published": "2012-09-29",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "related": [
+    "2012-09-27-panda-20"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

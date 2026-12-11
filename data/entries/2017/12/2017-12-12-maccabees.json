@@ -1,0 +1,92 @@
+{
+  "id": "2017-12-12-maccabees",
+  "kind": "official_update",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "confirmed_later",
+  "name": "Mid-December 2017 updates (\"Maccabees\")",
+  "aka": [
+    "Maccabees",
+    "Maccabees update"
+  ],
+  "summary": {
+    "en": "From about 12 December 2017 forums and many trackers showed strong ranking changes; Barry Schwartz named it \"Maccabees\". Google confirmed that it had released several minor improvements to relevancy during that period rather than one big update. Analyses found many affected sites targeted numerous keyword permutations with near-duplicate pages.",
+    "de": "Ab etwa 12. Dezember 2017 zeigten Foren und viele Tracker starke Ranking-Änderungen; Barry Schwartz taufte sie „Maccabees“. Google bestätigte, in diesem Zeitraum mehrere kleinere Relevanz-Verbesserungen statt eines großen Updates veröffentlicht zu haben. Analysen zufolge zielten viele betroffene Sites mit fast identischen Seiten auf zahlreiche Keyword-Varianten."
+  },
+  "update_types": [
+    "core",
+    "content_quality"
+  ],
+  "start": "2017-12-12",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 3,
+    "confidence": "medium",
+    "basis": "ranking_volatility",
+    "affected_verticals": [
+      "ecommerce",
+      "affiliate"
+    ],
+    "notes": {
+      "en": "Strong tracker and forum signals in an unusual pre-holiday period, with heavy losses for some e-commerce, affiliate and celebrity sites.",
+      "de": "Starke Tracker- und Forensignale in der ungewöhnlichen Zeit vor den Feiertagen, mit hohen Verlusten für manche E-Commerce-, Affiliate- und Promi-Sites."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://searchengineland.com/google-confirms-mid-december-search-ranking-algorithm-update-288682",
+      "publisher": "Google (statement to Search Engine Land)",
+      "title": "Google confirms mid-December search ranking algorithm updates",
+      "type": "operator_rep",
+      "published": "2017-12-20",
+      "accessed": "2026-10-09",
+      "quote": "we released several minor improvements during this timeframe, part of our regular and routine efforts to improve relevancy"
+    },
+    {
+      "url": "https://twitter.com/dannysullivan/status/943612494928535552",
+      "publisher": "Danny Sullivan, Google (X)",
+      "title": "Danny Sullivan on the mid-December changes",
+      "type": "operator_rep",
+      "published": "2017-12-20",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://www.seroundtable.com/google-hanukkah-update-24928.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Google Search Ranking Algorithm Update: The Maccabees Update",
+      "type": "news",
+      "published": "2017-12-15",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://www.seroundtable.com/google-maccabees-update-analysis-24951.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Google Maccabees Update Analysis: Sites Targeting Many Keyword Permutations",
+      "type": "news",
+      "published": "2017-12-20",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-09"
+  }
+}

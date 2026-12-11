@@ -1,0 +1,73 @@
+{
+  "id": "2025-08-07-chatgpt-gpt-5-default",
+  "kind": "official_update",
+  "engines": [
+    "chatgpt"
+  ],
+  "confirmation": "official",
+  "name": "GPT-5 in ChatGPT",
+  "summary": {
+    "en": "OpenAI launched GPT-5 as the new default for all logged-in ChatGPT users, including free users. It replaced the previous model lineup (GPT-4o, o3 and others) with a single system that routes automatically between a fast model and a reasoning model.",
+    "de": "OpenAI führte GPT-5 als neues Standardmodell für alle eingeloggten ChatGPT-Nutzer ein, auch in der Gratis-Version. Es ersetzte die bisherige Modellauswahl (GPT-4o, o3 u. a.) durch ein System, das automatisch zwischen einem schnellen und einem Reasoning-Modell wechselt."
+  },
+  "update_types": [
+    "model_release"
+  ],
+  "start": "2025-08-07",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "ai_answers"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 3,
+    "confidence": "low",
+    "basis": "editorial",
+    "notes": {
+      "en": "Replaced the default model for hundreds of millions of users at once; SEOs reported changed search and citation patterns in the weeks after, though without a clear consensus measurement.",
+      "de": "Ersetzte das Standardmodell für Hunderte Millionen Nutzer auf einmal; SEOs berichteten in den Wochen danach von veränderten Such- und Zitiermustern, allerdings ohne eindeutige übereinstimmende Messung."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://openai.com/index/introducing-gpt-5/",
+      "publisher": "OpenAI",
+      "title": "Introducing GPT-5",
+      "type": "official",
+      "published": "2025-08-07",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+      "publisher": "OpenAI Help Center",
+      "title": "ChatGPT release notes: GPT-5",
+      "type": "official",
+      "published": "2025-08-07",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "related": [
+    "2025-07-21-chatgpt-referral-traffic-decline"
+  ],
+  "tags": [
+    "gpt-5",
+    "default-model"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

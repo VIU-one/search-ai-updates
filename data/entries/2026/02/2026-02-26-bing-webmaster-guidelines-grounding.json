@@ -1,0 +1,75 @@
+{
+  "id": "2026-02-26-bing-webmaster-guidelines-grounding",
+  "kind": "announcement",
+  "engines": [
+    "bing"
+  ],
+  "confirmation": "official",
+  "name": "Bing Webmaster Guidelines updated for Copilot and grounding",
+  "summary": {
+    "en": "Microsoft refreshed the Bing Webmaster Guidelines page. The introduction now covers how content is used in Copilot and grounding API results, and non-compliance can reduce eligibility for grounding experiences in addition to lower search visibility or delisting; most other wording changed only slightly.",
+    "de": "Microsoft überarbeitete die Seite der Bing Webmaster Guidelines. Die Einleitung behandelt nun auch die Nutzung von Inhalten in Copilot und in Grounding-API-Ergebnissen; Verstöße können neben geringerer Sichtbarkeit oder Auslistung nun auch die Eignung für Grounding-Erlebnisse verringern. Der übrige Text änderte sich nur leicht."
+  },
+  "update_types": [
+    "content_quality",
+    "citation_behavior"
+  ],
+  "start": "2026-02-26",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "web_search",
+      "ai_answers"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 0,
+    "confidence": "low",
+    "basis": "editorial",
+    "notes": {
+      "en": "Documentation change that formally ties guideline compliance to AI grounding eligibility.",
+      "de": "Dokumentationsänderung, die die Einhaltung der Richtlinien formal mit der Eignung für KI-Grounding verknüpft."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.bing.com/webmasters/help/webmaster-guidelines-30fba23a",
+      "publisher": "Bing Webmaster Tools",
+      "title": "Bing Webmaster Guidelines",
+      "type": "official",
+      "published": null,
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://www.seroundtable.com/bing-webmaster-guidelines-updated-41002.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Microsoft Updates Bing Webmaster Guidelines (A Bit)",
+      "type": "news",
+      "published": "2026-02-26",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "related": [
+    "2020-06-30-bing-webmaster-guidelines-update"
+  ],
+  "tags": [
+    "guidelines",
+    "grounding"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

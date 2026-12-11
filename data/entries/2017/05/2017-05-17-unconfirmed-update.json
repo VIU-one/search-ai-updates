@@ -1,0 +1,67 @@
+{
+  "id": "2017-05-17-unconfirmed-update",
+  "kind": "unconfirmed_update",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "unconfirmed",
+  "name": "Unconfirmed ranking update (May 2017)",
+  "summary": {
+    "en": "From 17 May 2017 most rank trackers (MozCast, Algoroo, Accuranker, Rank Ranger, SEMrush and others) showed strong volatility. Analysts described it as another quality-focused core update with partial reversals of earlier movements; Google did not confirm it.",
+    "de": "Ab dem 17. Mai 2017 zeigten die meisten Rank-Tracker (MozCast, Algoroo, Accuranker, Rank Ranger, SEMrush u. a.) starke Volatilität. Analysten beschrieben es als weiteres qualitätsorientiertes Core-Update mit teilweiser Umkehr früherer Bewegungen; Google bestätigte es nicht."
+  },
+  "update_types": [
+    "core",
+    "content_quality"
+  ],
+  "start": "2017-05-17",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "unknown",
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 2,
+    "confidence": "medium",
+    "basis": "ranking_volatility",
+    "notes": {
+      "en": "Broad tracker spikes, but comparatively little webmaster chatter at first.",
+      "de": "Breite Tracker-Ausschläge, anfangs aber vergleichsweise wenig Diskussion unter Webmastern."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.seroundtable.com/google-algorithm-update-may-17-23880.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Was There A Google Algorithm Update Starting On Wednesday?",
+      "type": "news",
+      "published": "2017-05-19",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://www.gsqi.com/marketing-blog/may-17-2017-google-algorithm-update/",
+      "publisher": "GSQI (Glenn Gabe)",
+      "title": "The May 17, 2017 Google Algorithm Update",
+      "type": "community",
+      "published": "2017-05-26",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

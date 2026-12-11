@@ -1,0 +1,83 @@
+{
+  "id": "2012-03-23-panda-3-4",
+  "kind": "official_update",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "official",
+  "name": "Panda update 3.4",
+  "aka": [
+    "Panda 3.4",
+    "Panda #12"
+  ],
+  "summary": {
+    "en": "Google announced on Twitter a Panda refresh rolling out on 23 March 2012 that noticeably affected about 1.6% of queries.",
+    "de": "Google kündigte auf Twitter einen ab 23. März 2012 ausgerollten Panda-Refresh an, der etwa 1,6 % der Suchanfragen spürbar betraf."
+  },
+  "update_types": [
+    "content_quality"
+  ],
+  "systems": [
+    "panda"
+  ],
+  "start": "2012-03-23",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "share_of_queries": "~1.6% of queries"
+  },
+  "impact": {
+    "score": 2,
+    "confidence": "low",
+    "basis": "ranking_volatility",
+    "notes": {
+      "en": "Somewhat larger than the preceding data refreshes according to Google's figure.",
+      "de": "Laut Googles Angabe etwas größer als die vorherigen Daten-Refreshes."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://twitter.com/google/status/183312403100995584",
+      "publisher": "Google (@google) on Twitter",
+      "type": "official",
+      "published": "2012-03-23",
+      "accessed": "2026-10-08",
+      "quote": "Panda refresh rolling out now. Only ~1.6% of queries noticeably affected."
+    },
+    {
+      "url": "https://www.seroundtable.com/google-panda-34-14926.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Google Panda 3.4 Update Over Weekend",
+      "type": "news",
+      "published": "2012-03-26",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://searchengineland.com/google-says-panda-update-is-rolling-out-now-116444",
+      "publisher": "Search Engine Land",
+      "title": "Google Says Panda 3.4 Is 'Rolling Out Now'",
+      "type": "news",
+      "published": "2012-03-23",
+      "accessed": "2026-10-09"
+    }
+  ],
+  "related": [
+    "2012-02-27-panda-3-3"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-09"
+  }
+}

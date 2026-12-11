@@ -1,0 +1,62 @@
+{
+  "id": "2021-06-22-brave-search-beta-launch",
+  "kind": "official_update",
+  "engines": [
+    "brave"
+  ],
+  "confirmation": "official",
+  "name": "Brave Search beta launch",
+  "summary": {
+    "en": "Brave launched the public beta of Brave Search, built on its own independent web index (based on the acquired Tailcat project) instead of renting Google or Bing results. Some queries and verticals such as images still used third-party results at launch; Brave introduced an \"independence\" metric to show the share served from its own index.",
+    "de": "Brave startete die öffentliche Beta von Brave Search auf Basis eines eigenen, unabhängigen Webindex (aus dem übernommenen Projekt Tailcat), statt Google- oder Bing-Ergebnisse zu lizenzieren. Einige Anfragen und Bereiche wie die Bildersuche nutzten zum Start noch Drittanbieter-Ergebnisse; Brave führte eine „Independence“-Kennzahl für den Anteil aus dem eigenen Index ein."
+  },
+  "update_types": [
+    "product_launch",
+    "retrieval_source"
+  ],
+  "start": "2021-06-22",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 1,
+    "confidence": "medium",
+    "basis": "editorial",
+    "notes": {
+      "en": "Created a new independent index with its own ranking; traffic share remained small.",
+      "de": "Schuf einen neuen unabhängigen Index mit eigenem Ranking; der Traffic-Anteil blieb gering."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://brave.com/brave-search-beta/",
+      "publisher": "Brave",
+      "title": "Brave Search beta now available in Brave browser, offering users the first independent privacy search/browser alternative to big tech",
+      "type": "official",
+      "published": "2021-06-22",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "tags": [
+    "independent-index"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

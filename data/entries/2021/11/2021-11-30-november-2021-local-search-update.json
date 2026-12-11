@@ -1,0 +1,88 @@
+{
+  "id": "2021-11-30-november-2021-local-search-update",
+  "kind": "official_update",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "confirmed_later",
+  "name": "November 2021 local search update",
+  "aka": [
+    "Vicinity update"
+  ],
+  "summary": {
+    "en": "Google rebalanced the factors it uses to generate local search results between 30 November and 8 December 2021 and only confirmed the update on 16 December. Local SEOs, who called it the 'Vicinity' update, saw proximity weighted more strongly and keyword-stuffed business names lose visibility.",
+    "de": "Google gewichtete zwischen dem 30. November und 8. Dezember 2021 die Faktoren für lokale Suchergebnisse neu und bestätigte das Update erst am 16. Dezember. Local-SEOs, die es „Vicinity“-Update nannten, sahen eine stärkere Gewichtung der Nähe und Sichtbarkeitsverluste für Unternehmensnamen mit eingefügten Keywords."
+  },
+  "update_types": [
+    "local"
+  ],
+  "start": "2021-11-30",
+  "end": "2021-12-08",
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "local_maps"
+    ],
+    "verticals": [
+      "local_business"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 3,
+    "confidence": "medium",
+    "basis": "ranking_volatility",
+    "affected_verticals": [
+      "local_business"
+    ],
+    "notes": {
+      "en": "Described by local SEO tool providers as the biggest local algorithm change since 2016, with many businesses losing local pack visibility.",
+      "de": "Von Local-SEO-Toolanbietern als größte Änderung des lokalen Algorithmus seit 2016 beschrieben; viele Unternehmen verloren Sichtbarkeit in den Local Packs."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://twitter.com/googlesearchc/status/1471546117125029889",
+      "publisher": "Google Search Central (X)",
+      "title": "Google Search Central on the November 2021 local search update",
+      "type": "official",
+      "published": "2021-12-16",
+      "accessed": "2026-10-08",
+      "quote": "Our November 2021 local search update has concluded. It began Nov 30 and ran through Dec 8."
+    },
+    {
+      "url": "https://www.seroundtable.com/google-november-2021-google-local-search-update-confirmed-32610.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Confirmed: Google November 2021 Google Local Search Update",
+      "type": "news",
+      "published": "2021-12-17",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://searchengineland.com/google-also-had-a-local-search-update-from-november-30-through-december-8-377481",
+      "publisher": "Search Engine Land",
+      "title": "Google also had a local search update from November 30 through December 8",
+      "type": "news",
+      "published": "2021-12-16",
+      "accessed": "2026-10-09"
+    }
+  ],
+  "related": [
+    "2021-11-17-november-2021-core-update",
+    "2021-12-01-december-2021-product-reviews-update"
+  ],
+  "tags": [
+    "local"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-09"
+  }
+}

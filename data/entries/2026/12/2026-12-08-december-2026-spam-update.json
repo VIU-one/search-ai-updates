@@ -1,0 +1,103 @@
+{
+  "id": "2026-12-08-december-2026-spam-update",
+  "kind": "official_update",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "official",
+  "name": "December 2026 spam update",
+  "summary": {
+    "en": "The fifth spam update of 2026, released on December 8, 2026 for all languages and regions. Google's dashboard gives a rollout of up to a week, while Google's LinkedIn post spoke of up to two weeks according to Search Engine Roundtable. It was not preannounced and is separate from the December 2026 core update, which had not started at that point.",
+    "de": "Das fünfte Spam Update 2026, veröffentlicht am 8. Dezember 2026 für alle Sprachen und Regionen. Laut Dashboard dauert der Rollout bis zu einer Woche; in Googles LinkedIn-Beitrag war laut Search Engine Roundtable von bis zu zwei Wochen die Rede. Es wurde nicht vorab angekündigt und ist unabhängig vom December 2026 Core Update, das zu diesem Zeitpunkt noch nicht gestartet war."
+  },
+  "update_types": [
+    "spam"
+  ],
+  "systems": [
+    "spambrain"
+  ],
+  "start": "2026-12-08",
+  "start_time": "2026-12-08T08:29:00Z",
+  "end_time": null,
+  "end": null,
+  "rollout_status": "rolling_out",
+  "status_updates": [
+    {
+      "time": "2026-12-08T08:29:34Z",
+      "status": "SERVICE_INFORMATION",
+      "text": "Released the December 2026 spam update <https://developers.google.com/search/docs/appearance/spam-updates>, which applies globally and to all languages. The rollout may take up to a week to complete."
+    }
+  ],
+  "date_precision": "day",
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": null,
+    "confidence": "low",
+    "basis": "editorial",
+    "notes": {
+      "en": "The rollout started on the day this entry was written; there is no reliable impact data yet.",
+      "de": "Der Rollout begann am Tag, an dem dieser Eintrag geschrieben wurde; verlässliche Daten zur Auswirkung gibt es noch nicht."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://status.search.google.com/incidents/heo3hA3QQ3rnMjqxFW5z",
+      "publisher": "Google Search Status Dashboard",
+      "title": "December 2026 spam update",
+      "type": "official",
+      "published": "2026-12-08",
+      "accessed": "2026-12-08"
+    },
+    {
+      "url": "https://www.seroundtable.com/google-december-2026-spam-update-42709.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Google December 2026 Spam Update Is Rolling Out",
+      "type": "news",
+      "published": "2026-12-08",
+      "accessed": "2026-12-08"
+    },
+    {
+      "url": "https://www.searchenginejournal.com/google-announces-december-2026-spam-update/600601/",
+      "publisher": "Search Engine Journal",
+      "title": "Google Announces December 2026 Spam Update",
+      "type": "news",
+      "published": "2026-12-08",
+      "accessed": "2026-12-08"
+    },
+    {
+      "url": "https://www.seo-suedwest.de/11066-google-startet-das-december-2026-spam-update.html",
+      "publisher": "SEO Südwest",
+      "title": "Google startet das December 2026 Spam Update",
+      "type": "news",
+      "published": "2026-12-08",
+      "accessed": "2026-12-08"
+    }
+  ],
+  "status_incident": {
+    "provider": "google_search_status",
+    "id": "heo3hA3QQ3rnMjqxFW5z",
+    "url": "https://status.search.google.com/incidents/heo3hA3QQ3rnMjqxFW5z"
+  },
+  "related": [
+    "2026-09-24-september-2026-spam-update",
+    "2026-11-24-december-2026-core-update"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-12-08"
+  },
+  "meta": {
+    "created": "2026-12-08",
+    "updated": "2026-12-08"
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "id": "2012-04-03-search-quality-50-changes-march",
+  "kind": "official_update",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "official",
+  "name": "Search quality highlights: 50 changes for March 2012",
+  "aka": [
+    "50-pack"
+  ],
+  "summary": {
+    "en": "Google's list of 50 search changes for March 2012 included turning off a classifier related to anchor text and improving how anchor text relevance is judged, as well as changes to image search, navigational queries, local results and freshness. SEOs read the anchor-text items as early signs of Google's tougher stance on link manipulation.",
+    "de": "Googles Liste von 50 Suchänderungen für März 2012 umfasste das Abschalten eines Ankertext-Klassifikators und eine verbesserte Bewertung der Ankertext-Relevanz sowie Änderungen bei Bildersuche, navigationalen Suchanfragen, lokalen Ergebnissen und Aktualität. SEOs sahen die Ankertext-Punkte als frühe Anzeichen für Googles härtere Haltung gegenüber Linkmanipulation."
+  },
+  "update_types": [
+    "webspam_links",
+    "core",
+    "serp_features"
+  ],
+  "start": "2012-04-03",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "share_of_queries": null
+  },
+  "impact": {
+    "score": 1,
+    "confidence": "low",
+    "basis": "editorial",
+    "notes": {
+      "en": "Many small changes; no distinct volatility attributable to the list itself.",
+      "de": "Viele kleine Änderungen; keine eindeutig der Liste zuzuordnende Volatilität."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://search.googleblog.com/2012/04/search-quality-highlights-50-changes.html",
+      "publisher": "Google Inside Search blog",
+      "title": "Search quality highlights: 50 changes for March",
+      "type": "official",
+      "published": "2012-04-03",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://searchengineland.com/googles-march-updates-anchor-text-image-search-navigational-search-more-117285",
+      "publisher": "Search Engine Land",
+      "title": "Google's March Updates: Anchor Text, Image Search, Navigational Search & More",
+      "type": "news",
+      "published": "2012-04-03",
+      "accessed": "2026-10-09"
+    }
+  ],
+  "related": [
+    "2012-04-24-penguin"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-09"
+  }
+}

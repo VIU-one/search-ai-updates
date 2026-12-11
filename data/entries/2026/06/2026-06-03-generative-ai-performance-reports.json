@@ -1,0 +1,69 @@
+{
+  "id": "2026-06-03-generative-ai-performance-reports",
+  "kind": "announcement",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "official",
+  "name": "Search Generative AI performance reports in Search Console",
+  "summary": {
+    "en": "Google launched dedicated Search Console reports showing impressions, pages, countries and devices for appearances in generative AI features in Search (AI Overviews, AI Mode) and Discover. The data remains part of the overall Performance report; rollout began with a subset of sites and reached all sites by August 31, 2026.",
+    "de": "Google führte eigene Search-Console-Berichte ein, die Impressionen, Seiten, Länder und Geräte für Auftritte in generativen KI-Funktionen der Suche (AI Overviews, AI Mode) und in Discover zeigen. Die Daten bleiben Teil des allgemeinen Leistungsberichts; der Rollout begann mit einem Teil der Websites und erreichte bis 31. August 2026 alle."
+  },
+  "update_types": [
+    "search_console",
+    "ai_search"
+  ],
+  "start": "2026-06-03",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "search_console",
+      "ai_overviews",
+      "ai_mode",
+      "discover"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": null,
+    "confidence": "high",
+    "basis": "editorial",
+    "notes": {
+      "en": "New reporting view; does not change existing Performance totals.",
+      "de": "Neue Berichtsansicht; ändert bestehende Leistungs-Summen nicht."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://developers.google.com/search/blog/2026/06/gen-ai-performance-reports",
+      "publisher": "Google Search Central Blog",
+      "title": "Introducing Search Generative AI performance reports in Search Console",
+      "type": "official",
+      "published": "2026-06-03",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "related": [
+    "2025-06-16-ai-mode-in-search-console"
+  ],
+  "tags": [
+    "generative-ai-report",
+    "search-console"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

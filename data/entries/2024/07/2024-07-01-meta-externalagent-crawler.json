@@ -1,0 +1,71 @@
+{
+  "id": "2024-07-01-meta-externalagent-crawler",
+  "kind": "observation",
+  "engines": [
+    "meta_ai"
+  ],
+  "confirmation": "confirmed_later",
+  "name": "Meta-ExternalAgent crawler appears",
+  "summary": {
+    "en": "Meta started crawling the web with a new user agent, Meta-ExternalAgent, used to collect training data for its AI models and to index content, and documented it in its developer crawler docs. A separate Meta-ExternalFetcher handles user-requested fetches and may ignore robots.txt.",
+    "de": "Meta begann, mit dem neuen User Agent Meta-ExternalAgent das Web zu crawlen, um Trainingsdaten für seine KI-Modelle zu sammeln und Inhalte zu indexieren, und dokumentierte ihn in seiner Entwickler-Doku. Ein separater Meta-ExternalFetcher übernimmt Abrufe auf Nutzeranfrage und kann robots.txt ignorieren."
+  },
+  "update_types": [
+    "crawler_bots"
+  ],
+  "start": "2024-07-01",
+  "end": null,
+  "date_precision": "month",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "ai_answers"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 1,
+    "confidence": "medium",
+    "basis": "editorial",
+    "notes": {
+      "en": "Matters for robots.txt policies; when first reported, only about 2% of top sites blocked it, compared with about 25% for GPTBot.",
+      "de": "Relevant für robots.txt-Regeln; bei den ersten Berichten blockierten nur rund 2 % der Top-Websites den Crawler, gegenüber etwa 25 % bei GPTBot."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://fortune.com/2024/08/20/meta-external-agent-new-web-crawler-bot-scrape-data-train-ai-models-llama/",
+      "publisher": "Fortune",
+      "title": "A new web crawler launched by Meta last month is quietly scraping the web for AI training data",
+      "type": "news",
+      "published": "2024-08-20",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://developers.facebook.com/docs/sharing/webmasters/web-crawlers/",
+      "publisher": "Meta for Developers",
+      "title": "Meta Web Crawlers",
+      "type": "official",
+      "published": null,
+      "accessed": "2026-10-08"
+    }
+  ],
+  "tags": [
+    "robots-txt",
+    "meta-externalagent",
+    "meta-externalfetcher"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

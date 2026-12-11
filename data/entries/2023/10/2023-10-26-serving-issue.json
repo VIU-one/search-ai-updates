@@ -1,0 +1,84 @@
+{
+  "id": "2023-10-26-serving-issue",
+  "kind": "official_incident",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "official",
+  "name": "Serving issue (October 26, 2023)",
+  "aka": [
+    "Serving is experiencing an ongoing issue"
+  ],
+  "summary": {
+    "en": "Serving incident on October 26, 2023 during which some users saw an error page instead of search results. Google reported the fix within about an hour of posting the notice.",
+    "de": "Auslieferungsstörung am 26. Oktober 2023, bei der manche Nutzer statt Suchergebnissen eine Fehlerseite sahen. Google meldete die Behebung etwa eine Stunde nach der ersten Meldung."
+  },
+  "update_types": [
+    "serving"
+  ],
+  "start": "2023-10-26",
+  "end": "2023-10-26",
+  "start_time": "2023-10-26T09:45:00Z",
+  "end_time": "2023-10-26T15:51:00Z",
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global",
+    "share_of_queries": null
+  },
+  "impact": {
+    "score": 1,
+    "confidence": "medium",
+    "basis": "editorial",
+    "affected_verticals": [
+      "all"
+    ],
+    "notes": {
+      "en": "A short outage of result delivery with no lasting ranking effects; at most a brief traffic dip for sites.",
+      "de": "Kurzer Ausfall der Ergebnisauslieferung ohne dauerhafte Ranking-Effekte; für Websites höchstens ein kurzer Traffic-Einbruch."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://status.search.google.com/incidents/gNEys4Y3VYpGXWNndADm",
+      "publisher": "Google Search Status Dashboard",
+      "title": "Serving is experiencing an ongoing issue",
+      "type": "official",
+      "published": "2023-10-26",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "status_incident": {
+    "provider": "google_search_status",
+    "id": "gNEys4Y3VYpGXWNndADm",
+    "url": "https://status.search.google.com/incidents/gNEys4Y3VYpGXWNndADm"
+  },
+  "status_updates": [
+    {
+      "time": "2023-10-26T15:01:00Z",
+      "status": "Disruption",
+      "text": "There's an ongoing issue with serving search results. Users may see an error page when doing a search. We're working on fixing the issue. Next update will be within 12 hours."
+    },
+    {
+      "time": "2023-10-26T15:51:00Z",
+      "status": "Available",
+      "text": "We fixed the issue with serving search results. There will be no more updates."
+    }
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

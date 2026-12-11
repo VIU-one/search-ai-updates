@@ -1,0 +1,75 @@
+{
+  "id": "2026-06-16-bing-webmaster-tools-ai-intents-topics",
+  "kind": "official_update",
+  "engines": [
+    "bing"
+  ],
+  "confirmation": "official",
+  "name": "Bing Webmaster Tools AI reporting adds intents, topics, citation share and compare",
+  "summary": {
+    "en": "Bing Webmaster Tools began rolling out new views in its AI Performance section in preview worldwide: grounding queries grouped by intent and by topic, a site's citation share for a grounding query, and period comparisons. Bing also expanded the help documentation for the report.",
+    "de": "Die Bing Webmaster Tools begannen weltweit mit dem Rollout neuer Ansichten im AI-Performance-Bereich (Preview): Grounding-Queries nach Intent und Thema gruppiert, der Zitationsanteil einer Website pro Grounding-Query und Zeitraumvergleiche. Bing erweiterte außerdem die Hilfedokumentation zum Bericht."
+  },
+  "update_types": [
+    "webmaster_tools",
+    "citation_behavior"
+  ],
+  "start": "2026-06-16",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "rolling_out",
+  "scope": {
+    "surfaces": [
+      "webmaster_tools"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 0,
+    "confidence": "medium",
+    "basis": "reporting_only",
+    "notes": {
+      "en": "Reporting feature; no effect on visibility itself.",
+      "de": "Reporting-Funktion; kein Effekt auf die Sichtbarkeit selbst."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://blogs.bing.com/search/June-2026/New-AI-Visibility-Insights-in-Bing-Webmaster-Tools-Intents-Topics-Citation-Share-Compare",
+      "publisher": "Bing Search Blog",
+      "title": "New AI Visibility Insights in Bing Webmaster Tools: Intents, Topics, Citation Share & Compare",
+      "type": "official",
+      "published": "2026-06-16",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://www.seroundtable.com/bing-intents-topics-citation-share-compare-ai-reporting-41513.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Bing Webmaster Tools AI Reporting Adds Intents, Topics, Citation Share & Compare",
+      "type": "news",
+      "published": "2026-06-17",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "related": [
+    "2026-02-10-bing-webmaster-tools-ai-performance-report",
+    "2026-10-13-bing-webmaster-tools-topics-portfolio"
+  ],
+  "tags": [
+    "bing-webmaster-tools",
+    "ai-citations"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-12-08"
+  }
+}

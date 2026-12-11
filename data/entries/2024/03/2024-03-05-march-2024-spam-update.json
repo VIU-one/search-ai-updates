@@ -1,0 +1,107 @@
+{
+  "id": "2024-03-05-march-2024-spam-update",
+  "kind": "official_update",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "official",
+  "name": "March 2024 spam update",
+  "summary": {
+    "en": "Spam update launched on the same day as the March 2024 core update and the new spam policies on scaled content abuse and expired domain abuse (site reputation abuse enforcement followed from May 5, 2024). It finished after about two weeks, on March 20, 2024.",
+    "de": "Spam Update, das am selben Tag wie das March 2024 Core Update und die neuen Spam-Richtlinien zu Scaled Content Abuse und Expired Domain Abuse startete (Site Reputation Abuse wurde ab 5. Mai 2024 durchgesetzt). Es war nach rund zwei Wochen, am 20. März 2024, abgeschlossen."
+  },
+  "update_types": [
+    "spam"
+  ],
+  "systems": [
+    "spambrain"
+  ],
+  "start": "2024-03-05",
+  "start_time": "2024-03-05T17:03:00Z",
+  "end": "2024-03-20",
+  "end_time": "2024-03-20T14:09:00Z",
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "status_updates": [
+    {
+      "time": "2024-03-05T17:03:00Z",
+      "status": "Informational",
+      "text": "Released <https://developers.google.com/search/blog/2024/03/core-update-spam-policies> the March 2024 spam update <https://developers.google.com/search/updates/spam-updates>. The rollout may take up 2 weeks to complete."
+    },
+    {
+      "time": "2024-03-20T13:09:00Z",
+      "status": "Informational",
+      "text": "The rollout was complete as of March 20, 2024."
+    }
+  ],
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 2,
+    "confidence": "low",
+    "basis": "ranking_volatility",
+    "affected_verticals": [
+      "ai_generated_content"
+    ],
+    "notes": {
+      "en": "Hard to isolate from the parallel core update and the wave of manual actions in early March; effects concentrated on sites violating the new policies.",
+      "de": "Kaum vom parallelen Core Update und der Welle manueller Maßnahmen Anfang März zu trennen; Effekte vor allem bei Websites, die gegen die neuen Richtlinien verstießen."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://status.search.google.com/incidents/iXz2PJfodvyjaVUeqxZE",
+      "publisher": "Google Search Status Dashboard",
+      "title": "March 2024 spam update",
+      "type": "official",
+      "published": "2024-03-05",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://developers.google.com/search/blog/2024/03/core-update-spam-policies",
+      "publisher": "Google Search Central Blog",
+      "title": "What web creators should know about our March 2024 core update and new spam policies",
+      "type": "official",
+      "published": "2024-03-05",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://searchengineland.com/google-march-2024-spam-update-done-rolling-out-438505",
+      "publisher": "Search Engine Land",
+      "title": "Google March 2024 spam update done rolling out",
+      "type": "news",
+      "published": "2024-03-20",
+      "accessed": "2026-10-09"
+    }
+  ],
+  "status_incident": {
+    "provider": "google_search_status",
+    "id": "iXz2PJfodvyjaVUeqxZE",
+    "url": "https://status.search.google.com/incidents/iXz2PJfodvyjaVUeqxZE"
+  },
+  "related": [
+    "2024-03-05-march-2024-core-update"
+  ],
+  "tags": [
+    "scaled-content-abuse",
+    "expired-domain-abuse",
+    "site-reputation-abuse"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-09"
+  }
+}

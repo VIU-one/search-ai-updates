@@ -1,0 +1,70 @@
+{
+  "id": "2019-03-21-rel-prev-next-retired",
+  "kind": "announcement",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "official",
+  "name": "rel=prev/next no longer used for indexing",
+  "summary": {
+    "en": "Google removed its pagination documentation and said it had not used rel=prev/next markup as an indexing signal for several years. Google later apologised for not communicating this earlier and advised that pages in a series should still be well linked and that the markup remains useful for other purposes.",
+    "de": "Google entfernte seine Dokumentation zur Paginierung und erklärte, rel=prev/next schon seit mehreren Jahren nicht mehr als Indexierungssignal zu nutzen. Später entschuldigte sich Google für die fehlende frühere Kommunikation und riet, Seiten einer Serie weiterhin gut zu verlinken; das Markup bleibe für andere Zwecke nützlich."
+  },
+  "update_types": [
+    "crawling",
+    "indexing"
+  ],
+  "start": "2019-03-21",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 0,
+    "confidence": "medium",
+    "basis": "editorial",
+    "notes": {
+      "en": "Documentation change only: the signal had already been unused for years, so no ranking shift resulted from the announcement.",
+      "de": "Reine Änderung der Dokumentation: Das Signal wurde schon seit Jahren nicht genutzt, die Ankündigung selbst bewirkte keine Ranking-Veränderung."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://searchengineland.com/google-no-longer-supports-relnext-prev-314319",
+      "publisher": "Search Engine Land",
+      "title": "Google no longer supports rel=next/prev",
+      "type": "news",
+      "published": "2019-03-21",
+      "accessed": "2026-10-09"
+    },
+    {
+      "url": "https://searchengineland.com/google-apologizes-for-relnext-prev-mixup-314494",
+      "publisher": "Search Engine Land",
+      "title": "Google apologizes for rel=next/prev mixup",
+      "type": "news",
+      "published": "2019-03-22",
+      "accessed": "2026-10-09"
+    }
+  ],
+  "tags": [
+    "pagination"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-09"
+  }
+}

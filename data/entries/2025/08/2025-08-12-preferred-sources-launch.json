@@ -1,0 +1,75 @@
+{
+  "id": "2025-08-12-preferred-sources-launch",
+  "kind": "announcement",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "official",
+  "name": "Preferred sources for Top Stories launched",
+  "summary": {
+    "en": "Google launched 'preferred sources' in the US and India, letting users pick news sites they want to see more often in Top Stories. The feature later expanded to English worldwide (December 2025), all languages (April 2026) and AI Overviews/AI Mode (May 2026).",
+    "de": "Google startete „bevorzugte Quellen“ in den USA und Indien: Nutzer können Nachrichtenseiten auswählen, die sie in Top Stories häufiger sehen möchten. Die Funktion wurde später auf Englisch weltweit (Dezember 2025), alle Sprachen (April 2026) sowie AI Overviews/AI Mode (Mai 2026) ausgeweitet."
+  },
+  "update_types": [
+    "news",
+    "serp_features"
+  ],
+  "start": "2025-08-12",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "news",
+      "web_search"
+    ],
+    "verticals": [
+      "news_publishing"
+    ],
+    "languages": "all",
+    "regions": [
+      "US",
+      "IN"
+    ]
+  },
+  "impact": {
+    "score": null,
+    "confidence": "medium",
+    "basis": "editorial",
+    "notes": {
+      "en": "User-level personalisation of Top Stories; relevant for news publishers, no broad ranking volatility.",
+      "de": "Personalisierung von Top Stories auf Nutzerebene; relevant für News-Publisher, keine breite Ranking-Volatilität."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://blog.google/products-and-platforms/products/search/preferred-sources/",
+      "publisher": "The Keyword (Google blog)",
+      "title": "How to select your preferred sources in Top Stories in Search",
+      "type": "official",
+      "published": "2025-08-12",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://developers.google.com/search/updates",
+      "publisher": "Google Search Central",
+      "title": "Latest Google Search Documentation Updates",
+      "type": "official",
+      "published": null,
+      "accessed": "2026-10-08"
+    }
+  ],
+  "tags": [
+    "preferred-sources",
+    "top-stories"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

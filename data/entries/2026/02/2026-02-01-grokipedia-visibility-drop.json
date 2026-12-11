@@ -1,0 +1,71 @@
+{
+  "id": "2026-02-01-grokipedia-visibility-drop",
+  "kind": "observation",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "unconfirmed",
+  "name": "Grokipedia loses Google and AI search visibility (2026)",
+  "summary": {
+    "en": "xAI's Grokipedia gained Google visibility quickly after launch, then declined heavily from February 2026, with the slide continuing through the March 2026 core update and into the summer. Its citations in AI Overviews, AI Mode and ChatGPT followed a similar rise-and-fall pattern.",
+    "de": "Grokipedia von xAI gewann nach dem Start schnell Sichtbarkeit bei Google und verlor ab Februar 2026 stark, mit anhaltendem Rückgang über das March 2026 Core Update bis in den Sommer. Die Nennungen in AI Overviews, AI Mode und ChatGPT zeigten ein ähnliches Auf und Ab."
+  },
+  "update_types": [
+    "content_quality",
+    "ai_search"
+  ],
+  "start": "2026-02-01",
+  "end": null,
+  "date_precision": "month",
+  "rollout_status": "unknown",
+  "scope": {
+    "surfaces": [
+      "web_search",
+      "ai_overviews",
+      "ai_mode"
+    ],
+    "verticals": [
+      "education",
+      "ai_generated_content"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 1,
+    "confidence": "medium",
+    "basis": "editorial",
+    "notes": {
+      "en": "A single-domain case, notable as an example of scaled AI-generated reference content losing visibility.",
+      "de": "Ein Einzelfall, bemerkenswert als Beispiel für skalierten KI-generierten Nachschlage-Content, der Sichtbarkeit verliert."
+    },
+    "affected_verticals": [
+      "ai_generated_content"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.seroundtable.com/grokipedia-continues-drop-google-ai-search-41139.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Grokipedia Continues To Drop in Search Visibility And AI Search Visibility",
+      "type": "news",
+      "published": "2026-04-03",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "related": [
+    "2026-03-27-march-2026-core-update"
+  ],
+  "tags": [
+    "grokipedia"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

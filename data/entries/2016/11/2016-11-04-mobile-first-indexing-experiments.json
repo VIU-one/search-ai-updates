@@ -1,0 +1,59 @@
+{
+  "id": "2016-11-04-mobile-first-indexing-experiments",
+  "kind": "announcement",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "official",
+  "name": "Mobile-first indexing experiments announced",
+  "summary": {
+    "en": "Google announced that it had begun experimenting with a mobile-first index, i.e. using the mobile version of a page for indexing and ranking. The broader migration of sites began in March 2018.",
+    "de": "Google kündigte an, mit einem Mobile-First-Index zu experimentieren, also die mobile Version einer Seite für Indexierung und Ranking zu verwenden. Die breite Umstellung von Websites begann im März 2018."
+  },
+  "update_types": [
+    "mobile",
+    "indexing"
+  ],
+  "start": "2016-11-04",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "announced",
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": null,
+    "confidence": "low",
+    "basis": "editorial"
+  },
+  "sources": [
+    {
+      "url": "https://developers.google.com/search/blog/2016/11/mobile-first-indexing",
+      "publisher": "Google Search Central Blog",
+      "title": "Mobile-first indexing",
+      "type": "official",
+      "published": "2016-11-04",
+      "accessed": "2026-10-08",
+      "quote": "To make our results more useful, we've begun experiments to make our index mobile-first."
+    }
+  ],
+  "related": [
+    "2018-03-26-mobile-first-indexing-rollout"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "id": "2022-05-12-google-news-logging-error",
+  "kind": "reporting_issue",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "official",
+  "name": "Search Console: Google News data drop (May 2022)",
+  "summary": {
+    "en": "A logging error lowered Google News performance data between May 12 and 26, 2022. Actual Google News performance did not drop.",
+    "de": "Ein Logging-Fehler verringerte zwischen dem 12. und 26. Mai 2022 die Leistungsdaten für Google News. Die tatsächliche Performance in Google News sank nicht."
+  },
+  "update_types": [
+    "search_console"
+  ],
+  "start": "2022-05-12",
+  "end": "2022-05-26",
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "search_console",
+      "news"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 2,
+    "confidence": "high",
+    "basis": "reporting_only",
+    "notes": {
+      "en": "Affects reporting, not rankings. Causes a noticeable dip or jump in Search Console performance charts for many affected properties.",
+      "de": "Betrifft das Reporting, nicht die Rankings. Führt bei vielen betroffenen Properties zu einer deutlichen Delle oder einem Sprung in den Leistungsdiagrammen der Search Console."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://support.google.com/webmasters/answer/6211453?hl=en",
+      "publisher": "Google Search Console Help",
+      "title": "Data anomalies in Search Console",
+      "type": "official",
+      "published": null,
+      "accessed": "2026-10-08",
+      "archive_url": "https://web.archive.org/web/20240602010539/https://support.google.com/webmasters/answer/6211453?hl=en"
+    }
+  ],
+  "tags": [
+    "performance-report",
+    "google-news",
+    "logging-error",
+    "data-anomaly"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

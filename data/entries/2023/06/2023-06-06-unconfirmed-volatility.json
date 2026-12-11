@@ -1,0 +1,98 @@
+{
+  "id": "2023-06-06-unconfirmed-volatility",
+  "kind": "unconfirmed_update",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "unconfirmed",
+  "name": "Prolonged unconfirmed ranking volatility (June–July 2023)",
+  "summary": {
+    "en": "From early June to late July 2023 Google rankings stayed unusually turbulent without any announced update. Spikes were reported around 6, 14, 19, 23 and 28–29 June and 6–8 and 12–17 July; the weekend of 15–16 July was the most intense, with almost all trackers at high levels. Volatility cooled from about 24 July. Google did not confirm an update.",
+    "de": "Von Anfang Juni bis Ende Juli 2023 blieben die Google-Rankings ohne angekündigtes Update ungewöhnlich unruhig. Ausschläge wurden um den 6., 14., 19., 23. und 28./29. Juni sowie 6.–8. und 12.–17. Juli gemeldet; das Wochenende 15./16. Juli war am heftigsten, fast alle Tracker zeigten hohe Werte. Ab etwa 24. Juli beruhigte sich die Lage. Google bestätigte kein Update."
+  },
+  "update_types": [
+    "other"
+  ],
+  "start": "2023-06-06",
+  "end": "2023-07-24",
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 3,
+    "confidence": "medium",
+    "basis": "ranking_volatility",
+    "notes": {
+      "en": "Weeks of elevated readings across nearly every tracker shown by Search Engine Roundtable, confirmed by Semrush and Sistrix comparisons; the scale prompted speculation that the trackers themselves were broken.",
+      "de": "Wochenlang erhöhte Werte bei fast allen von Search Engine Roundtable gezeigten Trackern, bestätigt durch Semrush- und Sistrix-Vergleiche; das Ausmaß ließ sogar vermuten, die Tracker selbst seien defekt."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.seroundtable.com/google-search-algorithm-ranking-update-35507.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Google Search Algorithm Ranking Update Volatility Around June 6th",
+      "type": "news",
+      "published": "2023-06-06",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://www.seroundtable.com/google-search-ranking-volatility-exploding-today-35604.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Google Search Ranking Volatility Exploding Today - Where Is The Confirmed Algorithm Update?",
+      "type": "news",
+      "published": "2023-06-23",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://www.seroundtable.com/google-search-ranking-algorithm-update-volatility-35712.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Google Search Ranking Algorithm Update & Volatility Explodes This Weekend",
+      "type": "news",
+      "published": "2023-07-16",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://www.seroundtable.com/google-search-volatility-break-rank-tracking-tools-35723.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Did Google Search Volatility Break Rank Tracking Tools?",
+      "type": "news",
+      "published": "2023-07-18",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://www.seroundtable.com/google-search-ranking-algorithm-volatility-cooling-35757.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Google Search Ranking Algorithm Volatility Finally Cooling?",
+      "type": "news",
+      "published": "2023-07-24",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "related": [
+    "2023-05-01-unconfirmed-volatility",
+    "2023-06-21-google-news-indexing-issue",
+    "2023-08-22-august-2023-core-update"
+  ],
+  "tags": [
+    "seroundtable"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

@@ -1,0 +1,80 @@
+{
+  "id": "2024-06-20-indexing-issue",
+  "kind": "official_incident",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "official",
+  "name": "Google Search indexing issue (June 2024)",
+  "summary": {
+    "en": "Google confirmed delayed indexing in Google Search on June 20, 2024 and fixed it the same day, noting that previously affected URLs might still be indexed late until they were reprocessed.",
+    "de": "Google bestätigte am 20. Juni 2024 eine verzögerte Indexierung in der Google-Suche und behob sie noch am selben Tag; zuvor betroffene URLs konnten laut Google bis zur erneuten Verarbeitung weiterhin verspätet indexiert werden."
+  },
+  "update_types": [
+    "indexing"
+  ],
+  "start": "2024-06-20",
+  "start_time": "2024-06-20T18:00:00Z",
+  "end": "2024-06-21",
+  "end_time": "2024-06-21T04:03:00Z",
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "status_updates": [
+    {
+      "time": "2024-06-21T05:00:00Z",
+      "status": "Disruption",
+      "text": "Google is investigating reports about delayed indexing in Google Search. We're working on identifying the root cause. Next update will be within 12 hours."
+    },
+    {
+      "time": "2024-06-21T05:06:00Z",
+      "status": "Available",
+      "text": "We identified and fixed the issue with indexing. Sites may still experience some delayed indexing until the previously affected URLs have been reprocessed. There will be no more updates."
+    }
+  ],
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 1,
+    "confidence": "low",
+    "basis": "editorial",
+    "notes": {
+      "en": "Short indexing delay with little industry coverage; no ranking effect reported.",
+      "de": "Kurze Indexierungsverzögerung mit wenig Berichterstattung; keine Rankingeffekte gemeldet."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://status.search.google.com/incidents/Gjz5TP3aaDRmKsSWgWF4",
+      "publisher": "Google Search Status Dashboard",
+      "title": "Google Search is experiencing an indexing issue",
+      "type": "official",
+      "published": "2024-06-20",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "status_incident": {
+    "provider": "google_search_status",
+    "id": "Gjz5TP3aaDRmKsSWgWF4",
+    "url": "https://status.search.google.com/incidents/Gjz5TP3aaDRmKsSWgWF4"
+  },
+  "tags": [
+    "indexing-delay"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

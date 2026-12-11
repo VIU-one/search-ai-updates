@@ -1,0 +1,83 @@
+{
+  "id": "2005-02-02-allegra-update",
+  "kind": "unconfirmed_update",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "unconfirmed",
+  "name": "Allegra update",
+  "aka": [
+    "Allegra"
+  ],
+  "summary": {
+    "en": "Google ranking update in early February 2005, named 'Allegra' on WebmasterWorld, with noticeable changes for about a week. It was the most discussed update since Florida; SEOs linked it to the treatment of suspicious links and duplicate content, while Matt Cutts said most changes were not due to the new nofollow attribute.",
+    "de": "Google-Ranking-Update Anfang Februar 2005, auf WebmasterWorld „Allegra“ genannt, mit spürbaren Veränderungen über etwa eine Woche. Es war das meistdiskutierte Update seit Florida; SEOs verbanden es mit der Bewertung verdächtiger Links und doppelter Inhalte, während Matt Cutts sagte, die meisten Änderungen gingen nicht auf das neue nofollow-Attribut zurück."
+  },
+  "update_types": [
+    "webspam_links",
+    "core"
+  ],
+  "start": "2005-02-02",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "share_of_queries": null
+  },
+  "impact": {
+    "score": 2,
+    "confidence": "low",
+    "basis": "ranking_volatility",
+    "notes": {
+      "en": "Widely discussed in forums for about a week, but less dramatic than Florida according to contemporary coverage.",
+      "de": "Etwa eine Woche lang breit in Foren diskutiert, laut damaliger Berichterstattung aber weniger drastisch als Florida."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://searchenginewatch.com/2005/02/11/googles-feb-2005-update/",
+      "publisher": "Search Engine Watch",
+      "title": "Google's Feb. 2005 Update",
+      "type": "news",
+      "published": "2005-02-11",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://www.seroundtable.com/archives/001484.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Google Backlink Update Underway",
+      "type": "news",
+      "published": "2005-02-04",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://www.webmasterworld.com/google/28088.htm",
+      "publisher": "WebmasterWorld",
+      "title": "Allegra update discussion",
+      "type": "community",
+      "published": "2005-02-14",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "related": [
+    "2005-01-18-nofollow-attribute"
+  ],
+  "tags": [
+    "historic"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

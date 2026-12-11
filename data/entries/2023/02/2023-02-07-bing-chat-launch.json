@@ -1,0 +1,92 @@
+{
+  "id": "2023-02-07-bing-chat-launch",
+  "kind": "official_update",
+  "engines": [
+    "copilot",
+    "bing"
+  ],
+  "confirmation": "official",
+  "name": "New Bing with chat (Bing Chat) launches in limited preview",
+  "aka": [
+    "New Bing",
+    "Bing Chat",
+    "Prometheus"
+  ],
+  "summary": {
+    "en": "Microsoft launched the new Bing with an AI chat built on a next-generation OpenAI model and its own Prometheus system, in a limited desktop preview with a waitlist. Chat answers combine Bing search results with footnote citations linking to the source pages; Edge got the same assistant in its sidebar. On February 17 Microsoft capped chat at 5 turns per session and 50 per day after long sessions confused the model, and raised this to 6 and 60 on February 21.",
+    "de": "Microsoft startete das neue Bing mit einem KI-Chat auf Basis eines OpenAI-Modells der nächsten Generation und des eigenen Prometheus-Systems, als begrenzte Desktop-Vorschau mit Warteliste. Chat-Antworten kombinieren Bing-Suchergebnisse mit Fußnoten-Quellenangaben, die auf die Quellseiten verlinken; Edge erhielt denselben Assistenten in der Seitenleiste. Am 17. Februar begrenzte Microsoft den Chat auf 5 Runden pro Sitzung und 50 pro Tag, weil lange Sitzungen das Modell verwirrten; am 21. Februar wurde auf 6 bzw. 60 erhöht."
+  },
+  "update_types": [
+    "product_launch",
+    "citation_behavior"
+  ],
+  "start": "2023-02-07",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "ai_answers",
+      "web_search"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 2,
+    "confidence": "medium",
+    "basis": "editorial",
+    "notes": {
+      "en": "First mainstream search engine with cited chat answers; it changed how the industry thought about AI answers, though the measurable traffic shift stayed small.",
+      "de": "Erste große Suchmaschine mit Chat-Antworten samt Quellenangaben; prägte die Branche stark, die messbare Traffic-Verschiebung blieb aber gering."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://blogs.microsoft.com/blog/2023/02/07/reinventing-search-with-a-new-ai-powered-microsoft-bing-and-edge-your-copilot-for-the-web/",
+      "publisher": "Official Microsoft Blog",
+      "title": "Reinventing search with a new AI-powered Microsoft Bing and Edge, your copilot for the web",
+      "type": "official",
+      "published": "2023-02-07",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://blogs.bing.com/search/february-2023/The-new-Bing-Edge-Updates-to-Chat",
+      "publisher": "Bing Blogs",
+      "title": "The new Bing & Edge – Updates to Chat",
+      "type": "official",
+      "published": "2023-02-17",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://blogs.bing.com/search/2023/2/The-new-Bing-and-Edge-Increasing-Limits-on-Chat-Sessions/",
+      "publisher": "Bing Blogs",
+      "title": "The new Bing and Edge – Increasing Limits on Chat Sessions",
+      "type": "official",
+      "published": "2023-02-21",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "related": [
+    "2023-05-04-bing-chat-open-preview",
+    "2023-03-14-bing-chat-gpt-4",
+    "2023-03-21-gemini-bard-launch"
+  ],
+  "tags": [
+    "bing-chat",
+    "launch",
+    "edge"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

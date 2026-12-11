@@ -1,0 +1,89 @@
+{
+  "id": "2023-07-13-gemini-bard-eu-germany",
+  "kind": "official_update",
+  "engines": [
+    "gemini"
+  ],
+  "confirmation": "official",
+  "name": "Bard launches in the EU and Germany, 40+ languages",
+  "summary": {
+    "en": "After a delay linked to questions from the Irish Data Protection Commission, Google launched Bard across the EU (including Germany) and in Brazil, and added support for more than 40 languages including German. New features included adjustable response styles, shared chats and image prompts (English first).",
+    "de": "Nach einer Verzögerung im Zusammenhang mit Fragen der irischen Datenschutzbehörde startete Google Bard in der gesamten EU (inklusive Deutschland) und in Brasilien und unterstützte nun über 40 Sprachen, darunter Deutsch. Neu waren u. a. wählbare Antwortstile, teilbare Chats und Bild-Prompts (zunächst auf Englisch)."
+  },
+  "update_types": [
+    "market_launch"
+  ],
+  "start": "2023-07-13",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "ai_answers"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": [
+      "de",
+      "en",
+      "fr",
+      "es",
+      "it",
+      "pt"
+    ],
+    "regions": [
+      "DE",
+      "AT",
+      "FR",
+      "IT",
+      "ES",
+      "NL",
+      "BR"
+    ]
+  },
+  "impact": {
+    "score": 1,
+    "confidence": "medium",
+    "basis": "editorial",
+    "notes": {
+      "en": "First time German-language users in Germany could use Google's assistant; no measurable traffic effect for publishers.",
+      "de": "Erstmals konnten Nutzer in Deutschland Googles Assistenten auf Deutsch nutzen; kein messbarer Traffic-Effekt für Publisher."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://blog.google/products/gemini/google-bard-new-features-update-july-2023/",
+      "publisher": "The Keyword (Google blog)",
+      "title": "July Bard update: New features, languages, countries",
+      "type": "official",
+      "published": "2023-07-13",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://9to5google.com/2023/07/13/google-bard-europe/",
+      "publisher": "9to5Google",
+      "title": "Google Bard launches in Europe and Brazil",
+      "type": "news",
+      "published": "2023-07-13",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "related": [
+    "2023-05-10-gemini-bard-waitlist-removed"
+  ],
+  "tags": [
+    "bard",
+    "eu",
+    "germany"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

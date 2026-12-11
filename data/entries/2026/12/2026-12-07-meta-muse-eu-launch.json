@@ -1,0 +1,89 @@
+{
+  "id": "2026-12-07-meta-muse-eu-launch",
+  "kind": "official_update",
+  "engines": [
+    "meta_ai"
+  ],
+  "confirmation": "official",
+  "name": "Meta's AI agent Muse launches in the EU",
+  "summary": {
+    "en": "On December 7, 2026 Meta made Muse, its personal AI agent, available to adults in the EU on iOS, Android, muse.ai and in WhatsApp. Muse is powered by Muse Spark, is free for most uses with optional subscriptions, and can take actions such as booking travel or making purchases after asking for confirmation. It had launched in the UK on November 23. Meta did not say how Muse relates to the existing Meta AI assistant.",
+    "de": "Am 7. Dezember 2026 machte Meta seinen persönlichen KI-Agenten Muse für Erwachsene in der EU verfügbar – auf iOS, Android, muse.ai und in WhatsApp. Muse basiert auf Muse Spark, ist für die meisten Nutzungen kostenlos (mit optionalen Abos) und kann nach Rückfrage Aktionen ausführen, etwa Reisen buchen oder Käufe tätigen. Im Vereinigten Königreich war Muse am 23. November gestartet. Wie Muse zum bestehenden Assistenten Meta AI steht, sagte Meta nicht."
+  },
+  "update_types": [
+    "market_launch",
+    "product_launch"
+  ],
+  "start": "2026-12-07",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "ai_answers",
+      "ai_browser"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": [
+      "EU"
+    ]
+  },
+  "impact": {
+    "score": null,
+    "confidence": "low",
+    "basis": "editorial",
+    "notes": {
+      "en": "New agentic assistant from Meta in the EU with reach through WhatsApp; there is no public data on how it searches the web or cites sources.",
+      "de": "Neuer agentischer Assistent von Meta in der EU mit Reichweite über WhatsApp; öffentliche Daten dazu, wie er im Web sucht oder Quellen angibt, gibt es nicht."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu/",
+      "publisher": "Meta Newsroom",
+      "title": "Meet Muse: Your Personal AI Agent, Now in the EU",
+      "type": "official",
+      "published": "2026-12-07",
+      "accessed": "2026-12-08",
+      "quote": "Muse is now available in the EU"
+    },
+    {
+      "url": "https://about.fb.com/news/2026/11/introducing-muse-in-the-uk-a-personal-ai-agent-you-control/",
+      "publisher": "Meta Newsroom",
+      "title": "Introducing Muse in the UK: A Personal AI Agent You Control",
+      "type": "official",
+      "published": "2026-11-23",
+      "accessed": "2026-12-08"
+    },
+    {
+      "url": "https://about.fb.com/news/2026/11/muse-is-rolling-out-to-more-people-around-the-world-muse-does-the-work-you-stay-in-control/",
+      "publisher": "Meta Newsroom",
+      "title": "Muse Is Rolling Out to More People Around the World: Muse Does the Work. You Stay in Control",
+      "type": "official",
+      "published": "2026-11-23",
+      "accessed": "2026-12-08"
+    }
+  ],
+  "related": [
+    "2026-04-08-meta-ai-muse-spark",
+    "2025-03-20-meta-ai-europe"
+  ],
+  "tags": [
+    "muse",
+    "europe",
+    "eu",
+    "ai-agent"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-12-08"
+  },
+  "meta": {
+    "created": "2026-12-08",
+    "updated": "2026-12-08"
+  }
+}

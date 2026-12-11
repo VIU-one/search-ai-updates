@@ -1,0 +1,64 @@
+{
+  "id": "2024-07-31-explicit-fake-content-update",
+  "kind": "official_update",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "official",
+  "name": "Ranking updates against explicit fake content",
+  "summary": {
+    "en": "Google announced ranking updates that lower non-consensual explicit fake (deepfake) content for many searches, especially queries combining a person's name with such terms, preferring non-explicit content such as news articles. Removal requests now also filter similar results and remove duplicates of reported images, and sites with a high volume of such removals can be demoted. Google said earlier changes that year had reduced exposure to explicit image results on these queries by over 70%.",
+    "de": "Google kündigte Ranking-Updates an, die nicht-einvernehmliche explizite Fake-Inhalte (Deepfakes) bei vielen Suchanfragen abwerten, besonders bei Anfragen mit Personennamen, und stattdessen nicht-explizite Inhalte wie Nachrichtenartikel bevorzugen. Entfernungsanträge filtern nun auch ähnliche Ergebnisse und entfernen Duplikate gemeldeter Bilder; Websites mit vielen solchen Entfernungen können abgewertet werden. Laut Google hatten frühere Änderungen im selben Jahr die Sichtbarkeit expliziter Bildergebnisse bei diesen Anfragen um über 70 % reduziert."
+  },
+  "update_types": [
+    "content_quality",
+    "other"
+  ],
+  "start": "2024-07-31",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "web_search",
+      "images"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 1,
+    "confidence": "medium",
+    "basis": "editorial",
+    "notes": {
+      "en": "Strong effect on a narrow set of sites and queries; no broad volatility reported.",
+      "de": "Starker Effekt auf eine kleine Gruppe von Websites und Suchanfragen; keine breite Volatilität gemeldet."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://blog.google/products/search/google-search-explicit-deep-fake-content-update/",
+      "publisher": "The Keyword (Google blog)",
+      "title": "How we're addressing explicit fake content in Search",
+      "type": "official",
+      "published": "2024-07-31",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "tags": [
+    "deepfakes",
+    "removals"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "id": "2024-07-25-chatgpt-searchgpt-prototype",
+  "kind": "announcement",
+  "engines": [
+    "chatgpt"
+  ],
+  "confirmation": "official",
+  "name": "SearchGPT prototype",
+  "summary": {
+    "en": "OpenAI announced SearchGPT, a temporary search prototype with cited, linked answers, for a small waitlisted group of users and publishers. OpenAI said search features would later be integrated into ChatGPT and that appearing in search was managed separately from model training; the OAI-SearchBot user agent is documented for this purpose.",
+    "de": "OpenAI kündigte SearchGPT an, einen zeitlich begrenzten Such-Prototypen mit verlinkten Quellenangaben für eine kleine Gruppe von Nutzern und Publishern auf einer Warteliste. Die Suchfunktionen sollten später in ChatGPT integriert werden; die Sichtbarkeit in der Suche wird getrennt vom Modelltraining gesteuert, dafür ist der User Agent OAI-SearchBot dokumentiert."
+  },
+  "update_types": [
+    "product_launch",
+    "crawler_bots"
+  ],
+  "start": "2024-07-25",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "ai_answers"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 1,
+    "confidence": "medium",
+    "basis": "editorial",
+    "notes": {
+      "en": "Waitlist-only prototype with minimal traffic, but it signalled OpenAI's entry into web search.",
+      "de": "Prototyp nur per Warteliste mit minimalem Traffic, aber ein klares Signal für OpenAIs Einstieg in die Websuche."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://openai.com/index/searchgpt-prototype/",
+      "publisher": "OpenAI",
+      "title": "SearchGPT Prototype",
+      "type": "official",
+      "published": "2024-07-25",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://developers.openai.com/api/docs/bots",
+      "publisher": "OpenAI",
+      "title": "Overview of OpenAI Crawlers",
+      "type": "official",
+      "published": null,
+      "accessed": "2026-10-08"
+    }
+  ],
+  "related": [
+    "2024-10-31-chatgpt-search-launch"
+  ],
+  "tags": [
+    "searchgpt",
+    "oai-searchbot"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

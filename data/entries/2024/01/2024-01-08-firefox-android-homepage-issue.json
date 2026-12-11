@@ -1,0 +1,98 @@
+{
+  "id": "2024-01-08-firefox-android-homepage-issue",
+  "kind": "official_incident",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "official",
+  "name": "Google homepage issue for Firefox on Android",
+  "summary": {
+    "en": "The Google homepage loaded as a blank page for people using Firefox on Android. Mozilla traced it to Google's server-side user-agent detection returning an empty document; Google fixed it on January 9, 2024 and stated that sites' appearance in Search was not affected.",
+    "de": "Für Nutzer von Firefox auf Android lud die Google-Startseite nur als leere Seite. Laut Mozilla lag das an Googles serverseitiger User-Agent-Erkennung, die ein leeres Dokument auslieferte; Google behob den Fehler am 9. Januar 2024 und betonte, dass die Darstellung von Websites in der Suche nicht betroffen war."
+  },
+  "update_types": [
+    "serving"
+  ],
+  "start": "2024-01-08",
+  "start_time": "2024-01-08T15:33:00Z",
+  "end": "2024-01-09",
+  "end_time": "2024-01-09T15:37:00Z",
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "status_updates": [
+    {
+      "time": "2024-01-09T13:35:00Z",
+      "status": "Disruption",
+      "text": "There's an ongoing issue with the Google homepage for Firefox users on Android devices. The issue has no effect on sites' appearance in Google Search. We've identified the issue and we're working on a fix. Next update will be within 12 hours."
+    },
+    {
+      "time": "2024-01-09T17:33:00Z",
+      "status": "Available",
+      "text": "We fixed the issue with the Google homepage that affected Firefox users on Android devices. There will be no more updates."
+    }
+  ],
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 0,
+    "confidence": "high",
+    "basis": "editorial",
+    "notes": {
+      "en": "Front-end bug on one browser/platform; Google said rankings and sites' appearance in Search were unaffected.",
+      "de": "Frontend-Fehler auf einem Browser/einer Plattform; laut Google ohne Einfluss auf Rankings und die Darstellung von Websites."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://status.search.google.com/incidents/hySMmncEDZ7Xpaf9i32C",
+      "publisher": "Google Search Status Dashboard",
+      "title": "There's an ongoing issue with the Google homepage for Firefox users on Android devices.",
+      "type": "official",
+      "published": "2024-01-08",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://searchengineland.com/google-search-home-page-broken-on-android-devices-using-firefox-436384",
+      "publisher": "Search Engine Land",
+      "title": "Google Search home page broken on Android devices using Firefox",
+      "type": "news",
+      "published": "2024-01-09",
+      "accessed": "2026-10-09"
+    },
+    {
+      "url": "https://www.bleepingcomputer.com/news/security/google-search-bug-shows-blank-page-in-firefox-for-android/",
+      "publisher": "BleepingComputer",
+      "title": "Google Search bug shows blank page in Firefox for Android",
+      "type": "news",
+      "published": null,
+      "accessed": "2026-10-08"
+    }
+  ],
+  "status_incident": {
+    "provider": "google_search_status",
+    "id": "hySMmncEDZ7Xpaf9i32C",
+    "url": "https://status.search.google.com/incidents/hySMmncEDZ7Xpaf9i32C"
+  },
+  "tags": [
+    "firefox",
+    "android",
+    "outage"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-09"
+  }
+}

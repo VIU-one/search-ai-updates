@@ -1,0 +1,97 @@
+{
+  "id": "2022-10-19-october-2022-spam-update",
+  "kind": "official_update",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "official",
+  "name": "October 2022 spam update",
+  "summary": {
+    "en": "Global spam update affecting all languages, released October 19, 2022 and finished within less than 48 hours on October 21.",
+    "de": "Globales Spam Update für alle Sprachen, gestartet am 19. Oktober 2022 und nach weniger als 48 Stunden am 21. Oktober abgeschlossen."
+  },
+  "update_types": [
+    "spam"
+  ],
+  "start": "2022-10-19",
+  "end": "2022-10-21",
+  "start_time": "2022-10-19T07:00:00Z",
+  "end_time": "2022-10-21T07:00:00Z",
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global",
+    "share_of_queries": null
+  },
+  "impact": {
+    "score": 1,
+    "confidence": "low",
+    "basis": "ranking_volatility",
+    "affected_verticals": [
+      "all"
+    ],
+    "notes": {
+      "en": "No notable tracker spike was reported; the effect was limited to sites violating spam policies.",
+      "de": "Kein auffälliger Tracker-Ausschlag dokumentiert; betroffen waren vor allem Websites mit Verstößen gegen die Spam-Richtlinien."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://status.search.google.com/incidents/SAeYuxVSo39HHotQNXHr",
+      "publisher": "Google Search Status Dashboard",
+      "title": "October 2022 spam update",
+      "type": "official",
+      "published": "2022-10-19",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://developers.google.com/search/updates/spam-updates",
+      "publisher": "Google Search Central",
+      "title": "Google Search spam updates and your site",
+      "type": "official",
+      "published": null,
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://searchengineland.com/google-october-2022-spam-update-done-rolling-out-in-less-than-48-hours-388959",
+      "publisher": "Search Engine Land",
+      "title": "Google October 2022 spam update done rolling out in less than 48 hours",
+      "type": "news",
+      "published": "2022-10-21",
+      "accessed": "2026-10-09"
+    }
+  ],
+  "status_incident": {
+    "provider": "google_search_status",
+    "id": "SAeYuxVSo39HHotQNXHr",
+    "url": "https://status.search.google.com/incidents/SAeYuxVSo39HHotQNXHr"
+  },
+  "status_updates": [
+    {
+      "time": "2023-03-22T13:46:00Z",
+      "status": "Informational",
+      "text": "Released the October 2022 spam update <https://developers.google.com/search/updates/spam-updates>. This update is global and affects all languages."
+    },
+    {
+      "time": "2023-03-22T13:47:00Z",
+      "status": "Informational",
+      "text": "The rollout was complete as of October 21, 2022"
+    }
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-09"
+  }
+}

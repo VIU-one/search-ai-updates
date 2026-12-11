@@ -1,0 +1,81 @@
+{
+  "id": "2024-09-06-post-core-volatility",
+  "kind": "unconfirmed_update",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "unconfirmed",
+  "name": "Extended ranking volatility after the August 2024 core update (September 2024)",
+  "summary": {
+    "en": "After the August 2024 core update completed on 3 September, rankings kept moving with spikes around 6, 10, 18, 25 and 28 September and again on 1–2 October 2024. Some sites lost the gains they had made during the core update. Search Engine Roundtable called it the longest stretch of heated volatility it had recorded in Semrush data; Google made no statement.",
+    "de": "Nach Abschluss des August 2024 Core Updates am 3. September bewegten sich die Rankings weiter, mit Ausschlägen um den 6., 10., 18., 25. und 28. September sowie am 1./2. Oktober 2024. Manche Websites verloren die während des Core Updates erzielten Gewinne wieder. Search Engine Roundtable sprach von der längsten Phase erhöhter Volatilität in seinen Semrush-Aufzeichnungen; Google äußerte sich nicht."
+  },
+  "update_types": [
+    "other"
+  ],
+  "start": "2024-09-06",
+  "end": "2024-10-02",
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 3,
+    "confidence": "medium",
+    "basis": "ranking_volatility",
+    "notes": {
+      "en": "Many trackers stayed elevated for almost four weeks and core-update gains were reported to reverse; scored 3 for duration and breadth.",
+      "de": "Viele Tracker blieben fast vier Wochen erhöht, Core-Update-Gewinne wurden teils wieder zurückgedreht; Score 3 wegen Dauer und Breite."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.seroundtable.com/google-search-ranking-volatility-continues-october-38179.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Record-Breaking Google Search Ranking Volatility Continues Into October",
+      "type": "news",
+      "published": "2024-10-03",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://www.seroundtable.com/google-search-ranking-volatility-swings-continue-38094.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Google Search Ranking Volatility Continue With Big Movement Again 9/18",
+      "type": "news",
+      "published": "2024-09-19",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://www.seroundtable.com/google-core-update-reversal-reversed-38101.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Google Search Ranking Increases During Core Update Wiped Out Post Update",
+      "type": "news",
+      "published": "2024-09-23",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "related": [
+    "2024-08-15-august-2024-core-update"
+  ],
+  "tags": [
+    "reversals",
+    "seroundtable"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

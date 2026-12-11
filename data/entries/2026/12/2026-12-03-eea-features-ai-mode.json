@@ -1,0 +1,90 @@
+{
+  "id": "2026-12-03-eea-features-ai-mode",
+  "kind": "official_update",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "official",
+  "name": "EEA aggregator, supplier and ecosystem features extended to AI Mode and AI Overviews",
+  "summary": {
+    "en": "In early December 2026 Google updated its documentation: the ecosystem carousel can now appear in AI Mode (December 3), and the aggregator and supplier features can appear in AI Mode and AI Overviews (December 4). According to Search Engine Roundtable this applies to users in the European Economic Area and requires that the site is included in Search generative AI features in Search Console. On December 2 the aggregator and supplier units were also expanded to South Africa.",
+    "de": "Anfang Dezember 2026 aktualisierte Google seine Dokumentation: Das Ecosystem-Karussell kann nun im AI Mode erscheinen (3. Dezember), die Aggregator- und Anbieter-Funktionen (Supplier) im AI Mode und in AI Overviews (4. Dezember). Laut Search Engine Roundtable gilt das für Nutzer im Europäischen Wirtschaftsraum und setzt voraus, dass die Website in der Search Console für generative KI-Funktionen der Suche zugelassen ist. Am 2. Dezember wurden die Aggregator- und Anbieter-Einheiten zudem auf Südafrika ausgeweitet."
+  },
+  "update_types": [
+    "serp_features",
+    "ai_search"
+  ],
+  "start": "2026-12-03",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "ai_mode",
+      "ai_overviews"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": [
+      "EU",
+      "NO",
+      "IS",
+      "LI"
+    ]
+  },
+  "impact": {
+    "score": 1,
+    "confidence": "low",
+    "basis": "editorial",
+    "notes": {
+      "en": "Comparison sites, direct suppliers and other vertical services in the EEA can now be shown in dedicated units inside Google's AI answers; reach and click effects have not been measured yet.",
+      "de": "Vergleichsportale, Direktanbieter und andere vertikale Dienste im EWR können nun in eigenen Einheiten innerhalb von Googles KI-Antworten erscheinen; Reichweite und Klickeffekte sind noch nicht gemessen."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://developers.google.com/search/updates",
+      "publisher": "Google Search Central",
+      "title": "Latest documentation updates: Bringing the aggregator and supplier features to AI Mode and AI Overviews",
+      "type": "official",
+      "published": "2026-12-04",
+      "accessed": "2026-12-08"
+    },
+    {
+      "url": "https://www.seroundtable.com/google-european-ecosystem-carousel-ai-mode-42673.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Google European Ecosystem Carousel Also Shows In AI Mode",
+      "type": "news",
+      "published": "2026-12-03",
+      "accessed": "2026-12-08"
+    },
+    {
+      "url": "https://www.seroundtable.com/google-aggregator-supplier-ai-search-42682.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Google Aggregator & Supplier Features Can Show In AI Mode & AI Overviews",
+      "type": "news",
+      "published": "2026-12-03",
+      "accessed": "2026-12-08",
+      "quote": "The aggregator and supplier features are now available in AI Mode and AI Overviews."
+    }
+  ],
+  "related": [
+    "2026-09-08-regional-differences-documentation"
+  ],
+  "tags": [
+    "dma",
+    "eea",
+    "ai-mode"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-12-08"
+  },
+  "meta": {
+    "created": "2026-12-08",
+    "updated": "2026-12-08"
+  }
+}

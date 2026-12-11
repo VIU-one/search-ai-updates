@@ -1,0 +1,85 @@
+{
+  "id": "2024-05-03-unconfirmed-volatility",
+  "kind": "unconfirmed_update",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "unconfirmed",
+  "name": "Unconfirmed ranking volatility (May 2024, around Google I/O)",
+  "summary": {
+    "en": "From 3 May and more strongly from 9 May 2024, trackers and community reports showed sustained ranking turbulence that lasted until about 16 May, overlapping Google I/O and the US launch of AI Overviews. Google's Search Liaison only said that Google constantly ships updates, including smaller core updates, without confirming a specific one.",
+    "de": "Ab dem 3. Mai und verstärkt ab dem 9. Mai 2024 zeigten Tracker und Community-Berichte anhaltende Ranking-Turbulenzen bis etwa 16. Mai, zeitgleich mit der Google I/O und dem US-Start der AI Overviews. Googles Search Liaison sagte lediglich, man veröffentliche laufend Updates, auch kleinere Core Updates, ohne ein konkretes zu bestätigen."
+  },
+  "update_types": [
+    "other"
+  ],
+  "start": "2024-05-03",
+  "end": "2024-05-16",
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 2,
+    "confidence": "medium",
+    "basis": "ranking_volatility",
+    "notes": {
+      "en": "Many trackers were elevated for about a week; reports came from e-commerce and news publishers. Hard to separate from the site reputation abuse manual actions and AI Overviews launch in the same weeks.",
+      "de": "Viele Tracker waren etwa eine Woche erhöht; Berichte kamen aus E-Commerce und von News-Publishern. Schwer abzugrenzen von den Site-Reputation-Abuse-Maßnahmen und dem AI-Overviews-Start in denselben Wochen."
+    },
+    "affected_verticals": [
+      "ecommerce",
+      "news_publishing"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.seroundtable.com/google-search-ranking-update-volatility-may-9-37363.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Google Search Ranking Update Volatility Starting On May 9th",
+      "type": "news",
+      "published": "2024-05-09",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://www.seroundtable.com/continued-google-search-ranking-volatility-37406.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Continued Heated Google Search Ranking Volatility Through May 16th",
+      "type": "news",
+      "published": "2024-05-16",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://www.seroundtable.com/google-search-ranking-update-volatility-may-3-37347.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Google Search Ranking Update Volatility Starting On May 3rd",
+      "type": "news",
+      "published": "2024-05-07",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "related": [
+    "2024-05-06-site-reputation-abuse-manual-actions"
+  ],
+  "tags": [
+    "google-io",
+    "seroundtable"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

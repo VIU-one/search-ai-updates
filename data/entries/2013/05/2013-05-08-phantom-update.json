@@ -1,0 +1,82 @@
+{
+  "id": "2013-05-08-phantom-update",
+  "kind": "unconfirmed_update",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "unconfirmed",
+  "name": "Unconfirmed quality update (May 2013, \"Phantom\")",
+  "aka": [
+    "Phantom",
+    "Phantom 1"
+  ],
+  "summary": {
+    "en": "From about 8–9 May 2013 several rank trackers and many webmasters reported strong ranking shifts, with some sites losing a large share of Google traffic overnight. Google only said it had nothing to announce, and Matt Cutts said it was not Penguin. Glenn Gabe named it \"Phantom\" and linked it to content quality problems.",
+    "de": "Ab etwa 8./9. Mai 2013 meldeten mehrere Rank-Tracker und viele Webmaster starke Ranking-Verschiebungen; manche Sites verloren über Nacht einen großen Teil ihres Google-Traffics. Google erklärte nur, es gebe nichts anzukündigen, und Matt Cutts sagte, es sei nicht Penguin gewesen. Glenn Gabe nannte es „Phantom“ und brachte es mit Content-Qualitätsproblemen in Verbindung."
+  },
+  "update_types": [
+    "content_quality"
+  ],
+  "start": "2013-05-08",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "unknown",
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 3,
+    "confidence": "low",
+    "basis": "ranking_volatility",
+    "notes": {
+      "en": "Trackers and forums showed elevated volatility and some sites reported very large losses, but data from 2013 is sparse.",
+      "de": "Tracker und Foren zeigten erhöhte Volatilität, einige Sites meldeten sehr große Verluste; die Datenlage für 2013 ist aber dünn."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.seroundtable.com/google-update-now-16762.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "A Google Update Is Happening (Google: Nothing To Announce Now)",
+      "type": "news",
+      "published": "2013-05-09",
+      "accessed": "2026-10-08",
+      "quote": "We have nothing to announce at this time."
+    },
+    {
+      "url": "https://twitter.com/mattcutts/status/332914600095907840",
+      "publisher": "Matt Cutts, Google (X)",
+      "title": "Matt Cutts: not a Penguin update",
+      "type": "operator_rep",
+      "published": "2013-05-10",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://www.gsqi.com/marketing-blog/november-19-google-algorithm-update/",
+      "publisher": "GSQI (Glenn Gabe)",
+      "title": "Analysis and Findings From the November 19, 2015 Google Algorithm Update",
+      "type": "community",
+      "published": "2015-12-02",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "related": [
+    "2015-05-01-quality-update"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

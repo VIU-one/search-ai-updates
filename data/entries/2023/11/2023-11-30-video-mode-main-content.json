@@ -1,0 +1,75 @@
+{
+  "id": "2023-11-30-video-mode-main-content",
+  "kind": "reporting_issue",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "official",
+  "name": "Search Console: Video mode limited to main-content videos",
+  "summary": {
+    "en": "Google Search began showing only pages where video is the main content in the Video mode. Video impressions and the number of pages with indexed videos can drop in the Performance, Video indexing and video rich result reports.",
+    "de": "Google zeigt im Video-Tab seitdem nur noch Seiten, auf denen das Video der Hauptinhalt ist. Video-Impressionen und die Zahl der Seiten mit indexierten Videos können im Leistungsbericht sowie in den Berichten zur Videoindexierung und zu Video-Rich-Results sinken."
+  },
+  "update_types": [
+    "search_console"
+  ],
+  "start": "2023-11-30",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "search_console",
+      "web_search",
+      "video"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 2,
+    "confidence": "high",
+    "basis": "reporting_only",
+    "notes": {
+      "en": "Reflects a real change in which pages appear in Video mode; sites with secondary embedded videos saw clear drops in video reports.",
+      "de": "Spiegelt eine echte Änderung wider, welche Seiten im Video-Tab erscheinen; Websites mit nebensächlich eingebetteten Videos sahen deutliche Rückgänge in den Videoberichten."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://support.google.com/webmasters/answer/6211453?hl=en",
+      "publisher": "Google Search Console Help",
+      "title": "Data anomalies in Search Console",
+      "type": "official",
+      "published": null,
+      "accessed": "2026-10-08",
+      "archive_url": "https://web.archive.org/web/20240602010539/https://support.google.com/webmasters/answer/6211453?hl=en"
+    },
+    {
+      "url": "https://developers.google.com/search/blog/2023/12/video-is-the-main-content",
+      "publisher": "Google Search Central Blog",
+      "title": "Video mode now only shows pages where video is the main content",
+      "type": "official",
+      "published": "2023-12-04",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "tags": [
+    "performance-report",
+    "video-indexing-report",
+    "video",
+    "data-anomaly"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

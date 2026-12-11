@@ -1,0 +1,79 @@
+{
+  "id": "2020-06-30-bing-webmaster-guidelines-update",
+  "kind": "announcement",
+  "engines": [
+    "bing"
+  ],
+  "confirmation": "official",
+  "name": "Bing Webmaster Guidelines overhaul (2020)",
+  "summary": {
+    "en": "Bing published a rewritten version of its Webmaster Guidelines, the first major revision since 2012. For the first time it described its main ranking factors (relevance, quality and credibility, user engagement, freshness, location, page load time) and expanded the list of practices to avoid, such as scraped or automatically generated content and thin affiliate sites.",
+    "de": "Bing veröffentlichte eine überarbeitete Fassung seiner Webmaster Guidelines, die erste große Revision seit 2012. Erstmals wurden die wichtigsten Rankingfaktoren beschrieben (Relevanz, Qualität und Glaubwürdigkeit, Nutzerinteraktion, Aktualität, Standort, Ladezeit) und die Liste zu vermeidender Praktiken erweitert, etwa gescrapte oder automatisch generierte Inhalte und dünne Affiliate-Seiten."
+  },
+  "update_types": [
+    "content_quality",
+    "spam"
+  ],
+  "start": "2020-06-30",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": null,
+    "confidence": "low",
+    "basis": "editorial",
+    "notes": {
+      "en": "Documentation change, not a rollout; useful as a reference for what Bing rewards and demotes.",
+      "de": "Dokumentationsänderung, kein Rollout; nützliche Referenz dafür, was Bing belohnt und abwertet."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.bing.com/webmasters/help/webmaster-guidelines-30fba23a",
+      "publisher": "Bing Webmaster Tools",
+      "title": "Bing Webmaster Guidelines",
+      "type": "official",
+      "published": null,
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://searchengineland.com/bing-updates-its-webmaster-guidelines-336915",
+      "publisher": "Search Engine Land",
+      "title": "Bing updates its Webmaster Guidelines",
+      "type": "news",
+      "published": "2020-06-30",
+      "accessed": "2026-10-09"
+    },
+    {
+      "url": "https://www.searchenginejournal.com/bing-ranking-factors-revealed-in-update-to-webmaster-guidelines/373381/",
+      "publisher": "Search Engine Journal",
+      "title": "Bing Ranking Factors Revealed in Update to Webmaster Guidelines",
+      "type": "news",
+      "published": "2020-06-30",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "tags": [
+    "guidelines",
+    "ranking-factors"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-09"
+  }
+}

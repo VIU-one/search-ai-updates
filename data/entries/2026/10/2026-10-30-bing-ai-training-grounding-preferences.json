@@ -1,0 +1,79 @@
+{
+  "id": "2026-10-30-bing-ai-training-grounding-preferences",
+  "kind": "announcement",
+  "engines": [
+    "bing",
+    "copilot"
+  ],
+  "confirmation": "official",
+  "name": "Bing: separate AI training and AI grounding preferences replace NoArchive and NoCache",
+  "summary": {
+    "en": "On October 30, 2026 Microsoft announced separate publisher preferences for AI training (robots.txt or page level) and AI grounding (page level via meta tag or X-Robots-Tag: Allow, DisallowExtended for Microsoft-operated experiences only, or Disallow). They replace NoArchive and NoCache: transition settings open in Bing Webmaster Tools on December 15, 2026, the new preferences apply from February 1, 2027, and sites using NoArchive or NoCache must switch by March 1, 2027. Eligibility for Bing search results is not affected.",
+    "de": "Am 30. Oktober 2026 kündigte Microsoft getrennte Publisher-Einstellungen für KI-Training (robots.txt oder Seitenebene) und KI-Grounding an (Seitenebene per Meta-Tag oder X-Robots-Tag: Allow, DisallowExtended nur für von Microsoft betriebene Dienste, oder Disallow). Sie ersetzen NoArchive und NoCache: Übergangseinstellungen öffnen am 15. Dezember 2026 in den Bing Webmaster Tools, die neuen Einstellungen gelten ab dem 1. Februar 2027, und Websites mit NoArchive oder NoCache müssen bis zum 1. März 2027 umstellen. Die Aufnahme in die Bing-Suchergebnisse bleibt unberührt."
+  },
+  "update_types": [
+    "crawler_bots"
+  ],
+  "start": "2026-10-30",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "announced",
+  "scope": {
+    "surfaces": [
+      "web_search",
+      "ai_answers",
+      "webmaster_tools"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": null,
+    "confidence": "medium",
+    "basis": "editorial",
+    "notes": {
+      "en": "Takes effect in 2027. Publishers who disallow grounding will no longer be used as sources in Copilot and other AI answers built on Bing, so the choice directly affects AI citations.",
+      "de": "Greift erst 2027. Publisher, die Grounding untersagen, werden in Copilot und anderen auf Bing basierenden KI-Antworten nicht mehr als Quelle genutzt – die Entscheidung wirkt sich direkt auf KI-Zitationen aus."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://blogs.bing.com/search/2026/10/your-content-your-choice-clearer-preferences-for-training-and-grounding/",
+      "publisher": "Bing Search Blog",
+      "title": "Your content, your choice: clearer preferences for training and grounding",
+      "type": "official",
+      "published": "2026-10-30",
+      "accessed": "2026-12-08",
+      "quote": "Microsoft is expanding web publisher choice with independent preferences for training and grounding"
+    },
+    {
+      "url": "https://www.seo-suedwest.de/11039-web-iq-grounding-dienst-von-microsoft-wichtig-fuer-aeo-und-geo.html",
+      "publisher": "SEO Südwest",
+      "title": "Web IQ: Grounding-Dienst von Microsoft wichtig für AEO und GEO",
+      "type": "news",
+      "published": "2026-11-19",
+      "accessed": "2026-12-08"
+    }
+  ],
+  "related": [
+    "2026-10-30-ai-training-preference-signal"
+  ],
+  "tags": [
+    "ai-training",
+    "grounding",
+    "noarchive",
+    "publisher-controls"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-12-08"
+  },
+  "meta": {
+    "created": "2026-12-08",
+    "updated": "2026-12-08"
+  }
+}

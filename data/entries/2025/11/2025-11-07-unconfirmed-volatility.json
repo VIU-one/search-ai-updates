@@ -1,0 +1,77 @@
+{
+  "id": "2025-11-07-unconfirmed-volatility",
+  "kind": "unconfirmed_update",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "unconfirmed",
+  "name": "Unconfirmed ranking volatility (November 2025)",
+  "summary": {
+    "en": "Volatility rose repeatedly in November 2025: around 7–8 November, on 12 November, on 19–20 November (the days Gemini 3 came to AI Mode) and before Thanksgiving on 25–26 November. Google did not confirm an update and the link to Gemini 3 is speculation.",
+    "de": "Im November 2025 stieg die Volatilität mehrfach: um den 7./8. November, am 12. November, am 19./20. November (als Gemini 3 in AI Mode kam) und vor Thanksgiving am 25./26. November. Google bestätigte kein Update; ein Zusammenhang mit Gemini 3 ist Spekulation."
+  },
+  "update_types": [
+    "other"
+  ],
+  "start": "2025-11-07",
+  "end": "2025-11-26",
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 2,
+    "confidence": "low",
+    "basis": "ranking_volatility",
+    "notes": {
+      "en": "Several short spikes across many trackers; no clear pattern of winners and losers.",
+      "de": "Mehrere kurze Ausschläge in vielen Trackern; kein klares Muster von Gewinnern und Verlierern."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.seroundtable.com/google-search-ranking-volatility-nov7-40401.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Google Search Ranking Volatility Heats Up - Movember Update",
+      "type": "news",
+      "published": "2025-11-08",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://www.seroundtable.com/google-search-ranking-volatility-gemini3-40473.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Google Search Ranking Algorithm Volatility - A Gemini 3 Update?",
+      "type": "news",
+      "published": "2025-11-20",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://www.seroundtable.com/thanksgiving-google-ranking-volatility-40510.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Thanksgiving Google Search Ranking Update Volatility",
+      "type": "news",
+      "published": "2025-11-26",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "tags": [
+    "seroundtable"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

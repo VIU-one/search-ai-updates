@@ -1,0 +1,75 @@
+{
+  "id": "2026-03-03-chatgpt-gpt-5-3-instant-default",
+  "kind": "official_update",
+  "engines": [
+    "chatgpt"
+  ],
+  "confirmation": "official",
+  "name": "GPT-5.3 Instant in ChatGPT",
+  "summary": {
+    "en": "OpenAI made GPT-5.3 Instant the default ChatGPT model, replacing GPT-5.2 Instant. OpenAI said it gives better-contextualized web search answers, balancing search results with its own knowledge and relying less on lists of links.",
+    "de": "OpenAI machte GPT-5.3 Instant zum Standardmodell in ChatGPT und ersetzte GPT-5.2 Instant. Laut OpenAI liefert es besser eingeordnete Antworten bei der Websuche, gewichtet Suchergebnisse zusammen mit eigenem Wissen und setzt weniger auf Linklisten."
+  },
+  "update_types": [
+    "model_release",
+    "citation_behavior"
+  ],
+  "start": "2026-03-03",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "ai_answers",
+      "web_search"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 2,
+    "confidence": "low",
+    "basis": "editorial",
+    "notes": {
+      "en": "OpenAI's own description points to fewer links in search answers, which may reduce clicks; no public measurement yet.",
+      "de": "OpenAIs eigene Beschreibung deutet auf weniger Links in Suchantworten hin, was Klicks verringern könnte; noch keine öffentliche Messung."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://openai.com/index/gpt-5-3-instant/",
+      "publisher": "OpenAI",
+      "title": "GPT-5.3 Instant: Smoother, more useful everyday conversations",
+      "type": "official",
+      "published": "2026-03-03",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://www.seroundtable.com/gpt-5-3-instant-web-search-less-links-41021.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "ChatGPT-5.3 Instant To Show Fewer Links In Web Search Results?",
+      "type": "news",
+      "published": "2026-03-04",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "related": [
+    "2025-12-11-chatgpt-gpt-5-2-default"
+  ],
+  "tags": [
+    "gpt-5-3",
+    "default-model"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

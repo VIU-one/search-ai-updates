@@ -1,0 +1,63 @@
+{
+  "id": "2022-11-30-chatgpt-launch",
+  "kind": "official_update",
+  "engines": [
+    "chatgpt"
+  ],
+  "confirmation": "official",
+  "name": "ChatGPT launch",
+  "summary": {
+    "en": "OpenAI released ChatGPT as a free research preview, a conversational interface based on a GPT-3.5 model. At launch it answered from training data only, without web access or source links.",
+    "de": "OpenAI veröffentlichte ChatGPT als kostenlose Research Preview, eine Chat-Oberfläche auf Basis eines GPT-3.5-Modells. Zum Start antwortete ChatGPT nur aus Trainingsdaten, ohne Websuche und ohne Quellenlinks."
+  },
+  "update_types": [
+    "product_launch",
+    "model_release"
+  ],
+  "start": "2022-11-30",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "ai_answers"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 1,
+    "confidence": "medium",
+    "basis": "editorial",
+    "notes": {
+      "en": "Historic launch for user behaviour, but without browsing or citations it sent practically no referral traffic at first.",
+      "de": "Historischer Launch für das Nutzerverhalten, ohne Browsing und Quellenangaben aber zunächst praktisch ohne Referral-Traffic."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://openai.com/index/chatgpt/",
+      "publisher": "OpenAI",
+      "title": "Introducing ChatGPT",
+      "type": "official",
+      "published": "2022-11-30",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "tags": [
+    "launch",
+    "gpt-3-5"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

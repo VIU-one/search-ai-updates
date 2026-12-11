@@ -1,0 +1,76 @@
+{
+  "id": "2015-10-06-hacked-spam-algorithm",
+  "kind": "official_update",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "official",
+  "name": "Hacked spam algorithm update",
+  "summary": {
+    "en": "Google started rolling out a series of algorithmic changes against hacked spam, i.e. spam pages injected into compromised legitimate sites. Google said it would eventually affect about 5% of queries, depending on the language, mainly very spammy queries, and that some results pages would show fewer results.",
+    "de": "Google begann mit dem Rollout mehrerer algorithmischer Änderungen gegen Hacked Spam, also Spam-Seiten, die in kompromittierte legitime Websites eingeschleust werden. Laut Google sollten je nach Sprache am Ende rund 5 % der Suchanfragen betroffen sein, vor allem sehr spamlastige; manche Ergebnisseiten würden weniger Treffer zeigen."
+  },
+  "update_types": [
+    "spam"
+  ],
+  "start": "2015-10-06",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "rolling_out",
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global",
+    "share_of_queries": "~5% of queries (varies by language)"
+  },
+  "impact": {
+    "score": 2,
+    "confidence": "medium",
+    "basis": "editorial",
+    "notes": {
+      "en": "Large query share, but concentrated on spam-heavy queries; legitimate sites were rarely affected.",
+      "de": "Großer Anteil an Suchanfragen, aber auf spamlastige Anfragen konzentriert; legitime Sites waren selten betroffen."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://developers.google.com/search/blog/2015/10/an-update-on-how-we-tackle-hacked-spam",
+      "publisher": "Google Search Central Blog",
+      "title": "An update on how we tackle hacked spam",
+      "type": "official",
+      "published": "2015-10-06",
+      "accessed": "2026-10-08",
+      "quote": "The algorithmic changes will eventually impact roughly 5% of queries, depending on the language."
+    },
+    {
+      "url": "https://www.seroundtable.com/google-releases-new-hacked-site-algorithm-20999.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Google Releases New Hacked Site Algorithm Impacting 5% Of Queries",
+      "type": "news",
+      "published": "2015-10-07",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://www.seroundtable.com/google-hacked-sites-algo-spam-queries-21012.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Google's Hacked Sites Algorithm Only Impacts Spammy Queries",
+      "type": "news",
+      "published": "2015-10-09",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

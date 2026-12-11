@@ -1,0 +1,93 @@
+{
+  "id": "2020-09-01-indexing-bugs",
+  "kind": "official_incident",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "official",
+  "name": "Mobile-indexing and canonicalization bugs (September–October 2020)",
+  "summary": {
+    "en": "Two separate indexing bugs affected Google from September 2020: a mobile-indexing issue (about 0.2% of the index, from early September) and a canonicalization issue (about 0.02%, from around 20 September) that caused pages to drop out or be replaced by other URLs. Google stopped the issues on 1 October and reprocessed affected URLs until it declared them resolved in mid-October.",
+    "de": "Ab September 2020 betrafen zwei getrennte Indexierungsfehler Google: ein Problem bei der mobilen Indexierung (rund 0,2 % des Index, ab Anfang September) und ein Kanonisierungsfehler (rund 0,02 %, ab etwa 20. September), durch den Seiten aus dem Index fielen oder durch andere URLs ersetzt wurden. Google stoppte die Fehler am 1. Oktober und verarbeitete die URLs neu, bis Mitte Oktober alles als behoben galt."
+  },
+  "update_types": [
+    "indexing"
+  ],
+  "start": "2020-09-01",
+  "end": "2020-10-14",
+  "date_precision": "month",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "web_search",
+      "news"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 2,
+    "confidence": "medium",
+    "basis": "editorial",
+    "affected_verticals": [
+      "news_publishing"
+    ],
+    "notes": {
+      "en": "A small share of the index was affected, but some publishers saw home pages or new articles missing for days and scrapers outranking originals.",
+      "de": "Betroffen war ein kleiner Teil des Index, doch manche Publisher vermissten tagelang Startseiten oder neue Artikel, und Scraper rankten vor den Originalen."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://twitter.com/searchliaison/status/1312185795315331072",
+      "publisher": "Google SearchLiaison (X)",
+      "title": "Google SearchLiaison on the canonical and mobile-indexing issues",
+      "type": "official",
+      "published": "2020-10-02",
+      "accessed": "2026-10-08",
+      "quote": "The mobile-indexing issue impacted roughly about 0.2% of our index, beginning in early September"
+    },
+    {
+      "url": "https://www.seroundtable.com/google-index-bugs-canonicalization-mobile-indexing-30201.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "We Were Right: Google Had Indexing Bugs With Canonicalization & Mobile-Indexing",
+      "type": "news",
+      "published": "2020-10-02",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://searchengineland.com/google-confirms-indexing-issues-with-both-canonicalization-and-mobile-indexing-341444",
+      "publisher": "Search Engine Land",
+      "title": "Google confirms indexing issues with both canonicalization and mobile-indexing",
+      "type": "news",
+      "published": "2020-10-01",
+      "accessed": "2026-10-09"
+    },
+    {
+      "url": "https://searchengineland.com/99-of-googles-indexing-issues-fully-resolved-342368",
+      "publisher": "Search Engine Land",
+      "title": "99% of Google's indexing issues fully resolved",
+      "type": "news",
+      "published": "2020-10-19",
+      "accessed": "2026-10-09"
+    }
+  ],
+  "related": [
+    "2020-10-14-request-indexing-disabled"
+  ],
+  "tags": [
+    "indexing-bug"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-09"
+  }
+}

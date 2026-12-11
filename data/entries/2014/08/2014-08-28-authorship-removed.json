@@ -1,0 +1,70 @@
+{
+  "id": "2014-08-28-authorship-removed",
+  "kind": "official_update",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "official",
+  "name": "Authorship dropped from search results",
+  "summary": {
+    "en": "Google ended its authorship programme: author bylines were removed from search results and rel=author markup was no longer processed. John Mueller said the information had not been as useful to users as hoped and that removing it did not reduce traffic to sites in tests.",
+    "de": "Google beendete das Authorship-Programm: Autorenzeilen verschwanden aus den Suchergebnissen, und rel=author-Markup wurde nicht mehr verarbeitet. John Mueller sagte, die Information sei für Nutzer weniger hilfreich gewesen als erhofft, und in Tests habe die Entfernung den Traffic der Sites nicht gesenkt."
+  },
+  "update_types": [
+    "serp_features"
+  ],
+  "start": "2014-08-28",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 1,
+    "confidence": "medium",
+    "basis": "editorial",
+    "notes": {
+      "en": "Ended a visible SERP feature and an often-discussed potential ranking factor; no measurable ranking shift was reported.",
+      "de": "Beendete ein sichtbares SERP-Feature und einen viel diskutierten möglichen Rankingfaktor; messbare Ranking-Verschiebungen wurden nicht berichtet."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.seroundtable.com/google-authorship-dead-19077.html",
+      "publisher": "John Mueller, Google (Google+ post, quoted by Search Engine Roundtable)",
+      "title": "Google Completely Drops Authorship Support",
+      "type": "operator_rep",
+      "published": "2014-08-29",
+      "accessed": "2026-10-08",
+      "quote": "we've made the difficult decision to stop showing authorship in search results."
+    },
+    {
+      "url": "https://searchengineland.com/goodbye-google-authorship-201975",
+      "publisher": "Search Engine Land",
+      "title": "It's Over: The Rise & Fall Of Google Authorship For Search Results",
+      "type": "news",
+      "published": "2014-08-28",
+      "accessed": "2026-10-09"
+    }
+  ],
+  "related": [
+    "2014-06-25-authorship-photos-removed"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-09"
+  }
+}

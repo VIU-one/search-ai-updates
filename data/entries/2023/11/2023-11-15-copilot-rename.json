@@ -1,0 +1,69 @@
+{
+  "id": "2023-11-15-copilot-rename",
+  "kind": "official_update",
+  "engines": [
+    "copilot"
+  ],
+  "confirmation": "official",
+  "name": "Bing Chat renamed to Microsoft Copilot",
+  "aka": [
+    "Bing Chat rebrand"
+  ],
+  "summary": {
+    "en": "At Ignite 2023, Microsoft renamed Bing Chat and Bing Chat Enterprise to Copilot and gave it a standalone site at copilot.microsoft.com, while Bing.com kept its integrated search-and-chat experience. Copilot used GPT-4 and DALL-E 3.",
+    "de": "Auf der Ignite 2023 benannte Microsoft Bing Chat und Bing Chat Enterprise in Copilot um und gab dem Assistenten eine eigene Website unter copilot.microsoft.com; Bing.com behielt die integrierte Such- und Chat-Erfahrung. Copilot nutzte GPT-4 und DALL-E 3."
+  },
+  "update_types": [
+    "product_launch"
+  ],
+  "start": "2023-11-15",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "ai_answers"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 0,
+    "confidence": "medium",
+    "basis": "editorial",
+    "notes": {
+      "en": "Rebrand; relevant mainly because referrers shift towards copilot.microsoft.com in analytics.",
+      "de": "Rebranding; relevant vor allem, weil sich der Referrer in Analytics zu copilot.microsoft.com verschiebt."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://blogs.bing.com/search-news/November-2023/Our-vision-to-bring-Microsoft-Copilot-to-everyone-and-more",
+      "publisher": "Bing Blogs",
+      "title": "Our vision to bring Microsoft Copilot to everyone, and more",
+      "type": "official",
+      "published": "2023-11-15",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "related": [
+    "2023-02-07-bing-chat-launch"
+  ],
+  "tags": [
+    "copilot",
+    "rebrand",
+    "referrer"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

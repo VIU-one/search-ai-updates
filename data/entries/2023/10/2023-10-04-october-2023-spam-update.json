@@ -1,0 +1,100 @@
+{
+  "id": "2023-10-04-october-2023-spam-update",
+  "kind": "official_update",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "official",
+  "name": "October 2023 spam update",
+  "summary": {
+    "en": "Global spam update rolled out October 4–20, 2023, focusing on spam reported in Turkish, Vietnamese, Indonesian, Hindi, Chinese and other languages. Google said it targeted cloaking, hacked, auto-generated and scraped spam.",
+    "de": "Globales Spam Update, ausgerollt vom 4. bis 20. Oktober 2023, mit Fokus auf Spam in Türkisch, Vietnamesisch, Indonesisch, Hindi, Chinesisch und weiteren Sprachen. Ziel waren laut Google Cloaking, gehackte, automatisch generierte und gescrapte Inhalte."
+  },
+  "update_types": [
+    "spam"
+  ],
+  "start": "2023-10-04",
+  "end": "2023-10-20",
+  "start_time": "2023-10-04T16:51:00Z",
+  "end_time": "2023-10-20T05:15:00Z",
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global",
+    "share_of_queries": null
+  },
+  "impact": {
+    "score": 2,
+    "confidence": "low",
+    "basis": "ranking_volatility",
+    "affected_verticals": [
+      "ai_generated_content"
+    ],
+    "notes": {
+      "en": "It started a day before the October 2023 core update, so tracker volatility cannot be cleanly attributed; effects were mainly reported in non-English spam-heavy SERPs.",
+      "de": "Es startete einen Tag vor dem Oktober 2023 Core Update, daher ist die Tracker-Volatilität nicht sauber zuzuordnen; Effekte wurden vor allem in spamlastigen nicht-englischen SERPs berichtet."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://status.search.google.com/incidents/NzcEhGMDhbQEdXCS35xL",
+      "publisher": "Google Search Status Dashboard",
+      "title": "October 2023 spam update",
+      "type": "official",
+      "published": "2023-10-04",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://developers.google.com/search/blog/2023/10/october-2023-spam-update",
+      "publisher": "Google Search Central Blog",
+      "title": "Releasing the October 2023 spam update",
+      "type": "official",
+      "published": "2023-10-04",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://searchengineland.com/data-providers-on-the-google-october-2023-core-and-spam-update-433697",
+      "publisher": "Search Engine Land",
+      "title": "Data providers on the Google October 2023 core and spam update",
+      "type": "news",
+      "published": "2023-10-25",
+      "accessed": "2026-10-09"
+    }
+  ],
+  "status_incident": {
+    "provider": "google_search_status",
+    "id": "NzcEhGMDhbQEdXCS35xL",
+    "url": "https://status.search.google.com/incidents/NzcEhGMDhbQEdXCS35xL"
+  },
+  "status_updates": [
+    {
+      "time": "2023-10-04T16:52:00Z",
+      "status": "Informational",
+      "text": "Released <https://developers.google.com/search/blog/2023/10/october-2023-spam-update> the October 2023 spam update <https://developers.google.com/search/updates/spam-updates>, which applies globally and improves our coverage in many languages, including Turkish, Vietnamese, Indonesian, Hindi, Chinese, and other languages."
+    },
+    {
+      "time": "2023-10-20T05:15:00Z",
+      "status": "Available",
+      "text": "The rollout was complete as of October 20, 2023."
+    }
+  ],
+  "related": [
+    "2023-10-05-october-2023-core-update"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-09"
+  }
+}

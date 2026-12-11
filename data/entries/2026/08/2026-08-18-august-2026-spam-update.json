@@ -1,0 +1,96 @@
+{
+  "id": "2026-08-18-august-2026-spam-update",
+  "kind": "official_update",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "official",
+  "name": "August 2026 spam update",
+  "summary": {
+    "en": "The third spam update of 2026, global and for all languages, completed after about two and a half days. Google did not state a specific target or announce new policies.",
+    "de": "Das dritte Spam Update 2026, global und für alle Sprachen, war nach rund zweieinhalb Tagen abgeschlossen. Google nannte weder ein konkretes Ziel noch neue Richtlinien."
+  },
+  "update_types": [
+    "spam"
+  ],
+  "systems": [
+    "spambrain"
+  ],
+  "start": "2026-08-18",
+  "start_time": "2026-08-18T16:27:00Z",
+  "end": "2026-08-21",
+  "end_time": "2026-08-21T08:49:00Z",
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "status_updates": [
+    {
+      "time": "2026-08-18T16:28:47Z",
+      "status": "SERVICE_INFORMATION",
+      "text": "Released the August 2026 spam update <https://developers.google.com/search/docs/appearance/spam-updates>, which applies globally and to all languages. The rollout may take a few days to complete."
+    },
+    {
+      "time": "2026-08-21T08:49:58Z",
+      "status": "AVAILABLE",
+      "text": "The rollout was complete as of August 21, 2026."
+    }
+  ],
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 2,
+    "confidence": "low",
+    "basis": "ranking_volatility",
+    "notes": {
+      "en": "Only anecdotal reports (some severe losses incl. Discover and News traffic); trackers showed movement but no published values.",
+      "de": "Nur anekdotische Berichte (teils starke Verluste inkl. Discover- und News-Traffic); Tracker zeigten Bewegung, aber keine veröffentlichten Werte."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://status.search.google.com/incidents/LEubPCm2octf2uMqCFKE",
+      "publisher": "Google Search Status Dashboard",
+      "title": "August 2026 spam update",
+      "type": "official",
+      "published": "2026-08-18",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://developers.google.com/search/updates/spam-updates",
+      "publisher": "Google Search Central",
+      "title": "Google Search spam updates",
+      "type": "official",
+      "published": null,
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://www.seroundtable.com/google-august-2026-spam-update-done-41906.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Google August 2026 Spam Update Has Finished Rolling Out",
+      "type": "news",
+      "published": "2026-08-21",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "status_incident": {
+    "provider": "google_search_status",
+    "id": "LEubPCm2octf2uMqCFKE",
+    "url": "https://status.search.google.com/incidents/LEubPCm2octf2uMqCFKE"
+  },
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

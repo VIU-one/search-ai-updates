@@ -1,0 +1,72 @@
+{
+  "id": "2024-10-31-unconfirmed-volatility",
+  "kind": "unconfirmed_update",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "unconfirmed",
+  "name": "Unconfirmed ranking volatility (Halloween and US election, 2024)",
+  "summary": {
+    "en": "Short spikes in tracker data and community chatter around 31 October–1 November and again around the US election on 5–6 November 2024, shortly before the November 2024 core update. Some site owners reported losing ground to Reddit, Quora and large brands. Google did not confirm an update.",
+    "de": "Kurze Ausschläge in Tracker-Daten und Community-Diskussionen um den 31. Oktober/1. November und erneut rund um die US-Wahl am 5./6. November 2024, kurz vor dem November 2024 Core Update. Einige Betreiber berichteten von Verlusten an Reddit, Quora und große Marken. Google bestätigte kein Update."
+  },
+  "update_types": [
+    "other"
+  ],
+  "start": "2024-10-31",
+  "end": "2024-11-06",
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 2,
+    "confidence": "low",
+    "basis": "ranking_volatility",
+    "notes": {
+      "en": "Only some trackers spiked; mostly chatter-driven. Low confidence.",
+      "de": "Nur ein Teil der Tracker schlug aus; vor allem von Community-Berichten getragen. Geringe Sicherheit."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.seroundtable.com/halloween-2024-google-search-ranking-update-38338.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Halloween 2024 Google Search Ranking Update",
+      "type": "news",
+      "published": "2024-11-01",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://www.seroundtable.com/election-2024-google-search-algorithm-update-38360.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Election 2024 Google Search Ranking Update",
+      "type": "news",
+      "published": "2024-11-06",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "related": [
+    "2024-11-11-november-2024-core-update"
+  ],
+  "tags": [
+    "seroundtable"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

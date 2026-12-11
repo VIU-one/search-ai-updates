@@ -1,0 +1,76 @@
+{
+  "id": "2026-06-03-generative-ai-opt-out-control",
+  "kind": "announcement",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "official",
+  "name": "Search Console control to opt out of generative AI features",
+  "summary": {
+    "en": "Google introduced a Search Console setting that lets site owners exclude their site from generative AI features in Search (AI Overviews, AI Mode) and generative AI in Discover. Testing started with a subset of UK sites; Google said it is not a ranking signal for regular results, and it was available worldwide from August 31, 2026.",
+    "de": "Google führte eine Search-Console-Einstellung ein, mit der Website-Betreiber ihre Website von generativen KI-Funktionen in der Suche (AI Overviews, AI Mode) und generativer KI in Discover ausschließen können. Der Test begann mit einem Teil britischer Websites; laut Google kein Rankingsignal für normale Ergebnisse. Seit dem 31. August 2026 weltweit verfügbar."
+  },
+  "update_types": [
+    "ai_search",
+    "search_console"
+  ],
+  "start": "2026-06-03",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "ai_overviews",
+      "ai_mode",
+      "discover",
+      "search_console"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": null,
+    "confidence": "high",
+    "basis": "editorial",
+    "notes": {
+      "en": "New publisher control; opting out removes AI-feature impressions and traffic, which shows up in Search Console data.",
+      "de": "Neue Publisher-Steuerung; ein Opt-out entfernt Impressionen und Traffic aus KI-Funktionen, was sich in den Search-Console-Daten zeigt."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://blog.google/products-and-platforms/products/search/new-controls-website-owners/",
+      "publisher": "The Keyword (Google blog)",
+      "title": "New opportunities, control and insights for website owners",
+      "type": "official",
+      "published": "2026-06-03",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://support.google.com/webmasters/answer/16908024?hl=en",
+      "publisher": "Google Search Console Help",
+      "title": "Search generative AI control",
+      "type": "official",
+      "published": null,
+      "accessed": "2026-10-08"
+    }
+  ],
+  "tags": [
+    "generative-ai",
+    "ai-overviews",
+    "ai-mode",
+    "publisher-controls"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

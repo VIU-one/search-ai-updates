@@ -1,0 +1,84 @@
+{
+  "id": "2012-04-19-panda-3-5",
+  "kind": "official_update",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "confirmed_later",
+  "name": "Panda update 3.5",
+  "aka": [
+    "Panda 3.5",
+    "Panda #13"
+  ],
+  "summary": {
+    "en": "Panda data refresh on 19 April 2012 that Matt Cutts confirmed only a week later. It was largely masked by the parked-domain bug before it and the Penguin launch shortly after.",
+    "de": "Panda-Daten-Refresh am 19. April 2012, den Matt Cutts erst eine Woche später bestätigte. Er wurde vom kurz zuvor aufgetretenen Parked-Domain-Fehler und dem kurz danach folgenden Penguin-Start weitgehend überdeckt."
+  },
+  "update_types": [
+    "content_quality"
+  ],
+  "systems": [
+    "panda"
+  ],
+  "start": "2012-04-19",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "share_of_queries": null
+  },
+  "impact": {
+    "score": 1,
+    "confidence": "low",
+    "basis": "ranking_volatility",
+    "notes": {
+      "en": "Small refresh whose effect cannot be separated from Penguin and the parked-domain bug.",
+      "de": "Kleiner Refresh, dessen Effekt sich nicht von Penguin und dem Parked-Domain-Fehler trennen lässt."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://twitter.com/mattcutts/status/195343517042753537",
+      "publisher": "Matt Cutts (Google) on Twitter",
+      "type": "operator_rep",
+      "published": "2012-04-26",
+      "accessed": "2026-10-08",
+      "quote": "yup, believe a Panda data refresh on 4/19."
+    },
+    {
+      "url": "https://www.seroundtable.com/google-panda-35-15065.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Google Panda 3.5 Update: The One We Missed",
+      "type": "news",
+      "published": "2012-04-26",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://searchengineland.com/winners-losers-from-googles-webspam-update-119493",
+      "publisher": "Search Engine Land",
+      "title": "Panda Update 3.5 Is Live: Winners & Losers",
+      "type": "news",
+      "published": "2012-04-25",
+      "accessed": "2026-10-09"
+    }
+  ],
+  "related": [
+    "2012-04-17-parked-domain-bug",
+    "2012-04-24-penguin"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-09"
+  }
+}

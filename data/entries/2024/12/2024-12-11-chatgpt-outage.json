@@ -1,0 +1,68 @@
+{
+  "id": "2024-12-11-chatgpt-outage",
+  "kind": "official_incident",
+  "engines": [
+    "chatgpt"
+  ],
+  "confirmation": "official",
+  "name": "ChatGPT, API and Sora outage (December 11, 2024)",
+  "summary": {
+    "en": "ChatGPT, the OpenAI API and Sora were unavailable for about four hours on December 11, 2024 (15:16–19:38 PST). OpenAI attributed the outage to a newly deployed telemetry service that overloaded its Kubernetes control planes.",
+    "de": "ChatGPT, die OpenAI-API und Sora waren am 11. Dezember 2024 rund vier Stunden nicht verfügbar (15:16–19:38 Uhr PST). Ursache war laut OpenAI ein neu ausgerollter Telemetrie-Dienst, der die Kubernetes-Control-Planes überlastete."
+  },
+  "update_types": [
+    "serving"
+  ],
+  "start": "2024-12-11",
+  "end": "2024-12-12",
+  "start_time": "2024-12-11T23:16:00Z",
+  "end_time": "2024-12-12T03:38:00Z",
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "ai_answers"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 2,
+    "confidence": "high",
+    "basis": "availability",
+    "notes": {
+      "en": "Global full outage of roughly four hours; ChatGPT referrals dropped to near zero during that window.",
+      "de": "Globaler Komplettausfall von rund vier Stunden; ChatGPT-Referrals fielen in diesem Zeitraum nahezu auf null."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://status.openai.com/incidents/ctrsv3lwd797",
+      "publisher": "OpenAI Status",
+      "title": "API, ChatGPT & Sora Facing Issues",
+      "type": "official",
+      "published": "2024-12-11",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "status_incident": {
+    "provider": "openai_status",
+    "id": "ctrsv3lwd797",
+    "url": "https://status.openai.com/incidents/ctrsv3lwd797"
+  },
+  "tags": [
+    "outage"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

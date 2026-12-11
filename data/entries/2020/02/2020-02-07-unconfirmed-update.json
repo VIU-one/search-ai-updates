@@ -1,0 +1,69 @@
+{
+  "id": "2020-02-07-unconfirmed-update",
+  "kind": "unconfirmed_update",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "unconfirmed",
+  "name": "Unconfirmed ranking update (February 2020)",
+  "summary": {
+    "en": "From 7–8 February 2020 trackers such as MozCast and Semrush Sensor showed several days of very high volatility, and many site owners reported large gains or losses into 12 February. Google only said it makes updates all the time.",
+    "de": "Ab dem 7./8. Februar 2020 zeigten Tracker wie MozCast und Semrush Sensor mehrere Tage sehr hohe Volatilität; viele Betreiber meldeten bis zum 12. Februar starke Gewinne oder Verluste. Google sagte lediglich, man aktualisiere ständig."
+  },
+  "update_types": [
+    "other"
+  ],
+  "start": "2020-02-07",
+  "end": "2020-02-12",
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 3,
+    "confidence": "medium",
+    "basis": "ranking_volatility",
+    "notes": {
+      "en": "High readings across most trackers for several days and widespread reports, described by observers as core-update-like.",
+      "de": "Hohe Werte in den meisten Trackern über mehrere Tage und viele Berichte; Beobachter verglichen es mit einem Core Update."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.seroundtable.com/big-google-search-ranking-algorithm-update-28970.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Big Google Search Ranking Algorithm Update - Currently Unconfirmed",
+      "type": "news",
+      "published": "2020-02-09",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://www.seroundtable.com/google-february-we-do-updates-all-the-time-28992.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Google Responds To February 2020 Update Saying \"We Do Updates All The Time\"",
+      "type": "news",
+      "published": "2020-02-13",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "tags": [
+    "seroundtable"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

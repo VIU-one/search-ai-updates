@@ -1,0 +1,75 @@
+{
+  "id": "2011-09-27-panda-2-5",
+  "kind": "official_update",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "confirmed_later",
+  "name": "Panda update 2.5",
+  "aka": [
+    "Panda 2.5",
+    "Panda #7"
+  ],
+  "summary": {
+    "en": "Panda update that went live around 27–28 September 2011 and was confirmed by Google a few days later, without details on what it targeted. Several well-known sites reported large losses or gains; it was followed by weeks of further Panda changes.",
+    "de": "Panda-Update, das um den 27./28. September 2011 live ging und einige Tage später von Google ohne Details zu den Zielen bestätigt wurde. Mehrere bekannte Websites meldeten große Verluste oder Gewinne; es folgten wochenlange weitere Panda-Änderungen."
+  },
+  "update_types": [
+    "content_quality"
+  ],
+  "systems": [
+    "panda"
+  ],
+  "start": "2011-09-27",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "share_of_queries": null
+  },
+  "impact": {
+    "score": 3,
+    "confidence": "low",
+    "basis": "ranking_volatility",
+    "notes": {
+      "en": "Clear winners and losers among large sites were reported in the industry press.",
+      "de": "In der Fachpresse wurden deutliche Gewinner und Verlierer unter großen Websites berichtet."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://searchengineland.com/confirmed-google-panda-2-5-update-arrived-this-week-95222",
+      "publisher": "Search Engine Land (Google statement)",
+      "title": "Confirmed: Google Panda 2.5 Update Arrived This Week",
+      "type": "operator_rep",
+      "published": "2011-09-30",
+      "accessed": "2026-10-09"
+    },
+    {
+      "url": "https://www.seroundtable.com/google-panda-25-14110.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Google Panda 2.5 Update Confirmed",
+      "type": "news",
+      "published": "2011-10-03",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "related": [
+    "2011-10-05-panda-flux"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-09"
+  }
+}

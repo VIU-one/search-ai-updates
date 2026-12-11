@@ -1,0 +1,92 @@
+{
+  "id": "2024-05-06-site-reputation-abuse-manual-actions",
+  "kind": "observation",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "official",
+  "name": "Site reputation abuse manual actions hit publisher coupon sections (May 2024)",
+  "summary": {
+    "en": "Google began enforcing its site reputation abuse policy on the evening of 6 May 2024 with manual actions. Coupon and promo-code sections hosted on large news sites such as CNN, USA Today, LA Times and Fortune stopped ranking. Google said only manual actions were in use; an algorithmic component was announced but not yet live.",
+    "de": "Google begann am Abend des 6. Mai 2024, seine Site-Reputation-Abuse-Richtlinie mit manuellen Maßnahmen durchzusetzen. Gutschein- und Rabattcode-Bereiche großer News-Websites wie CNN, USA Today, LA Times und Fortune rankten danach nicht mehr. Google erklärte, es gebe nur manuelle Maßnahmen; eine algorithmische Komponente war angekündigt, aber noch nicht aktiv."
+  },
+  "update_types": [
+    "site_reputation",
+    "manual_actions"
+  ],
+  "start": "2024-05-06",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "unknown",
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "news_publishing",
+      "affiliate"
+    ],
+    "languages": [
+      "en"
+    ],
+    "regions": [
+      "US"
+    ]
+  },
+  "impact": {
+    "score": 2,
+    "confidence": "high",
+    "basis": "editorial",
+    "notes": {
+      "en": "Strong effect for affected sections (coupon queries), little effect on overall SERP volatility; Google confirmed enforcement publicly.",
+      "de": "Starke Wirkung für die betroffenen Bereiche (Gutschein-Suchanfragen), wenig Effekt auf die allgemeine SERP-Volatilität; Google bestätigte die Durchsetzung öffentlich."
+    },
+    "affected_verticals": [
+      "news_publishing",
+      "affiliate"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.seroundtable.com/google-enforcing-site-reputation-abuse-policy-37346.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Google Began Enforcing The Site Reputation Abuse Policy Last Night",
+      "type": "news",
+      "published": "2024-05-07",
+      "accessed": "2026-10-08",
+      "quote": "It'll be starting later today. While the policy began yesterday, the enforcement is really kicking off today."
+    },
+    {
+      "url": "https://www.seroundtable.com/google-site-reputation-abuse-policy-not-algorithmic-yet-37443.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Google: The Site Reputation Abuse Policy Enforcement Not Yet Algorithmic",
+      "type": "news",
+      "published": "2024-05-24",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://www.searchenginejournal.com/big-brands-receive-site-abuse-manual-actions/515729/",
+      "publisher": "Search Engine Journal",
+      "title": "Big Brands Apparently Receive Site Abuse Manual Actions",
+      "type": "news",
+      "published": null,
+      "accessed": "2026-10-08"
+    }
+  ],
+  "related": [
+    "2024-05-03-unconfirmed-volatility"
+  ],
+  "tags": [
+    "parasite-seo",
+    "coupons"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

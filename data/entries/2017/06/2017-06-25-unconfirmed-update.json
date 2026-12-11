@@ -1,0 +1,58 @@
+{
+  "id": "2017-06-25-unconfirmed-update",
+  "kind": "unconfirmed_update",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "unconfirmed",
+  "name": "Unconfirmed ranking update (late June 2017)",
+  "summary": {
+    "en": "From about 25 June 2017 rank trackers were \"on fire\" and many SEOs reported ranking swings across countries and niches. John Mueller first said Google makes updates all the time and then stated that nothing was confirmed from Google's side.",
+    "de": "Ab etwa 25. Juni 2017 schlugen die Rank-Tracker stark aus, und viele SEOs meldeten Ranking-Schwankungen über Länder und Nischen hinweg. John Mueller sagte zunächst, Google mache ständig Updates, und stellte dann klar, dass von Google-Seite nichts bestätigt sei."
+  },
+  "update_types": [
+    "core"
+  ],
+  "start": "2017-06-25",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "unknown",
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 2,
+    "confidence": "medium",
+    "basis": "ranking_volatility",
+    "notes": {
+      "en": "High tracker readings and many reports, but analyses found no clear pattern.",
+      "de": "Hohe Tracker-Werte und viele Berichte, Analysen fanden aber kein klares Muster."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.seroundtable.com/june-25th-google-search-algorithm-update-24062.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "June 25th Google Search Algorithm Update Legit",
+      "type": "news",
+      "published": "2017-06-27",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

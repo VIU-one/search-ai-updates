@@ -1,0 +1,83 @@
+{
+  "id": "2018-08-01-august-2018-core-update",
+  "kind": "official_update",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "official",
+  "name": "August 2018 core update",
+  "aka": [
+    "Medic"
+  ],
+  "summary": {
+    "en": "Broad core algorithm update confirmed by Google on 1 August 2018 and described by Danny Sullivan as global; it was finished roughly a week later. Losses and gains were especially pronounced among health, fitness and other YMYL sites, which is why the industry nicknamed it \"Medic\".",
+    "de": "Broad Core Update, das Google am 1. August 2018 bestätigte und laut Danny Sullivan global ausgerollt wurde; nach etwa einer Woche war es abgeschlossen. Besonders deutlich fielen Gewinne und Verluste bei Gesundheits-, Fitness- und anderen YMYL-Websites aus, weshalb die Branche es „Medic“ nannte."
+  },
+  "update_types": [
+    "core"
+  ],
+  "start": "2018-08-01",
+  "end": "2018-08-08",
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 4,
+    "confidence": "high",
+    "basis": "ranking_volatility",
+    "affected_verticals": [
+      "health",
+      "ymyl",
+      "finance"
+    ],
+    "notes": {
+      "en": "One of the most discussed core updates; surveys and case studies showed very strong movement in health and other YMYL niches.",
+      "de": "Eines der meistdiskutierten Core Updates; Umfragen und Fallstudien zeigten sehr starke Bewegungen in Gesundheits- und anderen YMYL-Nischen."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://twitter.com/searchliaison/status/1024691872025833472",
+      "publisher": "Google SearchLiaison (X)",
+      "title": "Google SearchLiaison announces broad core algorithm update",
+      "type": "official",
+      "published": "2018-08-01",
+      "accessed": "2026-10-08",
+      "quote": "This week we released a broad core algorithm update, as we do several times per year."
+    },
+    {
+      "url": "https://www.seroundtable.com/google-search-algorithm-update-26141.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Google Search Algorithm August 1st Update Rolling Out Now",
+      "type": "news",
+      "published": "2018-08-01",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://searchengineland.com/googles-august-core-search-algorithm-update-is-now-fully-rolled-out-303475",
+      "publisher": "Search Engine Land",
+      "title": "Google's August core search algorithm update is now fully rolled out",
+      "type": "news",
+      "published": "2018-08-08",
+      "accessed": "2026-10-09"
+    }
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-09"
+  }
+}

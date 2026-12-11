@@ -1,0 +1,70 @@
+{
+  "id": "2025-12-09-smaller-core-updates-documented",
+  "kind": "announcement",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "official",
+  "name": "Documentation on smaller, continuous core updates",
+  "summary": {
+    "en": "Google added to its core updates documentation that it continually ships smaller core updates in addition to the announced ones, so sites that improve content can recover without waiting for the next major core update.",
+    "de": "Google ergänzte die Dokumentation zu Core Updates: Neben angekündigten Updates werden laufend kleinere Core Updates ausgespielt, sodass Websites nach inhaltlichen Verbesserungen auch ohne das nächste große Core Update wieder steigen können."
+  },
+  "update_types": [
+    "core"
+  ],
+  "start": "2025-12-09",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": null,
+    "confidence": "medium",
+    "basis": "editorial",
+    "notes": {
+      "en": "Documentation change; explains unannounced movement between named core updates.",
+      "de": "Änderung der Dokumentation; erklärt unangekündigte Bewegungen zwischen benannten Core Updates."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://developers.google.com/search/updates",
+      "publisher": "Google Search Central",
+      "title": "Latest Google Search Documentation Updates",
+      "type": "official",
+      "published": "2025-12-09",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://developers.google.com/search/docs/appearance/core-updates",
+      "publisher": "Google Search Central",
+      "title": "Google Search's core updates and your website",
+      "type": "official",
+      "published": null,
+      "accessed": "2026-10-08"
+    }
+  ],
+  "tags": [
+    "core-updates",
+    "documentation"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

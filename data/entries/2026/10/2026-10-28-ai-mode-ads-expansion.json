@@ -1,0 +1,107 @@
+{
+  "id": "2026-10-28-ai-mode-ads-expansion",
+  "kind": "official_update",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "official",
+  "name": "Ads in AI Mode expand to 10 more countries; multiturn ads in the US",
+  "summary": {
+    "en": "On October 28, 2026 Google expanded ads in AI Mode to Australia, Canada, India, Kenya, Malaysia, New Zealand, Nigeria, Pakistan, the Philippines and Singapore, with Brazil, Mexico and the United Kingdom planned for Q4 2026. In the US it launched multiturn ads, which can appear on follow-up questions within an AI Mode conversation and are labeled 'Sponsored'. Germany and the EU are not part of this expansion.",
+    "de": "Am 28. Oktober 2026 weitete Google Anzeigen im AI Mode auf Australien, Kanada, Indien, Kenia, Malaysia, Neuseeland, Nigeria, Pakistan, die Philippinen und Singapur aus; Brasilien, Mexiko und das Vereinigte Königreich sind für das vierte Quartal 2026 geplant. In den USA starteten „Multiturn Ads“, die bei Folgefragen innerhalb einer AI-Mode-Unterhaltung erscheinen können und als „Sponsored“ gekennzeichnet sind. Deutschland und die EU sind nicht Teil dieser Ausweitung."
+  },
+  "update_types": [
+    "ads_monetization",
+    "market_launch"
+  ],
+  "start": "2026-10-28",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "ai_mode"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "regions": [
+      "AU",
+      "CA",
+      "IN",
+      "KE",
+      "MY",
+      "NZ",
+      "NG",
+      "PK",
+      "PH",
+      "SG",
+      "US"
+    ]
+  },
+  "impact": {
+    "score": 1,
+    "confidence": "low",
+    "basis": "editorial",
+    "notes": {
+      "en": "More commercial AI Mode answers carry ads in the listed countries; in early November observers saw up to four ads stacked under one answer. No effect in Germany or the EU yet.",
+      "de": "In den genannten Ländern enthalten mehr kommerzielle AI-Mode-Antworten Anzeigen; Anfang November wurden bis zu vier Anzeigen untereinander unter einer Antwort gesichtet. In Deutschland und der EU bisher kein Effekt."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://blog.google/products/ads-commerce/ads-in-ai-mode-global/",
+      "publisher": "The Keyword (Google blog)",
+      "title": "Ads in AI Mode expand to 10 new countries",
+      "type": "official",
+      "published": "2026-10-28",
+      "accessed": "2026-12-08",
+      "quote": "To allow ads in follow-up queries in AI Mode, we are launching multiturn ads in the U.S."
+    },
+    {
+      "url": "https://www.seo-suedwest.de/11012-naechster-schritt-zur-ki-suche-als-standard-google-weitet-ads-im-ai-mode-auf-weitere-laender-aus.html",
+      "publisher": "SEO Südwest",
+      "title": "Nächster Schritt zur KI-Suche als Standard: Google weitet Ads im AI Mode auf weitere Länder aus",
+      "type": "news",
+      "published": "2026-10-29",
+      "accessed": "2026-12-08"
+    },
+    {
+      "url": "https://www.seroundtable.com/google-ai-mode-four-ads-42443.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Google AI Mode Now With Up To Four Ads",
+      "type": "news",
+      "published": "2026-11-04",
+      "accessed": "2026-12-08"
+    },
+    {
+      "url": "https://www.seroundtable.com/google-ai-mode-multiturn-ads-42478.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Google AI Mode Multiturn Ads Are Live - Follow-Up Query Ads",
+      "type": "news",
+      "published": "2026-11-09",
+      "accessed": "2026-12-08"
+    },
+    {
+      "url": "https://www.seroundtable.com/google-ads-exact-phrase-match-ai-42680.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Google Ads Exact & Phrase Match Are Eligible For AI Overviews & AI Mode",
+      "type": "news",
+      "published": "2026-12-04",
+      "accessed": "2026-12-08"
+    }
+  ],
+  "tags": [
+    "ads",
+    "ai-mode"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-12-08"
+  },
+  "meta": {
+    "created": "2026-12-08",
+    "updated": "2026-12-08"
+  }
+}

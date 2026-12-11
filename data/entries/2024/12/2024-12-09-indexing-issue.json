@@ -1,0 +1,101 @@
+{
+  "id": "2024-12-09-indexing-issue",
+  "kind": "official_incident",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "official",
+  "name": "Google Search indexing issue (December 2024)",
+  "summary": {
+    "en": "Google investigated reports of delayed indexing affecting a small number of sites on December 9, 2024 and fixed the issue the next day.",
+    "de": "Google prüfte am 9. Dezember 2024 Berichte über verzögerte Indexierung bei einer kleinen Zahl von Websites und behob das Problem am Folgetag."
+  },
+  "update_types": [
+    "indexing"
+  ],
+  "start": "2024-12-09",
+  "start_time": "2024-12-09T21:30:00Z",
+  "end": "2024-12-10",
+  "end_time": "2024-12-10T00:30:00Z",
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "status_updates": [
+    {
+      "time": "2024-12-09T23:38:00Z",
+      "status": "Disruption",
+      "text": "Google is investigating reports about delayed indexing in Google Search that's affecting a small number of sites. We're working on identifying the root cause. Next update will be within 12 hours."
+    },
+    {
+      "time": "2024-12-10T13:42:00Z",
+      "status": "Disruption",
+      "text": "We've identified the issue with indexing and have been working on a fix. Next update will be within 24 hours."
+    },
+    {
+      "time": "2024-12-10T16:16:00Z",
+      "status": "Available",
+      "text": "We fixed the issue with indexing. The start and end time of this issue will be adjusted to match the actual impact. There will be no more updates."
+    }
+  ],
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 1,
+    "confidence": "low",
+    "basis": "editorial",
+    "notes": {
+      "en": "Short indexing delay for a small number of sites; no ranking effect.",
+      "de": "Kurze Indexierungsverzögerung bei wenigen Websites; kein Rankingeffekt."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://status.search.google.com/incidents/iGN9Cz8C64gm57ZXwxze",
+      "publisher": "Google Search Status Dashboard",
+      "title": "Google Search is experiencing an indexing issue",
+      "type": "official",
+      "published": "2024-12-09",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://searchengineland.com/google-search-has-delayed-indexing-issues-449067",
+      "publisher": "Search Engine Land",
+      "title": "Google Search fixes delayed indexing issues",
+      "type": "news",
+      "published": "2024-12-10",
+      "accessed": "2026-10-09"
+    },
+    {
+      "url": "https://www.searchenginejournal.com/google-confirms-search-indexing-issue/534958/",
+      "publisher": "Search Engine Journal",
+      "title": "Google confirms search indexing issue",
+      "type": "news",
+      "published": null,
+      "accessed": "2026-10-08"
+    }
+  ],
+  "status_incident": {
+    "provider": "google_search_status",
+    "id": "iGN9Cz8C64gm57ZXwxze",
+    "url": "https://status.search.google.com/incidents/iGN9Cz8C64gm57ZXwxze"
+  },
+  "tags": [
+    "indexing-delay"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-09"
+  }
+}

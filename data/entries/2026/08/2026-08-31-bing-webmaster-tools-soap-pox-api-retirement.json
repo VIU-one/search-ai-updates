@@ -1,0 +1,70 @@
+{
+  "id": "2026-08-31-bing-webmaster-tools-soap-pox-api-retirement",
+  "kind": "announcement",
+  "engines": [
+    "bing"
+  ],
+  "confirmation": "official",
+  "name": "Bing Webmaster Tools SOAP/POX APIs retired",
+  "summary": {
+    "en": "Microsoft retired the legacy SOAP and POX endpoints of the Bing Webmaster Tools API on 31 August 2026 (announced 3 August). Integrations had to move to the JSON/REST API, which offers the same methods; API keys, quotas and permissions stayed unchanged.",
+    "de": "Microsoft stellte die alten SOAP- und POX-Endpunkte der Bing-Webmaster-Tools-API am 31. August 2026 ein (angekündigt am 3. August). Integrationen mussten auf die JSON/REST-API mit denselben Methoden umstellen; API-Schlüssel, Kontingente und Berechtigungen blieben unverändert."
+  },
+  "update_types": [
+    "webmaster_tools"
+  ],
+  "start": "2026-08-31",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "webmaster_tools"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 0,
+    "confidence": "medium",
+    "basis": "reporting_only",
+    "notes": {
+      "en": "Only affects tools and scripts using the old endpoints, e.g. for URL submission or reporting.",
+      "de": "Betrifft nur Tools und Skripte, die die alten Endpunkte nutzen, etwa für URL-Einreichung oder Reporting."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.bing.com/webmasters/help/soap-pox-api-deprecation-s0appox01",
+      "publisher": "Bing Webmaster Tools",
+      "title": "SOAP/POX API deprecation",
+      "type": "official",
+      "published": "2026-08-03",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://www.seroundtable.com/bing-webmaster-tools-soap-pox-apis-retire-41805.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Bing Webmaster Tools SOAP/POX APIs To Be Retired On August 31, 2026",
+      "type": "news",
+      "published": "2026-08-03",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "tags": [
+    "bing-webmaster-tools",
+    "api"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

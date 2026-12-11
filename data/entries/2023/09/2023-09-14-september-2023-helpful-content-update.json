@@ -1,0 +1,119 @@
+{
+  "id": "2023-09-14-september-2023-helpful-content-update",
+  "kind": "official_update",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "official",
+  "name": "September 2023 helpful content update",
+  "aka": [
+    "HCU",
+    "September 2023 HCU"
+  ],
+  "summary": {
+    "en": "Helpful content update rolled out September 14–28, 2023 with an improved classifier, applying globally to all languages. Google's guidance changed at the same time, e.g. dropping 'written by people' wording on AI content and warning about hosting third-party content on subdomains or main domains.",
+    "de": "Helpful Content Update mit verbessertem Klassifikator, ausgerollt vom 14. bis 28. September 2023 global für alle Sprachen. Zeitgleich änderte Google seine Hinweise, etwa zu KI-Inhalten („written by people“ entfiel) und zu Drittanbieter-Content auf Subdomains oder der Hauptdomain."
+  },
+  "update_types": [
+    "helpful_content"
+  ],
+  "systems": [
+    "helpful-content-system"
+  ],
+  "start": "2023-09-14",
+  "end": "2023-09-28",
+  "start_time": "2023-09-14T20:19:00Z",
+  "end_time": "2023-09-28T07:07:00Z",
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global",
+    "share_of_queries": null
+  },
+  "impact": {
+    "score": 5,
+    "confidence": "high",
+    "basis": "ranking_volatility",
+    "affected_verticals": [
+      "small_publishers",
+      "affiliate",
+      "product_reviews",
+      "travel",
+      "education"
+    ],
+    "notes": {
+      "en": "Many small, independent informational and affiliate sites lost a large share of their traffic with little later recovery; SISTRIX listed hundreds of losing domains and saw a bigger UK effect than the preceding core update.",
+      "de": "Viele kleine, unabhängige Info- und Affiliate-Seiten verloren einen Großteil ihres Traffics und erholten sich kaum; SISTRIX listete Hunderte Verlierer-Domains und sah in UK einen größeren Effekt als beim vorangegangenen Core Update."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://status.search.google.com/incidents/53diuQvcEsgzqXTPBb8p",
+      "publisher": "Google Search Status Dashboard",
+      "title": "September 2023 helpful content update",
+      "type": "official",
+      "published": "2023-09-14",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://developers.google.com/search/updates/helpful-content-update",
+      "publisher": "Google Search Central",
+      "title": "Google Search's helpful content system and your website",
+      "type": "official",
+      "published": null,
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://www.sistrix.com/blog/google-helpful-content-update-september-2023/",
+      "publisher": "SISTRIX",
+      "title": "Google Helpful Content Update, September 2023",
+      "type": "tool",
+      "published": "2023-09-19",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://searchengineland.com/impact-of-the-google-september-2023-helpful-content-was-big-for-the-seo-industry-432751",
+      "publisher": "Search Engine Land",
+      "title": "Impact of the Google September 2023 helpful content was big for the SEO industry",
+      "type": "news",
+      "published": "2023-10-03",
+      "accessed": "2026-10-09"
+    }
+  ],
+  "status_incident": {
+    "provider": "google_search_status",
+    "id": "53diuQvcEsgzqXTPBb8p",
+    "url": "https://status.search.google.com/incidents/53diuQvcEsgzqXTPBb8p"
+  },
+  "status_updates": [
+    {
+      "time": "2023-09-14T20:19:00Z",
+      "status": "Informational",
+      "text": "Released the September 2023 helpful content update <https://developers.google.com/search/updates/helpful-content-update>, which improves our classifier. It will take about two weeks to complete."
+    },
+    {
+      "time": "2023-09-28T07:07:00Z",
+      "status": "Informational",
+      "text": "The rollout was complete as of September 28, 2023."
+    }
+  ],
+  "related": [
+    "2023-08-22-august-2023-core-update"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-09"
+  }
+}

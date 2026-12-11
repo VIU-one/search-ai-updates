@@ -1,0 +1,72 @@
+{
+  "id": "2024-02-23-unconfirmed-volatility",
+  "kind": "unconfirmed_update",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "unconfirmed",
+  "name": "Unconfirmed ranking volatility (late February 2024)",
+  "summary": {
+    "en": "On 23 and 24 February 2024 most public volatility trackers spiked sharply and site owners reported traffic drops, especially in the US. Things calmed down within two days; Google did not confirm an update. A smaller follow-up wave was noticed on 28–29 February, a week before the March 2024 core update.",
+    "de": "Am 23. und 24. Februar 2024 schlugen die meisten öffentlichen Volatilitäts-Tracker stark aus, Website-Betreiber meldeten Traffic-Einbrüche, vor allem in den USA. Nach zwei Tagen beruhigte sich die Lage; Google bestätigte kein Update. Eine kleinere Welle folgte am 28./29. Februar, eine Woche vor dem March 2024 Core Update."
+  },
+  "update_types": [
+    "other"
+  ],
+  "start": "2024-02-23",
+  "end": "2024-02-24",
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 3,
+    "confidence": "medium",
+    "basis": "ranking_volatility",
+    "notes": {
+      "en": "Described as 'massive' with most trackers clearly elevated at once, but short-lived; scored 3 for breadth, not duration.",
+      "de": "Als „massiv“ beschrieben, die meisten Tracker gleichzeitig deutlich erhöht, aber nur kurz; Score 3 wegen der Breite, nicht der Dauer."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.seroundtable.com/massive-volatility-reported-google-search-ranking-update-36952.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Massive Volatility Reported - Google Search Ranking Algorithm Update?",
+      "type": "news",
+      "published": "2024-02-24",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://www.seroundtable.com/google-search-ranking-update-feb-28-29-36977.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Early Signs: Google Search Ranking Update On February 28 & 29th",
+      "type": "news",
+      "published": "2024-02-29",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "related": [
+    "2024-03-05-march-2024-core-update"
+  ],
+  "tags": [
+    "seroundtable"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

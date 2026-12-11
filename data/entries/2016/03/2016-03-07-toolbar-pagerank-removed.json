@@ -1,0 +1,74 @@
+{
+  "id": "2016-03-07-toolbar-pagerank-removed",
+  "kind": "announcement",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "official",
+  "name": "Toolbar PageRank retired",
+  "summary": {
+    "en": "Google confirmed it was removing the public Toolbar PageRank score (0–10) that browser toolbars and SEO tools had displayed; the data feed went dark completely on 15 April 2016. PageRank remained part of Google's internal ranking.",
+    "de": "Google bestätigte die Abschaffung des öffentlichen Toolbar-PageRank-Werts (0–10), den Browser-Toolbars und SEO-Tools angezeigt hatten; der Datenfeed wurde am 15. April 2016 vollständig abgeschaltet. Intern blieb PageRank Teil des Rankings."
+  },
+  "update_types": [
+    "other"
+  ],
+  "start": "2016-03-07",
+  "end": "2016-04-15",
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 0,
+    "confidence": "high",
+    "basis": "editorial",
+    "notes": {
+      "en": "No ranking effect; it removed a long-outdated public metric.",
+      "de": "Keine Ranking-Wirkung; entfernt wurde eine längst veraltete öffentliche Kennzahl."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://searchengineland.com/google-has-confirmed-they-are-removing-toolbar-pagerank-244230",
+      "publisher": "Google (statement to Search Engine Land)",
+      "title": "Google has confirmed it is removing Toolbar PageRank",
+      "type": "operator_rep",
+      "published": "2016-03-08",
+      "accessed": "2026-10-09"
+    },
+    {
+      "url": "https://www.seroundtable.com/google-toolbar-pagerank-dead-21755.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Google Really Kills Off Toolbar PageRank - Good Riddance",
+      "type": "news",
+      "published": "2016-03-09",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://searchengineland.com/google-toolbar-pagerank-officially-goes-dark-247553",
+      "publisher": "Search Engine Land",
+      "title": "Google Toolbar PageRank officially goes dark",
+      "type": "news",
+      "published": "2016-04-18",
+      "accessed": "2026-10-09"
+    }
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-09"
+  }
+}

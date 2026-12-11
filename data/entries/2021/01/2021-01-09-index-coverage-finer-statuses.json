@@ -1,0 +1,71 @@
+{
+  "id": "2021-01-09-index-coverage-finer-statuses",
+  "kind": "reporting_issue",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "official",
+  "name": "Search Console: more specific Index Coverage statuses",
+  "summary": {
+    "en": "The Index Coverage report introduced more fine-grained statuses (e.g. 'Crawl anomaly' was replaced by more specific issues). Labels change, but the totals per category should stay about the same.",
+    "de": "Der Bericht zur Indexabdeckung führte feinere Status ein (z. B. wurde „Crawling-Anomalie“ durch spezifischere Probleme ersetzt). Die Bezeichnungen ändern sich, die Summen je Kategorie sollten aber etwa gleich bleiben."
+  },
+  "update_types": [
+    "search_console"
+  ],
+  "start": "2021-01-09",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "search_console"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 0,
+    "confidence": "high",
+    "basis": "reporting_only",
+    "notes": {
+      "en": "Affects reporting, not rankings. Only issue counts, item counts or labels in a single Search Console report shift; performance charts are not affected.",
+      "de": "Betrifft das Reporting, nicht die Rankings. Es verschieben sich nur Problem- oder Elementzahlen bzw. Labels in einem einzelnen Search-Console-Bericht; Leistungsdiagramme sind nicht betroffen."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://support.google.com/webmasters/answer/6211453?hl=en",
+      "publisher": "Google Search Console Help",
+      "title": "Data anomalies in Search Console",
+      "type": "official",
+      "published": null,
+      "accessed": "2026-10-08",
+      "archive_url": "https://web.archive.org/web/20240602010539/https://support.google.com/webmasters/answer/6211453?hl=en"
+    },
+    {
+      "url": "https://developers.google.com/search/blog/2021/01/index-coverage-data-improvements",
+      "publisher": "Google Search Central Blog",
+      "title": "Index Coverage Data Improvements",
+      "type": "official",
+      "published": "2021-01-11",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "tags": [
+    "index-coverage",
+    "data-anomaly"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

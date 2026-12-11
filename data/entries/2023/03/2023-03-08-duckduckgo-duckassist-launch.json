@@ -1,0 +1,66 @@
+{
+  "id": "2023-03-08-duckduckgo-duckassist-launch",
+  "kind": "official_update",
+  "engines": [
+    "duckduckgo"
+  ],
+  "confirmation": "official",
+  "name": "DuckDuckGo DuckAssist launch",
+  "summary": {
+    "en": "DuckDuckGo introduced DuckAssist, a beta feature that shows a short AI-generated summary above the regular results for some question-like queries. At launch it drew almost only on Wikipedia (occasionally Britannica) and used OpenAI and Anthropic models; it was optional and could be switched off.",
+    "de": "DuckDuckGo führte DuckAssist ein, eine Beta-Funktion, die bei manchen fragenartigen Suchanfragen eine kurze KI-Zusammenfassung über den regulären Ergebnissen zeigt. Zum Start stützte sie sich fast nur auf Wikipedia (gelegentlich Britannica) und nutzte Modelle von OpenAI und Anthropic; die Funktion war optional und abschaltbar."
+  },
+  "update_types": [
+    "ai_search",
+    "serp_features"
+  ],
+  "start": "2023-03-08",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "web_search",
+      "ai_answers"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 0,
+    "confidence": "low",
+    "basis": "editorial",
+    "notes": {
+      "en": "Limited to reference-style questions sourced from Wikipedia; little effect on other sites' visibility.",
+      "de": "Auf Nachschlage-Fragen mit Wikipedia als Quelle beschränkt; kaum Auswirkungen auf die Sichtbarkeit anderer Websites."
+    },
+    "affected_verticals": [
+      "education"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://spreadprivacy.com/duckassist-launch/",
+      "publisher": "DuckDuckGo (Spread Privacy)",
+      "title": "DuckDuckGo launches DuckAssist: a new feature that generates quick natural language summaries in response to search queries",
+      "type": "official",
+      "published": "2023-03-08",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "tags": [
+    "ai-answers"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

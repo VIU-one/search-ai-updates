@@ -1,0 +1,78 @@
+{
+  "id": "2018-07-01-bing-webmaster-tools-api-outage",
+  "kind": "reporting_issue",
+  "engines": [
+    "bing"
+  ],
+  "confirmation": "official",
+  "name": "Bing Webmaster Tools API outage (July 2018)",
+  "summary": {
+    "en": "The Bing Webmaster Tools API stopped returning data for almost a month in July 2018. Bing confirmed on its Webmaster blog that a technical glitch had caused the failed API calls and that it was fixed at the end of July.",
+    "de": "Die API der Bing Webmaster Tools lieferte im Juli 2018 fast einen Monat lang keine Daten. Bing bestätigte im Webmaster-Blog, dass ein technischer Fehler die fehlgeschlagenen API-Aufrufe verursacht hatte und Ende Juli behoben war."
+  },
+  "update_types": [
+    "webmaster_tools"
+  ],
+  "start": "2018-07-01",
+  "end": "2018-07-31",
+  "date_precision": "month",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "webmaster_tools"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 0,
+    "confidence": "medium",
+    "basis": "reporting_only",
+    "notes": {
+      "en": "Data access problem only; search results unaffected.",
+      "de": "Nur ein Datenzugriffsproblem; Suchergebnisse nicht betroffen."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://blogs.bing.com/webmaster/july-2018/Intermittent-Webmaster-Tools-API-Issues-Resolved",
+      "publisher": "Bing Webmaster Blog",
+      "title": "Intermittent Webmaster Tools API Issues Resolved",
+      "type": "official",
+      "published": "2018-07-31",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://www.seroundtable.com/bing-webmaster-tools-api-down-26036.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Bing Webmaster Tools API Down For Over 5 Days",
+      "type": "news",
+      "published": "2018-07-12",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://www.seroundtable.com/bing-webmaster-tools-api-resolved-26130.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Bing Webmaster Tools API Fixed After Almost A Month",
+      "type": "news",
+      "published": "2018-07-31",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "tags": [
+    "bing-webmaster-tools",
+    "api"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

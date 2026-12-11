@@ -1,0 +1,67 @@
+{
+  "id": "2025-05-27-claude-web-search-global",
+  "kind": "official_update",
+  "engines": [
+    "claude"
+  ],
+  "confirmation": "official",
+  "name": "Claude web search available globally on all plans",
+  "summary": {
+    "en": "Anthropic made web search available worldwide on all Claude plans, including the free plan, so users in Germany and the EU could get cited web results in Claude for the first time.",
+    "de": "Anthropic machte die Websuche weltweit in allen Claude-Tarifen verfügbar, auch im kostenlosen Tarif; Nutzer in Deutschland und der EU erhielten damit erstmals Webergebnisse mit Quellen in Claude."
+  },
+  "update_types": [
+    "market_launch",
+    "retrieval_source"
+  ],
+  "start": "2025-05-27",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "ai_answers"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 2,
+    "confidence": "medium",
+    "basis": "editorial",
+    "notes": {
+      "en": "From this date claude.ai referrals can appear in European analytics; Claude's share of AI referrals stayed well below ChatGPT and Perplexity.",
+      "de": "Ab diesem Datum können claude.ai-Referrals in europäischen Analytics-Daten auftauchen; Claudes Anteil an KI-Referrals blieb deutlich unter ChatGPT und Perplexity."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://claude.com/blog/web-search",
+      "publisher": "Claude Blog (Anthropic)",
+      "title": "Claude can now search the web (update May 27, 2025)",
+      "type": "official",
+      "published": "2025-05-27",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "related": [
+    "2025-03-20-claude-web-search"
+  ],
+  "tags": [
+    "web-search",
+    "europe",
+    "free-tier"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

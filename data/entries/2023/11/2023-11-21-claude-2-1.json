@@ -1,0 +1,61 @@
+{
+  "id": "2023-11-21-claude-2-1",
+  "kind": "official_update",
+  "engines": [
+    "claude"
+  ],
+  "confirmation": "official",
+  "name": "Claude 2.1",
+  "summary": {
+    "en": "Anthropic released Claude 2.1, which replaced Claude 2 as the model behind claude.ai for free and Pro users. It doubled the context window to 200K tokens (reserved for Pro in the app) and, according to Anthropic, roughly halved false statements compared with Claude 2.",
+    "de": "Anthropic veröffentlichte Claude 2.1, das Claude 2 als Modell hinter claude.ai für Free- und Pro-Nutzer ablöste. Das Kontextfenster wuchs auf 200K Token (in der App nur für Pro), und laut Anthropic sank die Rate falscher Aussagen gegenüber Claude 2 etwa um die Hälfte."
+  },
+  "update_types": [
+    "model_release"
+  ],
+  "start": "2023-11-21",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "ai_answers"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 1,
+    "confidence": "low",
+    "basis": "editorial",
+    "notes": {
+      "en": "New default model for free users of the consumer app; no public AI visibility or referral data on changed citation patterns.",
+      "de": "Neues Standardmodell für Free-Nutzer der Consumer-App; keine öffentlichen Daten zu veränderten Zitationsmustern oder Referral-Traffic."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.anthropic.com/news/claude-2-1",
+      "publisher": "Anthropic",
+      "title": "Introducing Claude 2.1",
+      "type": "official",
+      "published": "2023-11-21",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "tags": [
+    "claude-2-1"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "id": "2026-06-06-unconfirmed-volatility",
+  "kind": "unconfirmed_update",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "unconfirmed",
+  "name": "Unconfirmed ranking volatility (June 2026)",
+  "summary": {
+    "en": "After the May 2026 core update ended, rankings kept moving with waves around 6 June, 8–12 June, 15–17 June and on 19 June 2026, the last one discussed mainly in black-hat forums though not limited to such sites. Google did not confirm an update before the June 2026 spam update was announced.",
+    "de": "Nach dem Ende des May 2026 Core Updates bewegten sich die Rankings weiter, mit Wellen um den 6. Juni, 8.–12. Juni, 15.–17. Juni und am 19. Juni 2026; letztere wurde vor allem in Black-Hat-Foren diskutiert, betraf aber nicht nur solche Websites. Google bestätigte vor der Ankündigung des June 2026 Spam Updates kein Update."
+  },
+  "update_types": [
+    "other"
+  ],
+  "start": "2026-06-06",
+  "end": "2026-06-19",
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 2,
+    "confidence": "low",
+    "basis": "ranking_volatility",
+    "notes": {
+      "en": "Repeated moderate waves; around 19 June most tools looked fairly stable despite loud chatter.",
+      "de": "Wiederholte mittlere Wellen; um den 19. Juni wirkten die meisten Tools trotz lebhafter Diskussion eher stabil."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.seroundtable.com/google-search-ranking-volatility-mid-june-41496.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Google Search Ranking Volatility This Week: June 8-12",
+      "type": "news",
+      "published": "2026-06-12",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://www.seroundtable.com/google-search-ranking-volatility-41523.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Google Search Ranking Volatility Continues Into This Week",
+      "type": "news",
+      "published": "2026-06-17",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://www.seroundtable.com/google-search-ranking-hits-black-hats-41541.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Google Search Ranking Update Hits Friday June 19th Impacting Black Hats?",
+      "type": "news",
+      "published": "2026-06-21",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "related": [
+    "2026-05-21-may-2026-core-update",
+    "2026-06-24-june-2026-spam-update"
+  ],
+  "tags": [
+    "seroundtable"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "id": "2024-03-05-new-spam-policies",
+  "kind": "announcement",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "official",
+  "name": "New spam policies: scaled content abuse, site reputation abuse, expired domain abuse",
+  "summary": {
+    "en": "Alongside the March 2024 core update, Google added three spam policies: scaled content abuse (mass-produced low-value content, however created), site reputation abuse (third-party content exploiting a host site's signals) and expired domain abuse. Enforcement of site reputation abuse started on May 5, 2024.",
+    "de": "Zusammen mit dem Core Update im März 2024 führte Google drei neue Spam-Richtlinien ein: Scaled Content Abuse (massenhaft erstellte Inhalte ohne Mehrwert, egal wie erstellt), Site Reputation Abuse (Fremdinhalte, die Signale einer Host-Website ausnutzen) und Expired Domain Abuse. Site Reputation Abuse wurde ab dem 5. Mai 2024 durchgesetzt."
+  },
+  "update_types": [
+    "spam",
+    "site_reputation"
+  ],
+  "start": "2024-03-05",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": null,
+    "confidence": "high",
+    "basis": "editorial",
+    "notes": {
+      "en": "Policy announcement; enforcement happened via the March 2024 spam update and later manual actions, which are separate entries.",
+      "de": "Richtlinien-Ankündigung; die Durchsetzung erfolgte über das Spam Update im März 2024 und spätere manuelle Maßnahmen, die eigene Einträge haben."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://developers.google.com/search/blog/2024/03/core-update-spam-policies",
+      "publisher": "Google Search Central Blog",
+      "title": "What web creators should know about our March 2024 core update and new spam policies",
+      "type": "official",
+      "published": "2024-03-05",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "related": [
+    "2024-03-05-march-2024-core-update",
+    "2024-03-05-march-2024-spam-update"
+  ],
+  "tags": [
+    "spam-policies",
+    "scaled-content-abuse",
+    "site-reputation-abuse",
+    "expired-domain-abuse"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

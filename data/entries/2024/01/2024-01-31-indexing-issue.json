@@ -1,0 +1,135 @@
+{
+  "id": "2024-01-31-indexing-issue",
+  "kind": "official_incident",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "official",
+  "name": "Google Search indexing issue (January/February 2024)",
+  "summary": {
+    "en": "Google confirmed an indexing problem that slowed the indexing of new content for a small number of sites, with many complaints from news publishers. It was mitigated within about two days, but Google only declared it fixed on February 8, 2024.",
+    "de": "Google bestätigte ein Indexierungsproblem, durch das neue Inhalte einer kleinen Zahl von Websites verzögert indexiert wurden; vor allem News-Publisher meldeten sich. Nach etwa zwei Tagen war es abgemildert, als behoben meldete Google es aber erst am 8. Februar 2024."
+  },
+  "update_types": [
+    "indexing"
+  ],
+  "start": "2024-01-31",
+  "start_time": "2024-01-31T23:16:00Z",
+  "end": "2024-02-08",
+  "end_time": "2024-02-08T11:36:00Z",
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "status_updates": [
+    {
+      "time": "2024-02-01T09:42:00Z",
+      "status": "Disruption",
+      "text": "We're investigating an issue with indexing in Google Search that's affecting a small number of sites. Sites may experience slower than usual indexing times. We're working on identifying the root cause. Next update will be within 12 hours."
+    },
+    {
+      "time": "2024-02-01T16:10:00Z",
+      "status": "Disruption",
+      "text": "We've identified the issue with indexing and we're working on a fix. Next update will be within 12 hours."
+    },
+    {
+      "time": "2024-02-02T07:43:00Z",
+      "status": "Disruption",
+      "text": "We've identified the issue with indexing and we're working on a fix. Next update will be within 12 hours."
+    },
+    {
+      "time": "2024-02-02T19:31:00Z",
+      "status": "Disruption",
+      "text": "The issue with indexing has been mitigated and our systems are becoming stable, but we're still working on a fix. Next update will be within 12 hours."
+    },
+    {
+      "time": "2024-02-03T11:59:00Z",
+      "status": "Disruption",
+      "text": "The issue with indexing has been mitigated and our systems are becoming stable, but we're still working on a fix. Next update will be within 48 hours."
+    },
+    {
+      "time": "2024-02-05T10:21:00Z",
+      "status": "Disruption",
+      "text": "The issue with indexing has been mitigated and our systems are becoming stable, but we're still working on a fix. Next update will be within 24 hours."
+    },
+    {
+      "time": "2024-02-06T11:00:00Z",
+      "status": "Disruption",
+      "text": "The issue with indexing has been mitigated and our systems are becoming stable, but we're still working on a fix. Next update will be within 24 hours."
+    },
+    {
+      "time": "2024-02-07T11:01:00Z",
+      "status": "Disruption",
+      "text": "The issue with indexing has been mitigated and our systems are stable, but we're still working on a fix. Next update will be within 24 hours."
+    },
+    {
+      "time": "2024-02-08T11:36:00Z",
+      "status": "Available",
+      "text": "We fixed the issue with indexing. There will be no more updates."
+    }
+  ],
+  "scope": {
+    "surfaces": [
+      "web_search",
+      "news"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 1,
+    "confidence": "medium",
+    "basis": "editorial",
+    "affected_verticals": [
+      "news_publishing"
+    ],
+    "notes": {
+      "en": "Delayed indexing for some sites, mainly publishers of fresh content; no ranking volatility attributed to it.",
+      "de": "Verzögerte Indexierung bei einigen Websites, vor allem bei Publishern mit aktuellen Inhalten; keine Ranking-Volatilität."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://status.search.google.com/incidents/Jh8ty34prbHLqSRiWKqm",
+      "publisher": "Google Search Status Dashboard",
+      "title": "We're investigating an issue with indexing in Google Search.",
+      "type": "official",
+      "published": "2024-01-31",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://www.seroundtable.com/google-search-working-on-fixing-indexing-issue-36821.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Google Search working on fixing indexing issue",
+      "type": "news",
+      "published": null,
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://searchengineland.com/google-search-is-investigating-reports-of-delayed-indexing-issues-436055",
+      "publisher": "Search Engine Land",
+      "title": "Google Search is investigating reports of delayed indexing issues",
+      "type": "news",
+      "published": "2023-12-21",
+      "accessed": "2026-10-09"
+    }
+  ],
+  "status_incident": {
+    "provider": "google_search_status",
+    "id": "Jh8ty34prbHLqSRiWKqm",
+    "url": "https://status.search.google.com/incidents/Jh8ty34prbHLqSRiWKqm"
+  },
+  "tags": [
+    "indexing-delay"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-09"
+  }
+}

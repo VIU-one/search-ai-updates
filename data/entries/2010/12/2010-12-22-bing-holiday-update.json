@@ -1,0 +1,60 @@
+{
+  "id": "2010-12-22-bing-holiday-update",
+  "kind": "observation",
+  "engines": [
+    "bing"
+  ],
+  "confirmation": "unconfirmed",
+  "name": "Bing ranking update (December 2010)",
+  "summary": {
+    "en": "Shortly before Christmas 2010 a WebmasterWorld member reported large keyword drops in Bing, some by up to 30 positions. Microsoft did not comment.",
+    "de": "Kurz vor Weihnachten 2010 meldete ein WebmasterWorld-Mitglied starke Keyword-Verluste in Bing, teils um bis zu 30 Positionen. Microsoft äußerte sich nicht."
+  },
+  "update_types": [
+    "core"
+  ],
+  "start": "2010-12-22",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 1,
+    "confidence": "low",
+    "basis": "ranking_volatility",
+    "notes": {
+      "en": "Only a few forum reports; impact on Bing traffic unclear.",
+      "de": "Nur wenige Forenberichte; Auswirkung auf Bing-Traffic unklar."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.seroundtable.com/bing-holiday-update-2010-12687.html",
+      "publisher": "Search Engine Roundtable",
+      "type": "news",
+      "published": "2010-12-22",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "tags": [
+    "bing-ranking"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

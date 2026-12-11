@@ -1,0 +1,116 @@
+{
+  "id": "2023-04-12-april-2023-reviews-update",
+  "kind": "official_update",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "official",
+  "name": "April 2023 reviews update",
+  "summary": {
+    "en": "Reviews update rolled out April 12–25, 2023. The former product reviews system was renamed the reviews system and now evaluates reviews of products, services, destinations, games, media and other things.",
+    "de": "Reviews Update, ausgerollt vom 12. bis 25. April 2023. Das bisherige Product-Reviews-System wurde zum Reviews-System und bewertet nun Rezensionen zu Produkten, Dienstleistungen, Reisezielen, Spielen, Medien und anderen Dingen."
+  },
+  "update_types": [
+    "reviews"
+  ],
+  "systems": [
+    "reviews-system"
+  ],
+  "start": "2023-04-12",
+  "end": "2023-04-25",
+  "start_time": "2023-04-12T16:00:00Z",
+  "end_time": "2023-04-25T18:24:00Z",
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "product_reviews",
+      "affiliate",
+      "travel",
+      "entertainment"
+    ],
+    "languages": [
+      "en",
+      "es",
+      "de",
+      "fr",
+      "it",
+      "vi",
+      "id",
+      "ru",
+      "nl",
+      "pt",
+      "pl"
+    ],
+    "regions": "global",
+    "share_of_queries": null
+  },
+  "impact": {
+    "score": 2,
+    "confidence": "low",
+    "basis": "ranking_volatility",
+    "affected_verticals": [
+      "product_reviews",
+      "affiliate"
+    ],
+    "notes": {
+      "en": "Early reports described only limited SERP volatility; the broadened scope mainly mattered for review and affiliate sites outside physical products.",
+      "de": "Erste Berichte sahen nur begrenzte SERP-Volatilität; die erweiterte Abdeckung betraf vor allem Review- und Affiliate-Seiten jenseits physischer Produkte."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://status.search.google.com/incidents/5XRfC46rorevFt8yN8iR",
+      "publisher": "Google Search Status Dashboard",
+      "title": "April 2023 reviews update",
+      "type": "official",
+      "published": "2023-04-12",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://developers.google.com/search/docs/appearance/reviews-system",
+      "publisher": "Google Search Central",
+      "title": "Google Search's reviews system and your website",
+      "type": "official",
+      "published": null,
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://app.wordtracker.com/blog/search-news/google-releases-april-2023-reviews-update",
+      "publisher": "Wordtracker",
+      "title": "Google releases April 2023 reviews update",
+      "type": "news",
+      "published": null,
+      "accessed": "2026-10-08"
+    }
+  ],
+  "status_incident": {
+    "provider": "google_search_status",
+    "id": "5XRfC46rorevFt8yN8iR",
+    "url": "https://status.search.google.com/incidents/5XRfC46rorevFt8yN8iR"
+  },
+  "status_updates": [
+    {
+      "time": "2023-04-12T16:08:00Z",
+      "status": "Informational",
+      "text": "Released the April 2023 reviews update <https://developers.google.com/search/updates/product-reviews-update>, which now covers reviews about products, services, and things. Learn more about how to write high quality reviews <https://developers.google.com/search/docs/specialty/ecommerce/write-high-quality-product-reviews>."
+    },
+    {
+      "time": "2023-04-25T18:24:00Z",
+      "status": "Available",
+      "text": "The rollout was complete as of April 25, 2023."
+    }
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "id": "2010-06-08-caffeine",
+  "kind": "official_update",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "official",
+  "name": "Caffeine",
+  "summary": {
+    "en": "Google completed Caffeine, a new web indexing system that updates the index continuously in small portions instead of refreshing it in large batches. Google said it delivered 50 percent fresher results; it was an infrastructure change, not a ranking algorithm change. A developer preview had been opened in August 2009.",
+    "de": "Google schloss die Umstellung auf Caffeine ab, ein neues Indexierungssystem, das den Index fortlaufend in kleinen Teilen aktualisiert statt in großen Schüben. Laut Google lieferte es 50 % frischere Ergebnisse; es war eine Infrastruktur- und keine Ranking-Änderung. Eine Vorschau für Entwickler gab es bereits im August 2009."
+  },
+  "update_types": [
+    "infrastructure",
+    "indexing"
+  ],
+  "systems": [
+    "caffeine"
+  ],
+  "start": "2010-06-08",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "share_of_queries": null
+  },
+  "impact": {
+    "score": 2,
+    "confidence": "low",
+    "basis": "ranking_volatility",
+    "notes": {
+      "en": "Major backend change, but Google said it did not change ranking; ranking effects were mostly indirect via faster indexing of fresh content.",
+      "de": "Große Backend-Umstellung, laut Google aber ohne Ranking-Änderung; Effekte entstanden eher indirekt durch schnellere Indexierung neuer Inhalte."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://developers.google.com/search/blog/2010/06/our-new-search-index-caffeine",
+      "publisher": "Google Search Central Blog",
+      "title": "Our new search index: Caffeine",
+      "type": "official",
+      "published": "2010-06-08",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://developers.google.com/search/blog/2009/08/help-test-some-next-generation",
+      "publisher": "Google Search Central Blog",
+      "title": "Help test some next-generation infrastructure",
+      "type": "official",
+      "published": "2009-08-10",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "related": [
+    "2010-04-28-mayday"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

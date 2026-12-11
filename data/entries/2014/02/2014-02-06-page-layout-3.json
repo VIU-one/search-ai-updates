@@ -1,0 +1,84 @@
+{
+  "id": "2014-02-06-page-layout-3",
+  "kind": "official_update",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "official",
+  "name": "Page layout algorithm refresh #3",
+  "aka": [
+    "Page Layout #3",
+    "Top Heavy 3"
+  ],
+  "summary": {
+    "en": "Third refresh of the page layout (\"top heavy\") algorithm, which demotes pages showing too many ads above the fold. Matt Cutts confirmed on Twitter that it had launched around 6 February 2014; sites that had reduced ad-heavy layouts could recover.",
+    "de": "Dritter Refresh des Page-Layout-Algorithmus („Top Heavy“), der Seiten mit zu viel Werbung im sichtbaren Bereich abwertet. Matt Cutts bestätigte auf Twitter den Start um den 6. Februar 2014; Sites, die werbelastige Layouts reduziert hatten, konnten sich erholen."
+  },
+  "update_types": [
+    "page_experience"
+  ],
+  "systems": [
+    "page-layout-algorithm"
+  ],
+  "start": "2014-02-06",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 1,
+    "confidence": "low",
+    "basis": "ranking_volatility",
+    "notes": {
+      "en": "A targeted refresh; recoveries and drops were reported for ad-heavy sites, with no broad volatility.",
+      "de": "Ein gezielter Refresh; Erholungen und Verluste wurden für werbelastige Sites gemeldet, breite Volatilität gab es nicht."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://twitter.com/mattcutts/statuses/432940645200588800",
+      "publisher": "Matt Cutts, Google (X)",
+      "title": "Matt Cutts on the page layout algorithm refresh",
+      "type": "operator_rep",
+      "published": "2014-02-10",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://www.seroundtable.com/google-page-layout-update-18094.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Google's Page Layout Algorithm Updated For Third Time",
+      "type": "news",
+      "published": "2014-02-11",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://www.seroundtable.com/google-page-layout-recovery-18129.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Recovery Stories Emerge From Google's Third Page Layout Refresh",
+      "type": "news",
+      "published": "2014-02-18",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "related": [
+    "2012-01-19-page-layout-algorithm"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

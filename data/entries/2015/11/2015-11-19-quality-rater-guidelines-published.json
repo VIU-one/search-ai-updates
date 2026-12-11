@@ -1,0 +1,63 @@
+{
+  "id": "2015-11-19-quality-rater-guidelines-published",
+  "kind": "announcement",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "official",
+  "name": "Search Quality Rater Guidelines published in full",
+  "summary": {
+    "en": "Google released the complete Search Quality Rater Guidelines publicly for the first time. The document explains how human raters judge page quality (including E-A-T and YMYL) to evaluate ranking experiments; ratings do not directly change rankings.",
+    "de": "Google veröffentlichte erstmals die vollständigen Search Quality Rater Guidelines. Das Dokument erklärt, wie menschliche Prüfer Seitenqualität (u. a. E-A-T und YMYL) bewerten, um Ranking-Experimente zu beurteilen; die Bewertungen ändern Rankings nicht direkt."
+  },
+  "update_types": [
+    "content_quality"
+  ],
+  "start": "2015-11-19",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": null,
+    "confidence": "medium",
+    "basis": "editorial",
+    "notes": {
+      "en": "Documentation release, no direct ranking effect; key reference for E-A-T/YMYL discussions.",
+      "de": "Veröffentlichung einer Dokumentation, keine direkte Ranking-Wirkung; zentrale Referenz für E-A-T/YMYL."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://developers.google.com/search/blog/2015/11/updating-our-search-quality-rating",
+      "publisher": "Google Search Central Blog",
+      "title": "Updating Our Search Quality Rating Guidelines",
+      "type": "official",
+      "published": "2015-11-19",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "tags": [
+    "quality-rater-guidelines",
+    "e-a-t",
+    "ymyl"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

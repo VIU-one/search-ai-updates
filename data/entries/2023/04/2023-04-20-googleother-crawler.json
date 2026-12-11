@@ -1,0 +1,80 @@
+{
+  "id": "2023-04-20-googleother-crawler",
+  "kind": "announcement",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "official",
+  "name": "GoogleOther crawler introduced",
+  "summary": {
+    "en": "Google added a new generic crawler, GoogleOther, to its crawler documentation. Product teams use it for fetches outside Search indexing, such as research and development crawls, to take load off Googlebot. It obeys robots.txt rules for its own token and uses Googlebot's IP ranges; Google said it has no effect on Search rankings.",
+    "de": "Google nahm einen neuen generischen Crawler, GoogleOther, in seine Crawler-Dokumentation auf. Produktteams nutzen ihn für Abrufe außerhalb der Search-Indexierung, etwa für Forschungs- und Entwicklungs-Crawls, um Googlebot zu entlasten. Er befolgt robots.txt-Regeln für sein eigenes Token und nutzt die IP-Bereiche von Googlebot; laut Google hat er keinen Einfluss auf Rankings."
+  },
+  "update_types": [
+    "crawler_bots",
+    "crawling"
+  ],
+  "start": "2023-04-20",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 0,
+    "confidence": "high",
+    "basis": "editorial",
+    "notes": {
+      "en": "Documentation of a new user agent; matters for log analysis and robots.txt, not for rankings.",
+      "de": "Dokumentation eines neuen User-Agents; relevant für Logfile-Analysen und robots.txt, nicht für Rankings."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://developers.google.com/search/docs/crawling-indexing/overview-google-crawlers",
+      "publisher": "Google Search Central",
+      "title": "Overview of Google crawlers and fetchers (user agents)",
+      "type": "official",
+      "published": null,
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://www.searchenginejournal.com/google-introduces-new-crawler-to-optimize-googlebots-performance/485114/",
+      "publisher": "Search Engine Journal",
+      "title": "Google Introduces New Crawler To Optimize Googlebot's Performance",
+      "type": "operator_rep",
+      "published": "2023-04-20",
+      "accessed": "2026-10-08",
+      "quote": "\"We added a new crawler, GoogleOther to our list of crawlers that ultimately will take some strain off of Googlebot.\" (Gary Illyes, Google)"
+    },
+    {
+      "url": "https://searchengineland.com/google-launches-new-googlebot-named-googleother-395827",
+      "publisher": "Search Engine Land",
+      "title": "Google launches a new crawler named GoogleOther",
+      "type": "news",
+      "published": "2023-04-20",
+      "accessed": "2026-10-09"
+    }
+  ],
+  "tags": [
+    "googleother",
+    "crawler"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-09"
+  }
+}

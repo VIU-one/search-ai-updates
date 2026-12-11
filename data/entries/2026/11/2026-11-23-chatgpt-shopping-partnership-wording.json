@@ -1,0 +1,63 @@
+{
+  "id": "2026-11-23-chatgpt-shopping-partnership-wording",
+  "kind": "observation",
+  "engines": [
+    "chatgpt"
+  ],
+  "confirmation": "unconfirmed",
+  "name": "ChatGPT shopping help page drops 'not influenced by partnerships' wording",
+  "summary": {
+    "en": "OpenAI changed its help page on shopping with ChatGPT search: the statement that product results are not influenced by any OpenAI partnerships was removed and replaced by a note that product results are not ads, with a description of how products and merchants are selected. Search Engine Roundtable reported the change on November 23, 2026 after comparing the page with an archived version; OpenAI made no announcement.",
+    "de": "OpenAI hat seine Hilfeseite zum Shopping mit ChatGPT Search geändert: Die Aussage, Produktergebnisse würden nicht durch Partnerschaften von OpenAI beeinflusst, wurde entfernt und durch den Hinweis ersetzt, dass Produktergebnisse keine Anzeigen sind – mit einer Beschreibung, wie Produkte und Händler ausgewählt werden. Search Engine Roundtable berichtete am 23. November 2026 nach einem Vergleich mit einer archivierten Fassung darüber; eine Ankündigung von OpenAI gab es nicht."
+  },
+  "update_types": [
+    "citation_behavior",
+    "ads_monetization"
+  ],
+  "start": "2026-11-23",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "ai_answers",
+      "shopping"
+    ],
+    "verticals": [
+      "ecommerce"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": null,
+    "confidence": "low",
+    "basis": "editorial",
+    "notes": {
+      "en": "Wording change only; whether partnerships now influence product selection is not documented.",
+      "de": "Nur eine Änderung der Formulierung; ob Partnerschaften die Produktauswahl nun beeinflussen, ist nicht dokumentiert."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.seroundtable.com/chatgpt-product-results-may-be-influenced-by-openai-partnerships-42588.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "ChatGPT Product Results May Be Influenced By OpenAI Partnerships",
+      "type": "news",
+      "published": "2026-11-23",
+      "accessed": "2026-12-08"
+    }
+  ],
+  "tags": [
+    "chatgpt-shopping"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-12-08"
+  },
+  "meta": {
+    "created": "2026-12-08",
+    "updated": "2026-12-08"
+  }
+}

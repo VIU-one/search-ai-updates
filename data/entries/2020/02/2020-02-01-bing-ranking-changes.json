@@ -1,0 +1,67 @@
+{
+  "id": "2020-02-01-bing-ranking-changes",
+  "kind": "observation",
+  "engines": [
+    "bing"
+  ],
+  "confirmation": "unconfirmed",
+  "name": "Bing ranking changes (February 2020)",
+  "summary": {
+    "en": "Webmasters reported Bing ranking and traffic shifts around 1 and 7 February 2020, and SERPMetrics showed a large Bing spike on 7 February. Bing's Frédéric Dubut said core ranking changes happen all the time, some bigger than others; in March Bing added that recent algorithm changes had been larger than usual.",
+    "de": "Webmaster meldeten um den 1. und 7. Februar 2020 Ranking- und Traffic-Verschiebungen in Bing, SERPMetrics zeigte am 7. Februar einen großen Ausschlag. Bings Frédéric Dubut sagte, das Core-Ranking werde ständig geändert, mal stärker, mal schwächer; im März ergänzte Bing, die jüngsten Algorithmus-Änderungen seien größer als üblich gewesen."
+  },
+  "update_types": [
+    "core"
+  ],
+  "start": "2020-02-01",
+  "end": "2020-02-07",
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 1,
+    "confidence": "low",
+    "basis": "ranking_volatility",
+    "notes": {
+      "en": "One tracker spike plus some reports; Bing acknowledged ongoing larger changes without naming an update.",
+      "de": "Ein Tracker-Ausschlag plus einige Berichte; Bing räumte laufende größere Änderungen ein, ohne ein Update zu benennen."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.seroundtable.com/bing-search-algorithm-update-in-early-february-29060.html",
+      "publisher": "Search Engine Roundtable",
+      "type": "news",
+      "published": "2020-02-26",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://www.seroundtable.com/video-03-13-2020-29153.html",
+      "publisher": "Search Engine Roundtable",
+      "type": "news",
+      "published": "2020-03-13",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "tags": [
+    "bing-ranking"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

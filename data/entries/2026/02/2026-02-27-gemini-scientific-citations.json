@@ -1,0 +1,65 @@
+{
+  "id": "2026-02-27-gemini-scientific-citations",
+  "kind": "official_update",
+  "engines": [
+    "gemini"
+  ],
+  "confirmation": "official",
+  "name": "Gemini links verified scientific citations",
+  "summary": {
+    "en": "In its February 2026 Gemini Drop, Google said the Gemini app now provides direct links to scientific papers as verified citations for research questions.",
+    "de": "Im Gemini Drop vom Februar 2026 gab Google bekannt, dass die Gemini-App bei Recherchefragen nun direkt auf wissenschaftliche Fachartikel als verifizierte Quellen verlinkt."
+  },
+  "update_types": [
+    "citation_behavior"
+  ],
+  "start": "2026-02-27",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "rolling_out",
+  "scope": {
+    "surfaces": [
+      "ai_answers"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 1,
+    "confidence": "low",
+    "basis": "editorial",
+    "notes": {
+      "en": "Narrow change limited to scientific sources; could shift some citations towards publishers of papers, but no measurements are public.",
+      "de": "Enge Änderung, beschränkt auf wissenschaftliche Quellen; könnte Quellenangaben teils zu Fachverlagen verschieben, Messungen sind nicht öffentlich."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://blog.google/innovation-and-ai/products/gemini-app/gemini-drop-february-2026/",
+      "publisher": "The Keyword (Google blog)",
+      "title": "Find out what's new in the Gemini app in February's Gemini Drop",
+      "type": "official",
+      "published": "2026-02-27",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "related": [
+    "2026-02-19-gemini-3-1-pro-app"
+  ],
+  "tags": [
+    "citations",
+    "science"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

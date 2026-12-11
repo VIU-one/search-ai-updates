@@ -1,0 +1,78 @@
+{
+  "id": "2014-05-17-payday-loan-2-0",
+  "kind": "official_update",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "official",
+  "name": "Spammy queries algorithm 2.0 (Payday Loan 2.0)",
+  "aka": [
+    "Payday Loan 2.0"
+  ],
+  "summary": {
+    "en": "New version of the algorithm for very spammy queries, started over the weekend of 17-18 May 2014 and confirmed by Matt Cutts a few days later. According to Cutts this version targeted spammy sites, while the follow-up version in June targeted spammy queries.",
+    "de": "Neue Version des Algorithmus für sehr spamlastige Suchanfragen, gestartet am Wochenende 17./18. Mai 2014 und einige Tage später von Matt Cutts bestätigt. Laut Cutts zielte diese Version auf Spam-Websites, die Folgeversion im Juni auf spamlastige Suchanfragen."
+  },
+  "update_types": [
+    "spam"
+  ],
+  "systems": [
+    "payday-loan"
+  ],
+  "start": "2014-05-17",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "finance"
+    ],
+    "share_of_queries": null
+  },
+  "impact": {
+    "score": 2,
+    "confidence": "low",
+    "basis": "ranking_volatility",
+    "affected_verticals": [
+      "finance"
+    ],
+    "notes": {
+      "en": "Rolled out alongside Panda 4.0, which made its individual effect hard to isolate.",
+      "de": "Lief parallel zu Panda 4.0, daher ist die Einzelwirkung schwer abzugrenzen."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://twitter.com/mattcutts/status/468908055229648896",
+      "publisher": "Matt Cutts (Google) on Twitter",
+      "type": "operator_rep",
+      "published": "2014-05-21",
+      "accessed": "2026-10-08",
+      "quote": "This past weekend we started rolling out a ranking update for very spammy queries"
+    },
+    {
+      "url": "https://searchengineland.com/official-google-payday-loan-algorithm-2-0-launched-targets-spammy-queries-192027",
+      "publisher": "Search Engine Land",
+      "type": "news",
+      "published": "2014-05-20",
+      "accessed": "2026-10-09"
+    }
+  ],
+  "related": [
+    "2013-06-11-payday-loan-update",
+    "2014-05-20-panda-4-0",
+    "2014-06-12-payday-loan-3-0"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-09"
+  }
+}

@@ -1,0 +1,91 @@
+{
+  "id": "2020-12-03-december-2020-core-update",
+  "kind": "official_update",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "official",
+  "name": "December 2020 core update",
+  "summary": {
+    "en": "Broad core update pre-announced and released on 3 December 2020 and completed on 16 December 2020, about seven months after the previous core update.",
+    "de": "Broad Core Update, das am 3. Dezember 2020 angekündigt und ausgerollt wurde und am 16. Dezember 2020 abgeschlossen war – rund sieben Monate nach dem vorherigen Core Update."
+  },
+  "update_types": [
+    "core"
+  ],
+  "start": "2020-12-03",
+  "end": "2020-12-16",
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 4,
+    "confidence": "high",
+    "basis": "ranking_volatility",
+    "notes": {
+      "en": "Data providers rated it at least as large as the May 2020 update, with traffic changes of well over 10% for many affected sites.",
+      "de": "Datenanbieter stuften es mindestens so groß ein wie das Mai-2020-Update; viele betroffene Websites verzeichneten Traffic-Änderungen von deutlich über 10 %."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://twitter.com/searchliaison/status/1334521448074006530",
+      "publisher": "Google SearchLiaison (X)",
+      "title": "Google SearchLiaison announces December 2020 Core Update",
+      "type": "official",
+      "published": "2020-12-03",
+      "accessed": "2026-10-08",
+      "quote": "Later today, we are releasing a broad core algorithm update, as we do several times per year. It is called the December 2020 Core Update."
+    },
+    {
+      "url": "https://twitter.com/searchliaison/status/1339279864742830081",
+      "publisher": "Google SearchLiaison (X)",
+      "title": "December 2020 Core Update rollout complete",
+      "type": "official",
+      "published": "2020-12-16",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://searchengineland.com/google-december-2020-core-update-rolling-out-344333",
+      "publisher": "Search Engine Land",
+      "title": "Google December 2020 Core Update rolling out",
+      "type": "news",
+      "published": "2020-12-03",
+      "accessed": "2026-10-09"
+    },
+    {
+      "url": "https://searchengineland.com/googles-december-2020-core-update-was-big-even-bigger-than-may-2020-says-data-providers-344429",
+      "publisher": "Search Engine Land",
+      "title": "Google's December 2020 core update was big, even bigger than May 2020, says data providers",
+      "type": "news",
+      "published": "2020-12-07",
+      "accessed": "2026-10-09"
+    },
+    {
+      "url": "https://www.seroundtable.com/google-december-2020-core-update-done-30617.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Google December 2020 Core Update Is Completely Rolled Out",
+      "type": "news",
+      "published": null,
+      "accessed": "2026-10-08"
+    }
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-09"
+  }
+}

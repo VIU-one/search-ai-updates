@@ -1,0 +1,80 @@
+{
+  "id": "2025-04-09-unconfirmed-volatility",
+  "kind": "unconfirmed_update",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "unconfirmed",
+  "name": "Unconfirmed ranking volatility (April 2025)",
+  "summary": {
+    "en": "After the March 2025 core update, trackers showed a sequence of spikes on 9–10, 16, 21–23 and 25 April 2025, with many site owners reporting sharp day-to-day traffic swings. Google did not confirm an update.",
+    "de": "Nach dem March 2025 Core Update zeigten die Tracker eine Serie von Ausschlägen am 9./10., 16., 21.–23. und 25. April 2025; viele Betreiber meldeten starke tägliche Traffic-Schwankungen. Google bestätigte kein Update."
+  },
+  "update_types": [
+    "other"
+  ],
+  "start": "2025-04-09",
+  "end": "2025-04-25",
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 2,
+    "confidence": "medium",
+    "basis": "ranking_volatility",
+    "notes": {
+      "en": "Several spikes across many trackers within three weeks, interpreted by observers as on-and-off testing.",
+      "de": "Mehrere Ausschläge in vielen Trackern innerhalb von drei Wochen, von Beobachtern als wiederholte Tests gedeutet."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.seroundtable.com/google-search-ranking-volatility-39217.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Google Search Ranking Volatility Kicks In April 9th & 10th",
+      "type": "news",
+      "published": "2025-04-10",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://www.seroundtable.com/google-search-ranking-volatility-39292.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Google Search Ranking Volatility Heats Up April 22-23",
+      "type": "news",
+      "published": "2025-04-24",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://www.seroundtable.com/google-search-ranking-volatility-april-25-39312.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Google Search Ranking Volatility Spiked Friday - April 25th",
+      "type": "news",
+      "published": "2025-04-27",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "related": [
+    "2025-03-13-march-2025-core-update"
+  ],
+  "tags": [
+    "seroundtable"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

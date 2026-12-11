@@ -1,0 +1,62 @@
+{
+  "id": "2009-06-03-bing-launch",
+  "kind": "official_update",
+  "engines": [
+    "bing"
+  ],
+  "confirmation": "official",
+  "name": "Bing launch (replaces Live Search)",
+  "summary": {
+    "en": "Microsoft replaced Live Search with a new search engine brand, Bing, positioned as a \"decision engine\" with a focus on shopping, travel, health and local queries. It was unveiled on 28 May 2009 and fully deployed worldwide on 3 June 2009.",
+    "de": "Microsoft ersetzte Live Search durch die neue Suchmaschinenmarke Bing, vermarktet als „Decision Engine“ mit Schwerpunkt auf Shopping-, Reise-, Gesundheits- und lokalen Suchanfragen. Bing wurde am 28. Mai 2009 vorgestellt und am 3. Juni 2009 weltweit ausgerollt."
+  },
+  "update_types": [
+    "product_launch",
+    "infrastructure"
+  ],
+  "start": "2009-06-03",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": null,
+    "confidence": "low",
+    "basis": "editorial",
+    "notes": {
+      "en": "Foundational milestone for Microsoft search; no tracker data from that time, so no score.",
+      "de": "Grundlegender Meilenstein der Microsoft-Suche; keine Trackerdaten aus dieser Zeit, daher keine Bewertung."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://news.microsoft.com/2009/05/28/microsofts-new-search-at-bing-com-helps-people-make-better-decisions/",
+      "publisher": "Microsoft News",
+      "title": "Microsoft's New Search at Bing.com Helps People Make Better Decisions",
+      "type": "official",
+      "published": "2009-05-28",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "tags": [
+    "bing-launch"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

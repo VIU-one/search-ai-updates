@@ -1,0 +1,79 @@
+{
+  "id": "2011-07-23-panda-2-3",
+  "kind": "official_update",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "confirmed_later",
+  "name": "Panda update 2.3",
+  "aka": [
+    "Panda 2.3",
+    "Panda #5"
+  ],
+  "summary": {
+    "en": "Panda update around 22–23 July 2011. Google confirmed a small update that added new signals to distinguish higher- from lower-quality sites, with some sites ranking higher afterwards; webmasters reported recoveries.",
+    "de": "Panda-Update um den 22./23. Juli 2011. Google bestätigte ein kleines Update mit neuen Signalen zur Unterscheidung höher- und minderwertiger Websites, wodurch einige Websites danach besser rankten; Webmaster berichteten von Erholungen."
+  },
+  "update_types": [
+    "content_quality"
+  ],
+  "systems": [
+    "panda"
+  ],
+  "start": "2011-07-23",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": [
+      "en"
+    ],
+    "share_of_queries": null
+  },
+  "impact": {
+    "score": 2,
+    "confidence": "low",
+    "basis": "ranking_volatility",
+    "notes": {
+      "en": "Algorithmic change with new signals; reported recoveries for some previously hit sites.",
+      "de": "Algorithmische Änderung mit neuen Signalen; berichtete Erholungen bei einigen zuvor betroffenen Websites."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.seroundtable.com/panda-23-13766.html",
+      "publisher": "Search Engine Roundtable (Google statement)",
+      "title": "Google Confirms Panda Update: Panda 2.3",
+      "type": "operator_rep",
+      "published": "2011-07-27",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://searchengineland.com/official-google-panda-2-3-update-is-live-87230",
+      "publisher": "Search Engine Land",
+      "title": "Official: Google Panda 2.3 Update Is Live",
+      "type": "news",
+      "published": "2011-07-26",
+      "accessed": "2026-10-09"
+    }
+  ],
+  "related": [
+    "2011-06-16-panda-2-2",
+    "2011-08-12-panda-international"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-09"
+  }
+}

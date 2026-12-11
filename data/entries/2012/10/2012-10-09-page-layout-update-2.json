@@ -1,0 +1,85 @@
+{
+  "id": "2012-10-09-page-layout-update-2",
+  "kind": "official_update",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "official",
+  "name": "Page layout algorithm update (October 2012)",
+  "aka": [
+    "Top Heavy 2",
+    "Page layout #2"
+  ],
+  "summary": {
+    "en": "Matt Cutts announced an update of the page layout algorithm, which demotes pages with too many ads above the fold, on 9 October 2012; about 0.7% of English queries were noticeably affected. The industry called it 'Top Heavy 2'.",
+    "de": "Matt Cutts kündigte am 9. Oktober 2012 ein Update des Page-Layout-Algorithmus an, der Seiten mit zu viel Werbung im sichtbaren Bereich abwertet; etwa 0,7 % der englischsprachigen Suchanfragen waren spürbar betroffen. Die Branche nannte es „Top Heavy 2“."
+  },
+  "update_types": [
+    "content_quality"
+  ],
+  "systems": [
+    "page-layout"
+  ],
+  "start": "2012-10-09",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": [
+      "en"
+    ],
+    "share_of_queries": "~0.7% of English queries"
+  },
+  "impact": {
+    "score": 1,
+    "confidence": "low",
+    "basis": "ranking_volatility",
+    "notes": {
+      "en": "Minor update according to Google; affected ad-heavy sites.",
+      "de": "Laut Google kleines Update; betraf werbelastige Websites."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://twitter.com/mattcutts/status/255737483566927872",
+      "publisher": "Matt Cutts (Google) on Twitter",
+      "type": "operator_rep",
+      "published": "2012-10-09",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://www.seroundtable.com/google-page-layout-update-15815.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Google Updates Page Layout Algorithm Impacting 0.7% On Search Queries",
+      "type": "news",
+      "published": "2012-10-10",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://searchengineland.com/google-page-layout-algorithm-update-135847",
+      "publisher": "Search Engine Land",
+      "title": "It's \"Top Heavy 2\" As Google Rolls Out Update To Its Page Layout Algorithm",
+      "type": "news",
+      "published": "2012-10-09",
+      "accessed": "2026-10-09"
+    }
+  ],
+  "related": [
+    "2012-01-19-page-layout-algorithm"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-09"
+  }
+}

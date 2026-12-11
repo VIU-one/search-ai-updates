@@ -1,0 +1,65 @@
+{
+  "id": "2024-03-12-inp-replaces-fid",
+  "kind": "announcement",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "official",
+  "name": "INP replaces FID as a Core Web Vital",
+  "summary": {
+    "en": "Interaction to Next Paint (INP) replaced First Input Delay (FID) as the responsiveness metric in Core Web Vitals on March 12, 2024, as announced in May 2023. Search Console's Core Web Vitals report switched to INP.",
+    "de": "Interaction to Next Paint (INP) ersetzte am 12. März 2024 First Input Delay (FID) als Reaktionsmetrik der Core Web Vitals, wie im Mai 2023 angekündigt. Der Core-Web-Vitals-Bericht der Search Console stellte auf INP um."
+  },
+  "update_types": [
+    "page_experience",
+    "speed",
+    "search_console"
+  ],
+  "start": "2024-03-12",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "web_search",
+      "search_console"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": null,
+    "confidence": "medium",
+    "basis": "editorial",
+    "notes": {
+      "en": "Metric change; Core Web Vitals report statuses could shift, rankings barely affected.",
+      "de": "Änderung einer Metrik; Status im Core-Web-Vitals-Bericht konnten sich verschieben, Rankings kaum betroffen."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://developers.google.com/search/blog/2023/05/introducing-inp",
+      "publisher": "Google Search Central Blog",
+      "title": "Introducing INP to Core Web Vitals",
+      "type": "official",
+      "published": "2023-05-10",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "tags": [
+    "core-web-vitals",
+    "inp"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "id": "2026-02-10-bing-webmaster-tools-ai-performance-report",
+  "kind": "official_update",
+  "engines": [
+    "bing"
+  ],
+  "confirmation": "official",
+  "name": "AI Performance in Bing Webmaster Tools (public preview)",
+  "summary": {
+    "en": "Bing Webmaster Tools launched an AI Performance report in public preview, showing how often a site is cited in Microsoft Copilot, AI-generated summaries in Bing and selected partner integrations: total citations, average cited pages, sampled grounding queries, page-level citations and trends. It contains no click data and launched alongside a redesigned interface.",
+    "de": "Die Bing Webmaster Tools führten einen AI-Performance-Bericht als Public Preview ein. Er zeigt, wie oft eine Website in Microsoft Copilot, KI-Zusammenfassungen in Bing und ausgewählten Partner-Integrationen zitiert wird: Zitierungen gesamt, durchschnittlich zitierte Seiten, Grounding-Queries (Stichprobe), Zitierungen pro Seite und Trends. Klickdaten fehlen; zeitgleich kam ein neues Interface."
+  },
+  "update_types": [
+    "webmaster_tools",
+    "citation_behavior"
+  ],
+  "start": "2026-02-10",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "webmaster_tools"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 0,
+    "confidence": "medium",
+    "basis": "reporting_only",
+    "notes": {
+      "en": "First operator-provided data on AI citations; a reporting feature that does not change visibility itself.",
+      "de": "Erste Betreiberdaten zu KI-Zitierungen; ein Reporting-Feature, das die Sichtbarkeit selbst nicht verändert."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://blogs.bing.com/webmaster/February-2026/Introducing-AI-Performance-in-Bing-Webmaster-Tools-Public-Preview",
+      "publisher": "Bing Webmaster Blog",
+      "title": "Introducing AI Performance in Bing Webmaster Tools Public Preview",
+      "type": "official",
+      "published": "2026-02-10",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://www.seroundtable.com/bing-webmaster-tools-ai-performance-report-40911.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Bing Webmaster Tools Rolls Out AI Performance Report (With New Design)",
+      "type": "news",
+      "published": "2026-02-11",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "tags": [
+    "bing-webmaster-tools",
+    "ai-citations",
+    "geo"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

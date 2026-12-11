@@ -1,0 +1,66 @@
+{
+  "id": "2023-11-03-grok-launch",
+  "kind": "official_update",
+  "engines": [
+    "grok"
+  ],
+  "confirmation": "official",
+  "name": "Grok launch (early access)",
+  "summary": {
+    "en": "xAI announced Grok, a chatbot with real-time knowledge from the X platform, initially for a limited number of US users and then X Premium+ subscribers.",
+    "de": "xAI stellte Grok vor, einen Chatbot mit Echtzeitwissen aus der Plattform X, zunächst für eine begrenzte Zahl von US-Nutzern und dann für X-Premium+-Abonnenten."
+  },
+  "update_types": [
+    "product_launch"
+  ],
+  "start": "2023-11-03",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "ai_answers"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": [
+      "en"
+    ],
+    "regions": [
+      "US"
+    ]
+  },
+  "impact": {
+    "score": 0,
+    "confidence": "medium",
+    "basis": "editorial",
+    "notes": {
+      "en": "Answers drew on X posts, not the open web, so there was no effect on website visibility.",
+      "de": "Antworten stützten sich auf X-Posts, nicht auf das offene Web; keine Wirkung auf die Sichtbarkeit von Websites."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://x.ai/news/grok",
+      "publisher": "xAI",
+      "title": "Announcing Grok",
+      "type": "official",
+      "published": "2023-11-03",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "tags": [
+    "launch",
+    "x"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

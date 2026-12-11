@@ -1,0 +1,81 @@
+{
+  "id": "2004-03-17-google-local-beta",
+  "kind": "announcement",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "official",
+  "name": "Google Local launched (beta)",
+  "summary": {
+    "en": "Google moved its local search out of Google Labs and launched Google Local as a public beta in the US. Web queries containing a place name could trigger a separate block of local business results with addresses and phone numbers, drawn from web pages and yellow-pages style business data.",
+    "de": "Google holte seine lokale Suche aus den Google Labs und startete Google Local als öffentliche Beta in den USA. Websuchen mit Ortsangabe konnten einen eigenen Block lokaler Unternehmensergebnisse mit Adresse und Telefonnummer auslösen, gespeist aus Webseiten und Branchenbuch-Daten."
+  },
+  "update_types": [
+    "local",
+    "product_launch",
+    "serp_features"
+  ],
+  "start": "2004-03-17",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "local_maps",
+      "web_search"
+    ],
+    "verticals": [
+      "local_business"
+    ],
+    "regions": [
+      "US"
+    ],
+    "share_of_queries": null
+  },
+  "impact": {
+    "score": 1,
+    "confidence": "low",
+    "basis": "editorial",
+    "notes": {
+      "en": "Start of local results in Google web search; immediate traffic effects were small and US-only.",
+      "de": "Beginn lokaler Ergebnisse in der Google-Websuche; die direkten Traffic-Effekte waren gering und auf die USA beschränkt."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://money.cnn.com/2004/03/24/technology/techinvestor/hellweg/index.htm",
+      "publisher": "CNN Money",
+      "type": "news",
+      "published": "2004-03-24",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://battellemedia.com/archives/2004/03/google_takes_local_out_of_the_labs",
+      "publisher": "John Battelle's Searchblog",
+      "title": "Google Takes Local Out of The Labs",
+      "type": "news",
+      "published": "2004-03-17",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://www.searchenginewatch.com/2005/02/03/google-local-moves-to-home-page-but-stays-in-beta",
+      "publisher": "Search Engine Watch",
+      "title": "Google Local Moves To Home Page But Stays In Beta",
+      "type": "news",
+      "published": "2005-02-03",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "tags": [
+    "historic"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

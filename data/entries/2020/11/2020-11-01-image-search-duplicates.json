@@ -1,0 +1,69 @@
+{
+  "id": "2020-11-01-image-search-duplicates",
+  "kind": "official_update",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "confirmed_later",
+  "name": "Image Search: fewer duplicate images",
+  "summary": {
+    "en": "In November 2020 Google changed Image Search so that results show more visually distinct images instead of many copies of the same picture, and improved results for ambiguous terms. Google only disclosed the change in February 2021.",
+    "de": "Im November 2020 änderte Google die Bildersuche so, dass statt vieler Kopien desselben Bildes visuell unterschiedlichere Bilder erscheinen, und verbesserte die Ergebnisse für mehrdeutige Begriffe. Google machte die Änderung erst im Februar 2021 öffentlich."
+  },
+  "update_types": [
+    "images_video"
+  ],
+  "start": "2020-11-01",
+  "end": null,
+  "date_precision": "month",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "images"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 1,
+    "confidence": "low",
+    "basis": "editorial",
+    "notes": {
+      "en": "Mainly affected sites relying on image traffic for widely re-used pictures.",
+      "de": "Betraf vor allem Websites, die Bildtraffic mit vielfach verwendeten Bildern erzielen."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://twitter.com/searchliaison/status/1359927640409341952",
+      "publisher": "Google SearchLiaison (X)",
+      "title": "Google SearchLiaison on reducing duplicate images",
+      "type": "official",
+      "published": "2021-02-11",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://searchengineland.com/google-image-search-update-reduces-duplicate-image-results-346036",
+      "publisher": "Search Engine Land",
+      "title": "Google Image Search update reduces duplicate image results",
+      "type": "news",
+      "published": "2021-02-11",
+      "accessed": "2026-10-09"
+    }
+  ],
+  "tags": [
+    "image-search"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-09"
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "id": "2025-12-03-pre-core-volatility",
+  "kind": "unconfirmed_update",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "unconfirmed",
+  "name": "Unconfirmed ranking volatility before the December 2025 core update",
+  "summary": {
+    "en": "Trackers rose on 3–4 December and again over the weekend of 6–7 December 2025, days before Google released the December 2025 core update on 11 December. Not all tools showed big swings; Google did not confirm an update.",
+    "de": "Die Tracker stiegen am 3./4. Dezember und erneut am Wochenende 6./7. Dezember 2025, wenige Tage bevor Google am 11. Dezember das December 2025 Core Update startete. Nicht alle Tools zeigten große Ausschläge; Google bestätigte kein Update."
+  },
+  "update_types": [
+    "other"
+  ],
+  "start": "2025-12-03",
+  "end": "2025-12-08",
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 2,
+    "confidence": "low",
+    "basis": "ranking_volatility",
+    "notes": {
+      "en": "Many but not all trackers elevated over two short windows.",
+      "de": "Viele, aber nicht alle Tracker in zwei kurzen Zeitfenstern erhöht."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.seroundtable.com/google-search-ranking-volatility-heated-40542.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Google Search Ranking Volatility Heats Up December 3rd & 4th",
+      "type": "news",
+      "published": "2025-12-04",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://www.seroundtable.com/google-search-ranking-volatility-heated-weekend-40565.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Google Search Ranking Volatility Heated Over This Past Weekend",
+      "type": "news",
+      "published": "2025-12-08",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "related": [
+    "2025-12-11-december-2025-core-update"
+  ],
+  "tags": [
+    "seroundtable"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

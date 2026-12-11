@@ -1,0 +1,63 @@
+{
+  "id": "2018-07-14-index-coverage-system-switch",
+  "kind": "reporting_issue",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "official",
+  "name": "Search Console: Index Coverage report switched to new system",
+  "summary": {
+    "en": "The Index Coverage report moved to a new, more accurate counting system between July 14 and August 1, 2018. No coverage data was recorded during the switch; values for that window were estimated from the August 1 figures, and counts may shift afterwards.",
+    "de": "Der Bericht zur Indexabdeckung wurde zwischen dem 14. Juli und 1. August 2018 auf ein neues, genaueres Zählsystem umgestellt. In dieser Zeit wurden keine Daten erfasst; die Werte wurden aus dem Stand vom 1. August geschätzt, danach können sich die Zahlen verschieben."
+  },
+  "update_types": [
+    "search_console"
+  ],
+  "start": "2018-07-14",
+  "end": "2018-08-01",
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "search_console"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 1,
+    "confidence": "high",
+    "basis": "reporting_only",
+    "notes": {
+      "en": "Affects reporting, not rankings. Visible as a step, dip or jump in a specific report, filter or search appearance; site-wide totals barely move.",
+      "de": "Betrifft das Reporting, nicht die Rankings. Sichtbar als Sprung oder Delle in einem bestimmten Bericht, Filter oder einer Darstellungsform; die Gesamtwerte der Website ändern sich kaum."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://support.google.com/webmasters/answer/6211453?hl=en",
+      "publisher": "Google Search Console Help",
+      "title": "Data anomalies in Search Console",
+      "type": "official",
+      "published": null,
+      "accessed": "2026-10-08",
+      "archive_url": "https://web.archive.org/web/20191102002943/https://support.google.com/webmasters/answer/6211453?hl=en"
+    }
+  ],
+  "tags": [
+    "index-coverage",
+    "data-anomaly"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

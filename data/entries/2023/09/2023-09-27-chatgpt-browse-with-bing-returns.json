@@ -1,0 +1,66 @@
+{
+  "id": "2023-09-27-chatgpt-browse-with-bing-returns",
+  "kind": "official_update",
+  "engines": [
+    "chatgpt"
+  ],
+  "confirmation": "official",
+  "name": "Browse with Bing returns to ChatGPT",
+  "summary": {
+    "en": "After a pause since July, browsing returned for ChatGPT Plus and Enterprise users, now with direct links to sources. From October 17, 2023 'Browse with Bing' no longer required the beta toggle and could be selected in the GPT-4 model menu.",
+    "de": "Nach einer Pause seit Juli kehrte das Browsing für ChatGPT-Plus- und Enterprise-Nutzer zurück, nun mit direkten Links zu den Quellen. Ab 17. Oktober 2023 war „Browse with Bing“ ohne Beta-Schalter im GPT-4-Modellmenü wählbar."
+  },
+  "update_types": [
+    "retrieval_source",
+    "citation_behavior"
+  ],
+  "start": "2023-09-27",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "ai_answers"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 1,
+    "confidence": "medium",
+    "basis": "editorial",
+    "notes": {
+      "en": "Paid users only; first small but measurable ChatGPT referrals with linked sources.",
+      "de": "Nur für zahlende Nutzer; erste kleine, aber messbare ChatGPT-Referrals durch verlinkte Quellen."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+      "publisher": "OpenAI Help Center",
+      "title": "ChatGPT release notes: Browsing is rolling back out to Plus users",
+      "type": "official",
+      "published": "2023-09-27",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "related": [
+    "2023-05-12-chatgpt-browsing-beta"
+  ],
+  "tags": [
+    "browsing",
+    "bing"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

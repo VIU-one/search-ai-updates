@@ -1,0 +1,71 @@
+{
+  "id": "2025-06-13-chatgpt-search-quality-upgrade",
+  "kind": "official_update",
+  "engines": [
+    "chatgpt"
+  ],
+  "confirmation": "official",
+  "name": "ChatGPT search response quality upgrade",
+  "summary": {
+    "en": "OpenAI upgraded ChatGPT search for all users: more comprehensive answers, better handling of long conversations, the ability to run several searches automatically for complex questions, and search with uploaded images. OpenAI noted responses may become longer.",
+    "de": "OpenAI verbesserte ChatGPT search für alle Nutzer: umfassendere Antworten, besseres Verhalten in langen Unterhaltungen, automatisch mehrere Suchen bei komplexen Fragen und Suche mit hochgeladenen Bildern. Antworten können laut OpenAI länger ausfallen."
+  },
+  "update_types": [
+    "retrieval_source",
+    "citation_behavior"
+  ],
+  "start": "2025-06-13",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "ai_answers",
+      "web_search"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 1,
+    "confidence": "low",
+    "basis": "editorial",
+    "notes": {
+      "en": "Multiple searches per prompt can change which sources are retrieved and cited; no public measurements of the effect.",
+      "de": "Mehrere Suchen pro Prompt können verändern, welche Quellen abgerufen und zitiert werden; keine öffentlichen Messungen des Effekts."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+      "publisher": "OpenAI Help Center",
+      "title": "ChatGPT release notes: Improvements to the ChatGPT search response quality",
+      "type": "official",
+      "published": "2025-06-13",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://www.seroundtable.com/openai-chatgpt-search-response-quality-39594.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "OpenAI Improves ChatGPT Search Response Quality",
+      "type": "news",
+      "published": "2025-06-16",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "tags": [
+    "chatgpt-search"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

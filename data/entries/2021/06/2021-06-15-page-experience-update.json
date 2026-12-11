@@ -1,0 +1,102 @@
+{
+  "id": "2021-06-15-page-experience-update",
+  "kind": "official_update",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "official",
+  "name": "Page experience update",
+  "summary": {
+    "en": "Google began gradually using page experience signals, including Core Web Vitals, for ranking in mobile search and the Top Stories carousel on 15 June 2021. The rollout was announced to finish by the end of August and was declared complete on 2 September 2021.",
+    "de": "Google begann am 15. Juni 2021 schrittweise, Page-Experience-Signale einschließlich der Core Web Vitals für das Ranking in der mobilen Suche und im Top-Stories-Karussell zu nutzen. Der Rollout sollte Ende August abgeschlossen sein und wurde am 2. September 2021 für beendet erklärt."
+  },
+  "update_types": [
+    "page_experience"
+  ],
+  "systems": [
+    "core-web-vitals"
+  ],
+  "start": "2021-06-15",
+  "end": "2021-09-02",
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "web_search",
+      "news"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 1,
+    "confidence": "medium",
+    "basis": "ranking_volatility",
+    "notes": {
+      "en": "Despite the long run-up, trackers and industry reports saw no large ranking changes attributable to it.",
+      "de": "Trotz der langen Vorbereitung sahen Tracker und Branchenberichte keine großen Ranking-Veränderungen, die sich darauf zurückführen ließen."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://developers.google.com/search/blog/2021/04/more-details-page-experience",
+      "publisher": "Google Search Central Blog",
+      "title": "More time, tools, and details on the page experience update",
+      "type": "official",
+      "published": "2021-04-19",
+      "accessed": "2026-10-08",
+      "quote": "We'll begin using page experience as part of our ranking systems beginning in mid-June 2021."
+    },
+    {
+      "url": "https://twitter.com/googlesearchc/status/1404886100087246848",
+      "publisher": "Google Search Central (X)",
+      "title": "Page experience update now slowly rolling out",
+      "type": "official",
+      "published": "2021-06-15",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://twitter.com/googlesearchc/status/1433503909742534658",
+      "publisher": "Google Search Central (X)",
+      "title": "Page experience rollout complete",
+      "type": "official",
+      "published": "2021-09-02",
+      "accessed": "2026-10-08",
+      "quote": "The page experience rollout is complete now, including updates to Top Stories mobile carousel."
+    },
+    {
+      "url": "https://searchengineland.com/google-page-experience-update-now-slowly-rolling-out-349649",
+      "publisher": "Search Engine Land",
+      "title": "Google page experience update now slowly rolling out",
+      "type": "news",
+      "published": "2021-06-15",
+      "accessed": "2026-10-09"
+    },
+    {
+      "url": "https://www.seroundtable.com/google-page-experience-update-done-rolling-out-32034.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Google Page Experience Update Done Rolling Out In Search",
+      "type": "news",
+      "published": null,
+      "accessed": "2026-10-08"
+    }
+  ],
+  "related": [
+    "2020-05-28-page-experience-announcement"
+  ],
+  "tags": [
+    "mobile"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-09"
+  }
+}

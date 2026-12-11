@@ -1,0 +1,121 @@
+{
+  "id": "2021-11-17-november-2021-core-update",
+  "kind": "official_update",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "official",
+  "name": "November 2021 core update",
+  "summary": {
+    "en": "Broad core update released November 17, 2021, finishing on November 30. It was criticised for landing right before Black Friday and Cyber Monday; Google said it would consider that timing feedback for future updates.",
+    "de": "Breites Core Update, gestartet am 17. November 2021 und am 30. November abgeschlossen. Kritik gab es am Zeitpunkt kurz vor Black Friday und Cyber Monday; Google sagte zu, dieses Feedback künftig zu berücksichtigen."
+  },
+  "update_types": [
+    "core"
+  ],
+  "start": "2021-11-17",
+  "end": "2021-11-30",
+  "start_time": "2021-11-17T08:00:00Z",
+  "end_time": "2021-11-30T08:00:00Z",
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global",
+    "share_of_queries": null
+  },
+  "impact": {
+    "score": 4,
+    "confidence": "high",
+    "basis": "ranking_volatility",
+    "affected_verticals": [
+      "health",
+      "real_estate",
+      "travel",
+      "automotive"
+    ],
+    "notes": {
+      "en": "Volatility hit within the first day: Semrush Sensor jumped to around 9/10 on November 17 and measured the update as clearly more volatile than the July 2021 core update, with health the most affected niche.",
+      "de": "Die Volatilität setzte schon am ersten Tag ein: Der Semrush Sensor stieg am 17. November auf etwa 9/10 und maß das Update als deutlich volatiler als das Juli-2021-Core-Update; am stärksten betroffen war Gesundheit."
+    },
+    "tracker_readings": [
+      {
+        "tracker": "Semrush Sensor",
+        "date": "2021-11-17",
+        "value": "~9",
+        "scale": "0-10",
+        "source_url": "https://www.semrush.com/blog/google-november-2021-core-update/"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://status.search.google.com/incidents/FncPfR7zRSZ3diemah4o",
+      "publisher": "Google Search Status Dashboard",
+      "title": "November 2021 core update",
+      "type": "official",
+      "published": "2021-11-17",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://developers.google.com/search/updates/core-updates",
+      "publisher": "Google Search Central",
+      "title": "Google Search's core updates and your website",
+      "type": "official",
+      "published": null,
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://www.semrush.com/blog/google-november-2021-core-update/",
+      "publisher": "Semrush Blog",
+      "title": "Google November 2021 Core Update",
+      "type": "tool",
+      "published": "2021-11-24",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://searchengineland.com/googles-november-2021-core-update-hit-fast-and-hard-here-is-what-the-data-providers-saw-376312",
+      "publisher": "Search Engine Land",
+      "title": "Google's November 2021 core update hit fast and hard; here is what the data providers saw",
+      "type": "news",
+      "published": "2021-11-23",
+      "accessed": "2026-10-09"
+    }
+  ],
+  "status_incident": {
+    "provider": "google_search_status",
+    "id": "FncPfR7zRSZ3diemah4o",
+    "url": "https://status.search.google.com/incidents/FncPfR7zRSZ3diemah4o"
+  },
+  "status_updates": [
+    {
+      "time": "2023-03-22T13:30:00Z",
+      "status": "Informational",
+      "text": "The rollout was complete as of November 30, 2021"
+    },
+    {
+      "time": "2023-03-22T13:30:00Z",
+      "status": "Informational",
+      "text": "Released the November 2021 core update."
+    }
+  ],
+  "related": [
+    "2021-11-03-november-2021-spam-update",
+    "2021-12-01-december-2021-product-reviews-update"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-09"
+  }
+}

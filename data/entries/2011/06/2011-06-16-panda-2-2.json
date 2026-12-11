@@ -1,0 +1,81 @@
+{
+  "id": "2011-06-16-panda-2-2",
+  "kind": "official_update",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "confirmed_later",
+  "name": "Panda update 2.2",
+  "aka": [
+    "Panda 2.2",
+    "Panda #4"
+  ],
+  "summary": {
+    "en": "Panda update rolled out around 16 June 2011 and confirmed by Google a few days later. According to Matt Cutts it aimed in part at better detection of scraper sites that outranked original content after earlier Panda updates.",
+    "de": "Panda-Update, das um den 16. Juni 2011 ausgerollt und einige Tage später von Google bestätigt wurde. Laut Matt Cutts zielte es unter anderem auf eine bessere Erkennung von Scraper-Seiten, die nach früheren Panda-Updates über den Originalinhalten rankten."
+  },
+  "update_types": [
+    "content_quality",
+    "spam"
+  ],
+  "systems": [
+    "panda"
+  ],
+  "start": "2011-06-16",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": [
+      "en"
+    ],
+    "share_of_queries": null
+  },
+  "impact": {
+    "score": 2,
+    "confidence": "low",
+    "basis": "ranking_volatility",
+    "notes": {
+      "en": "Confirmed refresh with a scraper focus; forum reports of both losses and recoveries.",
+      "de": "Bestätigter Refresh mit Scraper-Fokus; Forenberichte über Verluste wie Erholungen."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://searchengineland.com/official-google-panda-update-2-2-is-live-82611",
+      "publisher": "Search Engine Land (Google statement)",
+      "title": "Official: Google Panda Update 2.2 Is Live",
+      "type": "operator_rep",
+      "published": "2011-06-21",
+      "accessed": "2026-10-09"
+    },
+    {
+      "url": "https://www.seroundtable.com/google-panda-22-hits-13586.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Google Panda 2.2 Did Hit Without Google Confirmation",
+      "type": "news",
+      "published": "2011-06-20",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "related": [
+    "2011-05-09-panda-2-1",
+    "2011-07-23-panda-2-3",
+    "2011-01-01-scraper-update"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-09"
+  }
+}

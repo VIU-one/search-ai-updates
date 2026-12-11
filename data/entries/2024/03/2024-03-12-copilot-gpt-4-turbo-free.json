@@ -1,0 +1,81 @@
+{
+  "id": "2024-03-12-copilot-gpt-4-turbo-free",
+  "kind": "official_update",
+  "engines": [
+    "copilot"
+  ],
+  "confirmation": "official",
+  "name": "GPT-4 Turbo becomes the model for free Copilot users",
+  "summary": {
+    "en": "Microsoft switched the free tier of Copilot from GPT-4 to GPT-4 Turbo, which had a newer training cutoff and a larger context window; Copilot Pro subscribers could still choose the older GPT-4. Microsoft's Mikhail Parakhin announced the change on X.",
+    "de": "Microsoft stellte den kostenlosen Copilot-Tarif von GPT-4 auf GPT-4 Turbo um, das einen jüngeren Wissensstand und ein größeres Kontextfenster hatte; Copilot-Pro-Abonnenten konnten weiterhin das ältere GPT-4 wählen. Microsofts Mikhail Parakhin kündigte die Umstellung auf X an."
+  },
+  "update_types": [
+    "model_release"
+  ],
+  "start": "2024-03-12",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "ai_answers"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": null,
+    "confidence": "low",
+    "basis": "editorial",
+    "notes": {
+      "en": "Default model change for free users; no public study measured an effect on citations or referrals.",
+      "de": "Wechsel des Standardmodells für kostenlose Nutzer; keine öffentliche Studie hat Effekte auf Quellenangaben oder Referrals gemessen."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.businesstoday.in/amp/technology/news/story/microsoft-brings-new-gpt-4-turbo-version-to-copilot-free-tier-check-whats-new-421387-2024-03-14",
+      "publisher": "Business Today",
+      "title": "Microsoft brings new GPT-4 Turbo version to Copilot free tier",
+      "type": "operator_rep",
+      "published": "2024-03-14",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://www.windowscentral.com/software-apps/microsoft-copilot-is-now-more-accurate-and-powerful-thanks-to-a-free-upgrade-to-gpt-4-turbo",
+      "publisher": "Windows Central",
+      "title": "GPT-4 Turbo now powers the free version of Microsoft Copilot",
+      "type": "news",
+      "published": "2024-03-12",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://www.zdnet.com/article/what-is-copilot-formerly-bing-chat-heres-everything-you-need-to-know/",
+      "publisher": "ZDNET",
+      "title": "What is Copilot (formerly Bing Chat)? Here's everything you need to know",
+      "type": "news",
+      "published": null,
+      "accessed": "2026-10-08"
+    }
+  ],
+  "related": [
+    "2023-11-15-copilot-rename"
+  ],
+  "tags": [
+    "gpt-4-turbo",
+    "default-model"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

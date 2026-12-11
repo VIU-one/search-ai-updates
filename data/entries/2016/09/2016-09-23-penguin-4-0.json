@@ -1,0 +1,73 @@
+{
+  "id": "2016-09-23-penguin-4-0",
+  "kind": "official_update",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "official",
+  "name": "Penguin 4.0",
+  "aka": [
+    "Penguin 4"
+  ],
+  "summary": {
+    "en": "Google announced that Penguin, its link spam algorithm, had become part of the core algorithm and now updates in real time as pages are recrawled. It also became more granular, devaluing spammy links and adjusting rankings at page level rather than demoting whole sites. Google said it would no longer announce Penguin refreshes.",
+    "de": "Google gab bekannt, dass Penguin, der Algorithmus gegen Linkspam, Teil des Kernalgorithmus ist und sich nun in Echtzeit beim erneuten Crawlen aktualisiert. Zudem arbeitet er granularer: Spam-Links werden entwertet und Rankings seitenbezogen angepasst, statt ganze Websites abzustrafen. Weitere Penguin-Refreshes kündigt Google nicht mehr an."
+  },
+  "update_types": [
+    "webspam_links"
+  ],
+  "systems": [
+    "penguin"
+  ],
+  "start": "2016-09-23",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 3,
+    "confidence": "medium",
+    "basis": "ranking_volatility",
+    "notes": {
+      "en": "Last discrete Penguin release after two years without a refresh; recoveries and drops were reported over several weeks as the rollout progressed.",
+      "de": "Letztes eigenständiges Penguin-Release nach zwei Jahren ohne Refresh; Erholungen und Verluste wurden über mehrere Wochen gemeldet."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://developers.google.com/search/blog/2016/09/penguin-is-now-part-of-our-core",
+      "publisher": "Google Search Central Blog",
+      "title": "Penguin is now part of our core algorithm",
+      "type": "official",
+      "published": "2016-09-23",
+      "accessed": "2026-10-08",
+      "quote": "Penguin is now real-time."
+    },
+    {
+      "url": "https://searchengineland.com/google-updates-penguin-says-now-real-time-part-core-algorithm-259302",
+      "publisher": "Search Engine Land",
+      "title": "Google updates Penguin, says it now runs in real time within the core search algorithm",
+      "type": "news",
+      "published": "2016-09-23",
+      "accessed": "2026-10-09"
+    }
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-09"
+  }
+}

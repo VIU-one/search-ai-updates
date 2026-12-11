@@ -1,0 +1,71 @@
+{
+  "id": "2025-07-25-chatgpt-google-results-tests",
+  "kind": "observation",
+  "engines": [
+    "chatgpt"
+  ],
+  "confirmation": "unconfirmed",
+  "name": "Tests suggest ChatGPT search uses Google results",
+  "summary": {
+    "en": "SEOs ran tests with newly created pages indexed only in Google and found that ChatGPT search could surface them, suggesting it draws on Google results, possibly via a scraping provider such as SerpApi. OpenAI did not confirm its search providers.",
+    "de": "SEOs testeten mit neu erstellten Seiten, die nur bei Google indexiert waren, und stellten fest, dass ChatGPT search sie finden konnte – ein Hinweis, dass ChatGPT Google-Ergebnisse nutzt, möglicherweise über einen Scraping-Anbieter wie SerpApi. OpenAI bestätigte seine Suchanbieter nicht."
+  },
+  "update_types": [
+    "retrieval_source"
+  ],
+  "start": "2025-07-25",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "unknown",
+  "scope": {
+    "surfaces": [
+      "ai_answers",
+      "web_search"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 1,
+    "confidence": "low",
+    "basis": "editorial",
+    "notes": {
+      "en": "No direct traffic change, but it suggests Google rankings influence ChatGPT visibility.",
+      "de": "Keine direkte Traffic-Veränderung, deutet aber darauf hin, dass Google-Rankings die Sichtbarkeit in ChatGPT beeinflussen."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.seroundtable.com/chatgpt-using-google-search-39825.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "ChatGPT Using Google Search Index",
+      "type": "news",
+      "published": "2025-07-25",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://www.seroundtable.com/chatgpt-serpapi-scrape-google-39989.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "OpenAI's ChatGPT Using SerpApi To Scrape Google Search Results",
+      "type": "news",
+      "published": "2025-08-25",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "tags": [
+    "retrieval",
+    "google-index"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

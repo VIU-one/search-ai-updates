@@ -1,0 +1,65 @@
+{
+  "id": "2019-05-16-quality-rater-guidelines-update",
+  "kind": "announcement",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "official",
+  "name": "Search Quality Rater Guidelines update (May 2019)",
+  "summary": {
+    "en": "Google published the first revision of its Search Quality Evaluator Guidelines since July 2018. It folded E-A-T more explicitly into the page quality criteria, put more emphasis on the expertise of content creators and on YMYL topics, and added guidance on interstitial pages.",
+    "de": "Google veröffentlichte die erste Überarbeitung der Search Quality Evaluator Guidelines seit Juli 2018. Sie verankerte E-A-T deutlicher in den Kriterien für Seitenqualität, betonte die Expertise der Autoren und YMYL-Themen stärker und ergänzte Hinweise zu Interstitials."
+  },
+  "update_types": [
+    "content_quality"
+  ],
+  "start": "2019-05-16",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": null,
+    "confidence": "low",
+    "basis": "editorial"
+  },
+  "sources": [
+    {
+      "url": "https://searchengineland.com/google-updates-search-quality-evaluator-guidelines-317189",
+      "publisher": "Search Engine Land",
+      "title": "Google updates Search Quality Evaluator Guidelines",
+      "type": "news",
+      "published": "2019-05-17",
+      "accessed": "2026-10-09"
+    },
+    {
+      "url": "https://www.journaldunet.com/seo/1424346-google-met-a-jour-ses-guidelines-pour-les-search-quality-raters-qu-est-ce-qui-change-en-2019/",
+      "publisher": "Journal du Net",
+      "title": "Google met à jour ses guidelines pour les Search Quality Raters",
+      "type": "news",
+      "published": null,
+      "accessed": "2026-10-08"
+    }
+  ],
+  "tags": [
+    "quality-rater-guidelines"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-09"
+  }
+}

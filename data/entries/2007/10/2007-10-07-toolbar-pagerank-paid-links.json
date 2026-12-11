@@ -1,0 +1,72 @@
+{
+  "id": "2007-10-07-toolbar-pagerank-paid-links",
+  "kind": "official_update",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "official",
+  "name": "Toolbar PageRank lowered for sites selling links",
+  "aka": [
+    "PageRank update October 2007"
+  ],
+  "summary": {
+    "en": "Google confirmed that it was lowering the visible Toolbar PageRank of sites that sold links passing PageRank, including well-known publishers. Matt Cutts explained that selling such links violated the quality guidelines and could also lead to ranking penalties.",
+    "de": "Google bestätigte, dass es den sichtbaren Toolbar-PageRank von Websites senkte, die PageRank-vererbende Links verkauften, darunter bekannte Verlage. Matt Cutts erklärte, solche Linkverkäufe verstießen gegen die Qualitätsrichtlinien und könnten auch zu Ranking-Abstrafungen führen."
+  },
+  "update_types": [
+    "webspam_links",
+    "manual_actions"
+  ],
+  "start": "2007-10-07",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "share_of_queries": null
+  },
+  "impact": {
+    "score": 1,
+    "confidence": "low",
+    "basis": "editorial",
+    "notes": {
+      "en": "Mainly a visible signal against link sellers; actual ranking losses were limited to selected sites.",
+      "de": "Vor allem ein sichtbares Signal gegen Linkverkäufer; tatsächliche Ranking-Verluste betrafen ausgewählte Websites."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://searchengineland.com/official-selling-paid-links-can-hurt-your-pagerank-or-rankings-on-google-12360",
+      "publisher": "Search Engine Land (Google statement)",
+      "title": "Official: Selling Paid Links Can Hurt Your PageRank Or Rankings On Google",
+      "type": "operator_rep",
+      "published": "2007-10-07",
+      "accessed": "2026-10-09"
+    },
+    {
+      "url": "https://www.mattcutts.com/blog/selling-links-that-pass-pagerank/",
+      "publisher": "Matt Cutts (Google), mattcutts.com",
+      "title": "Selling links that pass PageRank",
+      "type": "operator_rep",
+      "published": null,
+      "accessed": "2026-10-08"
+    }
+  ],
+  "tags": [
+    "historic"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-09"
+  }
+}

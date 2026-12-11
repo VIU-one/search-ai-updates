@@ -1,0 +1,88 @@
+{
+  "id": "2025-08-07-ecosia-eusp-index-france",
+  "kind": "official_update",
+  "engines": [
+    "ecosia"
+  ],
+  "confirmation": "official",
+  "name": "Ecosia starts serving results from EUSP index in France (Staan)",
+  "summary": {
+    "en": "Ecosia began serving part of its search results in France from the European index built by its joint venture with Qwant (EUSP), offered under the name Staan. It aimed to answer a substantial share of French queries from the index by the end of 2025 (Ecosia's blog: 30%); remaining results continued to come from its existing providers.",
+    "de": "Ecosia begann, einen Teil seiner Suchergebnisse in Frankreich aus dem europäischen Index des Joint Ventures mit Qwant (EUSP) auszuliefern, der unter dem Namen Staan angeboten wird. Ziel war, bis Ende 2025 einen erheblichen Teil der französischen Anfragen aus dem Index zu beantworten (laut Ecosia-Blog 30 %); die übrigen Ergebnisse kamen weiterhin von den bisherigen Anbietern."
+  },
+  "update_types": [
+    "retrieval_source",
+    "infrastructure"
+  ],
+  "start": "2025-08-07",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "rolling_out",
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": [
+      "fr"
+    ],
+    "regions": [
+      "FR"
+    ]
+  },
+  "impact": {
+    "score": 1,
+    "confidence": "low",
+    "basis": "editorial",
+    "notes": {
+      "en": "Rankings for French Ecosia users partly shifted from Bing/Google to a new index; no public measurements, and Ecosia's share is small.",
+      "de": "Rankings für französische Ecosia-Nutzer wechselten teilweise von Bing/Google zu einem neuen Index; keine öffentlichen Messungen, und Ecosias Anteil ist gering."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://blog.ecosia.org/launching-our-european-search-index/",
+      "publisher": "Ecosia Blog",
+      "title": "The internet just got better: our European search index goes live",
+      "type": "official",
+      "published": "2025-08-07",
+      "accessed": "2026-10-08",
+      "quote": "our users in France are receiving a portion of their search results directly from EUSP's own index"
+    },
+    {
+      "url": "https://techcrunch.com/2025/08/06/qwant-and-ecosia-debut-staan-a-european-search-index-that-aims-to-take-on-big-tech/",
+      "publisher": "TechCrunch",
+      "title": "Qwant and Ecosia debut Staan, a European search index that aims to take on Big Tech",
+      "type": "news",
+      "published": "2025-08-06",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://heise.de/-10513567",
+      "publisher": "heise online",
+      "title": "Ecosia and Qwant launch web search via European index",
+      "type": "news",
+      "published": "2025-08-07",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "related": [
+    "2024-11-12-ecosia-qwant-eusp-joint-venture"
+  ],
+  "tags": [
+    "eusp",
+    "staan",
+    "powered-by"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

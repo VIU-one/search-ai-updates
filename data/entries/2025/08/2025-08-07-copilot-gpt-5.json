@@ -1,0 +1,62 @@
+{
+  "id": "2025-08-07-copilot-gpt-5",
+  "kind": "official_update",
+  "engines": [
+    "copilot"
+  ],
+  "confirmation": "official",
+  "name": "GPT-5 comes to Microsoft Copilot (Smart mode)",
+  "summary": {
+    "en": "On the day of OpenAI's GPT-5 release, Microsoft made GPT-5 available free of charge in the consumer Copilot via a new Smart mode on web, Windows, Mac, iOS and Android.",
+    "de": "Am Tag des GPT-5-Releases von OpenAI stellte Microsoft GPT-5 kostenlos im Verbraucher-Copilot bereit, über einen neuen Smart-Modus im Web sowie unter Windows, Mac, iOS und Android."
+  },
+  "update_types": [
+    "model_release"
+  ],
+  "start": "2025-08-07",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "ai_answers"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": null,
+    "confidence": "low",
+    "basis": "editorial",
+    "notes": {
+      "en": "Model change in Copilot; no public data on changed citation patterns.",
+      "de": "Modellwechsel in Copilot; keine öffentlichen Daten zu veränderten Zitiermustern."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://news.microsoft.com/source/features/ai/openai-gpt-5/",
+      "publisher": "Microsoft Source",
+      "title": "Microsoft incorporates OpenAI's GPT-5 into consumer, developer and enterprise offerings",
+      "type": "official",
+      "published": "2025-08-07",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "tags": [
+    "gpt-5",
+    "smart-mode"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

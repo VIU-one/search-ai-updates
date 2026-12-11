@@ -1,0 +1,94 @@
+{
+  "id": "2014-10-17-penguin-3-0",
+  "kind": "official_update",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "official",
+  "name": "Penguin 3.0",
+  "aka": [
+    "Penguin 3.0",
+    "Penguin 6"
+  ],
+  "summary": {
+    "en": "Refresh of the Penguin webspam algorithm that started late on 17 October 2014 and rolled out slowly worldwide over several weeks. Google's Pierre Far said it helped sites that had cleaned up previously detected webspam, demoted sites with newly found spam, and affected less than 1% of US English queries. In December 2014 Google said Penguin was shifting to more continuous updates, so the rollout had no distinct end point.",
+    "de": "Refresh des Penguin-Webspam-Algorithmus, der am späten 17. Oktober 2014 startete und über mehrere Wochen langsam weltweit ausgerollt wurde. Laut Googles Pierre Far half er Websites, die zuvor erkannten Webspam beseitigt hatten, wertete Websites mit neu entdecktem Spam ab und betraf weniger als 1 % der US-englischen Suchanfragen. Im Dezember 2014 erklärte Google, Penguin werde künftig eher fortlaufend aktualisiert, daher gebe es kein klares Ende des Rollouts."
+  },
+  "update_types": [
+    "webspam_links",
+    "link_spam"
+  ],
+  "systems": [
+    "penguin"
+  ],
+  "start": "2014-10-17",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global",
+    "share_of_queries": "<1% of US English queries"
+  },
+  "impact": {
+    "score": 2,
+    "confidence": "low",
+    "basis": "ranking_volatility",
+    "notes": {
+      "en": "Long-awaited refresh after a year without Penguin data; recoveries and drops were reported, but overall volatility was moderate.",
+      "de": "Lang erwarteter Refresh nach einem Jahr ohne Penguin-Daten; es gab Erholungen und Abstürze, die Gesamtvolatilität blieb aber moderat."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://plus.google.com/+PierreFar/posts/NURBpsNpef4",
+      "publisher": "Pierre Far (Google) on Google+",
+      "type": "official",
+      "published": "2014-10-20",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://www.seroundtable.com/google-penguin-3-19313.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Breaking: Google Released Penguin 3.0",
+      "type": "news",
+      "published": "2014-10-18",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://www.seroundtable.com/google-penguin-3-impact-roll-19321.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Google AutoCorrects: Penguin 3.0 Still Rolling Out & 1% Impact",
+      "type": "news",
+      "published": "2014-10-21",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://www.seroundtable.com/google-penguin-ongoing-updates-19563.html",
+      "publisher": "Google (statement to Search Engine Roundtable)",
+      "title": "Google: Those Penguin Fluctuations Are Our Ongoing Optimizations",
+      "type": "operator_rep",
+      "published": "2014-12-11",
+      "accessed": "2026-10-08",
+      "quote": "Penguin is shifting to more continuous updates. The idea is to keep optimizing as we go now."
+    }
+  ],
+  "related": [
+    "2013-10-04-penguin-2-1"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

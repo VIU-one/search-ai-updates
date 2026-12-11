@@ -1,0 +1,74 @@
+{
+  "id": "2015-04-21-mobile-friendly-update",
+  "kind": "official_update",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "official",
+  "name": "Mobile-friendly update",
+  "aka": [
+    "Mobilegeddon"
+  ],
+  "summary": {
+    "en": "Starting 21 April 2015, Google expanded its use of mobile-friendliness as a ranking signal for mobile searches in all languages worldwide; it was pre-announced in February. The signal was evaluated per page and was binary (a page is mobile-friendly or not), and it did not affect desktop results.",
+    "de": "Ab dem 21. April 2015 nutzte Google Mobilfreundlichkeit verstärkt als Ranking-Signal für mobile Suchen in allen Sprachen weltweit; angekündigt wurde das im Februar. Bewertet wurde pro Seite und binär (mobilfreundlich oder nicht), Desktop-Ergebnisse waren nicht betroffen."
+  },
+  "update_types": [
+    "mobile"
+  ],
+  "systems": [
+    "mobile-friendly-ranking"
+  ],
+  "start": "2015-04-21",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global",
+    "share_of_queries": null
+  },
+  "impact": {
+    "score": 2,
+    "confidence": "medium",
+    "basis": "ranking_volatility",
+    "notes": {
+      "en": "Heavily anticipated as \"Mobilegeddon\", but the measurable shift was smaller than expected because many sites had already adapted.",
+      "de": "Als \"Mobilegeddon\" stark erwartet, die messbare Verschiebung fiel aber kleiner aus als befürchtet, weil viele Websites sich bereits angepasst hatten."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://developers.google.com/search/blog/2015/02/finding-more-mobile-friendly-search",
+      "publisher": "Google Search Central Blog",
+      "title": "Finding more mobile-friendly search results",
+      "type": "official",
+      "published": "2015-02-26",
+      "accessed": "2026-10-08",
+      "quote": "Starting April 21, we will be expanding our use of mobile-friendliness as a ranking signal."
+    },
+    {
+      "url": "https://www.seroundtable.com/google-mobile-friendly-rollout-20046.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Google: The Mobile Friendly Algorithm Will Roll Out Over A Few Days To A Week",
+      "type": "news",
+      "published": "2015-03-25",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "id": "2020-05-01-local-ranking-bug",
+  "kind": "official_incident",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "official",
+  "name": "Local ranking bug (May 2020)",
+  "summary": {
+    "en": "From late April into early May 2020 local SEOs and local rank trackers saw strong fluctuations in local pack results. Google's Danny Sullivan later said this was not an update but a bug, which had been resolved in mid-May.",
+    "de": "Von Ende April bis Anfang Mai 2020 beobachteten Local-SEOs und lokale Rank-Tracker starke Schwankungen in den Local Packs. Danny Sullivan von Google erklärte später, es habe sich nicht um ein Update, sondern um einen Bug gehandelt, der Mitte Mai behoben wurde."
+  },
+  "update_types": [
+    "local",
+    "serving"
+  ],
+  "start": "2020-05-01",
+  "end": "2020-05-14",
+  "date_precision": "month",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "local_maps"
+    ],
+    "verticals": [
+      "local_business"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 2,
+    "confidence": "low",
+    "basis": "ranking_volatility",
+    "affected_verticals": [
+      "local_business"
+    ],
+    "notes": {
+      "en": "Local trackers reported clearly elevated flux for about two weeks; organic web results were not affected.",
+      "de": "Lokale Tracker meldeten rund zwei Wochen deutlich erhöhte Schwankungen; die organischen Web-Ergebnisse waren nicht betroffen."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://twitter.com/dannysullivan/status/1266127213058912256",
+      "publisher": "Danny Sullivan (X)",
+      "title": "Danny Sullivan on local ranking volatility",
+      "type": "operator_rep",
+      "published": "2020-05-28",
+      "accessed": "2026-10-08",
+      "quote": "They helped us find a bug that we got resolved about about two weeks ago, and that seems to have stabilized things since.",
+      "archive_url": "https://web.archive.org/web/20200530091715/https://twitter.com/dannysullivan/status/1266127213058912256"
+    },
+    {
+      "url": "https://www.seroundtable.com/google-local-ranking-volatility-bug-29532.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Google Local Ranking Volatility In Early May Was A Bug",
+      "type": "news",
+      "published": "2020-05-28",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://searchengineland.com/google-local-ranking-changes-in-early-may-thank-a-bug-335452",
+      "publisher": "Search Engine Land",
+      "title": "Google local ranking changes in early May? Thank a bug",
+      "type": "news",
+      "published": "2020-06-01",
+      "accessed": "2026-10-09"
+    }
+  ],
+  "related": [
+    "2020-05-04-may-2020-core-update"
+  ],
+  "tags": [
+    "local"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-09"
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "id": "2024-11-18-perplexity-shopping",
+  "kind": "official_update",
+  "engines": [
+    "perplexity"
+  ],
+  "confirmation": "official",
+  "name": "Perplexity shopping (Buy with Pro)",
+  "summary": {
+    "en": "Perplexity introduced shopping answers with product cards, one-click checkout for US Pro subscribers (Buy with Pro), visual product search (Snap to Shop) and a free merchant program to feed product data into its index.",
+    "de": "Perplexity führte Shopping-Antworten mit Produktkarten ein, dazu einen Ein-Klick-Checkout für Pro-Abonnenten in den USA (Buy with Pro), eine visuelle Produktsuche (Snap to Shop) und ein kostenloses Händlerprogramm, über das Produktdaten in den Index gelangen."
+  },
+  "update_types": [
+    "product_launch"
+  ],
+  "start": "2024-11-18",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "ai_answers",
+      "shopping"
+    ],
+    "verticals": [
+      "ecommerce"
+    ],
+    "languages": [
+      "en"
+    ],
+    "regions": [
+      "US"
+    ]
+  },
+  "impact": {
+    "score": 2,
+    "confidence": "low",
+    "basis": "editorial",
+    "notes": {
+      "en": "Product queries started to return Perplexity product cards instead of plain citations; relevant for e-commerce visibility in Perplexity.",
+      "de": "Produktanfragen liefern seither Perplexity-Produktkarten statt reiner Quellenlinks; relevant für die E-Commerce-Sichtbarkeit in Perplexity."
+    },
+    "affected_verticals": [
+      "ecommerce"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.perplexity.ai/hub/blog/shop-like-a-pro",
+      "publisher": "Perplexity Blog",
+      "title": "Shop like a Pro: Perplexity's new AI-powered shopping assistant",
+      "type": "official",
+      "published": "2024-11-18",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://www.verdict.co.uk/perplexity-ai-shopping-assistant/",
+      "publisher": "Verdict",
+      "title": "Perplexity launches AI shopping assistant",
+      "type": "news",
+      "published": "2024-11-19",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "related": [
+    "2025-11-24-perplexity-free-agentic-shopping"
+  ],
+  "tags": [
+    "shopping",
+    "merchant-program"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

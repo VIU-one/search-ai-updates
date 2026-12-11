@@ -1,0 +1,768 @@
+{
+  "$comment": [
+    "Controlled vocabularies. To add a category: add it here (key + en/de label + description), run `python3 scripts/build.py`, done. Never rename or remove a key that is in use — add a new one and migrate entries.",
+    "engine: powered_by = documented dependencies (results/index from another engine), only with a source. official_domains / official_accounts decide which sources may be typed 'official' (subdomains match)."
+  ],
+  "version": 2,
+  "engine_group": {
+    "search_engine": {
+      "en": "Search engines",
+      "de": "Suchmaschinen"
+    },
+    "ai_assistant": {
+      "en": "AI assistants & answer engines",
+      "de": "KI-Assistenten & Antwortmaschinen"
+    }
+  },
+  "engine": {
+    "google": {
+      "en": "Google Search",
+      "de": "Google Search",
+      "group": "search_engine",
+      "powered_by": [],
+      "operator": "Google",
+      "official_domains": [
+        "google.com",
+        "googleblog.com",
+        "blog.google",
+        "withgoogle.com",
+        "googleblog.blogspot.com",
+        "googlewebmastercentral.blogspot.com",
+        "gemini.google"
+      ],
+      "official_accounts": [
+        "searchliaison",
+        "googlesearchc",
+        "googlewmc",
+        "google"
+      ]
+    },
+    "bing": {
+      "en": "Bing",
+      "de": "Bing",
+      "group": "search_engine",
+      "powered_by": [],
+      "operator": "Microsoft",
+      "official_domains": [
+        "bing.com",
+        "microsoft.com",
+        "blogs.bing.com",
+        "windows.com"
+      ],
+      "official_accounts": [
+        "bing",
+        "bingwmc",
+        "microsoft"
+      ]
+    },
+    "ecosia": {
+      "en": "Ecosia",
+      "de": "Ecosia",
+      "group": "search_engine",
+      "powered_by": [
+        "bing",
+        "google"
+      ],
+      "operator": "Ecosia",
+      "official_domains": [
+        "ecosia.org"
+      ],
+      "official_accounts": [
+        "ecosia"
+      ],
+      "notes": "Since 2025/2026 also uses the European Search Perspective (EUSP) index built with Qwant (France Aug 2025, Germany Jul 2026): https://blog.ecosia.org/eusp-germany-rollout/"
+    },
+    "duckduckgo": {
+      "en": "DuckDuckGo",
+      "de": "DuckDuckGo",
+      "group": "search_engine",
+      "powered_by": [
+        "bing"
+      ],
+      "operator": "DuckDuckGo",
+      "official_domains": [
+        "duckduckgo.com",
+        "spreadprivacy.com"
+      ],
+      "official_accounts": [
+        "duckduckgo"
+      ]
+    },
+    "yahoo": {
+      "en": "Yahoo Search",
+      "de": "Yahoo Search",
+      "group": "search_engine",
+      "powered_by": [
+        "bing"
+      ],
+      "operator": "Yahoo",
+      "official_domains": [
+        "yahoo.com",
+        "yahooinc.com"
+      ],
+      "official_accounts": [
+        "yahoo"
+      ]
+    },
+    "startpage": {
+      "en": "Startpage",
+      "de": "Startpage",
+      "group": "search_engine",
+      "powered_by": [
+        "google"
+      ],
+      "operator": "Startpage",
+      "official_domains": [
+        "startpage.com"
+      ],
+      "official_accounts": [
+        "startpage"
+      ]
+    },
+    "qwant": {
+      "en": "Qwant",
+      "de": "Qwant",
+      "group": "search_engine",
+      "powered_by": [
+        "bing"
+      ],
+      "operator": "Qwant",
+      "official_domains": [
+        "qwant.com"
+      ],
+      "official_accounts": [
+        "qwant"
+      ],
+      "notes": "Co-operates the European Search Perspective (EUSP) index with Ecosia."
+    },
+    "brave": {
+      "en": "Brave Search",
+      "de": "Brave Search",
+      "group": "search_engine",
+      "powered_by": [],
+      "operator": "Brave",
+      "official_domains": [
+        "brave.com"
+      ],
+      "official_accounts": [
+        "brave"
+      ],
+      "powered_by_sources": [
+        "https://brave.com/blog/search-independence/"
+      ]
+    },
+    "chatgpt": {
+      "en": "ChatGPT",
+      "de": "ChatGPT",
+      "group": "ai_assistant",
+      "powered_by": [],
+      "operator": "OpenAI",
+      "official_domains": [
+        "openai.com",
+        "chatgpt.com"
+      ],
+      "official_accounts": [
+        "openai",
+        "chatgptapp",
+        "openainewsroom"
+      ]
+    },
+    "gemini": {
+      "en": "Gemini",
+      "de": "Gemini",
+      "group": "ai_assistant",
+      "powered_by": [
+        "google"
+      ],
+      "operator": "Google",
+      "official_domains": [
+        "gemini.google",
+        "google.com",
+        "blog.google"
+      ],
+      "official_accounts": [
+        "geminiapp",
+        "googledeepmind"
+      ]
+    },
+    "perplexity": {
+      "en": "Perplexity",
+      "de": "Perplexity",
+      "group": "ai_assistant",
+      "powered_by": [],
+      "operator": "Perplexity",
+      "official_domains": [
+        "perplexity.ai",
+        "perplexity.com"
+      ],
+      "official_accounts": [
+        "perplexity_ai",
+        "perplexity"
+      ]
+    },
+    "copilot": {
+      "en": "Microsoft Copilot",
+      "de": "Microsoft Copilot",
+      "group": "ai_assistant",
+      "powered_by": [
+        "bing"
+      ],
+      "operator": "Microsoft",
+      "official_domains": [
+        "microsoft.com",
+        "copilot.microsoft.com",
+        "bing.com",
+        "windows.com"
+      ],
+      "official_accounts": [
+        "copilot",
+        "microsoft"
+      ]
+    },
+    "claude": {
+      "en": "Claude",
+      "de": "Claude",
+      "group": "ai_assistant",
+      "powered_by": [
+        "brave"
+      ],
+      "operator": "Anthropic",
+      "official_domains": [
+        "anthropic.com",
+        "claude.com",
+        "claude.ai"
+      ],
+      "official_accounts": [
+        "anthropicai",
+        "claudeai",
+        "anthropic"
+      ],
+      "powered_by_sources": [
+        "https://simonwillison.net/2025/Mar/21/anthropic-use-brave/"
+      ]
+    },
+    "le_chat": {
+      "en": "Mistral Le Chat",
+      "de": "Mistral Le Chat",
+      "group": "ai_assistant",
+      "powered_by": [],
+      "operator": "Mistral AI",
+      "official_domains": [
+        "mistral.ai"
+      ],
+      "official_accounts": [
+        "mistralai"
+      ]
+    },
+    "meta_ai": {
+      "en": "Meta AI",
+      "de": "Meta AI",
+      "group": "ai_assistant",
+      "powered_by": [
+        "bing"
+      ],
+      "operator": "Meta",
+      "official_domains": [
+        "meta.com",
+        "about.fb.com",
+        "ai.meta.com",
+        "facebook.com",
+        "developers.facebook.com"
+      ],
+      "official_accounts": [
+        "aiatmeta",
+        "meta"
+      ],
+      "powered_by_sources": [
+        "https://about.fb.com/news/2023/09/introducing-ai-powered-assistants-characters-and-creative-tools/"
+      ]
+    },
+    "grok": {
+      "en": "Grok",
+      "de": "Grok",
+      "group": "ai_assistant",
+      "powered_by": [],
+      "operator": "xAI",
+      "official_domains": [
+        "x.ai"
+      ],
+      "official_accounts": [
+        "xai",
+        "grok"
+      ]
+    },
+    "deepseek": {
+      "en": "DeepSeek",
+      "de": "DeepSeek",
+      "group": "ai_assistant",
+      "powered_by": [],
+      "operator": "DeepSeek",
+      "official_domains": [
+        "deepseek.com"
+      ],
+      "official_accounts": [
+        "deepseek_ai"
+      ]
+    }
+  },
+  "kind": {
+    "official_update": {
+      "en": "Official update",
+      "de": "Offizielles Update",
+      "description": "Named update/change announced or confirmed by the engine operator (status page, official blog, release notes, official accounts)."
+    },
+    "official_incident": {
+      "en": "Official incident",
+      "de": "Offizielle Störung",
+      "description": "Crawling, indexing, ranking, serving or availability issue acknowledged by the operator."
+    },
+    "reporting_issue": {
+      "en": "Reporting issue",
+      "de": "Reporting-Fehler",
+      "description": "Data anomaly in a webmaster/reporting tool (Search Console, Bing Webmaster Tools …) acknowledged by the operator."
+    },
+    "unconfirmed_update": {
+      "en": "Unconfirmed update",
+      "de": "Unbestätigtes Update",
+      "description": "Significant volatility (rankings or AI visibility) reported by several independent trackers and/or the community, not confirmed by the operator."
+    },
+    "observation": {
+      "en": "Observation",
+      "de": "Beobachtung",
+      "description": "Smaller notable observation: SERP feature change, test, bug, behaviour change of a single surface, single-tracker spike."
+    },
+    "announcement": {
+      "en": "Announcement",
+      "de": "Ankündigung",
+      "description": "Policy, documentation, guideline or product announcement relevant for visibility that is not a rollout itself."
+    }
+  },
+  "confirmation": {
+    "official": {
+      "en": "Officially confirmed",
+      "de": "Offiziell bestätigt",
+      "description": "The operator announced or confirmed it."
+    },
+    "confirmed_later": {
+      "en": "Confirmed later",
+      "de": "Nachträglich bestätigt",
+      "description": "First observed by the community, later confirmed by Google."
+    },
+    "unconfirmed": {
+      "en": "Unconfirmed",
+      "de": "Unbestätigt",
+      "description": "No statement by Google."
+    },
+    "denied": {
+      "en": "Denied by Google",
+      "de": "Von Google dementiert",
+      "description": "Google said there was no update."
+    }
+  },
+  "update_type": {
+    "core": {
+      "en": "Core update",
+      "de": "Core Update"
+    },
+    "spam": {
+      "en": "Spam update",
+      "de": "Spam Update"
+    },
+    "link_spam": {
+      "en": "Link spam",
+      "de": "Link-Spam"
+    },
+    "helpful_content": {
+      "en": "Helpful content",
+      "de": "Helpful Content"
+    },
+    "reviews": {
+      "en": "Reviews / product reviews",
+      "de": "Reviews / Produkttests"
+    },
+    "page_experience": {
+      "en": "Page experience / Core Web Vitals",
+      "de": "Page Experience / Core Web Vitals"
+    },
+    "mobile": {
+      "en": "Mobile",
+      "de": "Mobile"
+    },
+    "speed": {
+      "en": "Page speed",
+      "de": "Ladezeit"
+    },
+    "https_security": {
+      "en": "HTTPS / security",
+      "de": "HTTPS / Sicherheit"
+    },
+    "content_quality": {
+      "en": "Content quality (e.g. Panda)",
+      "de": "Content-Qualität (z. B. Panda)"
+    },
+    "webspam_links": {
+      "en": "Webspam / link schemes (e.g. Penguin)",
+      "de": "Webspam / Linkschemata (z. B. Penguin)"
+    },
+    "query_understanding": {
+      "en": "Query understanding / NLP (e.g. Hummingbird, RankBrain, BERT)",
+      "de": "Suchanfragen-Verständnis / NLP (z. B. Hummingbird, RankBrain, BERT)"
+    },
+    "infrastructure": {
+      "en": "Infrastructure / index (e.g. Caffeine)",
+      "de": "Infrastruktur / Index (z. B. Caffeine)"
+    },
+    "local": {
+      "en": "Local",
+      "de": "Lokal"
+    },
+    "discover": {
+      "en": "Discover",
+      "de": "Discover"
+    },
+    "news": {
+      "en": "News / Top stories",
+      "de": "News / Top Stories"
+    },
+    "images_video": {
+      "en": "Images / video",
+      "de": "Bilder / Video"
+    },
+    "ai_search": {
+      "en": "AI search (AI Overviews, AI Mode, SGE)",
+      "de": "KI-Suche (AI Overviews, AI Mode, SGE)"
+    },
+    "site_reputation": {
+      "en": "Site reputation abuse / parasite SEO",
+      "de": "Site Reputation Abuse / Parasite SEO"
+    },
+    "manual_actions": {
+      "en": "Manual actions / penalties",
+      "de": "Manuelle Maßnahmen"
+    },
+    "serp_features": {
+      "en": "SERP features / layout",
+      "de": "SERP-Features / Layout"
+    },
+    "crawling": {
+      "en": "Crawling",
+      "de": "Crawling"
+    },
+    "indexing": {
+      "en": "Indexing",
+      "de": "Indexierung"
+    },
+    "serving": {
+      "en": "Serving",
+      "de": "Auslieferung"
+    },
+    "search_console": {
+      "en": "Search Console",
+      "de": "Search Console"
+    },
+    "model_release": {
+      "en": "Model release / default model change",
+      "de": "Modell-Release / Standardmodell-Wechsel"
+    },
+    "retrieval_source": {
+      "en": "Search backend / index / retrieval",
+      "de": "Suchbasis / Index / Retrieval"
+    },
+    "citation_behavior": {
+      "en": "Citations / source links",
+      "de": "Quellenangaben / Verlinkung"
+    },
+    "crawler_bots": {
+      "en": "Crawlers, bots & robots.txt",
+      "de": "Crawler, Bots & robots.txt"
+    },
+    "product_launch": {
+      "en": "Product / feature launch",
+      "de": "Produkt- / Feature-Launch"
+    },
+    "market_launch": {
+      "en": "Market launch (country / EU)",
+      "de": "Markteinführung (Land / EU)"
+    },
+    "ads_monetization": {
+      "en": "Ads & monetization",
+      "de": "Werbung & Monetarisierung"
+    },
+    "webmaster_tools": {
+      "en": "Webmaster tools / reporting",
+      "de": "Webmaster-Tools / Reporting"
+    },
+    "other": {
+      "en": "Other",
+      "de": "Sonstiges"
+    }
+  },
+  "surface": {
+    "web_search": {
+      "en": "Web search",
+      "de": "Websuche"
+    },
+    "discover": {
+      "en": "Discover",
+      "de": "Discover"
+    },
+    "news": {
+      "en": "Google News / Top stories",
+      "de": "Google News / Top Stories"
+    },
+    "images": {
+      "en": "Images",
+      "de": "Bilder"
+    },
+    "video": {
+      "en": "Video",
+      "de": "Video"
+    },
+    "local_maps": {
+      "en": "Local pack / Maps",
+      "de": "Local Pack / Maps"
+    },
+    "shopping": {
+      "en": "Shopping",
+      "de": "Shopping"
+    },
+    "ai_overviews": {
+      "en": "AI Overviews",
+      "de": "AI Overviews"
+    },
+    "ai_mode": {
+      "en": "AI Mode",
+      "de": "AI Mode"
+    },
+    "search_console": {
+      "en": "Search Console",
+      "de": "Search Console"
+    },
+    "ai_answers": {
+      "en": "AI assistant answers",
+      "de": "Antworten von KI-Assistenten"
+    },
+    "ai_browser": {
+      "en": "AI browser / agent",
+      "de": "KI-Browser / Agent"
+    },
+    "webmaster_tools": {
+      "en": "Bing Webmaster Tools / other webmaster tools",
+      "de": "Bing Webmaster Tools / andere Webmaster-Tools"
+    }
+  },
+  "vertical": {
+    "all": {
+      "en": "All sites / broad",
+      "de": "Alle Websites / breit"
+    },
+    "ymyl": {
+      "en": "YMYL (general)",
+      "de": "YMYL (allgemein)"
+    },
+    "health": {
+      "en": "Health / medical",
+      "de": "Gesundheit / Medizin"
+    },
+    "finance": {
+      "en": "Finance",
+      "de": "Finanzen"
+    },
+    "legal": {
+      "en": "Legal",
+      "de": "Recht"
+    },
+    "news_publishing": {
+      "en": "News / publishers",
+      "de": "News / Verlage"
+    },
+    "ecommerce": {
+      "en": "E-commerce",
+      "de": "E-Commerce"
+    },
+    "product_reviews": {
+      "en": "Product reviews",
+      "de": "Produkttests"
+    },
+    "affiliate": {
+      "en": "Affiliate",
+      "de": "Affiliate"
+    },
+    "local_business": {
+      "en": "Local businesses",
+      "de": "Lokale Unternehmen"
+    },
+    "travel": {
+      "en": "Travel",
+      "de": "Reisen"
+    },
+    "food_recipes": {
+      "en": "Food / recipes",
+      "de": "Food / Rezepte"
+    },
+    "forums_ugc": {
+      "en": "Forums / UGC",
+      "de": "Foren / UGC"
+    },
+    "education": {
+      "en": "Education / reference",
+      "de": "Bildung / Nachschlagewerke"
+    },
+    "software_saas": {
+      "en": "Software / SaaS / B2B",
+      "de": "Software / SaaS / B2B"
+    },
+    "entertainment": {
+      "en": "Entertainment / games",
+      "de": "Unterhaltung / Games"
+    },
+    "jobs": {
+      "en": "Jobs",
+      "de": "Jobs"
+    },
+    "real_estate": {
+      "en": "Real estate",
+      "de": "Immobilien"
+    },
+    "automotive": {
+      "en": "Automotive",
+      "de": "Auto"
+    },
+    "small_publishers": {
+      "en": "Small / independent publishers",
+      "de": "Kleine / unabhängige Publisher"
+    },
+    "large_brands": {
+      "en": "Large brands",
+      "de": "Große Marken"
+    },
+    "ai_generated_content": {
+      "en": "Sites with scaled / AI content",
+      "de": "Websites mit skaliertem / KI-Content"
+    }
+  },
+  "impact_score": {
+    "0": {
+      "en": "No noticeable effect",
+      "de": "Keine erkennbare Wirkung"
+    },
+    "1": {
+      "en": "Minor: isolated reports, single tracker",
+      "de": "Gering: vereinzelte Berichte, einzelner Tracker"
+    },
+    "2": {
+      "en": "Moderate: several trackers elevated, mixed reports",
+      "de": "Mittel: mehrere Tracker erhöht, gemischte Berichte"
+    },
+    "3": {
+      "en": "Significant: broad volatility, many reports",
+      "de": "Deutlich: breite Volatilität, viele Berichte"
+    },
+    "4": {
+      "en": "Major: strong volatility across trackers, widespread winners/losers",
+      "de": "Stark: hohe Volatilität in allen Trackern, viele Gewinner/Verlierer"
+    },
+    "5": {
+      "en": "Extreme: historic, reshaped whole niches",
+      "de": "Extrem: historisch, ganze Nischen umgekrempelt"
+    }
+  },
+  "confidence": {
+    "low": {
+      "en": "Low",
+      "de": "Niedrig"
+    },
+    "medium": {
+      "en": "Medium",
+      "de": "Mittel"
+    },
+    "high": {
+      "en": "High",
+      "de": "Hoch"
+    }
+  },
+  "source_type": {
+    "official": {
+      "en": "Operator (official)",
+      "de": "Betreiber (offiziell)"
+    },
+    "operator_rep": {
+      "en": "Statement by an operator employee",
+      "de": "Aussage Mitarbeiter des Betreibers"
+    },
+    "news": {
+      "en": "Industry news",
+      "de": "Fachpresse"
+    },
+    "tool": {
+      "en": "Volatility tracker / SEO tool",
+      "de": "Volatilitäts-Tracker / SEO-Tool"
+    },
+    "study": {
+      "en": "Study / analysis",
+      "de": "Studie / Analyse"
+    },
+    "community": {
+      "en": "Community / forum / social",
+      "de": "Community / Forum / Social"
+    },
+    "contributor": {
+      "en": "Contributor's own data",
+      "de": "Eigene Daten des Beitragenden"
+    }
+  },
+  "rollout_status": {
+    "announced": {
+      "en": "Announced",
+      "de": "Angekündigt"
+    },
+    "rolling_out": {
+      "en": "Rolling out",
+      "de": "Rollout läuft"
+    },
+    "completed": {
+      "en": "Completed",
+      "de": "Abgeschlossen"
+    },
+    "unknown": {
+      "en": "Unknown",
+      "de": "Unbekannt"
+    }
+  },
+  "review_status": {
+    "verified": {
+      "en": "Verified by maintainers",
+      "de": "Von Maintainern geprüft"
+    },
+    "community": {
+      "en": "Community submission, not yet verified",
+      "de": "Community-Beitrag, noch nicht geprüft"
+    }
+  },
+  "impact_basis": {
+    "ranking_volatility": {
+      "en": "Ranking volatility (rank trackers)",
+      "de": "Ranking-Volatilität (Rank-Tracker)"
+    },
+    "ai_visibility": {
+      "en": "Visibility in AI answers (AI visibility tools)",
+      "de": "Sichtbarkeit in KI-Antworten (AI-Visibility-Tools)"
+    },
+    "referral_traffic": {
+      "en": "Referral / click traffic (studies, analytics)",
+      "de": "Referral- / Klick-Traffic (Studien, Analytics)"
+    },
+    "reporting_only": {
+      "en": "Reporting only — data, not rankings",
+      "de": "Nur Reporting – Daten, nicht Rankings"
+    },
+    "availability": {
+      "en": "Availability (outage)",
+      "de": "Verfügbarkeit (Ausfall)"
+    },
+    "editorial": {
+      "en": "Editorial judgement",
+      "de": "Redaktionelle Einschätzung"
+    }
+  }
+}

@@ -1,0 +1,107 @@
+{
+  "id": "2020-05-04-may-2020-core-update",
+  "kind": "official_update",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "official",
+  "name": "May 2020 core update",
+  "summary": {
+    "en": "Broad core update released on 4 May 2020, during the early months of the COVID-19 pandemic, and completed on 18 May 2020.",
+    "de": "Broad Core Update, das am 4. Mai 2020, in den ersten Monaten der COVID-19-Pandemie, startete und am 18. Mai 2020 abgeschlossen war."
+  },
+  "update_types": [
+    "core"
+  ],
+  "start": "2020-05-04",
+  "end": "2020-05-18",
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "status_updates": [
+    {
+      "time": "2023-03-22T13:13:00Z",
+      "status": "Informational",
+      "text": "Released the May 2020 core update."
+    },
+    {
+      "time": "2023-03-22T13:13:00Z",
+      "status": "Informational",
+      "text": "The rollout was complete as of May 18, 2020."
+    }
+  ],
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 4,
+    "confidence": "high",
+    "basis": "ranking_volatility",
+    "notes": {
+      "en": "Data providers called it one of the largest and broadest core updates in years, with large swings across many verticals.",
+      "de": "Datenanbieter nannten es eines der größten und breitesten Core Updates seit Jahren, mit starken Ausschlägen in vielen Branchen."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://status.search.google.com/incidents/Zxo8wy939SNBHyU8oLVB",
+      "publisher": "Google Search Status Dashboard",
+      "title": "May 2020 core update",
+      "type": "official",
+      "published": "2020-05-04",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://twitter.com/searchliaison/status/1257397733217968136",
+      "publisher": "Google SearchLiaison (X)",
+      "title": "May 2020 Core Update rolling out",
+      "type": "official",
+      "published": "2020-05-04",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://twitter.com/searchliaison/status/1262422181515980801",
+      "publisher": "Google SearchLiaison (X)",
+      "title": "May 2020 Core Update rollout complete",
+      "type": "official",
+      "published": "2020-05-18",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://searchengineland.com/google-may-2020-core-update-is-done-rolling-out-334826",
+      "publisher": "Search Engine Land",
+      "title": "Google May 2020 core update is done rolling out",
+      "type": "news",
+      "published": "2020-05-18",
+      "accessed": "2026-10-09"
+    },
+    {
+      "url": "https://searchengineland.com/googles-may-2020-core-update-was-big-and-broad-search-data-tools-show-334393",
+      "publisher": "Search Engine Land",
+      "title": "Google's May 2020 core update was big and broad, search data tools show",
+      "type": "news",
+      "published": "2020-05-07",
+      "accessed": "2026-10-09"
+    }
+  ],
+  "status_incident": {
+    "provider": "google_search_status",
+    "id": "Zxo8wy939SNBHyU8oLVB",
+    "url": "https://status.search.google.com/incidents/Zxo8wy939SNBHyU8oLVB"
+  },
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-09"
+  }
+}

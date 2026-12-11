@@ -1,0 +1,75 @@
+{
+  "id": "2012-04-17-parked-domain-bug",
+  "kind": "official_incident",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "official",
+  "name": "Parked domain classifier bug",
+  "summary": {
+    "en": "Around 16–17 April 2012 many sites temporarily lost rankings for about a day. Matt Cutts explained that Google's parked-domain classifier had read from files that were mistakenly empty and wrongly treated some sites as parked domains; Google fixed the bug and said it was not the announced over-optimization change.",
+    "de": "Um den 16./17. April 2012 verloren viele Websites für etwa einen Tag Rankings. Matt Cutts erklärte, Googles Parked-Domain-Klassifikator habe versehentlich leere Dateien gelesen und einige Websites fälschlich als geparkte Domains eingestuft; Google behob den Fehler und betonte, es handle sich nicht um die angekündigte Überoptimierungs-Änderung."
+  },
+  "update_types": [
+    "serving",
+    "spam"
+  ],
+  "systems": [
+    "parked-domain-classifier"
+  ],
+  "start": "2012-04-17",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "share_of_queries": null
+  },
+  "impact": {
+    "score": 2,
+    "confidence": "medium",
+    "basis": "ranking_volatility",
+    "notes": {
+      "en": "Widespread complaints about sudden drops, but short-lived after the fix.",
+      "de": "Viele Beschwerden über plötzliche Verluste, nach der Korrektur aber nur von kurzer Dauer."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.seroundtable.com/google-parked-domain-classifier-bug-15036.html",
+      "publisher": "Search Engine Roundtable (quoting Matt Cutts)",
+      "title": "That Google Update Was Just A Bug Says Google",
+      "type": "operator_rep",
+      "published": "2012-04-19",
+      "accessed": "2026-10-08",
+      "quote": "our classifier for parked domains was reading from a couple files which mistakenly were empty."
+    },
+    {
+      "url": "https://searchengineland.com/dropped-in-rankings-google-mistake-over-parked-domains-118979",
+      "publisher": "Search Engine Land",
+      "title": "Dropped In Rankings? Google's Mistake Over Parked Domains Might Be To Blame",
+      "type": "news",
+      "published": "2012-04-18",
+      "accessed": "2026-10-09"
+    }
+  ],
+  "related": [
+    "2011-11-14-ten-algorithm-changes",
+    "2012-03-10-over-optimization-penalty-announced",
+    "2012-04-19-panda-3-5"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-09"
+  }
+}

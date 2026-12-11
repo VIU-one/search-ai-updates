@@ -1,0 +1,64 @@
+{
+  "id": "2025-06-12-structured-data-features-retired",
+  "kind": "announcement",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "official",
+  "name": "Several structured data features retired",
+  "summary": {
+    "en": "To simplify results pages, Google began phasing out rich result support for Book Actions, Course Info, ClaimReview, Estimated Salary, Learning Video, Special Announcement and Vehicle Listing, saying rankings are unaffected. Search Console reporting for most of these types ended on September 9, 2025.",
+    "de": "Zur Vereinfachung der Ergebnisseiten begann Google, die Rich-Result-Unterstützung für Book Actions, Course Info, ClaimReview, Estimated Salary, Learning Video, Special Announcement und Vehicle Listing auslaufen zu lassen; Rankings seien nicht betroffen. Das Search-Console-Reporting für die meisten dieser Typen endete am 9. September 2025."
+  },
+  "update_types": [
+    "serp_features",
+    "search_console"
+  ],
+  "start": "2025-06-12",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "web_search",
+      "search_console"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": null,
+    "confidence": "medium",
+    "basis": "editorial",
+    "notes": {
+      "en": "Removal of rarely used SERP features; only affects sites using these markup types.",
+      "de": "Entfernung selten genutzter SERP-Features; betrifft nur Websites mit diesen Markup-Typen."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://developers.google.com/search/blog/2025/06/simplifying-search-results",
+      "publisher": "Google Search Central Blog",
+      "title": "Simplifying the search results page",
+      "type": "official",
+      "published": "2025-06-12",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "tags": [
+    "rich-results",
+    "structured-data"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

@@ -1,0 +1,91 @@
+{
+  "id": "2019-02-06-unconfirmed-volatility",
+  "kind": "unconfirmed_update",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "unconfirmed",
+  "name": "Unconfirmed ranking volatility (February 2019)",
+  "aka": [
+    "Valentine's Day update"
+  ],
+  "summary": {
+    "en": "Throughout February 2019 rank trackers and forum chatter pointed to a series of unannounced ranking shifts, with reported peaks around 6–7, 11–13 (dubbed the 'Valentine's Day update' by some), 22 and 27 February and a last wave on 1–2 March. Google did not confirm any of them; the March 2019 core update followed on 12 March.",
+    "de": "Im Februar 2019 zeigten Rank-Tracker und Forendiskussionen eine Serie nicht angekündigter Ranking-Verschiebungen, mit gemeldeten Spitzen um den 6./7., 11.–13. (teils „Valentine's Day Update“ genannt), 22. und 27. Februar sowie einer letzten Welle am 1./2. März. Google bestätigte keine davon; am 12. März folgte das March 2019 Core Update."
+  },
+  "update_types": [
+    "other"
+  ],
+  "start": "2019-02-06",
+  "end": "2019-03-02",
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 2,
+    "confidence": "low",
+    "basis": "ranking_volatility",
+    "notes": {
+      "en": "Repeated, mostly moderate spikes in several trackers over about four weeks; impact varied strongly by site and was poorly documented.",
+      "de": "Wiederholte, meist moderate Ausschläge in mehreren Trackern über rund vier Wochen; die Auswirkungen waren je nach Website sehr unterschiedlich und sind schlecht dokumentiert."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.seroundtable.com/google-search-ranking-algorithm-update-27110.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Google Search Ranking Algorithm Update & Fluctuations Continue",
+      "type": "news",
+      "published": "2019-02-13",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://www.seroundtable.com/google-algorithm-update-february-22nd-27166.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Google Search Algorithm Update Signals On Friday February 22nd",
+      "type": "news",
+      "published": "2019-02-25",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://www.seroundtable.com/google-algorithm-update-27186.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "A Google Search Ranking Algorithm Update On February 27th?",
+      "type": "news",
+      "published": "2019-02-28",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://www.seroundtable.com/google-ranking-update-march-27200.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "March 1st Google Search Algorithm Ranking Update - Unconfirmed",
+      "type": "news",
+      "published": "2019-03-04",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "related": [
+    "2019-03-12-march-2019-core-update"
+  ],
+  "tags": [
+    "seroundtable"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

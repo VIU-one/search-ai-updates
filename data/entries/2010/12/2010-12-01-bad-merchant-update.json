@@ -1,0 +1,61 @@
+{
+  "id": "2010-12-01-bad-merchant-update",
+  "kind": "official_update",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "official",
+  "name": "Algorithmic demotion of merchants with poor customer experience",
+  "aka": [
+    "DecorMyEyes update"
+  ],
+  "summary": {
+    "en": "After a New York Times report about an online retailer that claimed customer complaints helped its rankings, Google announced an algorithmic change that demotes merchants it judges to give an extremely poor user experience. Google described it as an initial solution and did not disclose the signals used.",
+    "de": "Nach einem Bericht der New York Times über einen Online-Händler, der behauptete, Kundenbeschwerden würden seinem Ranking helfen, kündigte Google eine algorithmische Änderung an, die Händler mit extrem schlechter Nutzererfahrung abwertet. Google nannte es eine erste Lösung und legte die verwendeten Signale nicht offen."
+  },
+  "update_types": [
+    "other"
+  ],
+  "start": "2010-12-01",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "ecommerce"
+    ],
+    "share_of_queries": null
+  },
+  "impact": {
+    "score": 1,
+    "confidence": "low",
+    "basis": "ranking_volatility",
+    "notes": {
+      "en": "Narrowly targeted at a few hundred merchants according to Google; no broad volatility reported.",
+      "de": "Laut Google gezielt auf einige hundert Händler ausgerichtet; keine breite Volatilität berichtet."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://googleblog.blogspot.com/2010/12/being-bad-to-your-customers-is-bad-for.html",
+      "publisher": "Official Google Blog",
+      "title": "Being bad to your customers is bad for business",
+      "type": "official",
+      "published": "2010-12-01",
+      "accessed": "2026-10-08",
+      "quote": "We can say with reasonable confidence that being bad to customers is bad for business on Google."
+    }
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

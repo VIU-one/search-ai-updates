@@ -1,0 +1,68 @@
+{
+  "id": "2025-06-27-deepseek-germany-dsa-notice",
+  "kind": "announcement",
+  "engines": [
+    "deepseek"
+  ],
+  "confirmation": "official",
+  "name": "Berlin data protection commissioner reports DeepSeek to Apple and Google",
+  "summary": {
+    "en": "The Berlin Commissioner for Data Protection reported the DeepSeek app to Apple and Google as illegal content under the Digital Services Act, because user data is transferred to China without adequate safeguards. The platforms had to review whether to block the app in Germany.",
+    "de": "Die Berliner Beauftragte für Datenschutz und Informationsfreiheit meldete die DeepSeek-App bei Apple und Google nach dem Digital Services Act als rechtswidrigen Inhalt, weil Nutzerdaten ohne ausreichende Garantien nach China übermittelt werden. Die Plattformen mussten prüfen, ob sie die App in Deutschland sperren."
+  },
+  "update_types": [
+    "market_launch"
+  ],
+  "start": "2025-06-27",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "unknown",
+  "scope": {
+    "surfaces": [
+      "ai_answers"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": [
+      "DE"
+    ]
+  },
+  "impact": {
+    "score": 1,
+    "confidence": "low",
+    "basis": "editorial",
+    "notes": {
+      "en": "Possible removal from German app stores would further reduce DeepSeek's already small share of AI referrals in Germany; the outcome was not publicly confirmed at the time.",
+      "de": "Eine mögliche Entfernung aus deutschen App-Stores würde DeepSeeks ohnehin kleinen Anteil an KI-Referrals in Deutschland weiter senken; das Ergebnis war damals nicht öffentlich bestätigt."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.datenschutz-berlin.de/pressemitteilung/berliner-datenschutzbeauftragte-meldet-ki-app-deepseek-in-deutschland-bei-apple-und-google-als-rechtswidrigen-inhalt/",
+      "publisher": "Berliner Beauftragte für Datenschutz und Informationsfreiheit",
+      "title": "Berliner Datenschutzbeauftragte meldet KI-App DeepSeek in Deutschland bei Apple und Google als rechtswidrigen Inhalt",
+      "type": "news",
+      "published": "2025-06-27",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "related": [
+    "2025-01-30-deepseek-italy-block"
+  ],
+  "tags": [
+    "regulation",
+    "dsa",
+    "germany"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

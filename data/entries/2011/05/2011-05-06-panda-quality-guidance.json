@@ -1,0 +1,67 @@
+{
+  "id": "2011-05-06-panda-quality-guidance",
+  "kind": "announcement",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "official",
+  "name": "Guidance on building high-quality sites (Panda questions)",
+  "summary": {
+    "en": "Google published a list of questions describing what it considers a high-quality site, as guidance for publishers hit by the 2011 Panda changes. The questions covered trust, expertise, originality, ads and overall value, and became the basis of much later quality guidance.",
+    "de": "Google veröffentlichte eine Liste von Fragen dazu, was eine hochwertige Website ausmacht – als Orientierung für von den Panda-Änderungen 2011 betroffene Publisher. Die Fragen betrafen Vertrauen, Expertise, Originalität, Werbung und Mehrwert und prägten viele spätere Qualitätsrichtlinien."
+  },
+  "update_types": [
+    "content_quality"
+  ],
+  "systems": [
+    "panda"
+  ],
+  "start": "2011-05-06",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": [
+      "en"
+    ],
+    "regions": "global"
+  },
+  "impact": {
+    "score": null,
+    "confidence": "medium",
+    "basis": "editorial",
+    "notes": {
+      "en": "Guidance, not a rollout; no direct volatility. Important reference for interpreting Panda and later quality updates.",
+      "de": "Leitfaden, kein Rollout; keine direkte Volatilität. Wichtige Referenz zur Einordnung von Panda und späteren Qualitäts-Updates."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://developers.google.com/search/blog/2011/05/more-guidance-on-building-high-quality",
+      "publisher": "Google Search Central Blog",
+      "title": "More guidance on building high-quality sites",
+      "type": "official",
+      "published": "2011-05-06",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "tags": [
+    "guidelines",
+    "quality"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

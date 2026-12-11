@@ -1,0 +1,74 @@
+{
+  "id": "2026-09-08-regional-differences-documentation",
+  "kind": "announcement",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "official",
+  "name": "Documentation on regional differences in the Search experience",
+  "summary": {
+    "en": "Google added a Search Central page that brings together the search features that exist only in certain regions, such as aggregator units, supplier units and carousels introduced for the EEA (Digital Markets Act), Türkiye and South Africa, and explains eligibility and how vertical search services, comparison shopping services, suppliers and publishers can take part.",
+    "de": "Google ergänzte eine Search-Central-Seite, die nur regional verfügbare Suchfunktionen bündelt, etwa Aggregator-Einheiten, Anbieter-Einheiten und Karussells für den EWR (Digital Markets Act), die Türkei und Südafrika, und erklärt Teilnahmevoraussetzungen sowie wie vertikale Suchdienste, Preisvergleichsdienste, Anbieter und Publisher teilnehmen können."
+  },
+  "update_types": [
+    "serp_features"
+  ],
+  "start": "2026-09-08",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 0,
+    "confidence": "medium",
+    "basis": "editorial",
+    "notes": {
+      "en": "Consolidated documentation of features that mostly already existed; useful for EEA sites, no ranking change.",
+      "de": "Gebündelte Dokumentation größtenteils bereits bestehender Funktionen; nützlich für Websites im EWR, keine Ranking-Änderung."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://developers.google.com/search/docs/appearance/aggregator-features",
+      "publisher": "Google Search Central",
+      "title": "Regional differences in Search experience",
+      "type": "official",
+      "published": "2026-09-08",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://seroundtable.com/google-regional-differences-in-search-experience-42044.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Regional Differences In Google Search Experience Documentation",
+      "type": "news",
+      "published": "2026-09-08",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "related": [
+    "2026-08-28-site-reputation-policy-eea"
+  ],
+  "tags": [
+    "dma",
+    "eea",
+    "documentation"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

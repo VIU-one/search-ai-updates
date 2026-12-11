@@ -1,0 +1,79 @@
+{
+  "id": "2012-01-10-search-plus-your-world",
+  "kind": "official_update",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "official",
+  "name": "Search plus Your World",
+  "aka": [
+    "SPYW",
+    "Search + Your World"
+  ],
+  "summary": {
+    "en": "Google integrated personal results from Google+ (posts, photos, people and pages from a user's circles) into the search results of signed-in users in the US, alongside profile suggestions. Critics accused Google of favouring its own social network.",
+    "de": "Google integrierte für angemeldete Nutzer in den USA persönliche Ergebnisse aus Google+ (Beiträge, Fotos, Personen und Seiten aus den eigenen Kreisen) sowie Profilvorschläge in die Suchergebnisse. Kritiker warfen Google vor, das eigene soziale Netzwerk zu bevorzugen."
+  },
+  "update_types": [
+    "serp_features",
+    "product_launch"
+  ],
+  "start": "2012-01-10",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": [
+      "en"
+    ],
+    "regions": [
+      "US"
+    ],
+    "share_of_queries": null
+  },
+  "impact": {
+    "score": 2,
+    "confidence": "low",
+    "basis": "editorial",
+    "notes": {
+      "en": "Strong personalisation for signed-in users; limited to the US and English.",
+      "de": "Starke Personalisierung für angemeldete Nutzer; auf die USA und Englisch beschränkt."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://googleblog.blogspot.com/2012/01/search-plus-your-world.html",
+      "publisher": "Official Google Blog",
+      "title": "Search, plus Your World",
+      "type": "official",
+      "published": "2012-01-10",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://searchengineland.com/googles-results-get-more-personal-with-search-plus-your-world-107285",
+      "publisher": "Search Engine Land",
+      "title": "Google's Results Get More Personal With \"Search Plus Your World\"",
+      "type": "news",
+      "published": "2012-01-10",
+      "accessed": "2026-10-09"
+    }
+  ],
+  "related": [
+    "2011-03-30-plus-one-button"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-09"
+  }
+}

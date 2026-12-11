@@ -1,0 +1,70 @@
+{
+  "id": "2023-05-10-search-generative-experience-launch",
+  "kind": "announcement",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "official",
+  "name": "Search Generative Experience (SGE) announced",
+  "aka": [
+    "SGE"
+  ],
+  "summary": {
+    "en": "At Google I/O 2023 Google introduced the Search Generative Experience, AI-generated answer snapshots at the top of search results, as an opt-in experiment in Search Labs in the US (access opened later in May). It was the forerunner of AI Overviews.",
+    "de": "Auf der Google I/O 2023 stellte Google die Search Generative Experience vor: KI-generierte Antworten oberhalb der Suchergebnisse, als Opt-in-Experiment in Search Labs in den USA (Zugang ab Ende Mai). SGE war der Vorläufer der AI Overviews."
+  },
+  "update_types": [
+    "ai_search"
+  ],
+  "start": "2023-05-10",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "web_search",
+      "ai_overviews"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": [
+      "en"
+    ],
+    "regions": [
+      "US"
+    ]
+  },
+  "impact": {
+    "score": null,
+    "confidence": "medium",
+    "basis": "editorial",
+    "notes": {
+      "en": "Opt-in experiment with limited reach; no measurable ranking volatility.",
+      "de": "Opt-in-Experiment mit begrenzter Reichweite; keine messbare Ranking-Volatilität."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://blog.google/products/search/generative-ai-search/",
+      "publisher": "The Keyword (Google blog)",
+      "title": "How Google is improving Search with Generative AI",
+      "type": "official",
+      "published": "2023-05-10",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "tags": [
+    "sge",
+    "generative-ai"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

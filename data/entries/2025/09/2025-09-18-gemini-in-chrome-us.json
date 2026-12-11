@@ -1,0 +1,85 @@
+{
+  "id": "2025-09-18-gemini-in-chrome-us",
+  "kind": "official_update",
+  "engines": [
+    "gemini"
+  ],
+  "confirmation": "official",
+  "name": "Gemini in Chrome available to all US desktop users",
+  "summary": {
+    "en": "Google rolled out Gemini in Chrome to all Mac and Windows users in the US with Chrome set to English, after a start for paying Google AI Pro/Ultra subscribers on May 21, 2025. The assistant can summarise and answer questions about the page being viewed; agentic browsing was announced for later. It expanded to Canada, India and New Zealand in March 2026 and to Latin America, the Middle East and Africa in June 2026, but not to the EU.",
+    "de": "Google stellte Gemini in Chrome allen Mac- und Windows-Nutzern in den USA mit englischer Chrome-Sprache bereit, nach einem Start für zahlende Google-AI-Pro/Ultra-Abonnenten am 21. Mai 2025. Der Assistent fasst die aufgerufene Seite zusammen und beantwortet Fragen dazu; agentisches Browsen wurde für später angekündigt. Im März 2026 folgten Kanada, Indien und Neuseeland, im Juni 2026 Lateinamerika, der Nahe Osten und Afrika, die EU jedoch nicht."
+  },
+  "update_types": [
+    "product_launch"
+  ],
+  "start": "2025-09-18",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "ai_browser"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": [
+      "en"
+    ],
+    "regions": [
+      "US"
+    ]
+  },
+  "impact": {
+    "score": 1,
+    "confidence": "low",
+    "basis": "editorial",
+    "notes": {
+      "en": "Users can consume page content via the assistant instead of reading it; no published traffic data, and not available in Germany.",
+      "de": "Nutzer können Seiteninhalte über den Assistenten konsumieren statt sie zu lesen; keine veröffentlichten Traffic-Daten, in Deutschland nicht verfügbar."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://blog.google/products/chrome/chrome-reimagined-with-ai/",
+      "publisher": "The Keyword (Google blog)",
+      "title": "Chrome: The browser you love, reimagined with AI",
+      "type": "official",
+      "published": "2025-09-18",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://blog.google/products/gemini/gemini-app-updates-io-2025/",
+      "publisher": "The Keyword (Google blog)",
+      "title": "Gemini gets more personal, proactive and powerful",
+      "type": "official",
+      "published": "2025-05-20",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://engadget.com/2191174/gemini-in-chrome-expands-to-latin-america-middle-east",
+      "publisher": "Engadget",
+      "title": "Gemini in Chrome expands further to Latin America and the Middle East",
+      "type": "news",
+      "published": "2026-06-10",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "related": [
+    "2025-07-28-copilot-mode-edge"
+  ],
+  "tags": [
+    "chrome",
+    "ai-browser"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

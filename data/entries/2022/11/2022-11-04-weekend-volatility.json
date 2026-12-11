@@ -1,0 +1,85 @@
+{
+  "id": "2022-11-04-weekend-volatility",
+  "kind": "unconfirmed_update",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "unconfirmed",
+  "name": "Unconfirmed weekend ranking updates (November 2022)",
+  "summary": {
+    "en": "In November 2022 trackers and SEO forums showed a pattern of ranking shifts on Fridays and Saturdays: a significant one on 4–5 November and further waves on 11–12 and 18–20 November, with weaker signs over the Thanksgiving weekend (25–26 November). Google did not confirm any of them.",
+    "de": "Im November 2022 zeigten Tracker und SEO-Foren ein Muster von Ranking-Verschiebungen an Freitagen und Samstagen: eine deutliche am 4./5. November und weitere Wellen am 11./12. und 18.–20. November, mit schwächeren Anzeichen am Thanksgiving-Wochenende (25./26. November). Google bestätigte keine davon."
+  },
+  "update_types": [
+    "other"
+  ],
+  "start": "2022-11-04",
+  "end": "2022-11-26",
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 2,
+    "confidence": "medium",
+    "basis": "ranking_volatility",
+    "notes": {
+      "en": "Most trackers spiked on the 4–5 November weekend and several again on later weekends; impact varied widely by site.",
+      "de": "Die meisten Tracker schlugen am Wochenende 4./5. November aus, mehrere erneut an späteren Wochenenden; die Auswirkungen variierten stark je Website."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.seroundtable.com/google-search-ranking-algorithm-update-november-4th-and-5th-34365.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Google Search Ranking Algorithm Update November 4th and 5th - Unconfirmed",
+      "type": "news",
+      "published": "2022-11-07",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://www.seroundtable.com/weekend-google-search-ranking-algorithm-update-34406.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Another Weekend Google Search Ranking Algorithm Update - November 11th - 12th",
+      "type": "news",
+      "published": "2022-11-14",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://www.seroundtable.com/google-search-ranking-algorithm-update-34444.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Yet Another Weekend Google Search Ranking Algorithm Update - November 18th - 20th",
+      "type": "news",
+      "published": "2022-11-21",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://www.seroundtable.com/thanksgiving-google-search-ranking-algorithm-update-34476.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Thanksgiving Holiday Google Search Ranking Algorithm Update - Maybe...",
+      "type": "news",
+      "published": "2022-11-28",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "tags": [
+    "seroundtable"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

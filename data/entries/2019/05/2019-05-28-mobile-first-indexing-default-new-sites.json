@@ -1,0 +1,60 @@
+{
+  "id": "2019-05-28-mobile-first-indexing-default-new-sites",
+  "kind": "announcement",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "official",
+  "name": "Mobile-first indexing default for new websites",
+  "summary": {
+    "en": "Google announced that from 1 July 2019 all websites new to Google Search would be indexed mobile-first by default.",
+    "de": "Google kündigte an, dass ab dem 1. Juli 2019 alle für Google neuen Websites standardmäßig mobile-first indexiert werden."
+  },
+  "update_types": [
+    "mobile",
+    "indexing"
+  ],
+  "start": "2019-05-28",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "announced",
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": null,
+    "confidence": "low",
+    "basis": "editorial"
+  },
+  "sources": [
+    {
+      "url": "https://developers.google.com/search/blog/2019/05/mobile-first-indexing-by-default-for",
+      "publisher": "Google Search Central Blog",
+      "title": "Mobile-First Indexing by default for new domains",
+      "type": "official",
+      "published": "2019-05-28",
+      "accessed": "2026-10-08",
+      "quote": "Accordingly, we're happy to announce that mobile-first indexing will be enabled by default for all new, previously unknown to Google Search, websites starting July 1, 2019."
+    }
+  ],
+  "related": [
+    "2018-03-26-mobile-first-indexing-rollout",
+    "2020-03-05-mobile-first-indexing-whole-web"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

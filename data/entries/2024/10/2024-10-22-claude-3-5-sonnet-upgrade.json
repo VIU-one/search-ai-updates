@@ -1,0 +1,62 @@
+{
+  "id": "2024-10-22-claude-3-5-sonnet-upgrade",
+  "kind": "official_update",
+  "engines": [
+    "claude"
+  ],
+  "confirmation": "official",
+  "name": "Upgraded Claude 3.5 Sonnet and Claude 3.5 Haiku",
+  "summary": {
+    "en": "Anthropic shipped an upgraded Claude 3.5 Sonnet, which replaced the June version in the Claude apps, and announced Claude 3.5 Haiku (API availability from November 4, 2024). Computer use was introduced at the same time as an API-only beta.",
+    "de": "Anthropic lieferte ein verbessertes Claude 3.5 Sonnet aus, das die Juni-Version in den Claude-Apps ersetzte, und kündigte Claude 3.5 Haiku an (per API ab 4. November 2024). Gleichzeitig startete Computer Use als reine API-Beta."
+  },
+  "update_types": [
+    "model_release"
+  ],
+  "start": "2024-10-22",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "ai_answers"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 1,
+    "confidence": "low",
+    "basis": "editorial",
+    "notes": {
+      "en": "New default model for free users of the consumer app; no public AI visibility or referral data on changed citation patterns.",
+      "de": "Neues Standardmodell für Free-Nutzer der Consumer-App; keine öffentlichen Daten zu veränderten Zitationsmustern oder Referral-Traffic."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.anthropic.com/news/3-5-models-and-computer-use",
+      "publisher": "Anthropic",
+      "title": "Introducing computer use, a new Claude 3.5 Sonnet, and Claude 3.5 Haiku",
+      "type": "official",
+      "published": "2024-10-22",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "tags": [
+    "claude-3-5-sonnet",
+    "claude-3-5-haiku"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

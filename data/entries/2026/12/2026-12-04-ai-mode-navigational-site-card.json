@@ -1,0 +1,63 @@
+{
+  "id": "2026-12-04-ai-mode-navigational-site-card",
+  "kind": "official_update",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "official",
+  "name": "AI Mode shows a site card for navigational queries",
+  "summary": {
+    "en": "Google rolled out a feature in AI Mode that answers navigational queries, such as brand names, with a card for the site that looks like the first organic result including sitelinks, sometimes followed by an AI answer. Google's Rajan Patel confirmed the rollout on X on December 4, 2026 and added that he was not sure it should always work this way.",
+    "de": "Google hat im AI Mode eine Funktion ausgerollt, die navigationale Suchanfragen – etwa Markennamen – mit einer Karte zur Website beantwortet, die wie das erste organische Ergebnis samt Sitelinks aussieht; teils folgt darunter eine KI-Antwort. Rajan Patel von Google bestätigte den Rollout am 4. Dezember 2026 auf X und ergänzte, er sei nicht sicher, ob es immer so funktionieren sollte."
+  },
+  "update_types": [
+    "ai_search",
+    "serp_features"
+  ],
+  "start": "2026-12-04",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "ai_mode"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all"
+  },
+  "impact": {
+    "score": 1,
+    "confidence": "low",
+    "basis": "editorial",
+    "notes": {
+      "en": "Brand queries in AI Mode lead more directly to the brand's own site; there is no data on how often the card appears.",
+      "de": "Markensuchen im AI Mode führen direkter zur eigenen Website der Marke; Daten dazu, wie oft die Karte erscheint, gibt es nicht."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.seroundtable.com/google-ai-mode-navigational-site-feature-42688.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "New Google AI Mode Navigational Site Feature",
+      "type": "operator_rep",
+      "published": "2026-12-04",
+      "accessed": "2026-12-08",
+      "quote": "We just rolled out that navigational site feature in AIM."
+    }
+  ],
+  "tags": [
+    "ai-mode",
+    "brand-queries"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-12-08"
+  },
+  "meta": {
+    "created": "2026-12-08",
+    "updated": "2026-12-08"
+  }
+}

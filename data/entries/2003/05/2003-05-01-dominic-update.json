@@ -1,0 +1,81 @@
+{
+  "id": "2003-05-01-dominic-update",
+  "kind": "unconfirmed_update",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "unconfirmed",
+  "name": "Dominic update (Google Dance, May 2003)",
+  "aka": [
+    "Dominic"
+  ],
+  "summary": {
+    "en": "Unusually long and turbulent Google index update in May 2003, named 'Dominic' on WebmasterWorld, where it filled numerous threads with hundreds of posts. Webmasters reported pages dropping out of the index and changed backlink counts; the most common interpretation is a change in how links were counted and reported.",
+    "de": "Ungewöhnlich langes und turbulentes Google-Index-Update im Mai 2003, auf WebmasterWorld „Dominic“ genannt, wo es zahlreiche Threads mit Hunderten Beiträgen füllte. Webmaster berichteten von aus dem Index verschwundenen Seiten und veränderten Backlink-Zahlen; meist wird es als Änderung der Link-Zählung und -Anzeige gedeutet."
+  },
+  "update_types": [
+    "webspam_links",
+    "indexing"
+  ],
+  "start": "2003-05-01",
+  "end": null,
+  "date_precision": "month",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "share_of_queries": null
+  },
+  "impact": {
+    "score": 2,
+    "confidence": "low",
+    "basis": "ranking_volatility",
+    "notes": {
+      "en": "Heavy forum discussion over several weeks suggests noticeable changes, but there are no measurements.",
+      "de": "Intensive Forendiskussionen über mehrere Wochen deuten auf spürbare Veränderungen hin, Messwerte gibt es nicht."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.seroundtable.com/archives/000053.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Google Dances 2003 - Collections of Threads",
+      "type": "news",
+      "published": "2003-12-31",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://www.webmasterworld.com/forum3/13218.htm",
+      "publisher": "WebmasterWorld",
+      "title": "Update Dominic discussion (May 2003)",
+      "type": "community",
+      "published": "2003-05-18",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://www.webmasterworld.com/forum3/14139.htm",
+      "publisher": "WebmasterWorld",
+      "title": "Pages dropped since Dominic (June 2003)",
+      "type": "community",
+      "published": null,
+      "accessed": "2026-10-08"
+    }
+  ],
+  "tags": [
+    "historic",
+    "google-dance"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

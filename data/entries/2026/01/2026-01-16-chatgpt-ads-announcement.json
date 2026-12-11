@@ -1,0 +1,64 @@
+{
+  "id": "2026-01-16-chatgpt-ads-announcement",
+  "kind": "announcement",
+  "engines": [
+    "chatgpt"
+  ],
+  "confirmation": "official",
+  "name": "OpenAI announces ads in ChatGPT",
+  "summary": {
+    "en": "OpenAI announced it would test ads for logged-in adult users on the Free and Go tiers in the US, placed below answers and clearly separated from them. It stated that ads would not influence answers and conversations would not be shared with advertisers; the Go plan was expanded globally at the same time.",
+    "de": "OpenAI kündigte an, Anzeigen für eingeloggte erwachsene Nutzer der Tarife Free und Go in den USA zu testen, unterhalb der Antworten und klar von ihnen getrennt. Anzeigen sollen die Antworten nicht beeinflussen und Unterhaltungen nicht an Werbetreibende gehen; gleichzeitig wurde der Go-Tarif weltweit ausgeweitet."
+  },
+  "update_types": [
+    "ads_monetization"
+  ],
+  "start": "2026-01-16",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "ai_answers"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 1,
+    "confidence": "medium",
+    "basis": "editorial",
+    "notes": {
+      "en": "Announcement only; signalled a paid channel next to organic citations.",
+      "de": "Nur Ankündigung; signalisierte einen bezahlten Kanal neben den organischen Quellen."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://openai.com/index/our-approach-to-advertising-and-expanding-access/",
+      "publisher": "OpenAI",
+      "title": "Our approach to advertising and expanding access to ChatGPT",
+      "type": "official",
+      "published": "2026-01-16",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "related": [
+    "2026-02-09-chatgpt-ads-test-us"
+  ],
+  "tags": [
+    "ads"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "id": "2023-05-12-chatgpt-browsing-beta",
+  "kind": "official_update",
+  "engines": [
+    "chatgpt"
+  ],
+  "confirmation": "official",
+  "name": "ChatGPT web browsing beta (Plus)",
+  "summary": {
+    "en": "OpenAI started rolling out a web browsing beta and plugins to ChatGPT Plus users. In late May the browsing feature was integrated more closely with Bing ('Browse with Bing'); on July 3, 2023 OpenAI disabled it because it could display content in unwanted ways, e.g. bypass paywalls.",
+    "de": "OpenAI begann, eine Beta für Web-Browsing und Plugins für ChatGPT-Plus-Nutzer auszurollen. Ende Mai wurde das Browsing enger mit Bing verknüpft („Browse with Bing“); am 3. Juli 2023 schaltete OpenAI es wieder ab, weil es Inhalte unerwünscht darstellen konnte, etwa Paywalls umgehend."
+  },
+  "update_types": [
+    "retrieval_source",
+    "product_launch"
+  ],
+  "start": "2023-05-12",
+  "end": "2023-07-03",
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "ai_answers"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 1,
+    "confidence": "medium",
+    "basis": "editorial",
+    "notes": {
+      "en": "First live web access in ChatGPT, but limited to paying users in beta and short-lived; referral traffic stayed negligible.",
+      "de": "Erster Live-Webzugriff in ChatGPT, aber nur für zahlende Nutzer in der Beta und nur kurz aktiv; Referral-Traffic blieb unbedeutend."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+      "publisher": "OpenAI Help Center",
+      "title": "ChatGPT release notes: Web browsing and Plugins are now rolling out in beta",
+      "type": "official",
+      "published": "2023-05-12",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+      "publisher": "OpenAI Help Center",
+      "title": "ChatGPT release notes: Browsing is temporarily disabled",
+      "type": "official",
+      "published": "2023-07-03",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "related": [
+    "2023-09-27-chatgpt-browse-with-bing-returns"
+  ],
+  "tags": [
+    "browsing",
+    "bing"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

@@ -1,0 +1,85 @@
+{
+  "id": "2023-12-05-bing-deep-search",
+  "kind": "official_update",
+  "engines": [
+    "bing"
+  ],
+  "confirmation": "official",
+  "name": "Bing Deep Search",
+  "summary": {
+    "en": "Bing introduced Deep Search, an optional mode that uses GPT-4 to expand a query into a detailed description of the ideal results, run many query variations and re-rank a much larger set of pages. It took up to 30 seconds and started as a small test; after a brief early-February pause it became available to all users in March 2024.",
+    "de": "Bing stellte Deep Search vor, einen optionalen Modus, der mit GPT-4 eine Suchanfrage zu einer detaillierten Beschreibung der idealen Ergebnisse erweitert, viele Varianten abfragt und eine weit größere Seitenmenge neu rankt. Er dauerte bis zu 30 Sekunden und startete als kleiner Test; nach kurzer Pause Anfang Februar war er ab März 2024 für alle Nutzer verfügbar."
+  },
+  "update_types": [
+    "ai_search",
+    "query_understanding",
+    "serp_features"
+  ],
+  "start": "2023-12-05",
+  "end": "2024-03-22",
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "web_search",
+      "ai_answers"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 1,
+    "confidence": "medium",
+    "basis": "editorial",
+    "notes": {
+      "en": "Opt-in mode; surfaces deeper pages for complex queries but regular results stay unchanged.",
+      "de": "Optionaler Modus; bringt bei komplexen Fragen tiefere Seiten nach oben, die regulären Ergebnisse bleiben unverändert."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://blogs.bing.com/search-quality-insights/2023/12/Introducing-Deep-Search/",
+      "publisher": "Bing Search Quality Insights",
+      "title": "Introducing deep search",
+      "type": "official",
+      "published": "2023-12-05",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://searchengineland.com/microsoft-bing-deep-search-435446",
+      "publisher": "Search Engine Land",
+      "title": "Microsoft Bing adds new Deep Search generative AI feature",
+      "type": "news",
+      "published": "2023-12-05",
+      "accessed": "2026-10-09"
+    },
+    {
+      "url": "https://searchengineland.com/bing-deep-search-is-officially-live-for-all-users-438699",
+      "publisher": "Search Engine Land",
+      "title": "Bing Deep Search is officially live for all users",
+      "type": "news",
+      "published": "2024-03-22",
+      "accessed": "2026-10-09"
+    }
+  ],
+  "related": [
+    "2024-07-24-copilot-bing-generative-search",
+    "2024-12-17-bing-llm-slm-models"
+  ],
+  "tags": [
+    "deep-search",
+    "gpt-4"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-09"
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "id": "2026-11-09-claude-fable-5-2",
+  "kind": "official_update",
+  "engines": [
+    "claude"
+  ],
+  "confirmation": "official",
+  "name": "Claude Fable 5.2 and Claude Mythos 5.2",
+  "summary": {
+    "en": "Anthropic released Claude Fable 5.2 and Claude Mythos 5.2 on November 9, 2026. Fable 5.2 is available to all users on all platforms, with extra usage for eligible paid plans, while Mythos 5.2 is limited to vetted cyber and life-sciences organisations. Anthropic did not say whether Fable 5.2 became the default model in the Claude apps.",
+    "de": "Anthropic veröffentlichte am 9. November 2026 Claude Fable 5.2 und Claude Mythos 5.2. Fable 5.2 steht allen Nutzern auf allen Plattformen zur Verfügung, mit zusätzlichem Kontingent für berechtigte zahlende Tarife; Mythos 5.2 bleibt geprüften Organisationen aus Cybersicherheit und Life Sciences vorbehalten. Ob Fable 5.2 zum Standardmodell in den Claude-Apps wurde, sagte Anthropic nicht."
+  },
+  "update_types": [
+    "model_release"
+  ],
+  "start": "2026-11-09",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "ai_answers"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": null,
+    "confidence": "low",
+    "basis": "editorial",
+    "notes": {
+      "en": "New model in the Claude apps; no public data on changed answers or citations, so no score.",
+      "de": "Neues Modell in den Claude-Apps; keine öffentlichen Daten zu veränderten Antworten oder Quellenangaben, daher kein Score."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.anthropic.com/claude-fable-and-mythos-5-2",
+      "publisher": "Anthropic",
+      "title": "Introducing Claude Fable 5.2 and Claude Mythos 5.2",
+      "type": "official",
+      "published": "2026-11-09",
+      "accessed": "2026-12-08"
+    },
+    {
+      "url": "https://claude.com/changelog",
+      "publisher": "Claude Blog (Anthropic)",
+      "title": "Changelog: Claude Fable 5.2 and Claude Mythos 5.2",
+      "type": "official",
+      "published": "2026-11-09",
+      "accessed": "2026-12-08"
+    }
+  ],
+  "related": [
+    "2026-09-01-claude-fable-5-1"
+  ],
+  "tags": [
+    "claude-fable-5-2",
+    "mythos-class"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-12-08"
+  },
+  "meta": {
+    "created": "2026-12-08",
+    "updated": "2026-12-08"
+  }
+}

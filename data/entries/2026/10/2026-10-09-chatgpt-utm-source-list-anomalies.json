@@ -1,0 +1,101 @@
+{
+  "id": "2026-10-09-chatgpt-utm-source-list-anomalies",
+  "kind": "observation",
+  "engines": [
+    "chatgpt"
+  ],
+  "confirmation": "unconfirmed",
+  "name": "ChatGPT links without UTM tag and missing source lists after GPT-6 launch",
+  "summary": {
+    "en": "After GPT-6 became the model in ChatGPT, many outbound links lost the utm_source=chatgpt.com tag and the referrer between about October 8 and 16, 2026, so visits were recorded as direct traffic. According to Adobe's Cedric Huesler, OpenAI called it a bug and started a fix on October 15; OpenAI did not comment publicly. SISTRIX also found that the source list at the end of answers was almost absent from October 9 to 22 and returned from October 23.",
+    "de": "Nachdem GPT-6 zum Modell in ChatGPT wurde, fehlten zwischen etwa dem 8. und 16. Oktober 2026 bei vielen ausgehenden Links der Parameter utm_source=chatgpt.com und der Referrer, sodass Besuche als direkter Traffic gezählt wurden. Laut Cedric Huesler von Adobe sprach OpenAI von einem Bug und begann am 15. Oktober mit der Korrektur; öffentlich äußerte sich OpenAI nicht. SISTRIX stellte außerdem fest, dass die Quellenliste am Ende der Antworten vom 9. bis 22. Oktober fast vollständig fehlte und ab dem 23. Oktober zurückkehrte."
+  },
+  "update_types": [
+    "citation_behavior"
+  ],
+  "start": "2026-10-09",
+  "end": "2026-10-22",
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "ai_answers"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 2,
+    "confidence": "medium",
+    "basis": "referral_traffic",
+    "notes": {
+      "en": "Mainly a measurement problem: ChatGPT referrals appeared to drop while direct traffic rose. Profound measured tagged links at about 99% before October 8, roughly 5–12% on October 14–15 and about 99% again on October 16; SISTRIX saw 42% on October 16 and 99–100% from October 17. ChatGPT traffic figures for these days are understated.",
+      "de": "Vor allem ein Messproblem: ChatGPT-Referrals schienen zu sinken, während direkter Traffic stieg. Profound maß getaggte Links bei etwa 99 % vor dem 8. Oktober, rund 5–12 % am 14./15. Oktober und wieder etwa 99 % am 16. Oktober; SISTRIX sah 42 % am 16. Oktober und 99–100 % ab dem 17. Oktober. ChatGPT-Traffic für diese Tage wird zu niedrig ausgewiesen."
+    },
+    "tracker_readings": [
+      {
+        "tracker": "Profound",
+        "date": "2026-10-14",
+        "value": "5–12",
+        "scale": "% of ChatGPT outbound links with utm_source tag",
+        "source_url": "https://arcalea.com/blog/chatgpt-traffic-drop-october-2026"
+      },
+      {
+        "tracker": "SISTRIX",
+        "date": "2026-10-16",
+        "value": 42,
+        "scale": "% of ChatGPT outbound links with utm_source tag",
+        "source_url": "https://www.sistrix.com/blog/chatgpt-october-gpt-6-utm-sources/"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.sistrix.com/blog/chatgpt-october-gpt-6-utm-sources/",
+      "publisher": "SISTRIX",
+      "title": "What changed in ChatGPT in October: GPT-6, UTM tracking and sources",
+      "type": "tool",
+      "published": "2026-10-30",
+      "accessed": "2026-12-08",
+      "quote": "the source list at the end of the answer, on the other hand, almost completely disappeared"
+    },
+    {
+      "url": "https://www.seroundtable.com/utm-parameters-missing-chatgpt-42299.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "OpenAI Drops UTM Parameters From ChatGPT Results (GPT-6)",
+      "type": "news",
+      "published": "2026-10-14",
+      "accessed": "2026-12-08",
+      "quote": "There's no tag and no referrer, so your analytics files the visit under direct."
+    },
+    {
+      "url": "https://arcalea.com/blog/chatgpt-traffic-drop-october-2026",
+      "publisher": "Arcalea",
+      "title": "ChatGPT Traffic Dropped in October 2026: What Happened and How to Correct Your Reports",
+      "type": "news",
+      "published": "2026-10-29",
+      "accessed": "2026-12-08"
+    }
+  ],
+  "related": [
+    "2026-10-07-chatgpt-gpt-6-intelligent-ui"
+  ],
+  "tags": [
+    "utm",
+    "referral-tracking",
+    "gpt-6",
+    "citations"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-12-08"
+  },
+  "meta": {
+    "created": "2026-12-08",
+    "updated": "2026-12-08"
+  }
+}

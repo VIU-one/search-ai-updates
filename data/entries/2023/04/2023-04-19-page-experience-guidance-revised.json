@@ -1,0 +1,65 @@
+{
+  "id": "2023-04-19-page-experience-guidance-revised",
+  "kind": "announcement",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "official",
+  "name": "Page experience guidance revised; no longer a separate ranking system",
+  "summary": {
+    "en": "Google revised its page experience documentation: page experience was folded into its helpful content guidance and removed as a standalone entry from the ranking systems list. Core Web Vitals remain used by core ranking systems, but Google stressed good scores alone do not guarantee top rankings.",
+    "de": "Google überarbeitete die Dokumentation zur Page Experience: Sie wurde in die Hinweise zu hilfreichen Inhalten integriert und als eigenständiges System aus der Liste der Ranking-Systeme entfernt. Core Web Vitals werden weiter von den Core-Ranking-Systemen genutzt, gute Werte allein garantieren aber keine Top-Rankings."
+  },
+  "update_types": [
+    "page_experience"
+  ],
+  "systems": [
+    "page-experience"
+  ],
+  "start": "2023-04-19",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": null,
+    "confidence": "medium",
+    "basis": "editorial",
+    "notes": {
+      "en": "Documentation change, no rollout.",
+      "de": "Änderung der Dokumentation, kein Rollout."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://developers.google.com/search/blog/2023/04/page-experience-in-search",
+      "publisher": "Google Search Central Blog",
+      "title": "The role of page experience in creating helpful content",
+      "type": "official",
+      "published": "2023-04-19",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "tags": [
+    "core-web-vitals",
+    "documentation"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

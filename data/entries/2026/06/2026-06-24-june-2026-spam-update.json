@@ -1,0 +1,99 @@
+{
+  "id": "2026-06-24-june-2026-spam-update",
+  "kind": "official_update",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "official",
+  "name": "June 2026 spam update",
+  "summary": {
+    "en": "The second spam update of 2026, global and for all languages, finished in about two days. Google said it did not target link spam or site reputation abuse and introduced no new policies.",
+    "de": "Das zweite Spam Update 2026, global und für alle Sprachen, war nach rund zwei Tagen abgeschlossen. Laut Google zielte es nicht auf Link-Spam oder Site Reputation Abuse und brachte keine neuen Richtlinien."
+  },
+  "update_types": [
+    "spam"
+  ],
+  "systems": [
+    "spambrain"
+  ],
+  "start": "2026-06-24",
+  "start_time": "2026-06-24T16:00:00Z",
+  "end": "2026-06-26",
+  "end_time": "2026-06-26T17:00:00Z",
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "status_updates": [
+    {
+      "time": "2026-06-24T16:03:11Z",
+      "status": "SERVICE_INFORMATION",
+      "text": "Released the June 2026 spam update <https://developers.google.com/search/docs/appearance/spam-updates>, which applies globally and to all languages. The rollout may take a few days to complete."
+    },
+    {
+      "time": "2026-06-26T17:58:02Z",
+      "status": "AVAILABLE",
+      "text": "The rollout was complete as of June 26, 2026."
+    }
+  ],
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 2,
+    "confidence": "low",
+    "basis": "ranking_volatility",
+    "affected_verticals": [
+      "ai_generated_content"
+    ],
+    "notes": {
+      "en": "Felt more widespread than a typical spam update according to Search Engine Roundtable, but no measured data was published.",
+      "de": "Laut Search Engine Roundtable breiter spürbar als ein typisches Spam Update, gemessene Daten wurden aber nicht veröffentlicht."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://status.search.google.com/incidents/YUX1peHev5a4fkxLDiUQ",
+      "publisher": "Google Search Status Dashboard",
+      "title": "June 2026 spam update",
+      "type": "official",
+      "published": "2026-06-24",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://developers.google.com/search/updates/spam-updates",
+      "publisher": "Google Search Central",
+      "title": "Google Search spam updates",
+      "type": "official",
+      "published": null,
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://www.seroundtable.com/google-june-2026-spam-update-done-41580.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Google June 2026 spam update done",
+      "type": "news",
+      "published": "2026-06-26",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "status_incident": {
+    "provider": "google_search_status",
+    "id": "YUX1peHev5a4fkxLDiUQ",
+    "url": "https://status.search.google.com/incidents/YUX1peHev5a4fkxLDiUQ"
+  },
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

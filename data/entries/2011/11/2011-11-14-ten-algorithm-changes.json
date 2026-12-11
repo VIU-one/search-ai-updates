@@ -1,0 +1,78 @@
+{
+  "id": "2011-11-14-ten-algorithm-changes",
+  "kind": "official_update",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "official",
+  "name": "Ten recent algorithm changes (November 2011)",
+  "aka": [
+    "Search quality highlights November 2011",
+    "10-pack"
+  ],
+  "summary": {
+    "en": "Google published a list of ten recent search changes, the start of its monthly 'search quality highlights'. It included a new classifier that detects parked domains and keeps them out of results, better detection of original content over scrapers, more comprehensive indexing of long-tail documents and fresher image and blog results.",
+    "de": "Google veröffentlichte eine Liste mit zehn jüngeren Suchänderungen, den Auftakt der monatlichen „Search Quality Highlights“. Dazu gehörten ein neuer Klassifikator, der geparkte Domains erkennt und aus den Ergebnissen hält, bessere Erkennung von Originalinhalten gegenüber Scrapern, umfassendere Indexierung von Long-Tail-Dokumenten sowie frischere Bild- und Blogergebnisse."
+  },
+  "update_types": [
+    "content_quality",
+    "spam",
+    "indexing",
+    "serp_features"
+  ],
+  "systems": [
+    "parked-domain-classifier"
+  ],
+  "start": "2011-11-14",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "share_of_queries": null
+  },
+  "impact": {
+    "score": 1,
+    "confidence": "low",
+    "basis": "editorial",
+    "notes": {
+      "en": "Bundle of mostly small changes; the parked-domain classifier later caused a ranking bug.",
+      "de": "Bündel überwiegend kleiner Änderungen; der Parked-Domain-Klassifikator verursachte später einen Ranking-Fehler."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://search.googleblog.com/2011/11/ten-recent-algorithm-changes.html",
+      "publisher": "Google Inside Search blog",
+      "title": "Ten recent algorithm changes",
+      "type": "official",
+      "published": "2011-11-14",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://searchengineland.com/google-parked-domains-scraper-sites-targeted-amongsearch-changes-103302",
+      "publisher": "Search Engine Land",
+      "title": "Google: Parked Domains, Scraper Sites Targeted Among New Search Changes",
+      "type": "news",
+      "published": "2011-12-01",
+      "accessed": "2026-10-09"
+    }
+  ],
+  "related": [
+    "2012-04-17-parked-domain-bug"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-09"
+  }
+}

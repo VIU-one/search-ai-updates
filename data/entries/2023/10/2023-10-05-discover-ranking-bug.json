@@ -1,0 +1,105 @@
+{
+  "id": "2023-10-05-discover-ranking-bug",
+  "kind": "official_incident",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "official",
+  "name": "Discover ranking bug in the October 2023 core update",
+  "aka": [
+    "Ranking is experiencing an ongoing issue"
+  ],
+  "summary": {
+    "en": "Bug in how the October 2023 core update was applied to Google Discover, active from October 5 until it was fixed on October 31, 2023. Google only disclosed it on November 1 and said some sites might see Discover traffic increase after the fix.",
+    "de": "Fehler bei der Anwendung des Oktober 2023 Core Updates auf Google Discover, aktiv vom 5. Oktober bis zur Behebung am 31. Oktober 2023. Google machte ihn erst am 1. November öffentlich und kündigte an, dass manche Websites danach wieder mehr Discover-Traffic sehen könnten."
+  },
+  "update_types": [
+    "core",
+    "discover"
+  ],
+  "start": "2023-10-05",
+  "end": "2023-10-31",
+  "start_time": "2023-10-05T07:00:00Z",
+  "end_time": "2023-10-31T07:00:00Z",
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "discover"
+    ],
+    "verticals": [
+      "news_publishing"
+    ],
+    "languages": "all",
+    "regions": "global",
+    "share_of_queries": null
+  },
+  "impact": {
+    "score": 2,
+    "confidence": "medium",
+    "basis": "editorial",
+    "affected_verticals": [
+      "news_publishing"
+    ],
+    "notes": {
+      "en": "Publishers that lost Discover traffic on October 5 and recovered around October 31 were likely hit by the bug; not all sites recovered, as the core update itself also affected Discover.",
+      "de": "Publisher, die am 5. Oktober Discover-Traffic verloren und um den 31. Oktober zurückgewannen, waren wohl vom Fehler betroffen; nicht alle erholten sich, da auch das Core Update selbst Discover beeinflusste."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://status.search.google.com/incidents/fCUAy6TvbDMkkLAGcwkj",
+      "publisher": "Google Search Status Dashboard",
+      "title": "Ranking is experiencing an ongoing issue",
+      "type": "official",
+      "published": "2023-10-05",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://searchengineland.com/google-fixed-a-bug-with-the-october-2023-core-update-impacting-discover-traffic-434078",
+      "publisher": "Search Engine Land",
+      "title": "Google fixed a bug with the October 2023 core update impacting Discover traffic",
+      "type": "news",
+      "published": "2023-11-01",
+      "accessed": "2026-10-09"
+    },
+    {
+      "url": "https://www.searchenginejournal.com/google-fixes-discover-traffic-bug-caused-by-october-core-update/499952/",
+      "publisher": "Search Engine Journal",
+      "title": "Google fixes Discover traffic bug caused by October core update",
+      "type": "news",
+      "published": null,
+      "accessed": "2026-10-08"
+    }
+  ],
+  "status_incident": {
+    "provider": "google_search_status",
+    "id": "fCUAy6TvbDMkkLAGcwkj",
+    "url": "https://status.search.google.com/incidents/fCUAy6TvbDMkkLAGcwkj"
+  },
+  "status_updates": [
+    {
+      "time": "2023-11-01T21:22:00Z",
+      "status": "Disruption",
+      "text": "On October 5, we found a bug with how our October 2023 core update <https://status.search.google.com/incidents/VKyoS53ULWzSp8BoDxqk> was applied to Discover."
+    },
+    {
+      "time": "2023-11-01T21:26:00Z",
+      "status": "Available",
+      "text": "As of October 31, we fixed the bug. Some sites may see an increase in Discover-related traffic, as a result of this bug fix."
+    }
+  ],
+  "related": [
+    "2023-10-05-october-2023-core-update",
+    "2023-10-04-october-2023-spam-update"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-09"
+  }
+}

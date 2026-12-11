@@ -1,0 +1,63 @@
+{
+  "id": "2019-04-03-enhancement-reports-more-pages",
+  "kind": "reporting_issue",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "official",
+  "name": "Search Console: enhancement reports collect data from more pages",
+  "summary": {
+    "en": "Most enhancement reports (e.g. rich results, AMP) started collecting data from more pages than before. Sites could see more reported issues and affected items without any change on the site.",
+    "de": "Die meisten Erweiterungsberichte (z. B. Rich Results, AMP) erfassen ab diesem Datum Daten von mehr Seiten als zuvor. Websites sehen dadurch ggf. mehr gemeldete Probleme und betroffene Elemente, ohne dass sich auf der Website etwas geändert hat."
+  },
+  "update_types": [
+    "search_console"
+  ],
+  "start": "2019-04-03",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "search_console"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 0,
+    "confidence": "high",
+    "basis": "reporting_only",
+    "notes": {
+      "en": "Affects reporting, not rankings. Only issue counts, item counts or labels in a single Search Console report shift; performance charts are not affected.",
+      "de": "Betrifft das Reporting, nicht die Rankings. Es verschieben sich nur Problem- oder Elementzahlen bzw. Labels in einem einzelnen Search-Console-Bericht; Leistungsdiagramme sind nicht betroffen."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://support.google.com/webmasters/answer/6211453?hl=en",
+      "publisher": "Google Search Console Help",
+      "title": "Data anomalies in Search Console",
+      "type": "official",
+      "published": null,
+      "accessed": "2026-10-08",
+      "archive_url": "https://web.archive.org/web/20191102002943/https://support.google.com/webmasters/answer/6211453?hl=en"
+    }
+  ],
+  "tags": [
+    "enhancement-reports",
+    "data-anomaly"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

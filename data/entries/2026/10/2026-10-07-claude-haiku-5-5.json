@@ -1,0 +1,78 @@
+{
+  "id": "2026-10-07-claude-haiku-5-5",
+  "kind": "official_update",
+  "engines": [
+    "claude"
+  ],
+  "confirmation": "official",
+  "name": "Claude Haiku 5.5",
+  "summary": {
+    "en": "Anthropic released Claude Haiku 5.5, the third Claude 5.5 model and its fastest and cheapest current model, aimed at high-volume and latency-sensitive tasks. On October 29, 2026 it replaced Haiku 4.5 in the model selector for Free, Pro and Max users.",
+    "de": "Anthropic veröffentlichte Claude Haiku 5.5, das dritte Modell der Claude-5.5-Familie und sein derzeit schnellstes und günstigstes Modell, gedacht für Aufgaben mit hohem Volumen und niedriger Latenz. Am 29. Oktober 2026 ersetzte es Haiku 4.5 in der Modellauswahl für Free-, Pro- und Max-Nutzer."
+  },
+  "update_types": [
+    "model_release"
+  ],
+  "start": "2026-10-07",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "ai_answers"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": null,
+    "confidence": "low",
+    "basis": "editorial",
+    "notes": {
+      "en": "New model in the Claude apps; no public data on changed answers or citations, so no score.",
+      "de": "Neues Modell in den Claude-Apps; keine öffentlichen Daten zu veränderten Antworten oder Quellenangaben, daher kein Score."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.anthropic.com/claude-haiku-5-5",
+      "publisher": "Anthropic",
+      "title": "Introducing Claude Haiku 5.5",
+      "type": "official",
+      "published": "2026-10-07",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://support.claude.com/en/articles/12138966-release-notes",
+      "publisher": "Claude Help Center (Anthropic)",
+      "title": "Release notes",
+      "type": "official",
+      "published": "2026-10-07",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://claude.com/changelog/haiku-4-5-selector",
+      "publisher": "Claude Blog (Anthropic)",
+      "title": "Claude Haiku 5.5 replaces Haiku 4.5 in the model selector",
+      "type": "official",
+      "published": "2026-10-29",
+      "accessed": "2026-12-08",
+      "quote": "Claude Haiku 4.5 is leaving the model selector for Free, Pro, and Max users today."
+    }
+  ],
+  "tags": [
+    "claude-haiku-5-5"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-12-08"
+  }
+}

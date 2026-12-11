@@ -1,0 +1,74 @@
+{
+  "id": "2025-10-02-perplexity-comet-free",
+  "kind": "announcement",
+  "engines": [
+    "perplexity"
+  ],
+  "confirmation": "official",
+  "name": "Perplexity Comet free for everyone",
+  "summary": {
+    "en": "Perplexity made its Comet browser free to download worldwide, closed the waitlist and said the browser would stay free; advanced features remained tied to paid plans.",
+    "de": "Perplexity stellte den Comet-Browser weltweit kostenlos zum Download bereit, schloss die Warteliste und erklärte, der Browser bleibe dauerhaft kostenlos; erweiterte Funktionen blieben an Bezahlpläne gebunden."
+  },
+  "update_types": [
+    "product_launch",
+    "market_launch"
+  ],
+  "start": "2025-10-02",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "ai_browser"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 1,
+    "confidence": "low",
+    "basis": "editorial",
+    "notes": {
+      "en": "Broadened the potential user base of an AI browser with Perplexity as default search; no published traffic effect.",
+      "de": "Erweiterte die mögliche Nutzerbasis eines KI-Browsers mit Perplexity als Standardsuche; kein veröffentlichter Traffic-Effekt."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.engadget.com/ai/perplexitys-comet-ai-browser-is-now-free-for-everyone-170017509.html",
+      "publisher": "Engadget",
+      "title": "Perplexity's Comet AI browser is now free for everyone",
+      "type": "news",
+      "published": "2025-10-02",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://www.techrepublic.com/article/news-perplexity-comet-ai-browser-free/",
+      "publisher": "TechRepublic",
+      "title": "Perplexity's Comet AI Browser Is Now Free for Everyone",
+      "type": "news",
+      "published": "2025-10-06",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "related": [
+    "2025-07-09-perplexity-comet-launch"
+  ],
+  "tags": [
+    "comet",
+    "ai-browser"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

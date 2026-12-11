@@ -1,0 +1,60 @@
+{
+  "id": "2015-10-03-bing-ranking-update",
+  "kind": "observation",
+  "engines": [
+    "bing"
+  ],
+  "confirmation": "unconfirmed",
+  "name": "Bing ranking update (October 2015)",
+  "summary": {
+    "en": "Search Engine Roundtable saw Bing organic traffic rise by roughly 10–75% for many sites from the weekend of 3–4 October 2015, with a few sites dropping. Bing's Duane Forrester said he could neither confirm nor deny an update.",
+    "de": "Search Engine Roundtable sah ab dem Wochenende 3./4. Oktober 2015 bei vielen Websites rund 10–75 % mehr organischen Bing-Traffic, einige wenige verloren. Bings Duane Forrester konnte ein Update weder bestätigen noch dementieren."
+  },
+  "update_types": [
+    "core"
+  ],
+  "start": "2015-10-03",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 1,
+    "confidence": "low",
+    "basis": "ranking_volatility",
+    "notes": {
+      "en": "Analytics observations across several sites; no tracker or official confirmation.",
+      "de": "Analytics-Beobachtungen über mehrere Websites; keine Tracker-Daten oder offizielle Bestätigung."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.seroundtable.com/bing-search-update-october-21004.html",
+      "publisher": "Search Engine Roundtable",
+      "type": "news",
+      "published": "2015-10-08",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "tags": [
+    "bing-ranking"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

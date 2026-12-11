@@ -1,0 +1,95 @@
+{
+  "id": "2026-10-30-ai-training-preference-signal",
+  "kind": "announcement",
+  "engines": [
+    "gemini",
+    "chatgpt",
+    "claude"
+  ],
+  "confirmation": "official",
+  "name": "Shared AI training opt-out signal for robots.txt (IETF AIPREF)",
+  "summary": {
+    "en": "On October 30, 2026 Google, OpenAI and Anthropic each said they will honour a shared machine-readable robots.txt signal that lets sites opt out of AI training across providers, based on a draft from the IETF AI Preferences (AIPREF) working group. Anthropic began recognising it that day, OpenAI aims to implement it in the coming months, and Google plans support in 2027 and will treat it like a Google-Extended disallow. Existing controls such as GPTBot, ClaudeBot and Google-Extended rules keep working.",
+    "de": "Am 30. Oktober 2026 erklärten Google, OpenAI und Anthropic jeweils, ein gemeinsames maschinenlesbares Signal in der robots.txt zu beachten, mit dem Websites anbieterübergreifend dem KI-Training widersprechen können; Grundlage ist ein Entwurf der IETF-Arbeitsgruppe AI Preferences (AIPREF). Anthropic erkennt es seit diesem Tag an, OpenAI will es in den kommenden Monaten umsetzen, Google plant die Unterstützung für 2027 und will es wie ein Disallow für Google-Extended behandeln. Bestehende Steuerungen wie Regeln für GPTBot, ClaudeBot und Google-Extended gelten weiter."
+  },
+  "update_types": [
+    "crawler_bots"
+  ],
+  "start": "2026-10-30",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "announced",
+  "scope": {
+    "surfaces": [
+      "ai_answers"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 0,
+    "confidence": "medium",
+    "basis": "editorial",
+    "notes": {
+      "en": "Concerns the use of content for model training, not inclusion in search results or citations in answers. Once all three support it, one rule can replace separate opt-outs per provider.",
+      "de": "Betrifft die Nutzung von Inhalten für das Modelltraining, nicht die Aufnahme in Suchergebnisse oder Quellenangaben in Antworten. Sobald alle drei es unterstützen, kann eine Regel getrennte Opt-outs je Anbieter ersetzen."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://developers.google.com/search/blog/2026/10/ai-training-control",
+      "publisher": "Google Search Central Blog",
+      "title": "Supporting a shared AI training control for websites",
+      "type": "official",
+      "published": "2026-10-30",
+      "accessed": "2026-12-08",
+      "quote": "We aim to support this new control along with other AI providers in 2027"
+    },
+    {
+      "url": "https://openai.com/index/helping-websites-express-ai-training-preferences",
+      "publisher": "OpenAI",
+      "title": "Making it easier for websites to express AI training preferences",
+      "type": "official",
+      "published": "2026-10-30",
+      "accessed": "2026-12-08",
+      "quote": "We aim to implement the signal in the coming months"
+    },
+    {
+      "url": "https://support.claude.com/en/articles/8896518-does-anthropic-crawl-data-from-the-web-and-how-can-site-owners-block-the-crawler",
+      "publisher": "Claude Help Center (Anthropic)",
+      "title": "Does Anthropic crawl data from the web, and how can site owners block the crawler?",
+      "type": "official",
+      "published": "2026-11-04",
+      "accessed": "2026-12-08"
+    },
+    {
+      "url": "https://www.seroundtable.com/google-adopts-new-ai-training-control-42430.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Google Adopts New AI Training Control",
+      "type": "news",
+      "published": "2026-10-30",
+      "accessed": "2026-12-08"
+    }
+  ],
+  "related": [
+    "2026-10-30-bing-ai-training-grounding-preferences"
+  ],
+  "tags": [
+    "aipref",
+    "robots-txt",
+    "ai-training",
+    "google-extended"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-12-08"
+  },
+  "meta": {
+    "created": "2026-12-08",
+    "updated": "2026-12-08"
+  }
+}

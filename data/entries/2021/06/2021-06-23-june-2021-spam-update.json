@@ -1,0 +1,91 @@
+{
+  "id": "2021-06-23-june-2021-spam-update",
+  "kind": "official_update",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "official",
+  "name": "June 2021 spam update (part 1)",
+  "summary": {
+    "en": "First of two spam updates in June 2021, released and completed on 23 June. Google did not name the spam types targeted; it applied globally to web and image results.",
+    "de": "Erstes von zwei Spam Updates im Juni 2021, am 23. Juni gestartet und abgeschlossen. Google nannte keine konkreten Spam-Arten; es galt global für Web- und Bildergebnisse."
+  },
+  "update_types": [
+    "spam"
+  ],
+  "start": "2021-06-23",
+  "end": "2021-06-23",
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "status_updates": [
+    {
+      "time": "2023-03-22T13:22:00Z",
+      "status": "Informational",
+      "text": "Released the first part of the June 2021 spam update. The rollout was completed later that same day."
+    }
+  ],
+  "scope": {
+    "surfaces": [
+      "web_search",
+      "images"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 2,
+    "confidence": "low",
+    "basis": "ranking_volatility",
+    "notes": {
+      "en": "Trackers showed somewhat elevated fluctuations, but no massive impact was reported.",
+      "de": "Tracker zeigten leicht erhöhte Schwankungen, große Auswirkungen wurden aber nicht berichtet."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://status.search.google.com/incidents/ksdhue6JuzLVA7ECzhKs",
+      "publisher": "Google Search Status Dashboard",
+      "title": "June 2021 spam update",
+      "type": "official",
+      "published": "2021-06-23",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://twitter.com/searchliaison/status/1407745993966178306",
+      "publisher": "Google SearchLiaison (X)",
+      "title": "Spam update will conclude today",
+      "type": "official",
+      "published": "2021-06-23",
+      "accessed": "2026-10-08",
+      "quote": "This spam update will conclude today. A second one will follow next week."
+    },
+    {
+      "url": "https://www.seroundtable.com/google-search-spam-algorithm-update-june-23rd-31649.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Google Search Spam Algorithm Update June 23rd & 28th",
+      "type": "news",
+      "published": "2021-06-24",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "status_incident": {
+    "provider": "google_search_status",
+    "id": "ksdhue6JuzLVA7ECzhKs",
+    "url": "https://status.search.google.com/incidents/ksdhue6JuzLVA7ECzhKs"
+  },
+  "related": [
+    "2021-06-28-june-2021-spam-update-part-2"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

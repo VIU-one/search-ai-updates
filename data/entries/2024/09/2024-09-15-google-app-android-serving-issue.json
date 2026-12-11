@@ -1,0 +1,94 @@
+{
+  "id": "2024-09-15-google-app-android-serving-issue",
+  "kind": "official_incident",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "official",
+  "name": "Google app on Android serving issue (September 2024)",
+  "summary": {
+    "en": "The Google app on Android crashed for a large number of users when they tried to search; Google search in browsers and other apps kept working. The issue was mitigated within about an hour and fixed on September 15, 2024 (UTC).",
+    "de": "Die Google-App auf Android stürzte bei vielen Nutzern beim Suchen ab; die Suche im Browser und in anderen Apps funktionierte weiter. Das Problem war nach rund einer Stunde abgemildert und am 15. September 2024 (UTC) behoben."
+  },
+  "update_types": [
+    "serving"
+  ],
+  "start": "2024-09-15",
+  "start_time": "2024-09-15T05:22:00Z",
+  "end": "2024-09-15",
+  "end_time": "2024-09-15T08:09:00Z",
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "status_updates": [
+    {
+      "time": "2024-09-15T06:07:00Z",
+      "status": "Disruption",
+      "text": "There's an ongoing issue with serving in Google Search that's affecting a large number of users searching on the Google app on Android. We're working on identifying the root cause. Next update will be within 12 hours."
+    },
+    {
+      "time": "2024-09-15T07:00:00Z",
+      "status": "Disruption",
+      "text": "The issue with serving has been mitigated and our systems are becoming stable, but we're still working on a fix. Affected users still experiencing issues on the Google App on Android may try to clear the app cache and the app data through the Settings app. Next update will be within 12 hours."
+    },
+    {
+      "time": "2024-09-15T08:11:00Z",
+      "status": "Available",
+      "text": "We fixed the issue with serving. There will be no more updates."
+    }
+  ],
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 1,
+    "confidence": "medium",
+    "basis": "editorial",
+    "notes": {
+      "en": "Short app outage that reduced search usage for a few hours; no effect on rankings.",
+      "de": "Kurzer App-Ausfall, der die Suche einige Stunden einschränkte; kein Einfluss auf Rankings."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://status.search.google.com/incidents/8FqjYCvePmrsF9P5assw",
+      "publisher": "Google Search Status Dashboard",
+      "title": "Serving is experiencing an ongoing issue",
+      "type": "official",
+      "published": "2024-09-15",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://9to5google.com/2024/09/14/google-search-app-crashing-android/",
+      "publisher": "9to5Google",
+      "title": "Google app crashing on Android when searching",
+      "type": "news",
+      "published": "2024-09-14",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "status_incident": {
+    "provider": "google_search_status",
+    "id": "8FqjYCvePmrsF9P5assw",
+    "url": "https://status.search.google.com/incidents/8FqjYCvePmrsF9P5assw"
+  },
+  "tags": [
+    "android",
+    "outage"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "id": "2012-02-27-panda-3-3",
+  "kind": "official_update",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "official",
+  "name": "Panda update 3.3",
+  "aka": [
+    "Panda 3.3",
+    "Panda #11"
+  ],
+  "summary": {
+    "en": "Panda data refresh on 27 February 2012, announced in Google's list of 40 search changes for February. Google said the refresh made Panda more accurate and more sensitive to recent changes on the web.",
+    "de": "Panda-Daten-Refresh am 27. Februar 2012, angekündigt in Googles Liste von 40 Suchänderungen für Februar. Laut Google machte der Refresh Panda genauer und empfindlicher für jüngste Veränderungen im Web."
+  },
+  "update_types": [
+    "content_quality"
+  ],
+  "systems": [
+    "panda"
+  ],
+  "start": "2012-02-27",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "share_of_queries": null
+  },
+  "impact": {
+    "score": 1,
+    "confidence": "low",
+    "basis": "ranking_volatility",
+    "notes": {
+      "en": "Data refresh; no notable volatility reported beyond normal Panda movements.",
+      "de": "Daten-Refresh; über normale Panda-Bewegungen hinaus keine auffällige Volatilität berichtet."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://search.googleblog.com/2012/02/search-quality-highlights-40-changes.html",
+      "publisher": "Google Inside Search blog",
+      "title": "Search quality highlights: 40 changes for February",
+      "type": "official",
+      "published": "2012-02-27",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://searchengineland.com/google-confirms-panda-update-link-evaluation-local-search-rankings-113078",
+      "publisher": "Search Engine Land",
+      "title": "Google Confirms Panda 3.3 Update, Plus Changes To How It Evaluates Links, Local Search Rankings & Much More",
+      "type": "news",
+      "published": "2012-02-27",
+      "accessed": "2026-10-09"
+    }
+  ],
+  "related": [
+    "2012-02-01-venice"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-09"
+  }
+}

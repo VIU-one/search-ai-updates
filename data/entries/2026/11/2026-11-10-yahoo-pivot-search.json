@@ -1,0 +1,91 @@
+{
+  "id": "2026-11-10-yahoo-pivot-search",
+  "kind": "official_update",
+  "engines": [
+    "yahoo"
+  ],
+  "confirmation": "official",
+  "name": "Yahoo Pivot Search; Yahoo Scout leaves beta",
+  "summary": {
+    "en": "On November 10, 2026 Yahoo launched Pivot Search, a rebuilt Yahoo Search that combines traditional results with Yahoo Scout AI answers and lets users switch between the two. It is available on desktop and mobile web in the US, UK, Europe and Switzerland. Yahoo Scout left beta after more than 3 billion answers; its new app is US-only. On November 13 Yahoo Scout became the first commercial licensee of the Internet Licensing Collective, through which it will pay publishers for content used in AI answers.",
+    "de": "Am 10. November 2026 startete Yahoo „Pivot Search“, eine neu gebaute Yahoo-Suche, die klassische Ergebnisse mit KI-Antworten von Yahoo Scout verbindet und den Wechsel zwischen beiden erlaubt. Sie ist auf Desktop und im mobilen Web in den USA, dem Vereinigten Königreich, Europa und der Schweiz verfügbar. Yahoo Scout verließ nach mehr als 3 Milliarden Antworten die Beta; die neue App gibt es nur in den USA. Am 13. November wurde Yahoo Scout erster kommerzieller Lizenznehmer des Internet Licensing Collective, über das Publisher für in KI-Antworten genutzte Inhalte bezahlt werden."
+  },
+  "update_types": [
+    "ai_search",
+    "product_launch",
+    "market_launch"
+  ],
+  "start": "2026-11-10",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "web_search",
+      "ai_answers"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": [
+      "US",
+      "GB",
+      "EU",
+      "CH"
+    ]
+  },
+  "impact": {
+    "score": 1,
+    "confidence": "low",
+    "basis": "editorial",
+    "notes": {
+      "en": "AI answers become part of regular Yahoo Search, in Europe as well; Yahoo's share of searches in Germany is small.",
+      "de": "KI-Antworten werden Teil der regulären Yahoo-Suche, auch in Europa; Yahoos Suchanteil in Deutschland ist gering."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.yahooinc.com/press/after-delivering-more-than-3-billion-answers-yahoo-scout-exits-beta-to-underpin-all-of-yahoo-search",
+      "publisher": "Yahoo Inc.",
+      "title": "After Delivering More Than 3 Billion Answers, Yahoo Scout Exits Beta to Underpin All of Yahoo Search",
+      "type": "official",
+      "published": "2026-11-10",
+      "accessed": "2026-12-08",
+      "quote": "Introduces Pivot Search, a rebuilt Yahoo Search that adapts to each query"
+    },
+    {
+      "url": "https://www.seroundtable.com/yahoo-pivot-search-yahoo-scout-42501.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Yahoo Search Launches Pivot Search, Yahoo Scout App & More",
+      "type": "news",
+      "published": "2026-11-10",
+      "accessed": "2026-12-08"
+    },
+    {
+      "url": "https://www.seroundtable.com/ilc-yahoo-42528.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Yahoo Scout To Pay Publishers Through The ILC For Using Content In AI Answers",
+      "type": "news",
+      "published": "2026-11-13",
+      "accessed": "2026-12-08"
+    }
+  ],
+  "related": [
+    "2026-01-27-yahoo-scout-launch"
+  ],
+  "tags": [
+    "ai-answers",
+    "yahoo-scout",
+    "content-licensing"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-12-08"
+  },
+  "meta": {
+    "created": "2026-12-08",
+    "updated": "2026-12-08"
+  }
+}

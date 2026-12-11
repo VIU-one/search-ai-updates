@@ -1,0 +1,104 @@
+{
+  "id": "2022-12-14-december-2022-link-spam-update",
+  "kind": "official_update",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "official",
+  "name": "December 2022 link spam update",
+  "summary": {
+    "en": "Link spam update released December 14, 2022 (completed January 12, 2023) that used SpamBrain for the first time to detect sites buying links and sites passing outgoing links. Unnatural links were neutralised, so rankings relying on them could drop; it affected all languages.",
+    "de": "Link Spam Update ab 14. Dezember 2022 (abgeschlossen am 12. Januar 2023), das erstmals SpamBrain nutzte, um Linkkäufer und Linkverkäufer zu erkennen. Unnatürliche Links wurden entwertet, darauf gestützte Rankings konnten sinken; betroffen waren alle Sprachen."
+  },
+  "update_types": [
+    "link_spam",
+    "spam"
+  ],
+  "systems": [
+    "spambrain"
+  ],
+  "start": "2022-12-14",
+  "end": "2023-01-12",
+  "start_time": "2022-12-14T08:00:00Z",
+  "end_time": "2023-01-12T08:00:00Z",
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global",
+    "share_of_queries": null
+  },
+  "impact": {
+    "score": 2,
+    "confidence": "low",
+    "basis": "ranking_volatility",
+    "affected_verticals": [
+      "all"
+    ],
+    "notes": {
+      "en": "Rollout took about a month over the holidays and overlapped with the helpful content update, so trackers could not cleanly isolate its impact; sites relying on paid links reported losses.",
+      "de": "Der Rollout dauerte über die Feiertage rund einen Monat und überlagerte sich mit dem Helpful Content Update, daher ließ sich die Wirkung kaum isolieren; Websites mit gekauften Links meldeten Verluste."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://status.search.google.com/incidents/CxXUEK28vCKqkNocPhKR",
+      "publisher": "Google Search Status Dashboard",
+      "title": "December 2022 link spam update",
+      "type": "official",
+      "published": "2022-12-14",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://developers.google.com/search/blog/2022/12/december-22-link-spam-update",
+      "publisher": "Google Search Central Blog",
+      "title": "December 2022 link spam update releasing for Google Search",
+      "type": "official",
+      "published": "2022-12-14",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://searchengineland.com/ranking-data-during-the-december-2022-google-helpful-content-update-and-link-spam-update-390620",
+      "publisher": "Search Engine Land",
+      "title": "Ranking data during the December 2022 Google helpful content update and link spam update",
+      "type": "news",
+      "published": "2022-12-20",
+      "accessed": "2026-10-09"
+    }
+  ],
+  "status_incident": {
+    "provider": "google_search_status",
+    "id": "CxXUEK28vCKqkNocPhKR",
+    "url": "https://status.search.google.com/incidents/CxXUEK28vCKqkNocPhKR"
+  },
+  "status_updates": [
+    {
+      "time": "2023-03-22T13:50:00Z",
+      "status": "Informational",
+      "text": "Released <https://developers.google.com/search/blog/2022/12/december-22-link-spam-update> the December 2022 link spam update <https://developers.google.com/search/updates/spam-updates>. This update is global and affects all languages."
+    },
+    {
+      "time": "2023-03-22T13:51:00Z",
+      "status": "Informational",
+      "text": "The rollout was complete as of January 12, 2023"
+    }
+  ],
+  "related": [
+    "2022-12-05-december-2022-helpful-content-update"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-09"
+  }
+}

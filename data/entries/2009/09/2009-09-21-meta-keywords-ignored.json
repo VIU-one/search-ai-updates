@@ -1,0 +1,60 @@
+{
+  "id": "2009-09-21-meta-keywords-ignored",
+  "kind": "announcement",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "official",
+  "name": "Google does not use the keywords meta tag",
+  "aka": [
+    "Meta keywords"
+  ],
+  "summary": {
+    "en": "Google stated officially that its web search ranking ignores the keywords meta tag, because it had been heavily abused. The description meta tag could still be used for snippets.",
+    "de": "Google stellte offiziell klar, dass das Keywords-Meta-Tag wegen massiven Missbrauchs nicht ins Ranking der Websuche einfließt. Das Description-Meta-Tag kann weiterhin für Snippets genutzt werden."
+  },
+  "update_types": [
+    "other"
+  ],
+  "start": "2009-09-21",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "share_of_queries": null
+  },
+  "impact": {
+    "score": 0,
+    "confidence": "low",
+    "basis": "editorial",
+    "notes": {
+      "en": "Clarification of existing behaviour; no ranking change.",
+      "de": "Klarstellung bestehenden Verhaltens; keine Ranking-Änderung."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://developers.google.com/search/blog/2009/09/google-does-not-use-keywords-meta-tag",
+      "publisher": "Google Search Central Blog (Webmaster Central)",
+      "title": "Google does not use the keywords meta tag in web ranking",
+      "type": "official",
+      "published": "2009-09-21",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "id": "2018-03-01-march-2018-core-update",
+  "kind": "official_update",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "confirmed_later",
+  "name": "March 2018 core update",
+  "summary": {
+    "en": "On 12 March 2018 Google's SearchLiaison account confirmed a broad core algorithm update released the previous week. Google said drops did not mean a page had problems; rather, previously under-rewarded pages were gaining, and there was no specific fix other than improving content.",
+    "de": "Am 12. März 2018 bestätigte Googles SearchLiaison-Account ein in der Vorwoche ausgerolltes Broad Core Update. Google betonte, dass Verluste nicht auf Probleme einer Seite hindeuten, sondern bisher unterbewertete Seiten zulegen; einen gezielten Fix gebe es außer besserem Content nicht."
+  },
+  "update_types": [
+    "core"
+  ],
+  "start": "2018-03-01",
+  "end": null,
+  "date_precision": "month",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 3,
+    "confidence": "low",
+    "basis": "ranking_volatility",
+    "notes": {
+      "en": "First core update Google confirmed via SearchLiaison; the community noticed shifts in the first half of March. Exact start day is not documented by Google.",
+      "de": "Erstes über SearchLiaison bestätigtes Core Update; die Community bemerkte Verschiebungen in der ersten Märzhälfte. Den genauen Starttag nannte Google nicht."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://twitter.com/searchliaison/status/973241540486164480",
+      "publisher": "Google SearchLiaison (X)",
+      "title": "Google SearchLiaison confirms broad core algorithm update",
+      "type": "official",
+      "published": "2018-03-12",
+      "accessed": "2026-10-08",
+      "quote": "Last week, we released a broad core algorithm update. We do these routinely several times per year."
+    },
+    {
+      "url": "https://www.seroundtable.com/google-confirms-core-update-25390.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Google Confirms Weekend Algorithm Ranking Shift As \"Core Update\"",
+      "type": "news",
+      "published": "2018-03-13",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://searchengineland.com/google-confirms-core-search-ranking-algorithm-update-293961",
+      "publisher": "Search Engine Land",
+      "title": "Google confirms core search ranking algorithm update",
+      "type": "news",
+      "published": "2018-03-12",
+      "accessed": "2026-10-09"
+    }
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-09"
+  }
+}

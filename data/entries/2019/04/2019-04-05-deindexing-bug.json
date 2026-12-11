@@ -1,0 +1,81 @@
+{
+  "id": "2019-04-05-deindexing-bug",
+  "kind": "official_incident",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "official",
+  "name": "Indexing issue: pages dropped from the index (April 2019)",
+  "summary": {
+    "en": "A faulty deployment to Google's search index caused a share of documents to drop out of the index from 5 April 2019. Google rolled back to a stable index but needed until 11 April to restore it across all data centers; Search Console reports were frozen during this period.",
+    "de": "Ein fehlerhaftes Deployment des Google-Suchindex führte ab dem 5. April 2019 dazu, dass ein Teil der Dokumente aus dem Index fiel. Google stellte einen stabilen Index wieder her, brauchte dafür aber bis zum 11. April in allen Rechenzentren; die Search-Console-Berichte waren in dieser Zeit eingefroren."
+  },
+  "update_types": [
+    "indexing"
+  ],
+  "start": "2019-04-05",
+  "end": "2019-04-11",
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 2,
+    "confidence": "medium",
+    "basis": "ranking_volatility",
+    "notes": {
+      "en": "Affected pages, including some home pages, vanished from results for several days; trackers reacted, but only part of the index was hit.",
+      "de": "Betroffene Seiten, darunter Startseiten, verschwanden für mehrere Tage aus den Ergebnissen; Tracker schlugen aus, betroffen war aber nur ein Teil des Index."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://developers.google.com/search/blog/2019/08/when-indexing-goes-wrong-how-google",
+      "publisher": "Google Search Central Blog",
+      "title": "When indexing goes wrong: how Google Search recovered from indexing issues and lessons learned since",
+      "type": "official",
+      "published": "2019-08-08",
+      "accessed": "2026-10-08",
+      "quote": "a small number of documents ended up being dropped from the index accidentally"
+    },
+    {
+      "url": "https://www.seroundtable.com/google-index-bug-almost-resolved-27387.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Google's Index Bug With Pages Being De-Indexed Is Almost Fixed",
+      "type": "news",
+      "published": "2019-04-09",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://www.seroundtable.com/google-fixed-google-de-indexing-bug-27397.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Google: We Fully Fixed The Google De-Indexing Bug",
+      "type": "news",
+      "published": "2019-04-11",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "related": [
+    "2019-04-09-data-outage"
+  ],
+  "tags": [
+    "indexing-bug"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

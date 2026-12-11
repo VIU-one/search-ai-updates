@@ -1,0 +1,68 @@
+{
+  "id": "2026-09-03-ai-mode-missing-citations",
+  "kind": "official_incident",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "official",
+  "name": "AI Mode with Gemini 3.8 Flash showed few or no source links",
+  "summary": {
+    "en": "Right after Gemini 3.8 Flash became selectable in AI Mode, testers found that its answers, especially for broad research queries, often contained no links or citations. Google's Robby Stein said on 4 September 2026 that this was not working as intended and a fix would follow; links reappeared the next day. Only the subscriber-selectable model was affected, not the default AI Mode answer.",
+    "de": "Kurz nachdem Gemini 3.8 Flash in AI Mode auswählbar wurde, stellten Tester fest, dass dessen Antworten, vor allem bei breiten Rechercheanfragen, oft keine Links oder Quellenangaben enthielten. Googles Robby Stein erklärte am 4. September 2026, dies funktioniere nicht wie vorgesehen und ein Fix werde folgen; am nächsten Tag tauchten wieder Links auf. Betroffen war nur das von Abonnenten wählbare Modell, nicht die Standard-Antwort in AI Mode."
+  },
+  "update_types": [
+    "citation_behavior",
+    "serving"
+  ],
+  "start": "2026-09-03",
+  "end": "2026-09-04",
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "ai_mode"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 1,
+    "confidence": "medium",
+    "basis": "editorial",
+    "notes": {
+      "en": "Short-lived bug in an opt-in model; noteworthy because it removed referral links entirely for those answers.",
+      "de": "Kurzlebiger Fehler in einem optionalen Modell; bemerkenswert, weil er Verweis-Links in diesen Antworten komplett entfernte."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.seroundtable.com/google-ai-mode-gemini-38-no-links-42011.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Google AI Mode Gemini 3.8 Flash Not Link / Citation Friendly?",
+      "type": "operator_rep",
+      "published": "2026-09-03",
+      "accessed": "2026-10-08",
+      "quote": "\"This isn't working as intended, and we'll roll out a fix soon.\" (Robby Stein, Google)"
+    }
+  ],
+  "related": [
+    "2026-08-14-gemini-3-7-flash-ai-mode"
+  ],
+  "tags": [
+    "ai-mode",
+    "citations",
+    "bug"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

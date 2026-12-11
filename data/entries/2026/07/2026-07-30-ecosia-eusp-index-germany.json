@@ -1,0 +1,73 @@
+{
+  "id": "2026-07-30-ecosia-eusp-index-germany",
+  "kind": "official_update",
+  "engines": [
+    "ecosia"
+  ],
+  "confirmation": "official",
+  "name": "Ecosia starts serving results from EUSP index in Germany",
+  "summary": {
+    "en": "Ecosia began delivering search results from the EUSP index, built with Qwant, to users in Germany, its largest market. It plans to ramp up so that the majority of German queries are answered from the index by the end of 2026; in France, the majority of Ecosia traffic is now served by EUSP according to the company.",
+    "de": "Ecosia begann, Nutzern in Deutschland, seinem größten Markt, Suchergebnisse aus dem gemeinsam mit Qwant aufgebauten EUSP-Index auszuliefern. Bis Ende 2026 soll die Mehrheit der deutschen Anfragen aus dem Index beantwortet werden; in Frankreich wird laut Ecosia inzwischen der Großteil des Traffics über EUSP bedient."
+  },
+  "update_types": [
+    "retrieval_source",
+    "infrastructure"
+  ],
+  "start": "2026-07-30",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "rolling_out",
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": [
+      "de"
+    ],
+    "regions": [
+      "DE"
+    ]
+  },
+  "impact": {
+    "score": 1,
+    "confidence": "low",
+    "basis": "editorial",
+    "notes": {
+      "en": "Rankings for German Ecosia users increasingly come from a new European index instead of Bing/Google; no public tracker data yet.",
+      "de": "Rankings für deutsche Ecosia-Nutzer stammen zunehmend aus einem neuen europäischen Index statt von Bing/Google; noch keine öffentlichen Trackerdaten."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://blog.ecosia.org/eusp-germany-rollout/",
+      "publisher": "Ecosia Blog",
+      "title": "EUSP search results are now live in Germany",
+      "type": "official",
+      "published": "2026-07-30",
+      "accessed": "2026-10-08",
+      "quote": "We'll continue to ramp up in Germany, and answer the majority of German queries by the end of the year."
+    }
+  ],
+  "related": [
+    "2025-08-07-ecosia-eusp-index-france",
+    "2024-11-12-ecosia-qwant-eusp-joint-venture"
+  ],
+  "tags": [
+    "eusp",
+    "staan",
+    "powered-by"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

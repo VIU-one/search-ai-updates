@@ -1,0 +1,82 @@
+{
+  "id": "2012-10-04-search-quality-65-changes",
+  "kind": "official_update",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "official",
+  "name": "Search quality highlights: 65 changes for August and September 2012",
+  "aka": [
+    "65-pack"
+  ],
+  "summary": {
+    "en": "Google's list of 65 changes for August and September 2012 covered several page-quality launches, a Panda data refresh, a more granular freshness function, changes to synonyms and snippet titles, stricter SafeSearch and the Knowledge Graph's expansion to other English-speaking locales. It did not mention the EMD update or Panda 20.",
+    "de": "Googles Liste von 65 Änderungen für August und September 2012 umfasste mehrere Launches zur Seitenqualität, einen Panda-Daten-Refresh, eine feinere Aktualitätsfunktion, Änderungen bei Synonymen und Snippet-Titeln, strengere SafeSearch sowie die Ausweitung des Knowledge Graph auf weitere englischsprachige Länder. Das EMD-Update und Panda 20 erwähnte sie nicht."
+  },
+  "update_types": [
+    "content_quality",
+    "serp_features",
+    "query_understanding"
+  ],
+  "start": "2012-10-04",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "share_of_queries": null
+  },
+  "impact": {
+    "score": 1,
+    "confidence": "low",
+    "basis": "editorial",
+    "notes": {
+      "en": "Retrospective list; volatility of that period is covered by the Panda and EMD entries.",
+      "de": "Rückblickende Liste; die Volatilität dieser Zeit ist in den Panda- und EMD-Einträgen erfasst."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://search.googleblog.com/2012/10/search-quality-highlights-65-changes.html",
+      "publisher": "Google Inside Search blog",
+      "title": "Search quality highlights: 65 changes for August and September",
+      "type": "official",
+      "published": "2012-10-04",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://searchengineland.com/googles-august-september-updates-panda-knowledge-graph-page-quality-safesearch-135397",
+      "publisher": "Search Engine Land",
+      "title": "Google's August & September Updates: Panda, Knowledge Graph, Page Quality & SafeSearch",
+      "type": "news",
+      "published": "2012-10-04",
+      "accessed": "2026-10-09"
+    },
+    {
+      "url": "https://www.seroundtable.com/google-quality-update-september-15793.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Google Search Quality Update For August & September Is Missing Something",
+      "type": "news",
+      "published": null,
+      "accessed": "2026-10-08"
+    }
+  ],
+  "related": [
+    "2012-09-28-emd-update",
+    "2012-09-27-panda-20"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-09"
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "id": "2018-05-13-shorter-snippets",
+  "kind": "official_update",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "official",
+  "name": "Search result snippets shortened again",
+  "summary": {
+    "en": "About five months after lengthening them, Google shortened search result snippets again to roughly 150–160 characters on desktop. Danny Sullivan confirmed that snippets were shorter on average, though slightly longer than before December 2017, and said there was no fixed length.",
+    "de": "Rund fünf Monate nach der Verlängerung kürzte Google die Snippets in den Suchergebnissen wieder auf etwa 150–160 Zeichen auf dem Desktop. Danny Sullivan bestätigte, dass Snippets im Schnitt kürzer, aber etwas länger als vor Dezember 2017 seien, und betonte, es gebe keine feste Länge."
+  },
+  "update_types": [
+    "serp_features"
+  ],
+  "start": "2018-05-13",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 1,
+    "confidence": "medium",
+    "basis": "editorial",
+    "notes": {
+      "en": "A visible snippet change without ranking effect; sites that had expanded meta descriptions saw them truncated.",
+      "de": "Eine sichtbare Snippet-Änderung ohne Ranking-Wirkung; Sites mit verlängerten Meta-Descriptions sahen diese wieder abgeschnitten."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://searchengineland.com/google-confirms-it-shortened-search-results-snippets-after-expanding-them-last-december-298196",
+      "publisher": "Google (statement to Search Engine Land)",
+      "title": "Google confirms it shortened search results snippets after expanding them last December",
+      "type": "operator_rep",
+      "published": "2018-05-14",
+      "accessed": "2026-10-09"
+    },
+    {
+      "url": "https://www.seroundtable.com/google-shortens-search-snippets-25729.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Google Cuts Down Search Snippets To 160 Characters",
+      "type": "news",
+      "published": "2018-05-14",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "related": [
+    "2017-11-30-longer-snippets"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-09"
+  }
+}

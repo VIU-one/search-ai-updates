@@ -1,0 +1,62 @@
+{
+  "id": "2025-01-23-mobile-breadcrumbs-removed",
+  "kind": "announcement",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "official",
+  "name": "Breadcrumbs removed from the visible URL on mobile results",
+  "summary": {
+    "en": "Google announced that mobile search results would show only the domain in the visible URL line instead of the domain plus breadcrumb path, because breadcrumbs were often cut off on small screens. Desktop results kept breadcrumbs, and breadcrumb structured data and its Search Console report remained supported.",
+    "de": "Google kündigte an, dass mobile Suchergebnisse in der URL-Zeile nur noch die Domain statt Domain plus Breadcrumb-Pfad zeigen, da Breadcrumbs auf kleinen Bildschirmen oft abgeschnitten wurden. Auf dem Desktop bleiben Breadcrumbs erhalten, Breadcrumb-Structured-Data und der zugehörige Search-Console-Bericht werden weiter unterstützt."
+  },
+  "update_types": [
+    "serp_features"
+  ],
+  "start": "2025-01-23",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 0,
+    "confidence": "high",
+    "basis": "editorial",
+    "notes": {
+      "en": "Cosmetic snippet change on mobile; no ranking effect.",
+      "de": "Kosmetische Snippet-Änderung auf Mobilgeräten; kein Ranking-Effekt."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://developers.google.com/search/blog/2025/01/simplifying-breadcrumbs",
+      "publisher": "Google Search Central Blog",
+      "title": "Simplifying the visible URL element on mobile search results",
+      "type": "official",
+      "published": "2025-01-23",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "tags": [
+    "breadcrumbs",
+    "mobile"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

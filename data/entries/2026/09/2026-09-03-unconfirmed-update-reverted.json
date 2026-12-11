@@ -1,0 +1,74 @@
+{
+  "id": "2026-09-03-unconfirmed-update-reverted",
+  "kind": "unconfirmed_update",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "unconfirmed",
+  "name": "Unconfirmed ranking update with reversal (September 2026)",
+  "summary": {
+    "en": "An unconfirmed update hit around 3–4 September 2026, with several large sites seeing changes in Search and partly Discover; some of these movements reversed on 13 September. Volatility rose again on 15 September, about a week before the September 2026 spam update. Google did not comment.",
+    "de": "Um den 3./4. September 2026 wirkte ein unbestätigtes Update, bei dem mehrere große Websites Veränderungen in der Suche und teils in Discover sahen; ein Teil davon drehte sich am 13. September wieder zurück. Am 15. September stieg die Volatilität erneut, etwa eine Woche vor dem September 2026 Spam Update. Google äußerte sich nicht."
+  },
+  "update_types": [
+    "other"
+  ],
+  "start": "2026-09-03",
+  "end": "2026-09-15",
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "web_search",
+      "discover"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 2,
+    "confidence": "low",
+    "basis": "ranking_volatility",
+    "notes": {
+      "en": "An aggregate volatility chart showed 4 September above surrounding days; the reversal is based on individual site reports.",
+      "de": "Ein aggregiertes Volatilitätsdiagramm zeigte den 4. September über den umliegenden Tagen; die Rückdrehung beruht auf Berichten einzelner Websites."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.seroundtable.com/google-search-ranking-update-94-42079.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Google Search Update September 4th That Reverted September 13th?",
+      "type": "news",
+      "published": "2026-09-14",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://www.seroundtable.com/google-update-42091.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Google Search Ranking Volatility Heats Up This Morning - September 15th",
+      "type": "news",
+      "published": "2026-09-15",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "related": [
+    "2026-09-24-september-2026-spam-update"
+  ],
+  "tags": [
+    "reversals",
+    "seroundtable"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

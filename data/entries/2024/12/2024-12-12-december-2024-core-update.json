@@ -1,0 +1,109 @@
+{
+  "id": "2024-12-12-december-2024-core-update",
+  "kind": "official_update",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "official",
+  "name": "December 2024 core update",
+  "summary": {
+    "en": "A core update released only a week after the November 2024 core update finished; it completed in six days. It was followed directly by the December 2024 spam update.",
+    "de": "Ein Core Update, das nur eine Woche nach Abschluss des November 2024 Core Updates startete und nach sechs Tagen abgeschlossen war. Direkt im Anschluss folgte das December 2024 Spam Update."
+  },
+  "update_types": [
+    "core"
+  ],
+  "start": "2024-12-12",
+  "start_time": "2024-12-12T15:30:00Z",
+  "end": "2024-12-18",
+  "end_time": "2024-12-18T19:00:00Z",
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "status_updates": [
+    {
+      "time": "2024-12-12T15:46:00Z",
+      "status": "Informational",
+      "text": "Released the December 2024 core update <https://developers.google.com/search/updates/core-updates>. The rollout may take up to 2 weeks to complete."
+    },
+    {
+      "time": "2024-12-18T19:00:00Z",
+      "status": "Available",
+      "text": "The rollout was complete as of December 18, 2024."
+    }
+  ],
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 3,
+    "confidence": "high",
+    "basis": "ranking_volatility",
+    "affected_verticals": [
+      "health",
+      "real_estate"
+    ],
+    "notes": {
+      "en": "Short but strong: Semrush Sensor peaked at 8.5 versus 5.8 in November, with health and real estate most volatile; data providers rated it below August and March 2024.",
+      "de": "Kurz, aber kräftig: Der Semrush Sensor erreichte 8,5 gegenüber 5,8 im November, am volatilsten waren Gesundheit und Immobilien; Datenanbieter sahen es unter August und März 2024."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://status.search.google.com/incidents/V9nDKuo6nWKh2ThBALgA",
+      "publisher": "Google Search Status Dashboard",
+      "title": "December 2024 core update",
+      "type": "official",
+      "published": "2024-12-12",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://developers.google.com/search/updates/core-updates",
+      "publisher": "Google Search Central",
+      "title": "Google Search core updates",
+      "type": "official",
+      "published": null,
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://www.semrush.com/blog/december-google-core-update/",
+      "publisher": "Semrush",
+      "title": "December 2024 Google Core Update",
+      "type": "tool",
+      "published": "2024-12-30",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://www.seroundtable.com/google-december-2024-core-update-volatility-38581.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Google December 2024 Core Update Landed & It's Big",
+      "type": "news",
+      "published": "2024-12-15",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "status_incident": {
+    "provider": "google_search_status",
+    "id": "V9nDKuo6nWKh2ThBALgA",
+    "url": "https://status.search.google.com/incidents/V9nDKuo6nWKh2ThBALgA"
+  },
+  "related": [
+    "2024-11-11-november-2024-core-update",
+    "2024-12-19-december-2024-spam-update"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

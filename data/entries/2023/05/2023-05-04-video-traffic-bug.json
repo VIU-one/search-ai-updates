@@ -1,0 +1,66 @@
+{
+  "id": "2023-05-04-video-traffic-bug",
+  "kind": "reporting_issue",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "official",
+  "name": "Search Console: video traffic drop from Search bug",
+  "summary": {
+    "en": "A bug in Google Search reduced video traffic from May 4 to 17, 2023. Google listed it as a known data anomaly after resolving it.",
+    "de": "Ein Fehler in der Google-Suche verringerte vom 4. bis 17. Mai 2023 den Video-Traffic. Google führte dies nach der Behebung als bekannte Datenanomalie auf."
+  },
+  "update_types": [
+    "search_console"
+  ],
+  "start": "2023-05-04",
+  "end": "2023-05-17",
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "search_console",
+      "web_search",
+      "video"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 1,
+    "confidence": "medium",
+    "basis": "reporting_only",
+    "notes": {
+      "en": "Unlike a pure logging error, this was a real search bug that lowered video traffic; listed on Google's data anomalies page. Mainly sites with video results were affected.",
+      "de": "Anders als ein reiner Logging-Fehler war dies ein echter Fehler in der Suche, der den Video-Traffic senkte; aufgeführt auf Googles Seite zu Datenanomalien. Betroffen waren vor allem Websites mit Videoergebnissen."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://support.google.com/webmasters/answer/6211453?hl=en",
+      "publisher": "Google Search Console Help",
+      "title": "Data anomalies in Search Console",
+      "type": "official",
+      "published": null,
+      "accessed": "2026-10-08",
+      "archive_url": "https://web.archive.org/web/20240602010539/https://support.google.com/webmasters/answer/6211453?hl=en"
+    }
+  ],
+  "tags": [
+    "performance-report",
+    "video",
+    "data-anomaly"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

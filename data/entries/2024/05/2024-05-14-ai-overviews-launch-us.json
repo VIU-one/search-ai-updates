@@ -1,0 +1,71 @@
+{
+  "id": "2024-05-14-ai-overviews-launch-us",
+  "kind": "announcement",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "official",
+  "name": "AI Overviews launched in the US",
+  "summary": {
+    "en": "At Google I/O 2024 Google launched AI Overviews, the successor to SGE, for all users in the US, with more countries to follow. AI-generated summaries with links began appearing above organic results for many queries.",
+    "de": "Auf der Google I/O 2024 startete Google die AI Overviews, den Nachfolger von SGE, für alle Nutzer in den USA; weitere Länder sollten folgen. KI-generierte Zusammenfassungen mit Links erscheinen seitdem bei vielen Suchanfragen oberhalb der organischen Ergebnisse."
+  },
+  "update_types": [
+    "ai_search",
+    "serp_features"
+  ],
+  "start": "2024-05-14",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "web_search",
+      "ai_overviews"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": [
+      "en"
+    ],
+    "regions": [
+      "US"
+    ]
+  },
+  "impact": {
+    "score": null,
+    "confidence": "high",
+    "basis": "editorial",
+    "notes": {
+      "en": "Major SERP change affecting click-through rates rather than rankings; no single volatility spike attributed to it.",
+      "de": "Große SERP-Änderung mit Auswirkung auf Klickraten statt auf Rankings; keine einzelne Volatilitätsspitze zuzuordnen."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://blog.google/products/search/generative-ai-google-search-may-2024/",
+      "publisher": "The Keyword (Google blog)",
+      "title": "Google I/O 2024: New generative AI experiences in Search",
+      "type": "official",
+      "published": "2024-05-14",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "related": [
+    "2023-05-10-search-generative-experience-launch"
+  ],
+  "tags": [
+    "ai-overviews",
+    "generative-ai"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

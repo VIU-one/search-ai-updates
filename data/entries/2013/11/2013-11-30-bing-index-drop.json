@@ -1,0 +1,61 @@
+{
+  "id": "2013-11-30-bing-index-drop",
+  "kind": "observation",
+  "engines": [
+    "bing"
+  ],
+  "confirmation": "unconfirmed",
+  "name": "Bing index drop reports (December 2013)",
+  "summary": {
+    "en": "Over the US Thanksgiving weekend 2013, webmasters on WebmasterWorld and HighRankings reported that Bing's index seemed to shrink sharply for signed-out searches. It stayed unclear whether this was an update or a bug; Microsoft did not comment.",
+    "de": "Am Thanksgiving-Wochenende 2013 berichteten Webmaster auf WebmasterWorld und HighRankings, dass Bings Index für abgemeldete Suchen stark geschrumpft schien. Ob Update oder Fehler, blieb offen; Microsoft äußerte sich nicht."
+  },
+  "update_types": [
+    "core",
+    "indexing"
+  ],
+  "start": "2013-11-30",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 1,
+    "confidence": "low",
+    "basis": "ranking_volatility",
+    "notes": {
+      "en": "Only a few forum reports; impact on Bing traffic unclear.",
+      "de": "Nur wenige Forenberichte; Auswirkung auf Bing-Traffic unklar."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.seroundtable.com/bing-update-17757.html",
+      "publisher": "Search Engine Roundtable",
+      "type": "news",
+      "published": "2013-12-03",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "tags": [
+    "bing-ranking"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

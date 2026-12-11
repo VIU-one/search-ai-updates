@@ -1,0 +1,80 @@
+{
+  "id": "2024-10-10-unconfirmed-volatility",
+  "kind": "unconfirmed_update",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "unconfirmed",
+  "name": "Unconfirmed ranking volatility (October 2024)",
+  "summary": {
+    "en": "Volatility continued through October 2024 with renewed waves around 10, 15, 19–20 and 23–27 October. Trackers stayed at a high baseline rather than showing one dominant peak; Google did not confirm an update.",
+    "de": "Die Volatilität setzte sich im Oktober 2024 fort, mit neuen Wellen um den 10., 15., 19./20. und 23.–27. Oktober. Die Tracker blieben auf hohem Grundniveau statt eines einzelnen Höhepunkts; Google bestätigte kein Update."
+  },
+  "update_types": [
+    "other"
+  ],
+  "start": "2024-10-10",
+  "end": "2024-10-27",
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 2,
+    "confidence": "medium",
+    "basis": "ranking_volatility",
+    "notes": {
+      "en": "Repeated moderate waves at a high baseline across trackers; no single large spike.",
+      "de": "Wiederholte mittlere Wellen auf hohem Grundniveau über mehrere Tracker; kein einzelner großer Ausschlag."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.seroundtable.com/google-search-ranking-volatility-38228.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Google Search Ranking Volatility Rumbling Again October 10th",
+      "type": "news",
+      "published": "2024-10-11",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://www.seroundtable.com/google-search-ranking-volatility-again-heats-up-38256.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Google Search Ranking Volatility Again Heats Up (October 15th)",
+      "type": "news",
+      "published": "2024-10-16",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://www.seroundtable.com/google-search-ranking-volatility-38306.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Google Search Ranking Volatility Again On October 26th & 27th & 23rd & 24th",
+      "type": "news",
+      "published": "2024-10-27",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "related": [
+    "2024-09-06-post-core-volatility"
+  ],
+  "tags": [
+    "seroundtable"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

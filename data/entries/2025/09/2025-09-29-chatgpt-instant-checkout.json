@@ -1,0 +1,84 @@
+{
+  "id": "2025-09-29-chatgpt-instant-checkout",
+  "kind": "official_update",
+  "engines": [
+    "chatgpt"
+  ],
+  "confirmation": "official",
+  "name": "Instant Checkout in ChatGPT",
+  "summary": {
+    "en": "OpenAI introduced Instant Checkout, letting US users buy products directly in ChatGPT, starting with Etsy sellers, and open-sourced the Agentic Commerce Protocol developed with Stripe. OpenAI said product results remain organic and unsponsored; Shopify merchants followed from November 20, 2025.",
+    "de": "OpenAI führte Instant Checkout ein, mit dem Nutzer in den USA Produkte direkt in ChatGPT kaufen können, zunächst von Etsy-Händlern, und veröffentlichte das gemeinsam mit Stripe entwickelte Agentic Commerce Protocol als Open Source. Produktergebnisse bleiben laut OpenAI organisch und nicht gesponsert; Shopify-Händler folgten ab 20. November 2025."
+  },
+  "update_types": [
+    "product_launch"
+  ],
+  "start": "2025-09-29",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "ai_answers",
+      "shopping"
+    ],
+    "verticals": [
+      "ecommerce"
+    ],
+    "languages": "all",
+    "regions": [
+      "US"
+    ]
+  },
+  "impact": {
+    "score": 2,
+    "confidence": "medium",
+    "basis": "editorial",
+    "notes": {
+      "en": "Purchases can complete inside ChatGPT without a visit to the shop's site, which matters for e-commerce attribution; limited to the US.",
+      "de": "Käufe können in ChatGPT abgeschlossen werden, ohne die Shop-Website zu besuchen – relevant für die E-Commerce-Attribution; nur in den USA."
+    },
+    "affected_verticals": [
+      "ecommerce"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://openai.com/index/buy-it-in-chatgpt/",
+      "publisher": "OpenAI",
+      "title": "Buy it in ChatGPT: Instant Checkout and the Agentic Commerce Protocol",
+      "type": "official",
+      "published": "2025-09-29",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+      "publisher": "OpenAI Help Center",
+      "title": "ChatGPT release notes: Introducing Instant Checkout and the Agentic Commerce Protocol",
+      "type": "official",
+      "published": "2025-09-29",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+      "publisher": "OpenAI Help Center",
+      "title": "ChatGPT release notes: Instant Checkout now rolling out to Shopify merchants",
+      "type": "official",
+      "published": "2025-11-20",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "tags": [
+    "agentic-commerce",
+    "shopping"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

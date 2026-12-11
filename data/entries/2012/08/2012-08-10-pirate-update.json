@@ -1,0 +1,74 @@
+{
+  "id": "2012-08-10-pirate-update",
+  "kind": "official_update",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "official",
+  "name": "Copyright removal notices as a ranking signal",
+  "aka": [
+    "Pirate update",
+    "DMCA penalty"
+  ],
+  "summary": {
+    "en": "Google announced that it would take into account the number of valid copyright (DMCA) removal notices a site receives, so that sites with many notices may rank lower. Pages are only removed after a valid notice from the rights holder; the counter-notice process stayed in place.",
+    "de": "Google kündigte an, die Zahl gültiger Urheberrechts-Löschanträge (DMCA) für eine Website im Ranking zu berücksichtigen, sodass Websites mit vielen Anträgen schlechter ranken können. Entfernt werden Seiten weiterhin nur nach einem gültigen Antrag des Rechteinhabers; das Widerspruchsverfahren blieb bestehen."
+  },
+  "update_types": [
+    "other"
+  ],
+  "systems": [
+    "dmca-demotion"
+  ],
+  "start": "2012-08-10",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "entertainment"
+    ],
+    "share_of_queries": null
+  },
+  "impact": {
+    "score": 2,
+    "confidence": "low",
+    "basis": "ranking_volatility",
+    "affected_verticals": [
+      "entertainment"
+    ],
+    "notes": {
+      "en": "Narrow target group (piracy and file-sharing sites); rights holders initially judged the effect as small.",
+      "de": "Enge Zielgruppe (Piraterie- und Filesharing-Seiten); Rechteinhaber bewerteten die Wirkung anfangs als gering."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://search.googleblog.com/2012/08/an-update-to-our-search-algorithms.html",
+      "publisher": "Google Inside Search Blog",
+      "title": "An update to our search algorithms",
+      "type": "official",
+      "published": "2012-08-10",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "related": [
+    "2014-10-17-pirate-update-2"
+  ],
+  "tags": [
+    "dmca",
+    "piracy"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

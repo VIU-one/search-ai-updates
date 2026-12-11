@@ -1,0 +1,77 @@
+{
+  "id": "2014-09-25-panda-4-1",
+  "kind": "official_update",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "official",
+  "name": "Panda 4.1",
+  "aka": [
+    "Panda 4.1",
+    "Panda 27"
+  ],
+  "summary": {
+    "en": "Improved Panda algorithm announced by Google's Pierre Far, rolled out slowly from the week of 22 September 2014. Google said feedback had helped it find additional signals to identify low-quality content more precisely, which should help more small and medium-sized high-quality sites; about 3-5% of queries were affected depending on locale.",
+    "de": "Verbesserter Panda-Algorithmus, angekündigt von Googles Pierre Far und ab der Woche des 22. September 2014 langsam ausgerollt. Laut Google halfen Rückmeldungen dabei, weitere Signale für minderwertige Inhalte zu finden, wovon mehr kleine und mittelgroße hochwertige Websites profitieren sollten; je nach Sprachraum waren 3–5 % der Suchanfragen betroffen."
+  },
+  "update_types": [
+    "content_quality"
+  ],
+  "systems": [
+    "panda"
+  ],
+  "start": "2014-09-25",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global",
+    "share_of_queries": "3-5% of queries depending on locale"
+  },
+  "impact": {
+    "score": 3,
+    "confidence": "medium",
+    "basis": "ranking_volatility",
+    "notes": {
+      "en": "Noticeable winners and losers across many markets, though less dramatic than Panda 4.0.",
+      "de": "Spürbare Gewinner und Verlierer in vielen Märkten, aber weniger drastisch als Panda 4.0."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://plus.google.com/+PierreFar/posts/7CWs3a3yoeY",
+      "publisher": "Pierre Far (Google) on Google+",
+      "type": "official",
+      "published": "2014-09-25",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://www.seroundtable.com/google-panda-4-1-hits-19219.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Google Panda 4.1 Now Rolling Out; Aims To Help Smaller Web Sites",
+      "type": "news",
+      "published": null,
+      "accessed": "2026-10-08"
+    }
+  ],
+  "related": [
+    "2014-05-20-panda-4-0",
+    "2015-07-18-panda-4-2"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

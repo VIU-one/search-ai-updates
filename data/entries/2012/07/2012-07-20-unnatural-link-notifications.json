@@ -1,0 +1,83 @@
+{
+  "id": "2012-07-20-unnatural-link-notifications",
+  "kind": "announcement",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "official",
+  "name": "New unnatural link notifications",
+  "aka": [
+    "Link warnings update"
+  ],
+  "summary": {
+    "en": "Google sent a new batch of 'unnatural links' messages via Webmaster Tools. After confusion, Matt Cutts explained that unlike earlier messages these often meant Google distrusted only specific links rather than taking action against the whole site, and that site owners should not panic but also not ignore them.",
+    "de": "Google verschickte über die Webmaster Tools eine neue Welle von Hinweisen auf „unnatürliche Links“. Nach Verunsicherung erklärte Matt Cutts, dass diese – anders als frühere Nachrichten – oft nur bedeuteten, dass Google bestimmten Links misstraue, statt gegen die ganze Website vorzugehen; man solle nicht in Panik geraten, sie aber auch nicht ignorieren."
+  },
+  "update_types": [
+    "webspam_links",
+    "manual_actions",
+    "webmaster_tools"
+  ],
+  "start": "2012-07-20",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "web_search",
+      "webmaster_tools"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "share_of_queries": null
+  },
+  "impact": {
+    "score": 1,
+    "confidence": "low",
+    "basis": "editorial",
+    "notes": {
+      "en": "Notifications rather than a ranking change; increased pressure for link clean-up before the disavow tool.",
+      "de": "Benachrichtigungen statt Ranking-Änderung; erhöhte den Druck zum Link-Abbau vor dem Disavow-Tool."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://developers.google.com/search/blog/2012/07/new-notifications-about-inbound-links",
+      "publisher": "Google Search Central Blog (Webmaster Central)",
+      "title": "New notifications about inbound links",
+      "type": "official",
+      "published": "2012-07-27",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://www.seroundtable.com/google-links-warnings-15461.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Google Sends Out New Batch Of Unnatural Link Notifications",
+      "type": "news",
+      "published": null,
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://searchengineland.com/insanity-google-sends-new-link-warnings-then-says-you-can-ignore-them-128297",
+      "publisher": "Search Engine Land",
+      "title": "Insanity: Google Sends New Link Warnings, Then Says You Can Ignore Them",
+      "type": "news",
+      "published": "2012-07-20",
+      "accessed": "2026-10-09"
+    }
+  ],
+  "related": [
+    "2012-04-24-penguin",
+    "2012-10-16-disavow-links-tool"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-09"
+  }
+}

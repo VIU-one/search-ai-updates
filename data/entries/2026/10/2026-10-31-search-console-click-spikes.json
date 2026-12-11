@@ -1,0 +1,70 @@
+{
+  "id": "2026-10-31-search-console-click-spikes",
+  "kind": "observation",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "unconfirmed",
+  "name": "Search Console: unexplained click spikes for some sites (late October 2026)",
+  "summary": {
+    "en": "Between about October 31 and November 3, 2026 Search Console Performance reports showed sudden click spikes for some sites, in one reported case around ten times a normal day. Google did not comment. SEOs such as Joy Hawkins and Marie Haynes attributed the pattern to bot traffic rather than real demand.",
+    "de": "Zwischen etwa dem 31. Oktober und dem 3. November 2026 zeigten die Leistungsberichte der Search Console bei einigen Websites plötzliche Klickspitzen, in einem berichteten Fall rund das Zehnfache eines normalen Tages. Google äußerte sich nicht. SEOs wie Joy Hawkins und Marie Haynes führten das Muster auf Bot-Traffic statt auf echte Nachfrage zurück."
+  },
+  "update_types": [
+    "search_console"
+  ],
+  "start": "2026-10-31",
+  "end": "2026-11-03",
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "search_console"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 1,
+    "confidence": "low",
+    "basis": "reporting_only",
+    "notes": {
+      "en": "Probably automated traffic inflating click data for a few days; click figures for these days should not be compared with normal days.",
+      "de": "Vermutlich automatisierter Traffic, der die Klickdaten für einige Tage aufblähte; Klickzahlen dieser Tage sollten nicht mit normalen Tagen verglichen werden."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.seroundtable.com/google-performance-reports-spike-clicks-42448.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Google Performance Reports Showing Weird Spike In Clicks For Some Sites",
+      "type": "news",
+      "published": "2026-11-03",
+      "accessed": "2026-12-08"
+    },
+    {
+      "url": "https://www.searchenginejournal.com/google-november-2026-core-update-complete/598751/",
+      "publisher": "Search Engine Journal",
+      "title": "Google Confirms November 2026 Core Update Is Complete",
+      "type": "news",
+      "published": "2026-11-24",
+      "accessed": "2026-12-08"
+    }
+  ],
+  "tags": [
+    "search-console",
+    "bot-traffic"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-12-08"
+  },
+  "meta": {
+    "created": "2026-12-08",
+    "updated": "2026-12-08"
+  }
+}

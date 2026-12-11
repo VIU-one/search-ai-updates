@@ -1,0 +1,74 @@
+{
+  "id": "2023-03-31-chatgpt-italy-block",
+  "kind": "observation",
+  "engines": [
+    "chatgpt"
+  ],
+  "confirmation": "official",
+  "name": "ChatGPT unavailable in Italy (Garante order)",
+  "summary": {
+    "en": "After the Italian data protection authority (Garante) ordered a temporary limitation of processing on March 30–31, 2023, OpenAI blocked access to ChatGPT for users in Italy. Access was restored on April 28, 2023 after OpenAI added a new privacy notice, a training opt-out and age checks.",
+    "de": "Nachdem die italienische Datenschutzbehörde (Garante) Ende März 2023 eine vorläufige Einschränkung der Datenverarbeitung angeordnet hatte, sperrte OpenAI ChatGPT für Nutzer in Italien. Am 28. April 2023 wurde der Zugang wiederhergestellt, nachdem OpenAI u. a. Datenschutzhinweise, ein Opt-out für Training und Altersabfragen ergänzt hatte."
+  },
+  "update_types": [
+    "serving",
+    "market_launch"
+  ],
+  "start": "2023-03-31",
+  "end": "2023-04-28",
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "ai_answers"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": [
+      "IT"
+    ]
+  },
+  "impact": {
+    "score": 2,
+    "confidence": "high",
+    "basis": "availability",
+    "notes": {
+      "en": "Complete unavailability in one EU market for four weeks; first example of regulatory availability differences in the EU.",
+      "de": "Vier Wochen komplette Nichtverfügbarkeit in einem EU-Markt; erstes Beispiel für regulatorisch bedingte Verfügbarkeitsunterschiede in der EU."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.garanteprivacy.it/home/docweb/-/docweb-display/docweb/9870847",
+      "publisher": "Garante per la protezione dei dati personali",
+      "title": "Intelligenza artificiale: il Garante blocca ChatGPT",
+      "type": "news",
+      "published": "2023-03-31",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://www.garanteprivacy.it/home/docweb/-/docweb-display/docweb/9881490",
+      "publisher": "Garante per la protezione dei dati personali",
+      "title": "ChatGPT: OpenAI riapre la piattaforma in Italia",
+      "type": "news",
+      "published": "2023-04-28",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "tags": [
+    "eu",
+    "regulation",
+    "availability"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

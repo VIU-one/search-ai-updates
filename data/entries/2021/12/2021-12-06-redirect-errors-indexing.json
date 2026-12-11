@@ -1,0 +1,64 @@
+{
+  "id": "2021-12-06-redirect-errors-indexing",
+  "kind": "reporting_issue",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "official",
+  "name": "Search Console: spurious redirect errors and notifications",
+  "summary": {
+    "en": "An internal Google issue raised redirect errors during indexing between December 6 and 14, 2021, triggering email notifications and showing up in the Crawl Stats and Index Coverage reports. Pages dropped from the index because of it were scheduled for recrawling.",
+    "de": "Ein internes Problem bei Google führte zwischen dem 6. und 14. Dezember 2021 zu vermehrten Weiterleitungsfehlern bei der Indexierung, samt E-Mail-Benachrichtigungen und Spuren in den Berichten zu Crawling-Statistiken und Indexabdeckung. Dadurch aus dem Index gefallene Seiten wurden erneut zum Crawlen eingeplant."
+  },
+  "update_types": [
+    "search_console"
+  ],
+  "start": "2021-12-06",
+  "end": "2021-12-14",
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "search_console"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 1,
+    "confidence": "high",
+    "basis": "reporting_only",
+    "notes": {
+      "en": "Mostly a reporting effect, although some pages were temporarily dropped from the index and re-crawled. Not site-caused.",
+      "de": "Überwiegend ein Reporting-Effekt; einige Seiten fielen jedoch vorübergehend aus dem Index und wurden erneut gecrawlt. Nicht durch die Website verursacht."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://support.google.com/webmasters/answer/6211453?hl=en",
+      "publisher": "Google Search Console Help",
+      "title": "Data anomalies in Search Console",
+      "type": "official",
+      "published": null,
+      "accessed": "2026-10-08",
+      "archive_url": "https://web.archive.org/web/20240602010539/https://support.google.com/webmasters/answer/6211453?hl=en"
+    }
+  ],
+  "tags": [
+    "crawl-stats",
+    "index-coverage",
+    "data-anomaly"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

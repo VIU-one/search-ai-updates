@@ -1,0 +1,64 @@
+{
+  "id": "2023-11-17-enhancement-reports-temporary-drop",
+  "kind": "reporting_issue",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "official",
+  "name": "Search Console: temporary item drop in enhancement reports",
+  "summary": {
+    "en": "A temporary reporting issue lowered item counts in the Mobile Usability, AMP, rich result and Core Web Vitals reports. Google resolved it and said numbers would return shortly.",
+    "de": "Ein vorübergehendes Reporting-Problem senkte die Elementzahlen in den Berichten zu Nutzerfreundlichkeit auf Mobilgeräten, AMP, Rich Results und Core Web Vitals. Google behob es; die Werte sollten bald zurückkehren."
+  },
+  "update_types": [
+    "search_console"
+  ],
+  "start": "2023-11-17",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "search_console"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 1,
+    "confidence": "high",
+    "basis": "reporting_only",
+    "notes": {
+      "en": "Affects reporting, not rankings. Visible as a step, dip or jump in a specific report, filter or search appearance; site-wide totals barely move.",
+      "de": "Betrifft das Reporting, nicht die Rankings. Sichtbar als Sprung oder Delle in einem bestimmten Bericht, Filter oder einer Darstellungsform; die Gesamtwerte der Website ändern sich kaum."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://support.google.com/webmasters/answer/6211453?hl=en",
+      "publisher": "Google Search Console Help",
+      "title": "Data anomalies in Search Console",
+      "type": "official",
+      "published": null,
+      "accessed": "2026-10-08",
+      "archive_url": "https://web.archive.org/web/20240602010539/https://support.google.com/webmasters/answer/6211453?hl=en"
+    }
+  ],
+  "tags": [
+    "enhancement-reports",
+    "core-web-vitals-report",
+    "data-anomaly"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

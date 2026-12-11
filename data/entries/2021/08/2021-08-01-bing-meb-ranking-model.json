@@ -1,0 +1,71 @@
+{
+  "id": "2021-08-01-bing-meb-ranking-model",
+  "kind": "announcement",
+  "engines": [
+    "bing"
+  ],
+  "confirmation": "official",
+  "name": "Bing MEB sparse ranking model",
+  "summary": {
+    "en": "Microsoft disclosed that Bing uses MEB (Make Every feature Binary), a 135-billion-parameter sparse neural network running alongside its Transformer models in production, to capture fine-grained relationships between queries and documents and improve search relevance.",
+    "de": "Microsoft gab bekannt, dass Bing MEB (Make Every feature Binary) einsetzt, ein spärliches neuronales Netz mit 135 Milliarden Parametern, das in der Produktion neben den Transformer-Modellen läuft, um feine Zusammenhänge zwischen Suchanfragen und Dokumenten zu erfassen und die Relevanz zu verbessern."
+  },
+  "update_types": [
+    "query_understanding",
+    "core"
+  ],
+  "start": "2021-08-01",
+  "end": null,
+  "date_precision": "month",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": null,
+    "confidence": "low",
+    "basis": "editorial",
+    "notes": {
+      "en": "Announced after deployment; no specific ranking movement attributable.",
+      "de": "Nach dem Einsatz angekündigt; keine konkrete Ranking-Bewegung zuordenbar."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.microsoft.com/en-us/research/blog/make-every-feature-binary-a-135b-parameter-sparse-neural-network-for-massively-improved-search-relevance/",
+      "publisher": "Microsoft Research Blog",
+      "title": "Make Every feature Binary: A 135B parameter sparse neural network for massively improved search relevance",
+      "type": "official",
+      "published": null,
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://venturebeat.com/business/microsoft-details-ai-model-designed-to-improve-bing-search",
+      "publisher": "VentureBeat",
+      "title": "Microsoft details AI model designed to improve Bing search",
+      "type": "news",
+      "published": null,
+      "accessed": "2026-10-08"
+    }
+  ],
+  "tags": [
+    "machine-learning",
+    "ranking-model"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

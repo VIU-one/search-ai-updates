@@ -1,0 +1,72 @@
+{
+  "id": "2025-09-16-chatgpt-search-improvements",
+  "kind": "official_update",
+  "engines": [
+    "chatgpt"
+  ],
+  "confirmation": "official",
+  "name": "ChatGPT search improvements (September 2025)",
+  "summary": {
+    "en": "OpenAI updated search in ChatGPT with fewer hallucinations, better detection of shopping intent so products appear only when wanted, and improved answer formatting.",
+    "de": "OpenAI verbesserte die Suche in ChatGPT: weniger Halluzinationen, bessere Erkennung von Kaufabsicht, sodass Produkte nur bei Bedarf erscheinen, und eine übersichtlichere Formatierung der Antworten."
+  },
+  "update_types": [
+    "retrieval_source",
+    "serp_features"
+  ],
+  "start": "2025-09-16",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "ai_answers",
+      "shopping"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 1,
+    "confidence": "low",
+    "basis": "editorial",
+    "notes": {
+      "en": "Changes when product results appear; no public measurements of visibility effects.",
+      "de": "Verändert, wann Produktergebnisse erscheinen; keine öffentlichen Messungen zur Sichtbarkeit."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+      "publisher": "OpenAI Help Center",
+      "title": "ChatGPT release notes: Search improvements",
+      "type": "official",
+      "published": "2025-09-16",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://www.seroundtable.com/openai-improves-search-in-chatgpt-40124.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "OpenAI Improves Search In ChatGPT",
+      "type": "news",
+      "published": "2025-09-17",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "tags": [
+    "chatgpt-search",
+    "shopping"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

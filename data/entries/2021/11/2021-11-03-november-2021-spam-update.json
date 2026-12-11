@@ -1,0 +1,108 @@
+{
+  "id": "2021-11-03-november-2021-spam-update",
+  "kind": "official_update",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "official",
+  "name": "November 2021 spam update",
+  "summary": {
+    "en": "Google's broad spam update of November 2021, rolled out globally between November 3 and 11. It targeted sites violating Google's spam policies (then webmaster guidelines), and Google advised site owners to follow its spam best practices.",
+    "de": "Breites Spam Update von Google im November 2021, global ausgerollt vom 3. bis 11. November. Es richtete sich gegen Websites, die gegen Googles Spam-Richtlinien (damals Webmaster-Richtlinien) verstießen."
+  },
+  "update_types": [
+    "spam"
+  ],
+  "start": "2021-11-03",
+  "end": "2021-11-11",
+  "start_time": "2021-11-03T07:00:00Z",
+  "end_time": "2021-11-11T08:00:00Z",
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global",
+    "share_of_queries": null
+  },
+  "impact": {
+    "score": 2,
+    "confidence": "low",
+    "basis": "ranking_volatility",
+    "affected_verticals": [
+      "all"
+    ],
+    "notes": {
+      "en": "Industry coverage felt it was somewhat more noticeable than earlier spam updates, but movement was concentrated on spammy sites and quickly overlaid by the November 2021 core update.",
+      "de": "Die Fachpresse empfand es als etwas spürbarer als frühere Spam Updates, die Bewegung betraf aber vor allem Spam-Websites und wurde rasch vom November 2021 Core Update überlagert."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://status.search.google.com/incidents/AFdXceQVsh1GEfKFvHyD",
+      "publisher": "Google Search Status Dashboard",
+      "title": "November 2021 spam update",
+      "type": "official",
+      "published": "2021-11-03",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://developers.google.com/search/updates/spam-updates",
+      "publisher": "Google Search Central",
+      "title": "Google Search spam updates and your site",
+      "type": "official",
+      "published": null,
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://www.seroundtable.com/recap-11-12-2021-32415.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Search Buzz video recap, November 12, 2021",
+      "type": "news",
+      "published": "2021-11-12",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://searchengineland.com/google-november-spam-update-is-fully-rolled-out-375966",
+      "publisher": "Search Engine Land",
+      "title": "Google November spam update is fully rolled out",
+      "type": "news",
+      "published": "2021-11-11",
+      "accessed": "2026-10-09"
+    }
+  ],
+  "status_incident": {
+    "provider": "google_search_status",
+    "id": "AFdXceQVsh1GEfKFvHyD",
+    "url": "https://status.search.google.com/incidents/AFdXceQVsh1GEfKFvHyD"
+  },
+  "status_updates": [
+    {
+      "time": "2023-03-22T13:28:00Z",
+      "status": "Informational",
+      "text": "Released the November 2021 spam update <https://developers.google.com/search/updates/spam-updates>."
+    },
+    {
+      "time": "2023-03-22T13:29:00Z",
+      "status": "Informational",
+      "text": "The rollout was complete as of November 11, 2021."
+    }
+  ],
+  "related": [
+    "2021-11-17-november-2021-core-update"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-09"
+  }
+}

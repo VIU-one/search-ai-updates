@@ -1,0 +1,65 @@
+{
+  "id": "2026-09-24-multimodal-search-reporting",
+  "kind": "announcement",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "official",
+  "name": "Web multimodal search reporting in Search Console",
+  "summary": {
+    "en": "Google added a 'multimodal' search type to Search Console's Search results and generative AI performance reports, covering image-based searches via Lens, Circle to Search, image uploads and Chrome's 'Search this image'. Data rolled out globally from September 24, 2026.",
+    "de": "Google ergänzte in der Search Console den Suchtyp „Multimodal“ in den Leistungsberichten für Suchergebnisse und generative KI. Er umfasst bildbasierte Suchen über Lens, Circle to Search, Bild-Uploads und die Chrome-Funktion „Search this image“. Die Daten werden seit dem 24. September 2026 weltweit ausgerollt."
+  },
+  "update_types": [
+    "search_console",
+    "images_video"
+  ],
+  "start": "2026-09-24",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "search_console",
+      "images"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": null,
+    "confidence": "high",
+    "basis": "editorial",
+    "notes": {
+      "en": "New reporting filter; may make previously unseen image-based traffic visible.",
+      "de": "Neuer Berichtsfilter; kann bisher nicht sichtbaren bildbasierten Traffic sichtbar machen."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://developers.google.com/search/blog/2026/09/web-multimodal-in-sc",
+      "publisher": "Google Search Central Blog",
+      "title": "Announcing web multimodal Search performance reporting in Search Console",
+      "type": "official",
+      "published": "2026-09-24",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "tags": [
+    "lens",
+    "multimodal",
+    "performance-report"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

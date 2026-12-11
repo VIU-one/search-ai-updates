@@ -1,0 +1,107 @@
+{
+  "id": "2025-08-26-august-2025-spam-update",
+  "kind": "official_update",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "official",
+  "name": "August 2025 spam update",
+  "summary": {
+    "en": "The first spam update of 2025, applied globally and to all languages, and enforcing existing spam policies without new rules. Announced as taking a few weeks, it needed about 27 days.",
+    "de": "Das erste Spam Update 2025, global und für alle Sprachen, das bestehende Spam-Richtlinien ohne neue Regeln durchsetzte. Angekündigt mit einigen Wochen Dauer, benötigte es rund 27 Tage."
+  },
+  "update_types": [
+    "spam"
+  ],
+  "systems": [
+    "spambrain"
+  ],
+  "start": "2025-08-26",
+  "start_time": "2025-08-26T16:00:00Z",
+  "end": "2025-09-22",
+  "end_time": "2025-09-22T07:00:00Z",
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "status_updates": [
+    {
+      "time": "2025-08-26T16:02:00Z",
+      "status": "Informational",
+      "text": "Released the August 2025 spam update <https://developers.google.com/search/docs/appearance/spam-updates>, which applies globally and to all languages. The rollout may take a few weeks to complete."
+    },
+    {
+      "time": "2025-09-22T06:14:00Z",
+      "status": "Available",
+      "text": "The rollout was complete as of September 22, 2025."
+    }
+  ],
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 2,
+    "confidence": "medium",
+    "basis": "ranking_volatility",
+    "affected_verticals": [
+      "ai_generated_content"
+    ],
+    "notes": {
+      "en": "Sharp swings for some sites shortly after launch and again in early September, but SISTRIX saw little overall SERP change during the rollout.",
+      "de": "Deutliche Ausschläge bei einzelnen Websites kurz nach dem Start und erneut Anfang September, insgesamt aber laut SISTRIX nur geringe SERP-Veränderung während des Rollouts."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://status.search.google.com/incidents/a7Aainy6E9rZsmfq82xt",
+      "publisher": "Google Search Status Dashboard",
+      "title": "August 2025 spam update",
+      "type": "official",
+      "published": "2025-08-26",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://developers.google.com/search/updates/spam-updates",
+      "publisher": "Google Search Central",
+      "title": "Google Search spam updates",
+      "type": "official",
+      "published": null,
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://www.seroundtable.com/google-august-2025-spam-update-impact-40018.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Google August 2025 spam update impact",
+      "type": "news",
+      "published": null,
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://ppc.land/august-2025-spam-update-completes-four-week-rollout",
+      "publisher": "PPC Land",
+      "title": "August 2025 spam update completes four-week rollout",
+      "type": "news",
+      "published": null,
+      "accessed": "2026-10-08"
+    }
+  ],
+  "status_incident": {
+    "provider": "google_search_status",
+    "id": "a7Aainy6E9rZsmfq82xt",
+    "url": "https://status.search.google.com/incidents/a7Aainy6E9rZsmfq82xt"
+  },
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

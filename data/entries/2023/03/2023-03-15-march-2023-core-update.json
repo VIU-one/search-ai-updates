@@ -1,0 +1,118 @@
+{
+  "id": "2023-03-15-march-2023-core-update",
+  "kind": "official_update",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "official",
+  "name": "March 2023 core update",
+  "summary": {
+    "en": "Broad core update released March 15, 2023 and completed March 28, 2023. It was the first core update of 2023, about six months after the previous one.",
+    "de": "Breites Core Update, gestartet am 15. März 2023 und am 28. März 2023 abgeschlossen. Es war das erste Core Update 2023, rund sechs Monate nach dem vorherigen."
+  },
+  "update_types": [
+    "core"
+  ],
+  "start": "2023-03-15",
+  "end": "2023-03-28",
+  "start_time": "2023-03-15T07:00:00Z",
+  "end_time": "2023-03-28T14:26:00Z",
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global",
+    "share_of_queries": null
+  },
+  "impact": {
+    "score": 4,
+    "confidence": "high",
+    "basis": "ranking_volatility",
+    "affected_verticals": [
+      "health",
+      "legal",
+      "automotive",
+      "entertainment",
+      "ecommerce"
+    ],
+    "notes": {
+      "en": "Semrush Sensor peaked at 8.2 on March 16, with volatility increases far above the September 2022 core update; law and government, health and pets were among the most volatile niches.",
+      "de": "Der Semrush Sensor erreichte am 16. März 8,2, der Volatilitätsanstieg lag weit über dem September 2022 Core Update; Recht/Behörden, Gesundheit und Haustiere zählten zu den volatilsten Nischen."
+    },
+    "tracker_readings": [
+      {
+        "tracker": "Semrush Sensor",
+        "date": "2023-03-16",
+        "value": 8.2,
+        "scale": "0-10",
+        "source_url": "https://www.semrush.com/blog/google-march-2023-core-update/"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://status.search.google.com/incidents/Cou8Tr74r7EXNthuEsaG",
+      "publisher": "Google Search Status Dashboard",
+      "title": "March 2023 core update",
+      "type": "official",
+      "published": "2023-03-15",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://developers.google.com/search/updates/core-updates",
+      "publisher": "Google Search Central",
+      "title": "Google Search's core updates and your website",
+      "type": "official",
+      "published": null,
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://www.semrush.com/blog/google-march-2023-core-update/",
+      "publisher": "Semrush Blog",
+      "title": "March 2023 Core Update impact",
+      "type": "tool",
+      "published": "2023-05-05",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://searchengineland.com/how-the-march-2023-google-core-update-compared-to-previous-core-updates-394995",
+      "publisher": "Search Engine Land",
+      "title": "How the March 2023 Google core update compared to previous core updates",
+      "type": "news",
+      "published": "2023-03-29",
+      "accessed": "2026-10-09"
+    }
+  ],
+  "status_incident": {
+    "provider": "google_search_status",
+    "id": "Cou8Tr74r7EXNthuEsaG",
+    "url": "https://status.search.google.com/incidents/Cou8Tr74r7EXNthuEsaG"
+  },
+  "status_updates": [
+    {
+      "time": "2023-03-22T13:53:00Z",
+      "status": "Informational",
+      "text": "Released the March 2023 core update <https://developers.google.com/search/updates/core-updates>. The rollout may take up to 2 weeks to complete."
+    },
+    {
+      "time": "2023-03-28T14:26:00Z",
+      "status": "Available",
+      "text": "The rollout was complete as of March 28, 2023."
+    }
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-09"
+  }
+}

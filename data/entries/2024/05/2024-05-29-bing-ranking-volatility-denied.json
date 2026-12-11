@@ -1,0 +1,61 @@
+{
+  "id": "2024-05-29-bing-ranking-volatility-denied",
+  "kind": "observation",
+  "engines": [
+    "bing"
+  ],
+  "confirmation": "denied",
+  "name": "Bing ranking volatility (May 2024)",
+  "summary": {
+    "en": "Glenn Gabe saw strong Bing ranking and traffic changes across many sites from 29 May 2024 and suspected a broad core update. Microsoft's Fabrice Canel said nothing unusual was released around that date, adding that Bing ships tested features almost daily.",
+    "de": "Glenn Gabe sah ab dem 29. Mai 2024 starke Ranking- und Traffic-Änderungen in Bing über viele Websites und vermutete ein breites Core Update. Microsofts Fabrice Canel sagte, um dieses Datum sei nichts Ungewöhnliches ausgerollt worden; Bing veröffentliche getestete Features fast täglich."
+  },
+  "update_types": [
+    "core"
+  ],
+  "start": "2024-05-29",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 2,
+    "confidence": "low",
+    "basis": "ranking_volatility",
+    "notes": {
+      "en": "Clear movement in site data shared by an analyst, but Microsoft denied a specific update.",
+      "de": "Deutliche Bewegungen in von einem Analysten geteilten Website-Daten, aber Microsoft verneinte ein konkretes Update."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.seroundtable.com/bing-search-ranking-algorithm-update-may-29th-37840.html",
+      "publisher": "Search Engine Roundtable",
+      "type": "news",
+      "published": "2024-08-05",
+      "accessed": "2026-10-08",
+      "quote": "FYI, nothing unusual released around this date. — Fabrice Canel (Microsoft), quoted by Search Engine Roundtable"
+    }
+  ],
+  "tags": [
+    "bing-ranking"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

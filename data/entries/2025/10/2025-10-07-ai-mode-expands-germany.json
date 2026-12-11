@@ -1,0 +1,74 @@
+{
+  "id": "2025-10-07-ai-mode-expands-germany",
+  "kind": "announcement",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "official",
+  "name": "AI Mode expands to 40+ new countries including Germany",
+  "summary": {
+    "en": "Google expanded AI Mode to more than 40 additional countries and territories and over 35 new languages, including German, bringing it to more than 200 countries and territories. In Germany, AI Mode became available on October 8, 2025.",
+    "de": "Google weitete AI Mode auf mehr als 40 weitere Länder und Gebiete sowie über 35 neue Sprachen aus, darunter Deutsch, und ist damit in über 200 Ländern verfügbar. In Deutschland ist AI Mode seit dem 8. Oktober 2025 nutzbar."
+  },
+  "update_types": [
+    "ai_search"
+  ],
+  "start": "2025-10-07",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "ai_mode"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": null,
+    "confidence": "medium",
+    "basis": "editorial",
+    "notes": {
+      "en": "Market expansion of AI Mode; affects traffic patterns in DACH, not rankings directly.",
+      "de": "Markterweiterung von AI Mode; beeinflusst Traffic-Muster im DACH-Raum, nicht direkt die Rankings."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://blog.google/products-and-platforms/products/search/ai-mode-expands-languages-locations/",
+      "publisher": "The Keyword (Google blog)",
+      "title": "AI Mode in Google Search expands to more than 40 new areas",
+      "type": "official",
+      "published": "2025-10-07",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://heise.de/-10733637",
+      "publisher": "heise online",
+      "title": "Google's AI Mode is coming to Germany",
+      "type": "news",
+      "published": null,
+      "accessed": "2026-10-08"
+    }
+  ],
+  "related": [
+    "2025-05-20-ai-mode-launch-us"
+  ],
+  "tags": [
+    "ai-mode",
+    "generative-ai",
+    "germany"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

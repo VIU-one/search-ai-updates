@@ -1,0 +1,76 @@
+{
+  "id": "2020-04-08-bing-snippet-controls",
+  "kind": "announcement",
+  "engines": [
+    "bing"
+  ],
+  "confirmation": "official",
+  "name": "Bing supports max-snippet, max-image-preview and max-video-preview",
+  "summary": {
+    "en": "Bing added support for the robots directives max-snippet, max-image-preview and max-video-preview (meta tag or X-Robots-Tag), treated as directives rather than hints. Rollout started with web and news results and then extended to images, videos and answers; nosnippet remained supported.",
+    "de": "Bing unterstützte nun die Robots-Direktiven max-snippet, max-image-preview und max-video-preview (Meta-Tag oder X-Robots-Tag), die als verbindliche Anweisungen statt Hinweise gelten. Der Rollout begann bei Web- und News-Ergebnissen und folgte für Bilder, Videos und Antworten; nosnippet blieb unterstützt."
+  },
+  "update_types": [
+    "serp_features"
+  ],
+  "start": "2020-04-08",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "web_search",
+      "news",
+      "images",
+      "video"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 1,
+    "confidence": "medium",
+    "basis": "editorial",
+    "notes": {
+      "en": "Gives publishers control over previews; only affects sites that set the directives.",
+      "de": "Gibt Publishern Kontrolle über Vorschauen; betrifft nur Websites, die die Direktiven setzen."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://blogs.bing.com/webmaster/april-2020/Announcing-new-options-for-webmasters-to-control-their-snippets-at-Bing",
+      "publisher": "Bing Webmaster Blog",
+      "title": "Announcing new options for webmasters to control their snippets at Bing",
+      "type": "official",
+      "published": "2020-04-08",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://searchengineland.com/bing-adds-snippet-controls-to-help-sites-control-their-search-result-previews-332442",
+      "publisher": "Search Engine Land",
+      "title": "Bing adds snippet controls to help sites control their search result previews",
+      "type": "news",
+      "published": "2020-04-08",
+      "accessed": "2026-10-09"
+    }
+  ],
+  "related": [
+    "2025-10-15-bing-data-nosnippet-support"
+  ],
+  "tags": [
+    "snippets",
+    "robots-meta"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-09"
+  }
+}

@@ -1,0 +1,94 @@
+{
+  "id": "2019-10-21-bert",
+  "kind": "official_update",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "official",
+  "name": "BERT update",
+  "summary": {
+    "en": "Google began applying BERT, a transformer-based language model, to ranking and featured snippets in the week of 21 October 2019 and announced it on 25 October. For ranking it initially applied to US English and helped with about one in ten queries, especially longer conversational searches; for featured snippets it was used in all markets that had them.",
+    "de": "Google setzte BERT, ein Transformer-basiertes Sprachmodell, ab der Woche des 21. Oktober 2019 für Ranking und Featured Snippets ein und gab dies am 25. Oktober bekannt. Beim Ranking galt es zunächst für US-Englisch und betraf etwa jede zehnte Suchanfrage, vor allem längere, natürlich formulierte Suchen; bei Featured Snippets kam es in allen Märkten mit diesem Feature zum Einsatz."
+  },
+  "update_types": [
+    "query_understanding"
+  ],
+  "systems": [
+    "bert"
+  ],
+  "start": "2019-10-21",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": [
+      "en"
+    ],
+    "regions": [
+      "US"
+    ],
+    "share_of_queries": "~10% of US English queries"
+  },
+  "impact": {
+    "score": 1,
+    "confidence": "medium",
+    "basis": "ranking_volatility",
+    "notes": {
+      "en": "Despite its reach, trackers showed little volatility because BERT mainly affected long-tail, conversational queries that rank trackers rarely monitor.",
+      "de": "Trotz der Reichweite zeigten Tracker wenig Volatilität, da BERT vor allem Longtail- und Konversationsanfragen betraf, die Tracker selten erfassen."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://blog.google/products/search/search-language-understanding-bert/",
+      "publisher": "Google Blog (The Keyword)",
+      "title": "Understanding searches better than ever before",
+      "type": "official",
+      "published": "2019-10-25",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://twitter.com/searchliaison/status/1187732030399889409",
+      "publisher": "Google SearchLiaison (X)",
+      "title": "Meet BERT",
+      "type": "official",
+      "published": "2019-10-25",
+      "accessed": "2026-10-08",
+      "quote": "It's now being used in the US in English, helping with one out of every 10 searches."
+    },
+    {
+      "url": "https://www.seroundtable.com/google-bert-update-28427.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Google BERT Update Impacts 10% Queries",
+      "type": "news",
+      "published": "2019-10-25",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://searchengineland.com/welcome-bert-google-artificial-intelligence-for-understanding-search-queries-323976",
+      "publisher": "Search Engine Land",
+      "title": "Welcome BERT: Google's latest search algorithm to better understand natural language",
+      "type": "news",
+      "published": "2019-10-25",
+      "accessed": "2026-10-09"
+    }
+  ],
+  "related": [
+    "2019-12-09-bert-70-languages"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-09"
+  }
+}

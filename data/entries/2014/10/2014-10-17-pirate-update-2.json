@@ -1,0 +1,74 @@
+{
+  "id": "2014-10-17-pirate-update-2",
+  "kind": "official_update",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "official",
+  "name": "Improved DMCA demotion signal",
+  "aka": [
+    "Pirate 2.0"
+  ],
+  "summary": {
+    "en": "Alongside an updated report on fighting piracy, Google announced a refined version of the 2012 demotion signal for sites with many valid copyright removal notices, expected to visibly affect the rankings of some of the most notorious sites; it rolled out globally the following week. Autocomplete predictions leading to such sites were also demoted.",
+    "de": "Zusammen mit einem aktualisierten Bericht zur Piraterie-Bekämpfung kündigte Google eine verfeinerte Version des Abwertungssignals von 2012 für Websites mit vielen gültigen Urheberrechts-Löschanträgen an, das die Rankings einiger der bekanntesten Seiten sichtbar treffen sollte; der weltweite Rollout folgte in der Woche darauf. Auch Autocomplete-Vorschläge, die zu solchen Seiten führen, wurden abgewertet."
+  },
+  "update_types": [
+    "other"
+  ],
+  "systems": [
+    "dmca-demotion"
+  ],
+  "start": "2014-10-17",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "entertainment"
+    ],
+    "regions": "global",
+    "share_of_queries": null
+  },
+  "impact": {
+    "score": 2,
+    "confidence": "low",
+    "basis": "ranking_volatility",
+    "affected_verticals": [
+      "entertainment"
+    ],
+    "notes": {
+      "en": "Strong losses for major torrent and streaming sites, little effect elsewhere.",
+      "de": "Starke Verluste für große Torrent- und Streaming-Seiten, kaum Wirkung darüber hinaus."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://publicpolicy.googleblog.com/2014/10/continued-progress-on-fighting-piracy.html",
+      "publisher": "Google Public Policy Blog",
+      "title": "Continued progress on fighting piracy",
+      "type": "official",
+      "published": "2014-10-17",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "related": [
+    "2012-08-10-pirate-update"
+  ],
+  "tags": [
+    "dmca",
+    "piracy"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

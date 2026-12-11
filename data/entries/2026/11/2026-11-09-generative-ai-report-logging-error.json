@@ -1,0 +1,79 @@
+{
+  "id": "2026-11-09-generative-ai-report-logging-error",
+  "kind": "reporting_issue",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "official",
+  "name": "Search Console: Generative AI report impressions under-reported (November 2026)",
+  "summary": {
+    "en": "A logging error lowered impressions in the Generative AI performance report in Search Console from November 9 to 11, 2026. Google said the issue affected data logging only. The period overlaps with the start of the November 2026 core update.",
+    "de": "Ein Logging-Fehler verringerte vom 9. bis 11. November 2026 die Impressionen im Leistungsbericht zu generativer KI in der Search Console. Laut Google betraf das Problem nur die Datenerfassung. Der Zeitraum überschneidet sich mit dem Start des November 2026 Core Updates."
+  },
+  "update_types": [
+    "search_console",
+    "ai_search"
+  ],
+  "start": "2026-11-09",
+  "end": "2026-11-11",
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "search_console",
+      "ai_overviews",
+      "ai_mode"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 1,
+    "confidence": "high",
+    "basis": "reporting_only",
+    "notes": {
+      "en": "Affects reporting, not rankings. Impressions in the generative AI report are too low for these three days, which fall into the first days of a core update.",
+      "de": "Betrifft das Reporting, nicht die Rankings. Die Impressionen im Bericht zu generativer KI sind für diese drei Tage zu niedrig – ausgerechnet in den ersten Tagen eines Core Updates."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://support.google.com/webmasters/answer/6211453?hl=en",
+      "publisher": "Google Search Console Help",
+      "title": "Data anomalies in Search Console",
+      "type": "official",
+      "published": null,
+      "accessed": "2026-12-08",
+      "quote": "This issue affects data logging only."
+    },
+    {
+      "url": "https://www.seroundtable.com/google-generative-ai-performance-report-data-bug-42527.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Google Search Console Generative AI Performance Report Data Bug Nov 9 - 11",
+      "type": "news",
+      "published": "2026-11-12",
+      "accessed": "2026-12-08"
+    }
+  ],
+  "related": [
+    "2026-08-13-generative-ai-report-logging-error",
+    "2026-11-10-november-2026-core-update"
+  ],
+  "tags": [
+    "generative-ai-report",
+    "logging-error",
+    "data-anomaly"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-12-08"
+  },
+  "meta": {
+    "created": "2026-12-08",
+    "updated": "2026-12-08"
+  }
+}

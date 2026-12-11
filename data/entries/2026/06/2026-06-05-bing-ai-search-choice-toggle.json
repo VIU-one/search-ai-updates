@@ -1,0 +1,72 @@
+{
+  "id": "2026-06-05-bing-ai-search-choice-toggle",
+  "kind": "announcement",
+  "engines": [
+    "bing"
+  ],
+  "confirmation": "official",
+  "name": "Bing AI Search Choice extension and -ai operator",
+  "summary": {
+    "en": "Microsoft released a preview browser extension for Chrome and Edge that lets users switch AI summaries and similar features in Bing results on or off with one click. Jordi Ribas also pointed to a '-ai' query operator that removes AI summaries for a single search. On November 11, 2026 Microsoft presented both options in a Bing Search Blog post; the extension was still labelled a preview.",
+    "de": "Microsoft veröffentlichte eine Vorschau-Browsererweiterung für Chrome und Edge, mit der Nutzer KI-Zusammenfassungen und ähnliche Funktionen in Bing-Ergebnissen per Klick ein- oder ausschalten. Jordi Ribas verwies zudem auf den Suchoperator „-ai“, der KI-Zusammenfassungen für eine einzelne Suche entfernt. Am 11. November 2026 stellte Microsoft beide Möglichkeiten in einem Beitrag im Bing Search Blog vor; die Erweiterung war weiterhin als Vorschau gekennzeichnet."
+  },
+  "update_types": [
+    "ai_search",
+    "serp_features"
+  ],
+  "start": "2026-06-05",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "web_search",
+      "ai_answers"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 0,
+    "confidence": "low",
+    "basis": "editorial",
+    "notes": {
+      "en": "Opt-out tool with tiny install base; default results unchanged.",
+      "de": "Opt-out-Werkzeug mit sehr wenigen Installationen; Standard-Ergebnisse unverändert."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://ppc.land/bing-now-lets-you-turn-off-ai-search-results-with-one-click/",
+      "publisher": "PPC Land",
+      "title": "Bing now lets you turn off AI search results with one click",
+      "type": "news",
+      "published": "2026-06-06",
+      "accessed": "2026-10-08",
+      "quote": "We just shipped a preview extension in Bing that lets you toggle AI chat-like features on or off with just one click. — Jordi Ribas (Microsoft)"
+    },
+    {
+      "url": "https://blogs.bing.com/search/2026/11/your-choice-turn-ai-answers-on-or-off-in-bing/",
+      "publisher": "Bing Search Blog",
+      "title": "Your choice: Turn AI answers on or off in Bing",
+      "type": "official",
+      "published": "2026-11-11",
+      "accessed": "2026-12-08"
+    }
+  ],
+  "tags": [
+    "ai-opt-out"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-12-08"
+  }
+}

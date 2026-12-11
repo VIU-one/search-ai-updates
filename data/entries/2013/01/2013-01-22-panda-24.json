@@ -1,0 +1,79 @@
+{
+  "id": "2013-01-22-panda-24",
+  "kind": "official_update",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "official",
+  "name": "Panda refresh #24",
+  "aka": [
+    "Panda 24"
+  ],
+  "summary": {
+    "en": "Data refresh of the Panda quality algorithm, announced by Google on its main Twitter account on the day it started rolling out. Google said about 1.2% of English queries were affected; it was the first Panda refresh of 2013.",
+    "de": "Daten-Refresh des Panda-Qualitätsalgorithmus, den Google am Tag des Rollout-Starts über seinen Haupt-Twitter-Account ankündigte. Laut Google waren rund 1,2 % der englischsprachigen Suchanfragen betroffen; es war der erste Panda-Refresh 2013."
+  },
+  "update_types": [
+    "content_quality"
+  ],
+  "systems": [
+    "panda"
+  ],
+  "start": "2013-01-22",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": [
+      "en"
+    ],
+    "regions": "global",
+    "share_of_queries": "~1.2% of English queries"
+  },
+  "impact": {
+    "score": 2,
+    "confidence": "medium",
+    "basis": "ranking_volatility",
+    "notes": {
+      "en": "A routine Panda data refresh of moderate size; affected sites reported drops or recoveries, but it was smaller than the major Panda launches.",
+      "de": "Ein routinemäßiger Panda-Daten-Refresh mittlerer Größe; betroffene Sites meldeten Verluste oder Erholungen, er war aber kleiner als die großen Panda-Starts."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://twitter.com/google/status/293780801001230336",
+      "publisher": "Google (X)",
+      "title": "New Panda data refresh rolling out today",
+      "type": "official",
+      "published": "2013-01-22",
+      "accessed": "2026-10-08",
+      "quote": "New Panda data refresh rolling out today: 1.2% of English queries affected."
+    },
+    {
+      "url": "https://www.seroundtable.com/google-panda-24-16255.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Google Announces 24th Panda Refresh; Not Related To January 17th",
+      "type": "news",
+      "published": "2013-01-23",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "related": [
+    "2013-03-14-panda-25"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

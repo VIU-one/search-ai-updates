@@ -1,0 +1,69 @@
+{
+  "id": "2024-05-30-perplexity-pages",
+  "kind": "official_update",
+  "engines": [
+    "perplexity"
+  ],
+  "confirmation": "official",
+  "name": "Perplexity Pages",
+  "summary": {
+    "en": "Perplexity rolled out Pages to Pro users: the feature turns a prompt and Perplexity's web research into a formatted, citable article that is published on perplexity.ai and can be shared. Pages drew criticism in June 2024 after a page closely reused a Forbes report, after which Perplexity made source attribution more prominent.",
+    "de": "Perplexity führte Pages für Pro-Nutzer ein: Die Funktion macht aus einem Prompt und Perplexitys Webrecherche einen formatierten Artikel mit Quellen, der auf perplexity.ai veröffentlicht und geteilt werden kann. Im Juni 2024 geriet Pages in die Kritik, weil eine Seite einen Forbes-Bericht weitgehend übernahm; danach hob Perplexity die Quellenangaben stärker hervor."
+  },
+  "update_types": [
+    "product_launch",
+    "citation_behavior"
+  ],
+  "start": "2024-05-30",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "ai_answers"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 1,
+    "confidence": "low",
+    "basis": "editorial",
+    "notes": {
+      "en": "Creates public AI-written pages built on cited sources; effect on publisher traffic not measured.",
+      "de": "Erzeugt öffentliche, KI-geschriebene Seiten auf Basis zitierter Quellen; Effekt auf Publisher-Traffic nicht gemessen."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.perplexity.ai/hub/blog/perplexity-pages",
+      "publisher": "Perplexity",
+      "title": "Introducing Perplexity Pages",
+      "type": "official",
+      "published": "2024-05-30",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://www.testingcatalog.com/perplexity-rolls-out-pages-feature-for-enhanced-ai-driven-content-creation/",
+      "publisher": "TestingCatalog",
+      "title": "Perplexity rolls out Pages feature",
+      "type": "news",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "tags": [
+    "perplexity-pages"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

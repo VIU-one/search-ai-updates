@@ -1,0 +1,64 @@
+{
+  "id": "2005-06-28-personalized-search",
+  "kind": "official_update",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "official",
+  "name": "Personalized search (search history)",
+  "aka": [
+    "Personalised search"
+  ],
+  "summary": {
+    "en": "Google launched personalized search for signed-in users with search history enabled, re-ranking results over time based on the user's past searches and clicks. Rankings could therefore differ between users.",
+    "de": "Google startete die personalisierte Suche für angemeldete Nutzer mit aktiviertem Suchverlauf: Ergebnisse wurden mit der Zeit anhand früherer Suchen und Klicks des Nutzers umsortiert. Rankings konnten sich damit zwischen Nutzern unterscheiden."
+  },
+  "update_types": [
+    "product_launch",
+    "query_understanding"
+  ],
+  "start": "2005-06-28",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "share_of_queries": null
+  },
+  "impact": {
+    "score": 1,
+    "confidence": "low",
+    "basis": "editorial",
+    "notes": {
+      "en": "Limited to signed-in users with history enabled, so the effect on overall traffic was small at first.",
+      "de": "Nur für angemeldete Nutzer mit Suchverlauf, daher anfangs geringer Effekt auf den Gesamt-Traffic."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://googleblog.blogspot.com/2005/06/search-gets-personal.html",
+      "publisher": "Official Google Blog",
+      "title": "Search gets personal",
+      "type": "official",
+      "published": "2005-06-28",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "tags": [
+    "historic"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-08"
+  }
+}

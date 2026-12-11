@@ -1,0 +1,70 @@
+{
+  "id": "2015-05-01-quality-update",
+  "kind": "official_update",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "confirmed_later",
+  "name": "Quality update (core ranking change)",
+  "aka": [
+    "Phantom 2",
+    "Phantom update"
+  ],
+  "summary": {
+    "en": "Ranking change in early May 2015 that SEOs first spotted as unexplained volatility (nicknamed \"Phantom\"). Google first said there was no specific update, then confirmed to Search Engine Land a change to its core ranking algorithm in how it assesses quality, without giving details.",
+    "de": "Ranking-Änderung Anfang Mai 2015, die SEOs zunächst als unerklärliche Volatilität bemerkten (Spitzname \"Phantom\"). Google verneinte erst ein konkretes Update und bestätigte dann gegenüber Search Engine Land eine Änderung am Kern-Ranking-Algorithmus bei der Bewertung von Qualität, ohne Details zu nennen."
+  },
+  "update_types": [
+    "core",
+    "content_quality"
+  ],
+  "start": "2015-05-01",
+  "end": null,
+  "date_precision": "month",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "share_of_queries": null
+  },
+  "impact": {
+    "score": 3,
+    "confidence": "medium",
+    "basis": "ranking_volatility",
+    "notes": {
+      "en": "Broad visibility swings were reported for many content and how-to sites; an early example of an unnamed core quality change.",
+      "de": "Für viele Content- und Ratgeberseiten wurden breite Sichtbarkeitsschwankungen gemeldet; ein frühes Beispiel einer unbenannten Kern-Qualitätsänderung."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://searchengineland.com/the-quality-update-google-confirms-changing-how-quality-is-assessed-resulting-in-rankings-shake-up-221118",
+      "publisher": "Google (statement to Search Engine Land)",
+      "title": "The Quality Update: Google Confirms Changing How Quality Is Assessed, Resulting In Rankings Shake-Up",
+      "type": "operator_rep",
+      "published": "2015-05-19",
+      "accessed": "2026-10-09"
+    },
+    {
+      "url": "https://www.seroundtable.com/google-phantom-core-update-23589.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Google Says Phantom Updates Are Core Algorithm Update",
+      "type": "news",
+      "published": "2017-03-22",
+      "accessed": "2026-10-08"
+    }
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-10-08"
+  },
+  "meta": {
+    "created": "2026-10-08",
+    "updated": "2026-10-09"
+  }
+}

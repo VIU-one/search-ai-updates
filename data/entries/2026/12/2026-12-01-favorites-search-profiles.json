@@ -1,0 +1,85 @@
+{
+  "id": "2026-12-01-favorites-search-profiles",
+  "kind": "official_update",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "official",
+  "name": "Favorites replace Preferred Sources and Follows; Search profiles go global",
+  "summary": {
+    "en": "On December 1, 2026 Google merged Preferred Sources in Search and Follows in Discover into a single 'Favorites' feature that applies across Top Stories, AI features in Search and Discover. Search profiles began rolling out worldwide; according to Search Engine Roundtable, creators with more than 10,000 followers on TikTok, Instagram, YouTube or X can claim one. Existing Preferred Sources buttons on websites show the new branding without code changes.",
+    "de": "Am 1. Dezember 2026 fasste Google die bevorzugten Quellen der Suche und „Folgen“ in Discover zu einer gemeinsamen Funktion „Favoriten“ zusammen, die für Top Stories, KI-Funktionen der Suche und Discover gilt. Suchprofile werden seitdem weltweit ausgerollt; laut Search Engine Roundtable können Creator mit mehr als 10.000 Followern auf TikTok, Instagram, YouTube oder X eines beanspruchen. Bestehende Buttons für bevorzugte Quellen auf Websites zeigen das neue Branding ohne Code-Änderung."
+  },
+  "update_types": [
+    "serp_features",
+    "discover",
+    "news"
+  ],
+  "start": "2026-12-01",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "rolling_out",
+  "scope": {
+    "surfaces": [
+      "web_search",
+      "discover",
+      "news",
+      "ai_overviews",
+      "ai_mode"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 1,
+    "confidence": "low",
+    "basis": "editorial",
+    "notes": {
+      "en": "Sources that users mark as favorites now carry over between Search, Discover and AI features, which can concentrate visibility on sites that actively collect favorites; there is no public data yet.",
+      "de": "Als Favoriten markierte Quellen gelten nun übergreifend in Suche, Discover und KI-Funktionen; das kann Sichtbarkeit bei Websites bündeln, die aktiv Favoriten sammeln. Öffentliche Daten gibt es noch nicht."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://blog.google/products-and-platforms/products/search/discovery-updates-insights/",
+      "publisher": "The Keyword (Google blog)",
+      "title": "Build your audience and measure performance with new Search updates",
+      "type": "official",
+      "published": "2026-12-01",
+      "accessed": "2026-12-08"
+    },
+    {
+      "url": "https://developers.google.com/search/updates",
+      "publisher": "Google Search Central",
+      "title": "Latest documentation updates: Updated preferred sources and Search profile documentation for favorites",
+      "type": "official",
+      "published": "2026-12-01",
+      "accessed": "2026-12-08"
+    },
+    {
+      "url": "https://www.seroundtable.com/google-search-profiles-goes-global-with-insights-42648.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Google Search Profiles Goes Global With Insights",
+      "type": "news",
+      "published": "2026-12-01",
+      "accessed": "2026-12-08"
+    }
+  ],
+  "tags": [
+    "favorites",
+    "preferred-sources",
+    "search-profiles"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-12-08"
+  },
+  "meta": {
+    "created": "2026-12-08",
+    "updated": "2026-12-08"
+  }
+}
