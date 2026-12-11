@@ -2,7 +2,9 @@
 
 A maintained, source-backed timeline of **updates in search engines and AI assistants**: Google, Bing, ChatGPT, Gemini, Perplexity, Copilot, Claude and more. It covers official updates, acknowledged incidents, Search Console/Bing Webmaster Tools data anomalies, model and retrieval changes in AI assistants, unconfirmed volatility and smaller observations. Every entry has a classification, an impact estimate and public sources, in English and German.
 
-Maintained by [searchVIU](https://www.searchviu.com/en/search-ai-updates/). Free to use under **CC BY 4.0**. [Contributions welcome](CONTRIBUTING.md).
+**Browse all updates on the website: [searchviu.com/en/search-ai-updates](https://www.searchviu.com/en/search-ai-updates/)**
+
+Maintained by [searchVIU](https://www.searchviu.com/). Free to use under **CC BY 4.0**. [Contributions welcome](CONTRIBUTING.md).
 
 ## Use the data
 
