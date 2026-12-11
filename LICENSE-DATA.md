@@ -24,7 +24,7 @@ If you only use one of the engine feeds, you can attribute that feed instead. Ea
 | all (`dist/`) | searchVIU Search & AI Updates – https://www.searchviu.com/en/search-ai-updates/ |
 | Google (`dist/google/`) | searchVIU Google Algorithm Updates – https://www.searchviu.com/en/google-algorithm-updates/ |
 | Bing (`dist/bing/`) | searchVIU Bing Updates – https://www.searchviu.com/en/bing-updates/ |
-| AI (`dist/ai/`) | searchVIU AI Search Updates – https://www.searchviu.com/en/ai-search-updates/ |
+| AI (`dist/ai/`) | searchVIU AI Updates – https://www.searchviu.com/en/ai-updates/ |
 
 If you changed or filtered the data, say so: "based on …".
 

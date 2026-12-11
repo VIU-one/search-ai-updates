@@ -16,8 +16,8 @@
     "rules": {"engines": ["bing", "copilot", "ecosia", "duckduckgo", "yahoo", "qwant"]}
   },
   "ai": {
-    "title": "searchVIU AI Search Updates",
-    "url": "https://www.searchviu.com/en/ai-search-updates/",
+    "title": "searchVIU AI Updates",
+    "url": "https://www.searchviu.com/en/ai-updates/",
     "rules": {"engine_groups": ["ai_assistant"], "surfaces": ["ai_overviews", "ai_mode", "ai_answers", "ai_browser"], "update_types": ["ai_search"]}
   }
 }
