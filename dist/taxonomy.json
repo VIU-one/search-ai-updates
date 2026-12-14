@@ -282,9 +282,10 @@
    "de": "Grok",
    "group": "ai_assistant",
    "powered_by": [],
-   "operator": "xAI",
+   "operator": "SpaceX Super Intelligence (xAI)",
    "official_domains": [
-    "x.ai"
+    "x.ai",
+    "spacexsi.com"
    ],
    "official_accounts": [
     "xai",

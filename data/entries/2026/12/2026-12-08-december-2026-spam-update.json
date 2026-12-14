@@ -7,8 +7,8 @@
   "confirmation": "official",
   "name": "December 2026 spam update",
   "summary": {
-    "en": "The fifth spam update of 2026, released on December 8, 2026 for all languages and regions. Google's dashboard gives a rollout of up to a week, while Google's LinkedIn post spoke of up to two weeks according to Search Engine Roundtable. It was not preannounced and is separate from the December 2026 core update, which had not started at that point.",
-    "de": "Das fünfte Spam Update 2026, veröffentlicht am 8. Dezember 2026 für alle Sprachen und Regionen. Laut Dashboard dauert der Rollout bis zu einer Woche; in Googles LinkedIn-Beitrag war laut Search Engine Roundtable von bis zu zwei Wochen die Rede. Es wurde nicht vorab angekündigt und ist unabhängig vom December 2026 Core Update, das zu diesem Zeitpunkt noch nicht gestartet war."
+    "en": "The fifth spam update of 2026, released on December 8, 2026 for all languages and regions and completed on December 9 after about a day, much faster than the up to one week Google had given. It was not preannounced and is separate from the December 2026 core update. Google did not say what share of queries was affected.",
+    "de": "Das fünfte Spam Update 2026, am 8. Dezember 2026 für alle Sprachen und Regionen veröffentlicht und schon am 9. Dezember nach rund einem Tag abgeschlossen – deutlich schneller als die von Google genannte Dauer von bis zu einer Woche. Es wurde nicht vorab angekündigt und ist unabhängig vom December 2026 Core Update. Wie viele Suchanfragen betroffen waren, sagte Google nicht."
   },
   "update_types": [
     "spam"
@@ -18,14 +18,19 @@
   ],
   "start": "2026-12-08",
   "start_time": "2026-12-08T08:29:00Z",
-  "end_time": null,
-  "end": null,
-  "rollout_status": "rolling_out",
+  "end_time": "2026-12-09T12:45:00Z",
+  "end": "2026-12-09",
+  "rollout_status": "completed",
   "status_updates": [
     {
       "time": "2026-12-08T08:29:34Z",
       "status": "SERVICE_INFORMATION",
       "text": "Released the December 2026 spam update <https://developers.google.com/search/docs/appearance/spam-updates>, which applies globally and to all languages. The rollout may take up to a week to complete."
+    },
+    {
+      "time": "2026-12-09T12:43:06Z",
+      "status": "AVAILABLE",
+      "text": "The rollout was complete as of December 9, 2026."
     }
   ],
   "date_precision": "day",
@@ -44,8 +49,8 @@
     "confidence": "low",
     "basis": "editorial",
     "notes": {
-      "en": "The rollout started on the day this entry was written; there is no reliable impact data yet.",
-      "de": "Der Rollout begann am Tag, an dem dieser Eintrag geschrieben wurde; verlässliche Daten zur Auswirkung gibt es noch nicht."
+      "en": "No impact analysis has been published; Search Engine Roundtable only saw anecdotal forum reports. The strong volatility from December 10 (see related entry) may be residual impact of this update, but that is not confirmed.",
+      "de": "Eine Analyse der Auswirkungen wurde nicht veröffentlicht; Search Engine Roundtable sah nur einzelne Forenberichte. Die starke Volatilität ab dem 10. Dezember (siehe verknüpfter Eintrag) könnte eine Nachwirkung dieses Updates sein, bestätigt ist das nicht."
     }
   },
   "sources": [
@@ -80,6 +85,22 @@
       "type": "news",
       "published": "2026-12-08",
       "accessed": "2026-12-08"
+    },
+    {
+      "url": "https://www.seroundtable.com/google-december-2026-spam-update-done-42721.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Google December 2026 Spam Update Has Finished Rolling Out",
+      "type": "news",
+      "published": "2026-12-09",
+      "accessed": "2026-12-14"
+    },
+    {
+      "url": "https://www.seo-suedwest.de/11068-google-core-update-vom-dezember-schon-beendet.html",
+      "publisher": "SEO Südwest",
+      "title": "Google Spam Update vom Dezember schon beendet",
+      "type": "news",
+      "published": "2026-12-09",
+      "accessed": "2026-12-14"
     }
   ],
   "status_incident": {
@@ -89,7 +110,8 @@
   },
   "related": [
     "2026-09-24-september-2026-spam-update",
-    "2026-11-24-december-2026-core-update"
+    "2026-11-24-december-2026-core-update",
+    "2026-12-10-unconfirmed-volatility"
   ],
   "review": {
     "status": "verified",
@@ -98,6 +120,6 @@
   },
   "meta": {
     "created": "2026-12-08",
-    "updated": "2026-12-08"
+    "updated": "2026-12-14"
   }
 }

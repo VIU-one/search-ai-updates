@@ -1,0 +1,74 @@
+{
+  "id": "2026-12-09-explicit-video-fetch-guidance",
+  "kind": "announcement",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "official",
+  "name": "Explicit video files Googlebot can't fetch can demote all explicit pages",
+  "summary": {
+    "en": "On December 9, 2026 Google updated its guidance on explicit content: sites that host a significant amount of explicit video but don't let Googlebot fetch the video files may see their explicit pages demoted in web and video search, including pages without video. According to Search Engine Roundtable, John Mueller added that this applies where Google's systems determine that a page or site contains explicit content.",
+    "de": "Am 9. Dezember 2026 aktualisierte Google seine Hinweise zu expliziten Inhalten: Websites mit vielen expliziten Videos, die Googlebot die Videodateien nicht abrufen lassen, können mit allen expliziten Seiten in der Web- und Videosuche herabgestuft werden, auch mit Seiten ohne Video. Laut Search Engine Roundtable ergänzte John Mueller, dass dies gilt, wenn Googles Systeme eine Seite oder Website als explizit einstufen."
+  },
+  "update_types": [
+    "crawling",
+    "other"
+  ],
+  "start": "2026-12-09",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "web_search",
+      "video"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 1,
+    "confidence": "low",
+    "basis": "editorial",
+    "notes": {
+      "en": "Only relevant for sites with explicit content; for them, video files blocked from crawling can now cost rankings across the site.",
+      "de": "Nur für Websites mit expliziten Inhalten relevant; für sie können für das Crawling gesperrte Videodateien nun Rankings auf der ganzen Website kosten."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://developers.google.com/search/updates",
+      "publisher": "Google Search Central",
+      "title": "Latest documentation updates: Updated guidance on allowing Googlebot to fetch explicit video files",
+      "type": "official",
+      "published": "2026-12-09",
+      "accessed": "2026-12-14"
+    },
+    {
+      "url": "https://www.seroundtable.com/google-explicit-video-demotion-42722.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Google Says If You Block Explicit Videos, It Might Demote All Explicit Pages, Not Just Videos",
+      "type": "operator_rep",
+      "published": "2026-12-09",
+      "accessed": "2026-12-14",
+      "quote": "failing to allow Googlebot to fetch explicit video files can affect ranking across Google Search, not only in Video mode."
+    }
+  ],
+  "tags": [
+    "explicit-content",
+    "safesearch",
+    "video"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-12-14"
+  },
+  "meta": {
+    "created": "2026-12-14",
+    "updated": "2026-12-14"
+  }
+}

@@ -6,10 +6,254 @@
  "license": "CC-BY-4.0",
  "license_url": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "Source: searchVIU Google Algorithm Updates – https://www.searchviu.com/en/google-algorithm-updates/ (CC BY 4.0)",
- "data_updated": "2026-12-08",
+ "data_updated": "2026-12-14",
  "taxonomy_version": 2,
- "count": 520,
+ "count": 523,
  "entries": [
+  {
+   "id": "2026-12-10-unconfirmed-volatility",
+   "kind": "unconfirmed_update",
+   "engines": [
+    "google"
+   ],
+   "confirmation": "unconfirmed",
+   "name": "Unconfirmed ranking volatility (December 2026)",
+   "summary": {
+    "en": "From around December 10, 2026, a day after the December 2026 spam update finished, Search Engine Roundtable saw a sharp rise in SEO chatter and in third-party volatility trackers, with forum reports of large traffic losses. It grew stronger over the weekend of December 12–13. Google did not comment, and the preannounced December 2026 core update had not been released by December 14. It is unclear whether this is residual impact of the spam update, a test of the core update or an unannounced change.",
+    "de": "Ab etwa dem 10. Dezember 2026, einen Tag nach dem Ende des December 2026 Spam Updates, sah Search Engine Roundtable einen starken Anstieg der Diskussionen unter SEOs und der Volatilitäts-Tracker; in Foren wurde von großen Traffic-Verlusten berichtet. Am Wochenende vom 12. auf den 13. Dezember nahm die Bewegung weiter zu. Google äußerte sich nicht, und das vorab angekündigte December 2026 Core Update war bis zum 14. Dezember nicht veröffentlicht. Ob es sich um Nachwirkungen des Spam Updates, einen Test des Core Updates oder eine nicht angekündigte Änderung handelt, ist offen."
+   },
+   "update_types": [
+    "other"
+   ],
+   "start": "2026-12-10",
+   "end": null,
+   "date_precision": "day",
+   "rollout_status": "unknown",
+   "scope": {
+    "surfaces": [
+     "web_search"
+    ],
+    "verticals": [
+     "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+   },
+   "impact": {
+    "score": 2,
+    "confidence": "low",
+    "basis": "ranking_volatility",
+    "notes": {
+     "en": "Most of the trackers shown by Search Engine Roundtable spiked on December 10–11 and again over the weekend, and forum posts describe sudden drops in traffic. The article gives no numeric readings, and tracker data is still affected by Google's anti-scraping measures.",
+     "de": "Die meisten der von Search Engine Roundtable gezeigten Tracker schlugen am 10. und 11. Dezember und erneut am Wochenende aus; in Foren werden plötzliche Traffic-Einbrüche beschrieben. Der Artikel nennt keine Messwerte, und die Tracker-Daten sind weiterhin durch Googles Anti-Scraping-Maßnahmen beeinträchtigt."
+    }
+   },
+   "sources": [
+    {
+     "url": "https://www.seroundtable.com/google-pre-core-update-volatility-42744.html",
+     "publisher": "Search Engine Roundtable",
+     "title": "Google Pre-Core Update Search Volatility Hits Hard",
+     "type": "news",
+     "published": "2026-12-11",
+     "accessed": "2026-12-14",
+     "quote": "we are seeing some significant signs that an update just landed and Google has not posted anything about this December 2026 core update yet"
+    }
+   ],
+   "related": [
+    "2026-11-24-december-2026-core-update",
+    "2026-12-08-december-2026-spam-update",
+    "2026-09-01-google-anti-scraping-rank-trackers"
+   ],
+   "tags": [
+    "seroundtable"
+   ],
+   "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-12-14"
+   },
+   "engines_indirect": [
+    "ecosia",
+    "gemini",
+    "startpage"
+   ],
+   "engine_groups": [
+    "search_engine"
+   ],
+   "year": 2026,
+   "month": 12,
+   "duration_days": null,
+   "primary_source": "https://www.seroundtable.com/google-pre-core-update-volatility-42744.html",
+   "created": "2026-12-14",
+   "updated": "2026-12-14"
+  },
+  {
+   "id": "2026-12-10-quality-rater-guidelines-update",
+   "kind": "announcement",
+   "engines": [
+    "google"
+   ],
+   "confirmation": "official",
+   "name": "Search quality rater guidelines updated (December 2026)",
+   "summary": {
+    "en": "On December 10, 2026 Google published a revised version of its search quality rater guidelines, the first in more than 14 months, and called it a minor update. It adds Needs Met guidance for multi-part queries, clarifies how raters interpret queries and intent, and adds Page Quality guidance on outdated and mildly misleading content: old pages can still be rated high if their purpose doesn't require updates, while pages with fake dates are rated low. Rater scores do not directly change rankings.",
+    "de": "Am 10. Dezember 2026 veröffentlichte Google eine überarbeitete Fassung seiner Richtlinien für Quality Rater, die erste seit mehr als 14 Monaten, und sprach von einem kleinen Update. Neu sind Needs-Met-Hinweise für mehrteilige Suchanfragen, klarere Vorgaben zur Interpretation von Suchanfragen und Suchintention sowie Page-Quality-Hinweise zu veralteten und leicht irreführenden Inhalten: Alte Seiten können weiterhin gut bewertet werden, wenn ihr Zweck keine Aktualisierung verlangt, Seiten mit gefälschten Datumsangaben dagegen schlecht. Rater-Bewertungen verändern Rankings nicht direkt."
+   },
+   "update_types": [
+    "content_quality"
+   ],
+   "start": "2026-12-10",
+   "end": null,
+   "date_precision": "day",
+   "rollout_status": "completed",
+   "scope": {
+    "surfaces": [
+     "web_search"
+    ],
+    "verticals": [
+     "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+   },
+   "impact": {
+    "score": 0,
+    "confidence": "medium",
+    "basis": "editorial",
+    "notes": {
+     "en": "Guideline document for human raters; it signals Google's quality goals but has no direct ranking effect.",
+     "de": "Leitfaden für menschliche Rater; er zeigt Googles Qualitätsziele, hat aber keinen direkten Ranking-Effekt."
+    }
+   },
+   "sources": [
+    {
+     "url": "https://searchengineland.com/google-updates-search-quality-raters-guidelines-updated-for-multipart-queries-504142",
+     "publisher": "Search Engine Land",
+     "title": "Google search quality raters guidelines updated for multipart queries",
+     "type": "operator_rep",
+     "published": "2026-12-10",
+     "accessed": "2026-12-14",
+     "quote": "This is a minor update to our rater guidelines."
+    },
+    {
+     "url": "https://ppc.land/googles-rater-manual-forgives-old-pages-not-fake-dates/",
+     "publisher": "PPC Land",
+     "title": "Google's rater manual forgives old pages, not fake dates",
+     "type": "news",
+     "published": "2026-12-13",
+     "accessed": "2026-12-14"
+    }
+   ],
+   "related": [
+    "2024-03-05-quality-rater-guidelines-update"
+   ],
+   "tags": [
+    "quality-rater-guidelines"
+   ],
+   "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-12-14"
+   },
+   "engines_indirect": [
+    "ecosia",
+    "gemini",
+    "startpage"
+   ],
+   "engine_groups": [
+    "search_engine"
+   ],
+   "year": 2026,
+   "month": 12,
+   "duration_days": null,
+   "primary_source": "https://searchengineland.com/google-updates-search-quality-raters-guidelines-updated-for-multipart-queries-504142",
+   "created": "2026-12-14",
+   "updated": "2026-12-14"
+  },
+  {
+   "id": "2026-12-09-explicit-video-fetch-guidance",
+   "kind": "announcement",
+   "engines": [
+    "google"
+   ],
+   "confirmation": "official",
+   "name": "Explicit video files Googlebot can't fetch can demote all explicit pages",
+   "summary": {
+    "en": "On December 9, 2026 Google updated its guidance on explicit content: sites that host a significant amount of explicit video but don't let Googlebot fetch the video files may see their explicit pages demoted in web and video search, including pages without video. According to Search Engine Roundtable, John Mueller added that this applies where Google's systems determine that a page or site contains explicit content.",
+    "de": "Am 9. Dezember 2026 aktualisierte Google seine Hinweise zu expliziten Inhalten: Websites mit vielen expliziten Videos, die Googlebot die Videodateien nicht abrufen lassen, können mit allen expliziten Seiten in der Web- und Videosuche herabgestuft werden, auch mit Seiten ohne Video. Laut Search Engine Roundtable ergänzte John Mueller, dass dies gilt, wenn Googles Systeme eine Seite oder Website als explizit einstufen."
+   },
+   "update_types": [
+    "crawling",
+    "other"
+   ],
+   "start": "2026-12-09",
+   "end": null,
+   "date_precision": "day",
+   "rollout_status": "completed",
+   "scope": {
+    "surfaces": [
+     "web_search",
+     "video"
+    ],
+    "verticals": [
+     "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+   },
+   "impact": {
+    "score": 1,
+    "confidence": "low",
+    "basis": "editorial",
+    "notes": {
+     "en": "Only relevant for sites with explicit content; for them, video files blocked from crawling can now cost rankings across the site.",
+     "de": "Nur für Websites mit expliziten Inhalten relevant; für sie können für das Crawling gesperrte Videodateien nun Rankings auf der ganzen Website kosten."
+    }
+   },
+   "sources": [
+    {
+     "url": "https://developers.google.com/search/updates",
+     "publisher": "Google Search Central",
+     "title": "Latest documentation updates: Updated guidance on allowing Googlebot to fetch explicit video files",
+     "type": "official",
+     "published": "2026-12-09",
+     "accessed": "2026-12-14"
+    },
+    {
+     "url": "https://www.seroundtable.com/google-explicit-video-demotion-42722.html",
+     "publisher": "Search Engine Roundtable",
+     "title": "Google Says If You Block Explicit Videos, It Might Demote All Explicit Pages, Not Just Videos",
+     "type": "operator_rep",
+     "published": "2026-12-09",
+     "accessed": "2026-12-14",
+     "quote": "failing to allow Googlebot to fetch explicit video files can affect ranking across Google Search, not only in Video mode."
+    }
+   ],
+   "tags": [
+    "explicit-content",
+    "safesearch",
+    "video"
+   ],
+   "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-12-14"
+   },
+   "engines_indirect": [
+    "ecosia",
+    "gemini",
+    "startpage"
+   ],
+   "engine_groups": [
+    "search_engine"
+   ],
+   "year": 2026,
+   "month": 12,
+   "duration_days": null,
+   "primary_source": "https://developers.google.com/search/updates",
+   "created": "2026-12-14",
+   "updated": "2026-12-14"
+  },
   {
    "id": "2026-12-08-december-2026-spam-update",
    "kind": "official_update",
@@ -19,8 +263,8 @@
    "confirmation": "official",
    "name": "December 2026 spam update",
    "summary": {
-    "en": "The fifth spam update of 2026, released on December 8, 2026 for all languages and regions. Google's dashboard gives a rollout of up to a week, while Google's LinkedIn post spoke of up to two weeks according to Search Engine Roundtable. It was not preannounced and is separate from the December 2026 core update, which had not started at that point.",
-    "de": "Das fünfte Spam Update 2026, veröffentlicht am 8. Dezember 2026 für alle Sprachen und Regionen. Laut Dashboard dauert der Rollout bis zu einer Woche; in Googles LinkedIn-Beitrag war laut Search Engine Roundtable von bis zu zwei Wochen die Rede. Es wurde nicht vorab angekündigt und ist unabhängig vom December 2026 Core Update, das zu diesem Zeitpunkt noch nicht gestartet war."
+    "en": "The fifth spam update of 2026, released on December 8, 2026 for all languages and regions and completed on December 9 after about a day, much faster than the up to one week Google had given. It was not preannounced and is separate from the December 2026 core update. Google did not say what share of queries was affected.",
+    "de": "Das fünfte Spam Update 2026, am 8. Dezember 2026 für alle Sprachen und Regionen veröffentlicht und schon am 9. Dezember nach rund einem Tag abgeschlossen – deutlich schneller als die von Google genannte Dauer von bis zu einer Woche. Es wurde nicht vorab angekündigt und ist unabhängig vom December 2026 Core Update. Wie viele Suchanfragen betroffen waren, sagte Google nicht."
    },
    "update_types": [
     "spam"
@@ -30,14 +274,19 @@
    ],
    "start": "2026-12-08",
    "start_time": "2026-12-08T08:29:00Z",
-   "end_time": null,
-   "end": null,
-   "rollout_status": "rolling_out",
+   "end_time": "2026-12-09T12:45:00Z",
+   "end": "2026-12-09",
+   "rollout_status": "completed",
    "status_updates": [
     {
      "time": "2026-12-08T08:29:34Z",
      "status": "SERVICE_INFORMATION",
      "text": "Released the December 2026 spam update <https://developers.google.com/search/docs/appearance/spam-updates>, which applies globally and to all languages. The rollout may take up to a week to complete."
+    },
+    {
+     "time": "2026-12-09T12:43:06Z",
+     "status": "AVAILABLE",
+     "text": "The rollout was complete as of December 9, 2026."
     }
    ],
    "date_precision": "day",
@@ -56,8 +305,8 @@
     "confidence": "low",
     "basis": "editorial",
     "notes": {
-     "en": "The rollout started on the day this entry was written; there is no reliable impact data yet.",
-     "de": "Der Rollout begann am Tag, an dem dieser Eintrag geschrieben wurde; verlässliche Daten zur Auswirkung gibt es noch nicht."
+     "en": "No impact analysis has been published; Search Engine Roundtable only saw anecdotal forum reports. The strong volatility from December 10 (see related entry) may be residual impact of this update, but that is not confirmed.",
+     "de": "Eine Analyse der Auswirkungen wurde nicht veröffentlicht; Search Engine Roundtable sah nur einzelne Forenberichte. Die starke Volatilität ab dem 10. Dezember (siehe verknüpfter Eintrag) könnte eine Nachwirkung dieses Updates sein, bestätigt ist das nicht."
     }
    },
    "sources": [
@@ -92,6 +341,22 @@
      "type": "news",
      "published": "2026-12-08",
      "accessed": "2026-12-08"
+    },
+    {
+     "url": "https://www.seroundtable.com/google-december-2026-spam-update-done-42721.html",
+     "publisher": "Search Engine Roundtable",
+     "title": "Google December 2026 Spam Update Has Finished Rolling Out",
+     "type": "news",
+     "published": "2026-12-09",
+     "accessed": "2026-12-14"
+    },
+    {
+     "url": "https://www.seo-suedwest.de/11068-google-core-update-vom-dezember-schon-beendet.html",
+     "publisher": "SEO Südwest",
+     "title": "Google Spam Update vom Dezember schon beendet",
+     "type": "news",
+     "published": "2026-12-09",
+     "accessed": "2026-12-14"
     }
    ],
    "status_incident": {
@@ -101,7 +366,8 @@
    },
    "related": [
     "2026-09-24-september-2026-spam-update",
-    "2026-11-24-december-2026-core-update"
+    "2026-11-24-december-2026-core-update",
+    "2026-12-10-unconfirmed-volatility"
    ],
    "review": {
     "status": "verified",
@@ -118,10 +384,10 @@
    ],
    "year": 2026,
    "month": 12,
-   "duration_days": null,
+   "duration_days": 2,
    "primary_source": "https://status.search.google.com/incidents/heo3hA3QQ3rnMjqxFW5z",
    "created": "2026-12-08",
-   "updated": "2026-12-08"
+   "updated": "2026-12-14"
   },
   {
    "id": "2026-12-05-branded-query-classification",
@@ -393,8 +659,8 @@
    "confirmation": "official",
    "name": "Search Console adds clicks and CTR for AI Overviews and AI Mode",
    "summary": {
-    "en": "From December 1, 2026 Search Console's generative AI performance reports show clicks and average CTR for AI Overviews, AI Mode and generative AI in Discover for sites globally, in addition to impressions. Google also announced AI query groups with impression share in the Insights report, generative AI reporting for platform properties such as YouTube, Instagram, TikTok and X, and automatically created property groups, all rolling out gradually.",
-    "de": "Seit dem 1. Dezember 2026 zeigen die Leistungsberichte zu generativer KI in der Search Console weltweit neben Impressionen auch Klicks und durchschnittliche CTR für AI Overviews, AI Mode und generative KI in Discover. Google kündigte außerdem KI-Suchanfragegruppen mit Impression Share im Insights-Bericht, KI-Reporting für Plattform-Properties wie YouTube, Instagram, TikTok und X sowie automatisch erstellte Property-Gruppen an – jeweils mit schrittweisem Rollout."
+    "en": "From December 1, 2026 Search Console's generative AI performance reports show clicks and CTR for AI Overviews, AI Mode and generative AI in Discover for sites globally. Google also announced AI query groups with impression share, AI reporting for platform properties (YouTube, Instagram, TikTok, X) and property groups, rolling out gradually. On December 9 the data was added to the Search Console API (back to May 18, 2026), and from December 10 Google Analytics shows it in a Generative AI report for linked properties.",
+    "de": "Seit dem 1. Dezember 2026 zeigen die Berichte zu generativer KI in der Search Console weltweit Klicks und CTR für AI Overviews, AI Mode und generative KI in Discover. Google kündigte zudem KI-Suchanfragegruppen mit Impression Share, KI-Reporting für Plattform-Properties (YouTube, Instagram, TikTok, X) und Property-Gruppen an, die schrittweise ausgerollt werden. Am 9. Dezember kamen die Daten in die Search-Console-API (rückwirkend bis 18. Mai 2026), seit dem 10. Dezember zeigt Google Analytics sie in einem Bericht zu generativer KI für verknüpfte Properties."
    },
    "update_types": [
     "search_console",
@@ -467,6 +733,39 @@
      "type": "news",
      "published": "2026-12-02",
      "accessed": "2026-12-08"
+    },
+    {
+     "url": "https://developers.google.com/search/blog/2026/12/search-console-api-ai-platforms",
+     "publisher": "Google Search Central Blog",
+     "title": "Generative AI performance data and platform properties in the Search Console API",
+     "type": "official",
+     "published": "2026-12-09",
+     "accessed": "2026-12-14",
+     "quote": "Setting scope to generativeAi returns clicks, impressions, and CTR from generative AI features"
+    },
+    {
+     "url": "https://www.seroundtable.com/google-sc-ai-api-access-42726.html",
+     "publisher": "Search Engine Roundtable",
+     "title": "Google Adds API Access To Search Console AI Performance Data & Platform Properties",
+     "type": "news",
+     "published": "2026-12-09",
+     "accessed": "2026-12-14"
+    },
+    {
+     "url": "https://www.seroundtable.com/google-analytics-search-console-generative-ai-metrics-42740.html",
+     "publisher": "Search Engine Roundtable",
+     "title": "Google Analytics Adds Search Console Generative AI Metrics",
+     "type": "news",
+     "published": "2026-12-10",
+     "accessed": "2026-12-14"
+    },
+    {
+     "url": "https://www.searchenginejournal.com/google-ai-overview-ai-mode-clicks-ga4-search-console-api/601140/",
+     "publisher": "Search Engine Journal",
+     "title": "AI Overview & AI Mode Clicks Now Show Up In GA4 & Search Console API",
+     "type": "news",
+     "published": "2026-12-11",
+     "accessed": "2026-12-14"
     }
    ],
    "related": [
@@ -495,7 +794,7 @@
    "duration_days": null,
    "primary_source": "https://developers.google.com/search/blog/2026/12/search-generative-ai-insights",
    "created": "2026-12-08",
-   "updated": "2026-12-08"
+   "updated": "2026-12-14"
   },
   {
    "id": "2026-12-01-googsrc-ai-uk-parameter",
@@ -799,8 +1098,8 @@
    "confirmation": "official",
    "name": "December 2026 core update",
    "summary": {
-    "en": "On November 24, 2026 Google preannounced a core update for the first time: the December 2026 core update is scheduled for release in December 2026 and focuses on how Google's systems understand and rank relevant content, including for longer and more complex questions, and on personalized results for people with personalization turned on. It will apply to all locations and languages. As of December 8, 2026 the rollout had not started; Google said it would announce the start on the day.",
-    "de": "Am 24. November 2026 kündigte Google erstmals ein Core Update vorab an: Das December 2026 Core Update soll im Dezember 2026 erscheinen und betrifft, wie Googles Systeme relevante Inhalte verstehen und ranken – auch bei längeren, komplexeren Fragen – sowie personalisierte Ergebnisse für Nutzer mit aktivierter Personalisierung. Es gilt für alle Länder und Sprachen. Bis zum 8. Dezember 2026 hatte der Rollout nicht begonnen; Google will den Start am jeweiligen Tag bekannt geben."
+    "en": "On November 24, 2026 Google preannounced a core update for the first time: the December 2026 core update is scheduled for release in December 2026 and focuses on how Google's systems understand and rank relevant content, including for longer and more complex questions, and on personalized results for people with personalization turned on. It will apply to all locations and languages. As of December 14, 2026 the rollout had not started; Google said it would announce the start on the day.",
+    "de": "Am 24. November 2026 kündigte Google erstmals ein Core Update vorab an: Das December 2026 Core Update soll im Dezember 2026 erscheinen und betrifft, wie Googles Systeme relevante Inhalte verstehen und ranken – auch bei längeren, komplexeren Fragen – sowie personalisierte Ergebnisse für Nutzer mit aktivierter Personalisierung. Es gilt für alle Länder und Sprachen. Bis zum 14. Dezember 2026 hatte der Rollout nicht begonnen; Google will den Start am jeweiligen Tag bekannt geben."
    },
    "update_types": [
     "core"
@@ -880,7 +1179,8 @@
    "related": [
     "2026-11-10-november-2026-core-update",
     "2026-11-24-search-ranking-hub",
-    "2026-12-08-december-2026-spam-update"
+    "2026-12-08-december-2026-spam-update",
+    "2026-12-10-unconfirmed-volatility"
    ],
    "review": {
     "status": "verified",
@@ -900,7 +1200,7 @@
    "duration_days": null,
    "primary_source": "https://status.search.google.com/incidents/AXrqxXXdtSjj3672ux7X",
    "created": "2026-12-08",
-   "updated": "2026-12-08"
+   "updated": "2026-12-14"
   },
   {
    "id": "2026-11-23-ai-mode-personal-intelligence-wallet",
@@ -1244,8 +1544,8 @@
      "health"
     ],
     "notes": {
-     "en": "SISTRIX and SEO Südwest report large visibility shifts for well-known German domains between November 9 and 29 (for example gutefrage.net −33%, idealo −15%, DeepL +52%), and SISTRIX saw losses for reference sites, publishers and apparel brands in the UK. Volatility trackers were muted and partly unreliable because of Google's anti-scraping measures, so the score rests mainly on visibility-index analyses.",
-     "de": "SISTRIX und SEO Südwest berichten für bekannte deutsche Domains von großen Sichtbarkeitsverschiebungen zwischen dem 9. und 29. November (zum Beispiel gutefrage.net −33 %, idealo −15 %, DeepL +52 %); im Vereinigten Königreich sah SISTRIX Verluste bei Nachschlagewerken, Publishern und Modemarken. Volatilitäts-Tracker schlugen nur verhalten aus und waren wegen Googles Anti-Scraping-Maßnahmen teils unzuverlässig; der Score stützt sich daher vor allem auf Sichtbarkeitsanalysen."
+     "en": "SISTRIX and SEO Südwest report large visibility shifts for well-known German domains between November 9 and 29 (for example gutefrage.net −33%, idealo −15%, DeepL +52%), and SISTRIX saw losses for reference sites, publishers and apparel brands in the UK. Volatility trackers were muted and partly unreliable because of Google's anti-scraping measures, so the score rests mainly on visibility-index analyses. SISTRIX's December Top 100 for Germany shows that idealo.de and kleinanzeigen.de began losing visibility in late October, before the update started.",
+     "de": "SISTRIX und SEO Südwest berichten für bekannte deutsche Domains von großen Sichtbarkeitsverschiebungen zwischen dem 9. und 29. November (zum Beispiel gutefrage.net −33 %, idealo −15 %, DeepL +52 %); im Vereinigten Königreich sah SISTRIX Verluste bei Nachschlagewerken, Publishern und Modemarken. Volatilitäts-Tracker schlugen nur verhalten aus und waren wegen Googles Anti-Scraping-Maßnahmen teils unzuverlässig; der Score stützt sich daher vor allem auf Sichtbarkeitsanalysen. Die Top-100-Auswertung von SISTRIX für Deutschland im Dezember zeigt, dass idealo.de und kleinanzeigen.de schon Ende Oktober, vor dem Start des Updates, an Sichtbarkeit verloren."
     }
    },
    "sources": [
@@ -1329,6 +1629,14 @@
      "type": "tool",
      "published": "2026-11-11",
      "accessed": "2026-12-08"
+    },
+    {
+     "url": "https://www.sistrix.de/news/top-100-domains-die-sichtbarsten-websites-in-deutschland/",
+     "publisher": "SISTRIX",
+     "title": "Top 100 Domains – Die sichtbarsten Websites in Deutschland (Dezember 2026)",
+     "type": "tool",
+     "published": "2026-12-07",
+     "accessed": "2026-12-14"
     }
    ],
    "status_incident": {
@@ -1361,7 +1669,7 @@
    "duration_days": 15,
    "primary_source": "https://status.search.google.com/incidents/WLxcJyC6jMWMfryxsKMc",
    "created": "2026-12-08",
-   "updated": "2026-12-08"
+   "updated": "2026-12-14"
   },
   {
    "id": "2026-11-09-generative-ai-report-logging-error",
@@ -1461,8 +1769,8 @@
    "confirmation": "unconfirmed",
    "name": "AI Overviews appear for more than half of German keywords (SISTRIX)",
    "summary": {
-    "en": "According to SISTRIX, Google has shown AI Overviews for more than 50% of the keywords it tracks in Germany since November 2, 2026, and for 57.9% on November 6. The share had passed 30% on July 10 and 40% on September 11, 2026.",
-    "de": "Laut SISTRIX zeigt Google seit dem 2. November 2026 bei mehr als 50 % der in Deutschland beobachteten Keywords AI Overviews, am 6. November bei 57,9 %. Die Marke von 30 % wurde am 10. Juli, die von 40 % am 11. September 2026 überschritten."
+    "en": "According to SISTRIX, Google has shown AI Overviews for more than 50% of the keywords it tracks in Germany since November 2, 2026, and for 57.9% on November 6. The share had passed 30% on July 10 and 40% on September 11, 2026. In a study published on December 10, SISTRIX put the share at over 63% of keywords and 52% of searches weighted by volume (November 2025: 8%).",
+    "de": "Laut SISTRIX zeigt Google seit dem 2. November 2026 bei mehr als 50 % der in Deutschland beobachteten Keywords AI Overviews, am 6. November bei 57,9 %. Die Marke von 30 % wurde am 10. Juli, die von 40 % am 11. September 2026 überschritten. In einer Studie vom 10. Dezember beziffert SISTRIX den Anteil auf über 63 % der Keywords und – nach Suchvolumen gewichtet – 52 % der Suchen (November 2025: 8 %)."
    },
    "update_types": [
     "ai_search"
@@ -1490,8 +1798,8 @@
     "confidence": "medium",
     "basis": "ai_visibility",
     "notes": {
-     "en": "AI Overviews now sit above the organic results for the majority of tracked German keywords, after their reach roughly doubled since July 2026. The figure comes from one tool's keyword set, and click effects depend on the query type.",
-     "de": "AI Overviews stehen nun bei der Mehrheit der beobachteten deutschen Keywords über den organischen Ergebnissen; ihre Reichweite hat sich seit Juli 2026 etwa verdoppelt. Die Zahl stammt aus dem Keyword-Set eines Tools, und die Klickeffekte hängen von der Art der Suchanfrage ab."
+     "en": "AI Overviews now sit above the organic results for the majority of tracked German keywords, after their reach roughly doubled since July 2026. The figure comes from one tool's keyword set, and click effects depend on the query type. SISTRIX also found that the same page on the same position loses 46% of its clicks on average when an AI Overview is shown, and that a citation in the AI Overview does not win these clicks back.",
+     "de": "AI Overviews stehen nun bei der Mehrheit der beobachteten deutschen Keywords über den organischen Ergebnissen; ihre Reichweite hat sich seit Juli 2026 etwa verdoppelt. Die Zahl stammt aus dem Keyword-Set eines Tools, und die Klickeffekte hängen von der Art der Suchanfrage ab. SISTRIX ermittelte außerdem, dass dieselbe Seite auf derselben Position im Schnitt 46 % ihrer Klicks verliert, wenn eine AI Overview erscheint, und dass ein Zitat in der AI Overview diese Klicks nicht zurückholt."
     },
     "tracker_readings": [
      {
@@ -1500,6 +1808,13 @@
       "value": 57.9,
       "scale": "% of tracked German keywords with an AI Overview",
       "source_url": "https://www.sistrix.de/news/ai-overviews-jetzt-bei-ueber-50-der-keywords/"
+     },
+     {
+      "tracker": "SISTRIX",
+      "date": "2026-12-10",
+      "value": 63,
+      "scale": "% of tracked German keywords with an AI Overview (\"over 63%\")",
+      "source_url": "https://www.sistrix.de/news/ki-suche-2026/"
      }
     ]
    },
@@ -1512,6 +1827,15 @@
      "published": "2026-11-06",
      "accessed": "2026-12-08",
      "quote": "Seit dem 2. November zeigt Google in Deutschland bei mehr als der Hälfte der Keywords AI Overviews."
+    },
+    {
+     "url": "https://www.sistrix.de/news/ki-suche-2026/",
+     "publisher": "SISTRIX",
+     "title": "KI-Suche 2026: Mehr Antworten, weniger Klicks",
+     "type": "tool",
+     "published": "2026-12-10",
+     "accessed": "2026-12-14",
+     "quote": "Heute liegt der Anteil bei über 63 Prozent."
     }
    ],
    "tags": [
@@ -1537,7 +1861,7 @@
    "duration_days": null,
    "primary_source": "https://www.sistrix.de/news/ai-overviews-jetzt-bei-ueber-50-der-keywords/",
    "created": "2026-12-08",
-   "updated": "2026-12-08"
+   "updated": "2026-12-14"
   },
   {
    "id": "2026-10-31-search-console-click-spikes",
@@ -1546,18 +1870,18 @@
     "google"
    ],
    "confirmation": "unconfirmed",
-   "name": "Search Console: unexplained click spikes for some sites (late October 2026)",
+   "name": "Search Console counts bot clicks for some sites (since late October 2026)",
    "summary": {
-    "en": "Between about October 31 and November 3, 2026 Search Console Performance reports showed sudden click spikes for some sites, in one reported case around ten times a normal day. Google did not comment. SEOs such as Joy Hawkins and Marie Haynes attributed the pattern to bot traffic rather than real demand.",
-    "de": "Zwischen etwa dem 31. Oktober und dem 3. November 2026 zeigten die Leistungsberichte der Search Console bei einigen Websites plötzliche Klickspitzen, in einem berichteten Fall rund das Zehnfache eines normalen Tages. Google äußerte sich nicht. SEOs wie Joy Hawkins und Marie Haynes führten das Muster auf Bot-Traffic statt auf echte Nachfrage zurück."
+    "en": "Since about October 31, 2026 Search Console Performance reports have counted clicks for some sites that never show up in analytics, first noticed as sudden spikes in early November. Google did not comment. An analysis by the SEO tool Morningscore, reported in December, attributes them to bots that search Google and click results: on 28 affected pages Search Console showed 2,106 clicks while analytics recorded 95 visits.",
+    "de": "Seit etwa dem 31. Oktober 2026 zählen die Leistungsberichte der Search Console bei einigen Websites Klicks, die in der Webanalyse nie ankommen; zunächst fielen Anfang November plötzliche Klickspitzen auf. Google äußerte sich nicht. Eine im Dezember veröffentlichte Auswertung des SEO-Tools Morningscore führt das auf Bots zurück, die bei Google suchen und Ergebnisse anklicken: Auf 28 betroffenen Seiten wies die Search Console 2.106 Klicks aus, die Webanalyse 95 Besuche."
    },
    "update_types": [
     "search_console"
    ],
    "start": "2026-10-31",
-   "end": "2026-11-03",
+   "end": null,
    "date_precision": "day",
-   "rollout_status": "completed",
+   "rollout_status": "unknown",
    "scope": {
     "surfaces": [
      "search_console"
@@ -1570,11 +1894,11 @@
    },
    "impact": {
     "score": 1,
-    "confidence": "low",
+    "confidence": "medium",
     "basis": "reporting_only",
     "notes": {
-     "en": "Probably automated traffic inflating click data for a few days; click figures for these days should not be compared with normal days.",
-     "de": "Vermutlich automatisierter Traffic, der die Klickdaten für einige Tage aufblähte; Klickzahlen dieser Tage sollten nicht mit normalen Tagen verglichen werden."
+     "en": "Reporting only, but not limited to a few days: for affected sites, clicks and CTR in Search Console can be inflated since late October, and Search Console has no filter for these clicks. Compare with analytics before reading rising clicks as real demand.",
+     "de": "Nur Reporting, aber nicht auf wenige Tage beschränkt: Bei betroffenen Websites können Klicks und CTR in der Search Console seit Ende Oktober überhöht sein, und die Search Console bietet keinen Filter dafür. Vor dem Schluss auf echte Nachfrage mit der Webanalyse abgleichen."
     }
    },
    "sources": [
@@ -1593,6 +1917,23 @@
      "type": "news",
      "published": "2026-11-24",
      "accessed": "2026-12-08"
+    },
+    {
+     "url": "https://www.seroundtable.com/google-search-console-performance-reports-bots-42730.html",
+     "publisher": "Search Engine Roundtable",
+     "title": "Google Search Console Performance Reports Impacted By Bots",
+     "type": "news",
+     "published": "2026-12-10",
+     "accessed": "2026-12-14",
+     "quote": "On one group of 28 pages, 95% of the clicks never arrived,"
+    },
+    {
+     "url": "https://www.seo-suedwest.de/11074-search-console-zaehlt-laut-auswertung-bot-klicks-mit.html",
+     "publisher": "SEO Südwest",
+     "title": "Google Search Console zählt laut Auswertung Bot-Klicks mit",
+     "type": "news",
+     "published": "2026-12-13",
+     "accessed": "2026-12-14"
     }
    ],
    "tags": [
@@ -1614,10 +1955,10 @@
    ],
    "year": 2026,
    "month": 10,
-   "duration_days": 4,
+   "duration_days": null,
    "primary_source": "https://www.seroundtable.com/google-performance-reports-spike-clicks-42448.html",
    "created": "2026-12-08",
-   "updated": "2026-12-08"
+   "updated": "2026-12-14"
   },
   {
    "id": "2026-10-30-ai-training-preference-signal",
@@ -2064,8 +2405,8 @@
     "confidence": "low",
     "basis": "ai_visibility",
     "notes": {
-     "en": "Google presents the changes as helping people click through to websites but gave no numbers. Peec AI data reported by Search Engine Roundtable points the other way: the share of AI Overviews with a first inline link in the first third of the answer fell from 76.8% (September 21) to 51.8% (November 20).",
-     "de": "Google stellt die Änderungen als Hilfe dar, um zu Websites weiterzuklicken, nannte aber keine Zahlen. Von Search Engine Roundtable berichtete Daten von Peec AI zeigen in die andere Richtung: Der Anteil der AI Overviews mit einem ersten Inline-Link im ersten Drittel der Antwort fiel von 76,8 % (21. September) auf 51,8 % (20. November)."
+     "en": "Google presents the changes as helping people click through to websites but gave no numbers. Peec AI data reported by Search Engine Roundtable points the other way: the share of AI Overviews with a first inline link in the first third of the answer fell from 76.8% (September 21) to 51.8% (November 20). In December, Peec AI reported that the share of AI Overviews with external links had climbed to 71% and fell back to 15.0% by December 11; Search Engine Roundtable notes that a tracking issue can't be ruled out.",
+     "de": "Google stellt die Änderungen als Hilfe dar, um zu Websites weiterzuklicken, nannte aber keine Zahlen. Von Search Engine Roundtable berichtete Daten von Peec AI zeigen in die andere Richtung: Der Anteil der AI Overviews mit einem ersten Inline-Link im ersten Drittel der Antwort fiel von 76,8 % (21. September) auf 51,8 % (20. November). Im Dezember meldete Peec AI, dass der Anteil der AI Overviews mit externen Links auf 71 % gestiegen und bis zum 11. Dezember wieder auf 15,0 % gefallen war; Search Engine Roundtable weist darauf hin, dass ein Messfehler nicht auszuschließen ist."
     },
     "tracker_readings": [
      {
@@ -2081,6 +2422,13 @@
       "value": 51.8,
       "scale": "% of AI Overviews with first inline link in the first third of the answer",
       "source_url": "https://www.seroundtable.com/google-pushing-links-in-ai-overviews-down-42600.html"
+     },
+     {
+      "tracker": "Peec AI",
+      "date": "2026-12-11",
+      "value": 15.0,
+      "scale": "% of AI Overviews with external links",
+      "source_url": "https://www.seroundtable.com/google-ai-overviews-external-links-drop-42743.html"
      }
     ]
    },
@@ -2109,6 +2457,14 @@
      "type": "news",
      "published": "2026-11-24",
      "accessed": "2026-12-08"
+    },
+    {
+     "url": "https://www.seroundtable.com/google-ai-overviews-external-links-drop-42743.html",
+     "publisher": "Search Engine Roundtable",
+     "title": "Google AI Overviews External Links Drops To 15% After Reaching 70%",
+     "type": "news",
+     "published": "2026-12-11",
+     "accessed": "2026-12-14"
     }
    ],
    "related": [
@@ -2137,7 +2493,7 @@
    "duration_days": null,
    "primary_source": "https://blog.google/products-and-platforms/products/search/updates-ai-mode-overviews-explore-web/",
    "created": "2026-12-08",
-   "updated": "2026-12-08"
+   "updated": "2026-12-14"
   },
   {
    "id": "2026-10-13-gemini-4-argon",

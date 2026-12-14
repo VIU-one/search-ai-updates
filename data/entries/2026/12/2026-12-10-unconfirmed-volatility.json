@@ -1,0 +1,67 @@
+{
+  "id": "2026-12-10-unconfirmed-volatility",
+  "kind": "unconfirmed_update",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "unconfirmed",
+  "name": "Unconfirmed ranking volatility (December 2026)",
+  "summary": {
+    "en": "From around December 10, 2026, a day after the December 2026 spam update finished, Search Engine Roundtable saw a sharp rise in SEO chatter and in third-party volatility trackers, with forum reports of large traffic losses. It grew stronger over the weekend of December 12–13. Google did not comment, and the preannounced December 2026 core update had not been released by December 14. It is unclear whether this is residual impact of the spam update, a test of the core update or an unannounced change.",
+    "de": "Ab etwa dem 10. Dezember 2026, einen Tag nach dem Ende des December 2026 Spam Updates, sah Search Engine Roundtable einen starken Anstieg der Diskussionen unter SEOs und der Volatilitäts-Tracker; in Foren wurde von großen Traffic-Verlusten berichtet. Am Wochenende vom 12. auf den 13. Dezember nahm die Bewegung weiter zu. Google äußerte sich nicht, und das vorab angekündigte December 2026 Core Update war bis zum 14. Dezember nicht veröffentlicht. Ob es sich um Nachwirkungen des Spam Updates, einen Test des Core Updates oder eine nicht angekündigte Änderung handelt, ist offen."
+  },
+  "update_types": [
+    "other"
+  ],
+  "start": "2026-12-10",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "unknown",
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 2,
+    "confidence": "low",
+    "basis": "ranking_volatility",
+    "notes": {
+      "en": "Most of the trackers shown by Search Engine Roundtable spiked on December 10–11 and again over the weekend, and forum posts describe sudden drops in traffic. The article gives no numeric readings, and tracker data is still affected by Google's anti-scraping measures.",
+      "de": "Die meisten der von Search Engine Roundtable gezeigten Tracker schlugen am 10. und 11. Dezember und erneut am Wochenende aus; in Foren werden plötzliche Traffic-Einbrüche beschrieben. Der Artikel nennt keine Messwerte, und die Tracker-Daten sind weiterhin durch Googles Anti-Scraping-Maßnahmen beeinträchtigt."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.seroundtable.com/google-pre-core-update-volatility-42744.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Google Pre-Core Update Search Volatility Hits Hard",
+      "type": "news",
+      "published": "2026-12-11",
+      "accessed": "2026-12-14",
+      "quote": "we are seeing some significant signs that an update just landed and Google has not posted anything about this December 2026 core update yet"
+    }
+  ],
+  "related": [
+    "2026-11-24-december-2026-core-update",
+    "2026-12-08-december-2026-spam-update",
+    "2026-09-01-google-anti-scraping-rank-trackers"
+  ],
+  "tags": [
+    "seroundtable"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-12-14"
+  },
+  "meta": {
+    "created": "2026-12-14",
+    "updated": "2026-12-14"
+  }
+}

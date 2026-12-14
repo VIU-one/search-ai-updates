@@ -7,8 +7,8 @@
   "confirmation": "official",
   "name": "Search Console adds clicks and CTR for AI Overviews and AI Mode",
   "summary": {
-    "en": "From December 1, 2026 Search Console's generative AI performance reports show clicks and average CTR for AI Overviews, AI Mode and generative AI in Discover for sites globally, in addition to impressions. Google also announced AI query groups with impression share in the Insights report, generative AI reporting for platform properties such as YouTube, Instagram, TikTok and X, and automatically created property groups, all rolling out gradually.",
-    "de": "Seit dem 1. Dezember 2026 zeigen die Leistungsberichte zu generativer KI in der Search Console weltweit neben Impressionen auch Klicks und durchschnittliche CTR für AI Overviews, AI Mode und generative KI in Discover. Google kündigte außerdem KI-Suchanfragegruppen mit Impression Share im Insights-Bericht, KI-Reporting für Plattform-Properties wie YouTube, Instagram, TikTok und X sowie automatisch erstellte Property-Gruppen an – jeweils mit schrittweisem Rollout."
+    "en": "From December 1, 2026 Search Console's generative AI performance reports show clicks and CTR for AI Overviews, AI Mode and generative AI in Discover for sites globally. Google also announced AI query groups with impression share, AI reporting for platform properties (YouTube, Instagram, TikTok, X) and property groups, rolling out gradually. On December 9 the data was added to the Search Console API (back to May 18, 2026), and from December 10 Google Analytics shows it in a Generative AI report for linked properties.",
+    "de": "Seit dem 1. Dezember 2026 zeigen die Berichte zu generativer KI in der Search Console weltweit Klicks und CTR für AI Overviews, AI Mode und generative KI in Discover. Google kündigte zudem KI-Suchanfragegruppen mit Impression Share, KI-Reporting für Plattform-Properties (YouTube, Instagram, TikTok, X) und Property-Gruppen an, die schrittweise ausgerollt werden. Am 9. Dezember kamen die Daten in die Search-Console-API (rückwirkend bis 18. Mai 2026), seit dem 10. Dezember zeigt Google Analytics sie in einem Bericht zu generativer KI für verknüpfte Properties."
   },
   "update_types": [
     "search_console",
@@ -81,6 +81,39 @@
       "type": "news",
       "published": "2026-12-02",
       "accessed": "2026-12-08"
+    },
+    {
+      "url": "https://developers.google.com/search/blog/2026/12/search-console-api-ai-platforms",
+      "publisher": "Google Search Central Blog",
+      "title": "Generative AI performance data and platform properties in the Search Console API",
+      "type": "official",
+      "published": "2026-12-09",
+      "accessed": "2026-12-14",
+      "quote": "Setting scope to generativeAi returns clicks, impressions, and CTR from generative AI features"
+    },
+    {
+      "url": "https://www.seroundtable.com/google-sc-ai-api-access-42726.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Google Adds API Access To Search Console AI Performance Data & Platform Properties",
+      "type": "news",
+      "published": "2026-12-09",
+      "accessed": "2026-12-14"
+    },
+    {
+      "url": "https://www.seroundtable.com/google-analytics-search-console-generative-ai-metrics-42740.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Google Analytics Adds Search Console Generative AI Metrics",
+      "type": "news",
+      "published": "2026-12-10",
+      "accessed": "2026-12-14"
+    },
+    {
+      "url": "https://www.searchenginejournal.com/google-ai-overview-ai-mode-clicks-ga4-search-console-api/601140/",
+      "publisher": "Search Engine Journal",
+      "title": "AI Overview & AI Mode Clicks Now Show Up In GA4 & Search Console API",
+      "type": "news",
+      "published": "2026-12-11",
+      "accessed": "2026-12-14"
     }
   ],
   "related": [
@@ -98,6 +131,6 @@
   },
   "meta": {
     "created": "2026-12-08",
-    "updated": "2026-12-08"
+    "updated": "2026-12-14"
   }
 }

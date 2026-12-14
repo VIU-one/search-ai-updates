@@ -56,6 +56,15 @@
       "type": "news",
       "published": "2026-11-19",
       "accessed": "2026-12-08"
+    },
+    {
+      "url": "https://www.bing.com/webmasters/help/new-ai-preferences-2t1cc16d",
+      "publisher": "Bing Webmaster Tools Help",
+      "title": "New AI Preferences",
+      "type": "official",
+      "published": null,
+      "accessed": "2026-12-14",
+      "quote": "December 15, 2026 – temporary grounding transition preferences open in Bing Webmaster Tools"
     }
   ],
   "related": [
@@ -74,6 +83,6 @@
   },
   "meta": {
     "created": "2026-12-08",
-    "updated": "2026-12-08"
+    "updated": "2026-12-14"
   }
 }

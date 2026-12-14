@@ -6,10 +6,39 @@
  "license": "CC-BY-4.0",
  "license_url": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "Source: searchVIU AI Updates – https://www.searchviu.com/en/ai-updates/ (CC BY 4.0)",
- "data_updated": "2026-12-08",
+ "data_updated": "2026-12-14",
  "taxonomy_version": 2,
- "count": 201,
+ "count": 202,
  "entries": [
+  {
+   "id": "2026-12-08-cloudflare-page-insights-default",
+   "kind": "announcement",
+   "engines": [
+    "chatgpt"
+   ],
+   "engines_indirect": [],
+   "confirmation": "official",
+   "name": "Cloudflare shares page insights with search and AI services by default",
+   "types": [
+    "crawling",
+    "retrieval_source"
+   ],
+   "start": "2026-12-08",
+   "end": null,
+   "start_time": null,
+   "end_time": null,
+   "impact": 1,
+   "impact_basis": "editorial",
+   "verticals": [
+    "all"
+   ],
+   "surfaces": [
+    "ai_answers",
+    "web_search"
+   ],
+   "review": "verified",
+   "url": "https://blog.cloudflare.com/ai-discovery/"
+  },
   {
    "id": "2026-12-07-meta-muse-eu-launch",
    "kind": "official_update",

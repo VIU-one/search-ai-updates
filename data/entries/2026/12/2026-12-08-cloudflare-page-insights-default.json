@@ -1,0 +1,74 @@
+{
+  "id": "2026-12-08-cloudflare-page-insights-default",
+  "kind": "announcement",
+  "engines": [
+    "chatgpt"
+  ],
+  "confirmation": "official",
+  "name": "Cloudflare shares page insights with search and AI services by default",
+  "summary": {
+    "en": "On December 8, 2026 Cloudflare announced that it will share \"site and page insights\" with participating search and AI services by default: which public page URLs exist, whether they load, whether their content changed and how much traffic they get, but no page content or visitor data. Sites added since December 8 are included from signup; all other sites on every plan follow on January 15, 2027 unless the setting is turned off. In an earlier pilot, OpenAI used such insights to discover hundreds of millions of new pages. Other recipients are not named.",
+    "de": "Am 8. Dezember 2026 kündigte Cloudflare an, „Site and Page Insights“ standardmäßig mit teilnehmenden Such- und KI-Diensten zu teilen: welche öffentlichen URLs es gibt, ob sie laden, ob sich ihr Inhalt geändert hat und wie viel Traffic sie bekommen – aber keine Seiteninhalte und keine Besucherdaten. Seit dem 8. Dezember hinzugefügte Websites sind ab der Anmeldung dabei, alle anderen Websites aller Tarife folgen am 15. Januar 2027, sofern die Einstellung nicht abgeschaltet wird. In einem früheren Pilotprojekt fand OpenAI mit solchen Daten Hunderte Millionen bisher unbekannter Seiten. Weitere Empfänger nennt Cloudflare nicht."
+  },
+  "update_types": [
+    "crawling",
+    "retrieval_source"
+  ],
+  "start": "2026-12-08",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "announced",
+  "scope": {
+    "surfaces": [
+      "ai_answers",
+      "web_search"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 1,
+    "confidence": "low",
+    "basis": "editorial",
+    "notes": {
+      "en": "Affects every site on Cloudflare: pages that crawlers rarely find through links can become known to AI and search services without any work by the site, and some sites may see more crawling at first. Cloudflare stresses that a known page is not necessarily crawled, indexed or cited, and that robots.txt and bot rules still apply. Sites that don't want this must turn the setting off before January 15, 2027.",
+      "de": "Betrifft jede Website auf Cloudflare: Seiten, die Crawler über Links kaum finden, können KI- und Suchdiensten ohne eigenes Zutun bekannt werden, und manche Websites sehen anfangs mehr Crawling. Cloudflare betont, dass eine bekannte Seite nicht automatisch gecrawlt, indexiert oder zitiert wird und dass robots.txt und Bot-Regeln weiter gelten. Wer das nicht möchte, muss die Einstellung vor dem 15. Januar 2027 abschalten."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://blog.cloudflare.com/ai-discovery/",
+      "publisher": "Cloudflare Blog",
+      "title": "Making sites using Cloudflare easier to find",
+      "type": "news",
+      "published": "2026-12-08",
+      "accessed": "2026-12-14",
+      "quote": "Starting January 15, 2027, we're extending this to every site on Cloudflare, on every plan."
+    },
+    {
+      "url": "https://www.searchenginejournal.com/cloudflare-will-extend-page-data-sharing-for-ai-to-every-site/601028/",
+      "publisher": "Search Engine Journal",
+      "title": "Cloudflare Will Share Page Data With AI Services By Default",
+      "type": "news",
+      "published": "2026-12-10",
+      "accessed": "2026-12-14"
+    }
+  ],
+  "tags": [
+    "cloudflare",
+    "ai-discovery",
+    "opt-out"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-12-14"
+  },
+  "meta": {
+    "created": "2026-12-14",
+    "updated": "2026-12-14"
+  }
+}

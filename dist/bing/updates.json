@@ -6,7 +6,7 @@
  "license": "CC-BY-4.0",
  "license_url": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "Source: searchVIU Bing Updates – https://www.searchviu.com/en/bing-updates/ (CC BY 4.0)",
- "data_updated": "2026-12-08",
+ "data_updated": "2026-12-14",
  "taxonomy_version": 2,
  "count": 96,
  "entries": [
@@ -258,6 +258,15 @@
      "type": "news",
      "published": "2026-11-19",
      "accessed": "2026-12-08"
+    },
+    {
+     "url": "https://www.bing.com/webmasters/help/new-ai-preferences-2t1cc16d",
+     "publisher": "Bing Webmaster Tools Help",
+     "title": "New AI Preferences",
+     "type": "official",
+     "published": null,
+     "accessed": "2026-12-14",
+     "quote": "December 15, 2026 – temporary grounding transition preferences open in Bing Webmaster Tools"
     }
    ],
    "related": [
@@ -290,7 +299,7 @@
    "duration_days": null,
    "primary_source": "https://blogs.bing.com/search/2026/10/your-content-your-choice-clearer-preferences-for-training-and-grounding/",
    "created": "2026-12-08",
-   "updated": "2026-12-08"
+   "updated": "2026-12-14"
   },
   {
    "id": "2026-10-13-bing-webmaster-tools-topics-portfolio",

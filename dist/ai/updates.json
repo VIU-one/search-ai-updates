@@ -6,10 +6,90 @@
  "license": "CC-BY-4.0",
  "license_url": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "Source: searchVIU AI Updates – https://www.searchviu.com/en/ai-updates/ (CC BY 4.0)",
- "data_updated": "2026-12-08",
+ "data_updated": "2026-12-14",
  "taxonomy_version": 2,
- "count": 201,
+ "count": 202,
  "entries": [
+  {
+   "id": "2026-12-08-cloudflare-page-insights-default",
+   "kind": "announcement",
+   "engines": [
+    "chatgpt"
+   ],
+   "confirmation": "official",
+   "name": "Cloudflare shares page insights with search and AI services by default",
+   "summary": {
+    "en": "On December 8, 2026 Cloudflare announced that it will share \"site and page insights\" with participating search and AI services by default: which public page URLs exist, whether they load, whether their content changed and how much traffic they get, but no page content or visitor data. Sites added since December 8 are included from signup; all other sites on every plan follow on January 15, 2027 unless the setting is turned off. In an earlier pilot, OpenAI used such insights to discover hundreds of millions of new pages. Other recipients are not named.",
+    "de": "Am 8. Dezember 2026 kündigte Cloudflare an, „Site and Page Insights“ standardmäßig mit teilnehmenden Such- und KI-Diensten zu teilen: welche öffentlichen URLs es gibt, ob sie laden, ob sich ihr Inhalt geändert hat und wie viel Traffic sie bekommen – aber keine Seiteninhalte und keine Besucherdaten. Seit dem 8. Dezember hinzugefügte Websites sind ab der Anmeldung dabei, alle anderen Websites aller Tarife folgen am 15. Januar 2027, sofern die Einstellung nicht abgeschaltet wird. In einem früheren Pilotprojekt fand OpenAI mit solchen Daten Hunderte Millionen bisher unbekannter Seiten. Weitere Empfänger nennt Cloudflare nicht."
+   },
+   "update_types": [
+    "crawling",
+    "retrieval_source"
+   ],
+   "start": "2026-12-08",
+   "end": null,
+   "date_precision": "day",
+   "rollout_status": "announced",
+   "scope": {
+    "surfaces": [
+     "ai_answers",
+     "web_search"
+    ],
+    "verticals": [
+     "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+   },
+   "impact": {
+    "score": 1,
+    "confidence": "low",
+    "basis": "editorial",
+    "notes": {
+     "en": "Affects every site on Cloudflare: pages that crawlers rarely find through links can become known to AI and search services without any work by the site, and some sites may see more crawling at first. Cloudflare stresses that a known page is not necessarily crawled, indexed or cited, and that robots.txt and bot rules still apply. Sites that don't want this must turn the setting off before January 15, 2027.",
+     "de": "Betrifft jede Website auf Cloudflare: Seiten, die Crawler über Links kaum finden, können KI- und Suchdiensten ohne eigenes Zutun bekannt werden, und manche Websites sehen anfangs mehr Crawling. Cloudflare betont, dass eine bekannte Seite nicht automatisch gecrawlt, indexiert oder zitiert wird und dass robots.txt und Bot-Regeln weiter gelten. Wer das nicht möchte, muss die Einstellung vor dem 15. Januar 2027 abschalten."
+    }
+   },
+   "sources": [
+    {
+     "url": "https://blog.cloudflare.com/ai-discovery/",
+     "publisher": "Cloudflare Blog",
+     "title": "Making sites using Cloudflare easier to find",
+     "type": "news",
+     "published": "2026-12-08",
+     "accessed": "2026-12-14",
+     "quote": "Starting January 15, 2027, we're extending this to every site on Cloudflare, on every plan."
+    },
+    {
+     "url": "https://www.searchenginejournal.com/cloudflare-will-extend-page-data-sharing-for-ai-to-every-site/601028/",
+     "publisher": "Search Engine Journal",
+     "title": "Cloudflare Will Share Page Data With AI Services By Default",
+     "type": "news",
+     "published": "2026-12-10",
+     "accessed": "2026-12-14"
+    }
+   ],
+   "tags": [
+    "cloudflare",
+    "ai-discovery",
+    "opt-out"
+   ],
+   "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-12-14"
+   },
+   "engines_indirect": [],
+   "engine_groups": [
+    "ai_assistant"
+   ],
+   "year": 2026,
+   "month": 12,
+   "duration_days": null,
+   "primary_source": "https://blog.cloudflare.com/ai-discovery/",
+   "created": "2026-12-14",
+   "updated": "2026-12-14"
+  },
   {
    "id": "2026-12-07-meta-muse-eu-launch",
    "kind": "official_update",
@@ -359,8 +439,8 @@
    "confirmation": "official",
    "name": "Search Console adds clicks and CTR for AI Overviews and AI Mode",
    "summary": {
-    "en": "From December 1, 2026 Search Console's generative AI performance reports show clicks and average CTR for AI Overviews, AI Mode and generative AI in Discover for sites globally, in addition to impressions. Google also announced AI query groups with impression share in the Insights report, generative AI reporting for platform properties such as YouTube, Instagram, TikTok and X, and automatically created property groups, all rolling out gradually.",
-    "de": "Seit dem 1. Dezember 2026 zeigen die Leistungsberichte zu generativer KI in der Search Console weltweit neben Impressionen auch Klicks und durchschnittliche CTR für AI Overviews, AI Mode und generative KI in Discover. Google kündigte außerdem KI-Suchanfragegruppen mit Impression Share im Insights-Bericht, KI-Reporting für Plattform-Properties wie YouTube, Instagram, TikTok und X sowie automatisch erstellte Property-Gruppen an – jeweils mit schrittweisem Rollout."
+    "en": "From December 1, 2026 Search Console's generative AI performance reports show clicks and CTR for AI Overviews, AI Mode and generative AI in Discover for sites globally. Google also announced AI query groups with impression share, AI reporting for platform properties (YouTube, Instagram, TikTok, X) and property groups, rolling out gradually. On December 9 the data was added to the Search Console API (back to May 18, 2026), and from December 10 Google Analytics shows it in a Generative AI report for linked properties.",
+    "de": "Seit dem 1. Dezember 2026 zeigen die Berichte zu generativer KI in der Search Console weltweit Klicks und CTR für AI Overviews, AI Mode und generative KI in Discover. Google kündigte zudem KI-Suchanfragegruppen mit Impression Share, KI-Reporting für Plattform-Properties (YouTube, Instagram, TikTok, X) und Property-Gruppen an, die schrittweise ausgerollt werden. Am 9. Dezember kamen die Daten in die Search-Console-API (rückwirkend bis 18. Mai 2026), seit dem 10. Dezember zeigt Google Analytics sie in einem Bericht zu generativer KI für verknüpfte Properties."
    },
    "update_types": [
     "search_console",
@@ -433,6 +513,39 @@
      "type": "news",
      "published": "2026-12-02",
      "accessed": "2026-12-08"
+    },
+    {
+     "url": "https://developers.google.com/search/blog/2026/12/search-console-api-ai-platforms",
+     "publisher": "Google Search Central Blog",
+     "title": "Generative AI performance data and platform properties in the Search Console API",
+     "type": "official",
+     "published": "2026-12-09",
+     "accessed": "2026-12-14",
+     "quote": "Setting scope to generativeAi returns clicks, impressions, and CTR from generative AI features"
+    },
+    {
+     "url": "https://www.seroundtable.com/google-sc-ai-api-access-42726.html",
+     "publisher": "Search Engine Roundtable",
+     "title": "Google Adds API Access To Search Console AI Performance Data & Platform Properties",
+     "type": "news",
+     "published": "2026-12-09",
+     "accessed": "2026-12-14"
+    },
+    {
+     "url": "https://www.seroundtable.com/google-analytics-search-console-generative-ai-metrics-42740.html",
+     "publisher": "Search Engine Roundtable",
+     "title": "Google Analytics Adds Search Console Generative AI Metrics",
+     "type": "news",
+     "published": "2026-12-10",
+     "accessed": "2026-12-14"
+    },
+    {
+     "url": "https://www.searchenginejournal.com/google-ai-overview-ai-mode-clicks-ga4-search-console-api/601140/",
+     "publisher": "Search Engine Journal",
+     "title": "AI Overview & AI Mode Clicks Now Show Up In GA4 & Search Console API",
+     "type": "news",
+     "published": "2026-12-11",
+     "accessed": "2026-12-14"
     }
    ],
    "related": [
@@ -461,7 +574,7 @@
    "duration_days": null,
    "primary_source": "https://developers.google.com/search/blog/2026/12/search-generative-ai-insights",
    "created": "2026-12-08",
-   "updated": "2026-12-08"
+   "updated": "2026-12-14"
   },
   {
    "id": "2026-12-01-googsrc-ai-uk-parameter",
@@ -1741,8 +1854,8 @@
    "confirmation": "unconfirmed",
    "name": "AI Overviews appear for more than half of German keywords (SISTRIX)",
    "summary": {
-    "en": "According to SISTRIX, Google has shown AI Overviews for more than 50% of the keywords it tracks in Germany since November 2, 2026, and for 57.9% on November 6. The share had passed 30% on July 10 and 40% on September 11, 2026.",
-    "de": "Laut SISTRIX zeigt Google seit dem 2. November 2026 bei mehr als 50 % der in Deutschland beobachteten Keywords AI Overviews, am 6. November bei 57,9 %. Die Marke von 30 % wurde am 10. Juli, die von 40 % am 11. September 2026 überschritten."
+    "en": "According to SISTRIX, Google has shown AI Overviews for more than 50% of the keywords it tracks in Germany since November 2, 2026, and for 57.9% on November 6. The share had passed 30% on July 10 and 40% on September 11, 2026. In a study published on December 10, SISTRIX put the share at over 63% of keywords and 52% of searches weighted by volume (November 2025: 8%).",
+    "de": "Laut SISTRIX zeigt Google seit dem 2. November 2026 bei mehr als 50 % der in Deutschland beobachteten Keywords AI Overviews, am 6. November bei 57,9 %. Die Marke von 30 % wurde am 10. Juli, die von 40 % am 11. September 2026 überschritten. In einer Studie vom 10. Dezember beziffert SISTRIX den Anteil auf über 63 % der Keywords und – nach Suchvolumen gewichtet – 52 % der Suchen (November 2025: 8 %)."
    },
    "update_types": [
     "ai_search"
@@ -1770,8 +1883,8 @@
     "confidence": "medium",
     "basis": "ai_visibility",
     "notes": {
-     "en": "AI Overviews now sit above the organic results for the majority of tracked German keywords, after their reach roughly doubled since July 2026. The figure comes from one tool's keyword set, and click effects depend on the query type.",
-     "de": "AI Overviews stehen nun bei der Mehrheit der beobachteten deutschen Keywords über den organischen Ergebnissen; ihre Reichweite hat sich seit Juli 2026 etwa verdoppelt. Die Zahl stammt aus dem Keyword-Set eines Tools, und die Klickeffekte hängen von der Art der Suchanfrage ab."
+     "en": "AI Overviews now sit above the organic results for the majority of tracked German keywords, after their reach roughly doubled since July 2026. The figure comes from one tool's keyword set, and click effects depend on the query type. SISTRIX also found that the same page on the same position loses 46% of its clicks on average when an AI Overview is shown, and that a citation in the AI Overview does not win these clicks back.",
+     "de": "AI Overviews stehen nun bei der Mehrheit der beobachteten deutschen Keywords über den organischen Ergebnissen; ihre Reichweite hat sich seit Juli 2026 etwa verdoppelt. Die Zahl stammt aus dem Keyword-Set eines Tools, und die Klickeffekte hängen von der Art der Suchanfrage ab. SISTRIX ermittelte außerdem, dass dieselbe Seite auf derselben Position im Schnitt 46 % ihrer Klicks verliert, wenn eine AI Overview erscheint, und dass ein Zitat in der AI Overview diese Klicks nicht zurückholt."
     },
     "tracker_readings": [
      {
@@ -1780,6 +1893,13 @@
       "value": 57.9,
       "scale": "% of tracked German keywords with an AI Overview",
       "source_url": "https://www.sistrix.de/news/ai-overviews-jetzt-bei-ueber-50-der-keywords/"
+     },
+     {
+      "tracker": "SISTRIX",
+      "date": "2026-12-10",
+      "value": 63,
+      "scale": "% of tracked German keywords with an AI Overview (\"over 63%\")",
+      "source_url": "https://www.sistrix.de/news/ki-suche-2026/"
      }
     ]
    },
@@ -1792,6 +1912,15 @@
      "published": "2026-11-06",
      "accessed": "2026-12-08",
      "quote": "Seit dem 2. November zeigt Google in Deutschland bei mehr als der Hälfte der Keywords AI Overviews."
+    },
+    {
+     "url": "https://www.sistrix.de/news/ki-suche-2026/",
+     "publisher": "SISTRIX",
+     "title": "KI-Suche 2026: Mehr Antworten, weniger Klicks",
+     "type": "tool",
+     "published": "2026-12-10",
+     "accessed": "2026-12-14",
+     "quote": "Heute liegt der Anteil bei über 63 Prozent."
     }
    ],
    "tags": [
@@ -1817,7 +1946,7 @@
    "duration_days": null,
    "primary_source": "https://www.sistrix.de/news/ai-overviews-jetzt-bei-ueber-50-der-keywords/",
    "created": "2026-12-08",
-   "updated": "2026-12-08"
+   "updated": "2026-12-14"
   },
   {
    "id": "2026-10-30-bing-ai-training-grounding-preferences",
@@ -1877,6 +2006,15 @@
      "type": "news",
      "published": "2026-11-19",
      "accessed": "2026-12-08"
+    },
+    {
+     "url": "https://www.bing.com/webmasters/help/new-ai-preferences-2t1cc16d",
+     "publisher": "Bing Webmaster Tools Help",
+     "title": "New AI Preferences",
+     "type": "official",
+     "published": null,
+     "accessed": "2026-12-14",
+     "quote": "December 15, 2026 – temporary grounding transition preferences open in Bing Webmaster Tools"
     }
    ],
    "related": [
@@ -1909,7 +2047,7 @@
    "duration_days": null,
    "primary_source": "https://blogs.bing.com/search/2026/10/your-content-your-choice-clearer-preferences-for-training-and-grounding/",
    "created": "2026-12-08",
-   "updated": "2026-12-08"
+   "updated": "2026-12-14"
   },
   {
    "id": "2026-10-30-ai-training-preference-signal",
@@ -2335,8 +2473,8 @@
     "confidence": "low",
     "basis": "ai_visibility",
     "notes": {
-     "en": "Google presents the changes as helping people click through to websites but gave no numbers. Peec AI data reported by Search Engine Roundtable points the other way: the share of AI Overviews with a first inline link in the first third of the answer fell from 76.8% (September 21) to 51.8% (November 20).",
-     "de": "Google stellt die Änderungen als Hilfe dar, um zu Websites weiterzuklicken, nannte aber keine Zahlen. Von Search Engine Roundtable berichtete Daten von Peec AI zeigen in die andere Richtung: Der Anteil der AI Overviews mit einem ersten Inline-Link im ersten Drittel der Antwort fiel von 76,8 % (21. September) auf 51,8 % (20. November)."
+     "en": "Google presents the changes as helping people click through to websites but gave no numbers. Peec AI data reported by Search Engine Roundtable points the other way: the share of AI Overviews with a first inline link in the first third of the answer fell from 76.8% (September 21) to 51.8% (November 20). In December, Peec AI reported that the share of AI Overviews with external links had climbed to 71% and fell back to 15.0% by December 11; Search Engine Roundtable notes that a tracking issue can't be ruled out.",
+     "de": "Google stellt die Änderungen als Hilfe dar, um zu Websites weiterzuklicken, nannte aber keine Zahlen. Von Search Engine Roundtable berichtete Daten von Peec AI zeigen in die andere Richtung: Der Anteil der AI Overviews mit einem ersten Inline-Link im ersten Drittel der Antwort fiel von 76,8 % (21. September) auf 51,8 % (20. November). Im Dezember meldete Peec AI, dass der Anteil der AI Overviews mit externen Links auf 71 % gestiegen und bis zum 11. Dezember wieder auf 15,0 % gefallen war; Search Engine Roundtable weist darauf hin, dass ein Messfehler nicht auszuschließen ist."
     },
     "tracker_readings": [
      {
@@ -2352,6 +2490,13 @@
       "value": 51.8,
       "scale": "% of AI Overviews with first inline link in the first third of the answer",
       "source_url": "https://www.seroundtable.com/google-pushing-links-in-ai-overviews-down-42600.html"
+     },
+     {
+      "tracker": "Peec AI",
+      "date": "2026-12-11",
+      "value": 15.0,
+      "scale": "% of AI Overviews with external links",
+      "source_url": "https://www.seroundtable.com/google-ai-overviews-external-links-drop-42743.html"
      }
     ]
    },
@@ -2380,6 +2525,14 @@
      "type": "news",
      "published": "2026-11-24",
      "accessed": "2026-12-08"
+    },
+    {
+     "url": "https://www.seroundtable.com/google-ai-overviews-external-links-drop-42743.html",
+     "publisher": "Search Engine Roundtable",
+     "title": "Google AI Overviews External Links Drops To 15% After Reaching 70%",
+     "type": "news",
+     "published": "2026-12-11",
+     "accessed": "2026-12-14"
     }
    ],
    "related": [
@@ -2408,7 +2561,7 @@
    "duration_days": null,
    "primary_source": "https://blog.google/products-and-platforms/products/search/updates-ai-mode-overviews-explore-web/",
    "created": "2026-12-08",
-   "updated": "2026-12-08"
+   "updated": "2026-12-14"
   },
   {
    "id": "2026-10-13-gemini-4-argon",

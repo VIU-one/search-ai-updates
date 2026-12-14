@@ -5,18 +5,18 @@
     "google"
   ],
   "confirmation": "unconfirmed",
-  "name": "Search Console: unexplained click spikes for some sites (late October 2026)",
+  "name": "Search Console counts bot clicks for some sites (since late October 2026)",
   "summary": {
-    "en": "Between about October 31 and November 3, 2026 Search Console Performance reports showed sudden click spikes for some sites, in one reported case around ten times a normal day. Google did not comment. SEOs such as Joy Hawkins and Marie Haynes attributed the pattern to bot traffic rather than real demand.",
-    "de": "Zwischen etwa dem 31. Oktober und dem 3. November 2026 zeigten die Leistungsberichte der Search Console bei einigen Websites plötzliche Klickspitzen, in einem berichteten Fall rund das Zehnfache eines normalen Tages. Google äußerte sich nicht. SEOs wie Joy Hawkins und Marie Haynes führten das Muster auf Bot-Traffic statt auf echte Nachfrage zurück."
+    "en": "Since about October 31, 2026 Search Console Performance reports have counted clicks for some sites that never show up in analytics, first noticed as sudden spikes in early November. Google did not comment. An analysis by the SEO tool Morningscore, reported in December, attributes them to bots that search Google and click results: on 28 affected pages Search Console showed 2,106 clicks while analytics recorded 95 visits.",
+    "de": "Seit etwa dem 31. Oktober 2026 zählen die Leistungsberichte der Search Console bei einigen Websites Klicks, die in der Webanalyse nie ankommen; zunächst fielen Anfang November plötzliche Klickspitzen auf. Google äußerte sich nicht. Eine im Dezember veröffentlichte Auswertung des SEO-Tools Morningscore führt das auf Bots zurück, die bei Google suchen und Ergebnisse anklicken: Auf 28 betroffenen Seiten wies die Search Console 2.106 Klicks aus, die Webanalyse 95 Besuche."
   },
   "update_types": [
     "search_console"
   ],
   "start": "2026-10-31",
-  "end": "2026-11-03",
+  "end": null,
   "date_precision": "day",
-  "rollout_status": "completed",
+  "rollout_status": "unknown",
   "scope": {
     "surfaces": [
       "search_console"
@@ -29,11 +29,11 @@
   },
   "impact": {
     "score": 1,
-    "confidence": "low",
+    "confidence": "medium",
     "basis": "reporting_only",
     "notes": {
-      "en": "Probably automated traffic inflating click data for a few days; click figures for these days should not be compared with normal days.",
-      "de": "Vermutlich automatisierter Traffic, der die Klickdaten für einige Tage aufblähte; Klickzahlen dieser Tage sollten nicht mit normalen Tagen verglichen werden."
+      "en": "Reporting only, but not limited to a few days: for affected sites, clicks and CTR in Search Console can be inflated since late October, and Search Console has no filter for these clicks. Compare with analytics before reading rising clicks as real demand.",
+      "de": "Nur Reporting, aber nicht auf wenige Tage beschränkt: Bei betroffenen Websites können Klicks und CTR in der Search Console seit Ende Oktober überhöht sein, und die Search Console bietet keinen Filter dafür. Vor dem Schluss auf echte Nachfrage mit der Webanalyse abgleichen."
     }
   },
   "sources": [
@@ -52,6 +52,23 @@
       "type": "news",
       "published": "2026-11-24",
       "accessed": "2026-12-08"
+    },
+    {
+      "url": "https://www.seroundtable.com/google-search-console-performance-reports-bots-42730.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Google Search Console Performance Reports Impacted By Bots",
+      "type": "news",
+      "published": "2026-12-10",
+      "accessed": "2026-12-14",
+      "quote": "On one group of 28 pages, 95% of the clicks never arrived,"
+    },
+    {
+      "url": "https://www.seo-suedwest.de/11074-search-console-zaehlt-laut-auswertung-bot-klicks-mit.html",
+      "publisher": "SEO Südwest",
+      "title": "Google Search Console zählt laut Auswertung Bot-Klicks mit",
+      "type": "news",
+      "published": "2026-12-13",
+      "accessed": "2026-12-14"
     }
   ],
   "tags": [
@@ -65,6 +82,6 @@
   },
   "meta": {
     "created": "2026-12-08",
-    "updated": "2026-12-08"
+    "updated": "2026-12-14"
   }
 }

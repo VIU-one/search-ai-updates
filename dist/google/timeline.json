@@ -6,10 +6,105 @@
  "license": "CC-BY-4.0",
  "license_url": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "Source: searchVIU Google Algorithm Updates – https://www.searchviu.com/en/google-algorithm-updates/ (CC BY 4.0)",
- "data_updated": "2026-12-08",
+ "data_updated": "2026-12-14",
  "taxonomy_version": 2,
- "count": 520,
+ "count": 523,
  "entries": [
+  {
+   "id": "2026-12-10-unconfirmed-volatility",
+   "kind": "unconfirmed_update",
+   "engines": [
+    "google"
+   ],
+   "engines_indirect": [
+    "ecosia",
+    "gemini",
+    "startpage"
+   ],
+   "confirmation": "unconfirmed",
+   "name": "Unconfirmed ranking volatility (December 2026)",
+   "types": [
+    "other"
+   ],
+   "start": "2026-12-10",
+   "end": null,
+   "start_time": null,
+   "end_time": null,
+   "impact": 2,
+   "impact_basis": "ranking_volatility",
+   "verticals": [
+    "all"
+   ],
+   "surfaces": [
+    "web_search"
+   ],
+   "review": "verified",
+   "url": "https://www.seroundtable.com/google-pre-core-update-volatility-42744.html"
+  },
+  {
+   "id": "2026-12-10-quality-rater-guidelines-update",
+   "kind": "announcement",
+   "engines": [
+    "google"
+   ],
+   "engines_indirect": [
+    "ecosia",
+    "gemini",
+    "startpage"
+   ],
+   "confirmation": "official",
+   "name": "Search quality rater guidelines updated (December 2026)",
+   "types": [
+    "content_quality"
+   ],
+   "start": "2026-12-10",
+   "end": null,
+   "start_time": null,
+   "end_time": null,
+   "impact": 0,
+   "impact_basis": "editorial",
+   "verticals": [
+    "all"
+   ],
+   "surfaces": [
+    "web_search"
+   ],
+   "review": "verified",
+   "url": "https://searchengineland.com/google-updates-search-quality-raters-guidelines-updated-for-multipart-queries-504142"
+  },
+  {
+   "id": "2026-12-09-explicit-video-fetch-guidance",
+   "kind": "announcement",
+   "engines": [
+    "google"
+   ],
+   "engines_indirect": [
+    "ecosia",
+    "gemini",
+    "startpage"
+   ],
+   "confirmation": "official",
+   "name": "Explicit video files Googlebot can't fetch can demote all explicit pages",
+   "types": [
+    "crawling",
+    "other"
+   ],
+   "start": "2026-12-09",
+   "end": null,
+   "start_time": null,
+   "end_time": null,
+   "impact": 1,
+   "impact_basis": "editorial",
+   "verticals": [
+    "all"
+   ],
+   "surfaces": [
+    "web_search",
+    "video"
+   ],
+   "review": "verified",
+   "url": "https://developers.google.com/search/updates"
+  },
   {
    "id": "2026-12-08-december-2026-spam-update",
    "kind": "official_update",
@@ -27,9 +122,9 @@
     "spam"
    ],
    "start": "2026-12-08",
-   "end": null,
+   "end": "2026-12-09",
    "start_time": "2026-12-08T08:29:00Z",
-   "end_time": null,
+   "end_time": "2026-12-09T12:45:00Z",
    "impact": null,
    "impact_basis": "editorial",
    "verticals": [
@@ -514,12 +609,12 @@
     "startpage"
    ],
    "confirmation": "unconfirmed",
-   "name": "Search Console: unexplained click spikes for some sites (late October 2026)",
+   "name": "Search Console counts bot clicks for some sites (since late October 2026)",
    "types": [
     "search_console"
    ],
    "start": "2026-10-31",
-   "end": "2026-11-03",
+   "end": null,
    "start_time": null,
    "end_time": null,
    "impact": 1,

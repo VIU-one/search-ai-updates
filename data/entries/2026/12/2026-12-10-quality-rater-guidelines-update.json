@@ -1,0 +1,73 @@
+{
+  "id": "2026-12-10-quality-rater-guidelines-update",
+  "kind": "announcement",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "official",
+  "name": "Search quality rater guidelines updated (December 2026)",
+  "summary": {
+    "en": "On December 10, 2026 Google published a revised version of its search quality rater guidelines, the first in more than 14 months, and called it a minor update. It adds Needs Met guidance for multi-part queries, clarifies how raters interpret queries and intent, and adds Page Quality guidance on outdated and mildly misleading content: old pages can still be rated high if their purpose doesn't require updates, while pages with fake dates are rated low. Rater scores do not directly change rankings.",
+    "de": "Am 10. Dezember 2026 veröffentlichte Google eine überarbeitete Fassung seiner Richtlinien für Quality Rater, die erste seit mehr als 14 Monaten, und sprach von einem kleinen Update. Neu sind Needs-Met-Hinweise für mehrteilige Suchanfragen, klarere Vorgaben zur Interpretation von Suchanfragen und Suchintention sowie Page-Quality-Hinweise zu veralteten und leicht irreführenden Inhalten: Alte Seiten können weiterhin gut bewertet werden, wenn ihr Zweck keine Aktualisierung verlangt, Seiten mit gefälschten Datumsangaben dagegen schlecht. Rater-Bewertungen verändern Rankings nicht direkt."
+  },
+  "update_types": [
+    "content_quality"
+  ],
+  "start": "2026-12-10",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 0,
+    "confidence": "medium",
+    "basis": "editorial",
+    "notes": {
+      "en": "Guideline document for human raters; it signals Google's quality goals but has no direct ranking effect.",
+      "de": "Leitfaden für menschliche Rater; er zeigt Googles Qualitätsziele, hat aber keinen direkten Ranking-Effekt."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://searchengineland.com/google-updates-search-quality-raters-guidelines-updated-for-multipart-queries-504142",
+      "publisher": "Search Engine Land",
+      "title": "Google search quality raters guidelines updated for multipart queries",
+      "type": "operator_rep",
+      "published": "2026-12-10",
+      "accessed": "2026-12-14",
+      "quote": "This is a minor update to our rater guidelines."
+    },
+    {
+      "url": "https://ppc.land/googles-rater-manual-forgives-old-pages-not-fake-dates/",
+      "publisher": "PPC Land",
+      "title": "Google's rater manual forgives old pages, not fake dates",
+      "type": "news",
+      "published": "2026-12-13",
+      "accessed": "2026-12-14"
+    }
+  ],
+  "related": [
+    "2024-03-05-quality-rater-guidelines-update"
+  ],
+  "tags": [
+    "quality-rater-guidelines"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-12-14"
+  },
+  "meta": {
+    "created": "2026-12-14",
+    "updated": "2026-12-14"
+  }
+}
