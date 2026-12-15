@@ -39,6 +39,21 @@ DATE_RE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
 ID_RE = re.compile(r"^\d{4}-\d{2}-\d{2}-[a-z0-9-]+$")
 MAX_QUOTE = 300
 ENGINES = TAXONOMY["engine"]
+SCOPE_KEYS = {"surfaces", "verticals", "languages", "regions", "regions_excluded", "share_of_queries"}
+LANG_RE = re.compile(r"^[a-z]{2}$")
+# ISO 3166-1 alpha-2
+ISO_COUNTRIES = set("""
+AD AE AF AG AI AL AM AO AQ AR AS AT AU AW AX AZ BA BB BD BE BF BG BH BI BJ BL BM BN BO BQ BR BS BT BV BW BY BZ
+CA CC CD CF CG CH CI CK CL CM CN CO CR CU CV CW CX CY CZ DE DJ DK DM DO DZ EC EE EG EH ER ES ET FI FJ FK FM FO FR
+GA GB GD GE GF GG GH GI GL GM GN GP GQ GR GS GT GU GW GY HK HM HN HR HT HU ID IE IL IM IN IO IQ IR IS IT JE JM JO JP
+KE KG KH KI KM KN KP KR KW KY KZ LA LB LC LI LK LR LS LT LU LV LY MA MC MD ME MF MG MH MK ML MM MN MO MP MQ MR MS
+MT MU MV MW MX MY MZ NA NC NE NF NG NI NL NO NP NR NU NZ OM PA PE PF PG PH PK PL PM PN PR PS PT PW PY QA RE RO RS
+RU RW SA SB SC SD SE SG SH SI SJ SK SL SM SN SO SR SS ST SV SX SY SZ TC TD TF TG TH TJ TK TL TM TN TO TR TT TV TW
+TZ UA UG UM US UY UZ VA VC VE VG VI VN VU WF WS YE YT ZA ZM ZW
+""".split())
+REGION_GROUPS = {k: v for k, v in TAXONOMY.get("region_group", {}).items() if not k.startswith("$")}
+# scope.regions is required for entries created from this date; older entries are being backfilled.
+REGIONS_REQUIRED_FROM = "2026-12-15"
 
 
 def is_official_url(url, engines):
@@ -125,12 +140,41 @@ def validate(entry, path):
             e(f"summary.{lang} missing")
 
     scope = entry["scope"]
+    for k in scope:
+        if k not in SCOPE_KEYS:
+            e(f"scope: unknown field '{k}'")
     for key, vocab in (("surfaces", "surface"), ("verticals", "vertical")):
         vals = scope.get(key) or []
         if not vals:
             e(f"scope.{key} must not be empty")
         for v in vals:
             check_enum(v, vocab, f"scope.{key}")
+    langs = scope.get("languages")
+    if langs is not None and langs != "all" and not (
+        isinstance(langs, list) and langs and all(isinstance(x, str) and LANG_RE.match(x) for x in langs)
+    ):
+        e("scope.languages must be 'all' or a list of ISO 639-1 codes, e.g. ['en']")
+
+    def check_regions(codes, field):
+        if not isinstance(codes, list) or not codes:
+            e(f"{field} must be a non-empty list of codes")
+            return
+        for c in codes:
+            if c not in ISO_COUNTRIES and c not in REGION_GROUPS:
+                hint = " (use GB)" if c == "UK" else ""
+                e(f"{field}: '{c}' is neither an ISO 3166-1 alpha-2 code nor in taxonomy.region_group{hint}")
+
+    regions = scope.get("regions")
+    if regions is None:
+        if str(entry["meta"].get("created", "")) >= REGIONS_REQUIRED_FROM:
+            e("scope.regions missing: 'global' or country codes / region groups, e.g. ['US']")
+    elif regions != "global":
+        check_regions(regions, "scope.regions")
+    excluded = scope.get("regions_excluded")
+    if excluded is not None:
+        check_regions(excluded, "scope.regions_excluded")
+        if isinstance(regions, list) and isinstance(excluded, list) and set(regions) & set(excluded):
+            e("scope.regions and scope.regions_excluded overlap")
 
     imp = entry["impact"]
     score = imp.get("score")
@@ -215,10 +259,30 @@ def indirect_engines(engines):
     return sorted(k for k, v in ENGINES.items() if set(v.get("powered_by", [])) & set(engines) and k not in engines)
 
 
+def expand_regions(codes):
+    """Region groups (EU, EEA …) -> member countries."""
+    out = set()
+    for c in codes or []:
+        out |= set(REGION_GROUPS[c]["members"]) if c in REGION_GROUPS else {c}
+    return out
+
+
+def countries(scope):
+    """countries: 'global', a sorted list of ISO codes, or None (not yet recorded).
+    countries_excluded: ISO codes where the change is explicitly not available.
+    An entry applies to country X if countries is 'global' or contains X, and X is not in countries_excluded."""
+    regions = scope.get("regions")
+    excluded = expand_regions(scope.get("regions_excluded"))
+    if regions is None or regions == "global":
+        return regions, sorted(excluded)
+    return sorted(expand_regions(regions) - excluded), sorted(excluded)
+
+
 def enrich(entry):
     out = dict(entry)
     start = dt.date.fromisoformat(entry["start"])
     end = dt.date.fromisoformat(entry["end"]) if entry.get("end") else None
+    out["countries"], out["countries_excluded"] = countries(entry["scope"])
     out["engines_indirect"] = indirect_engines(entry["engines"])
     out["engine_groups"] = sorted({ENGINES[e]["group"] for e in entry["engines"]})
     out["year"] = start.year
@@ -266,11 +330,13 @@ def write_feed(directory, feed, rows, stamp):
         "types": r["update_types"], "start": r["start"], "end": r.get("end"),
         "start_time": r.get("start_time"), "end_time": r.get("end_time"),
         "impact": r["impact"]["score"], "impact_basis": r["impact"]["basis"], "verticals": r["scope"]["verticals"],
-        "surfaces": r["scope"]["surfaces"], "review": r["review"]["status"], "url": r["primary_source"],
+        "surfaces": r["scope"]["surfaces"], "countries": r["countries"],
+        "countries_excluded": r["countries_excluded"], "review": r["review"]["status"], "url": r["primary_source"],
     } for r in rows]})
 
     cols = ["id", "engines", "engines_indirect", "kind", "confirmation", "name", "start", "end", "duration_days",
-            "rollout_status", "update_types", "surfaces", "verticals", "languages", "regions", "impact_score",
+            "rollout_status", "update_types", "surfaces", "verticals", "languages", "regions", "regions_excluded",
+            "impact_score",
             "impact_confidence", "impact_basis", "affected_verticals", "summary_en", "summary_de",
             "primary_source", "source_count", "status_incident", "review_status", "updated"]
     join = lambda v: v if isinstance(v, str) else "|".join(v or [])
@@ -283,7 +349,7 @@ def write_feed(directory, feed, rows, stamp):
                 r["id"], join(r["engines"]), join(r["engines_indirect"]), r["kind"], r["confirmation"], r["name"],
                 r["start"], r.get("end") or "", r["duration_days"] or "", r["rollout_status"],
                 join(r["update_types"]), join(sc["surfaces"]), join(sc["verticals"]),
-                join(sc.get("languages", "")), join(sc.get("regions", "")),
+                join(sc.get("languages", "")), join(sc.get("regions", "")), join(sc.get("regions_excluded", [])),
                 "" if imp["score"] is None else imp["score"], imp["confidence"], imp["basis"],
                 join(imp.get("affected_verticals", [])), r["summary"]["en"], r["summary"]["de"],
                 r["primary_source"], len(r["sources"]), f"{inc['provider']}:{inc['id']}" if inc else "",
@@ -322,6 +388,9 @@ def main():
           + ", ".join(f"{k} {v}" for k, v in counts.items()))
     for d in drafts:
         print(f"  draft: {d}")
+    missing = [en["id"] for en in published if en["scope"].get("regions") is None]
+    if missing:
+        print(f"  note: {len(missing)} older entries without scope.regions (backfill pending)")
 
 
 if __name__ == "__main__":

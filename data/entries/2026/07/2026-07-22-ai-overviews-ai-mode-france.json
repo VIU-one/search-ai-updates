@@ -1,0 +1,98 @@
+{
+  "id": "2026-07-22-ai-overviews-ai-mode-france",
+  "kind": "official_update",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "official",
+  "name": "AI Overviews and AI Mode launch in France",
+  "summary": {
+    "en": "On July 22, 2026 Google launched AI Overviews and AI Mode in Google Search in France, on mobile, desktop and in the Google app, more than two years after the first launch in the US. France had been left out of earlier expansions; according to Journal du Net, the launch is tied to Google's neighbouring-rights commitments to French press publishers, who can opt out. Google also introduced a Search Console control in France with which site owners decide whether their site appears in these features.",
+    "de": "Am 22. Juli 2026 startete Google AI Overviews und AI Mode in der Google Suche in Frankreich, auf Mobilgeräten, am Desktop und in der Google App, mehr als zwei Jahre nach dem ersten Start in den USA. Frankreich war bei früheren Erweiterungen ausgespart worden; laut Journal du Net ist der Start an Googles Zusagen zum Leistungsschutzrecht gegenüber französischen Presseverlagen gebunden, die sich abmelden können. Außerdem führte Google in Frankreich eine Einstellung in der Search Console ein, mit der Website-Betreiber entscheiden, ob ihre Website in diesen Funktionen erscheint."
+  },
+  "update_types": [
+    "market_launch",
+    "ai_search"
+  ],
+  "start": "2026-07-22",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "ai_overviews",
+      "ai_mode"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": [
+      "FR"
+    ]
+  },
+  "impact": {
+    "score": 3,
+    "confidence": "low",
+    "basis": "editorial",
+    "notes": {
+      "en": "Within about two weeks SE Ranking found AI Overviews for 52.63% of 100,000 French keywords (August 7–8, 2026), a higher share than it measured in the first month in Germany, Spain or the Netherlands. No click data from Google.",
+      "de": "Nach etwa zwei Wochen fand SE Ranking AI Overviews bei 52,63 % von 100.000 französischen Keywords (7.–8. August 2026), mehr als im ersten Monat in Deutschland, Spanien oder den Niederlanden. Klickdaten von Google gibt es nicht."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://blog.google/intl/fr-fr/nouveautes-produits/explorez-obtenez-des-r%C3%A9ponses/recherche-ia-apercus-mode/",
+      "publisher": "Google France Blog",
+      "title": "Lancement des Aperçus IA et du Mode IA dans la Recherche Google en France",
+      "type": "official",
+      "published": "2026-07-22",
+      "accessed": "2026-12-15",
+      "quote": "Les Aperçus IA et le Mode IA, désormais disponibles en France"
+    },
+    {
+      "url": "https://ppc.land/google-ends-france-ai-overviews-blackout-as-68-users-flagged-the-gap",
+      "publisher": "PPC Land",
+      "title": "Google ends France AI Overviews blackout as 68 users flagged the gap",
+      "type": "news",
+      "published": "2026-07-22",
+      "accessed": "2026-12-15"
+    },
+    {
+      "url": "https://www.journaldunet.com/business/1552077-google-va-deployer-ses-fonctionnalites-d-intelligence-artificielle-ai-mode-et-ai-overviews-sur-son-moteur-de-recherche-en-france-durant-l-ete-2026/",
+      "publisher": "Journal du Net",
+      "title": "Google va déployer ses fonctionnalités d'intelligence artificielle AI Mode et AI Overviews sur son moteur de recherche en France durant l'été 2026",
+      "type": "news",
+      "published": "2026-06-30",
+      "accessed": "2026-12-15",
+      "quote": "En France, AI Overviews et AI Mode s'inscriront dans le cadre des droits voisins"
+    },
+    {
+      "url": "https://seranking.com/blog/ai-overviews-france-study/",
+      "publisher": "SE Ranking",
+      "title": "AI Overviews just launched in France, and they already appear on more than 52% of searches",
+      "type": "study",
+      "published": "2026-08-18",
+      "accessed": "2026-12-15",
+      "quote": "We analyzed 100,000 keywords across 20 niches in France and found AI Overviews on 52.63% of searches."
+    }
+  ],
+  "related": [
+    "2025-03-26-ai-overviews-germany-europe",
+    "2024-05-14-ai-overviews-launch-us",
+    "2025-10-07-ai-mode-expands-germany"
+  ],
+  "tags": [
+    "france",
+    "neighbouring-rights"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-12-15"
+  },
+  "meta": {
+    "created": "2026-12-15",
+    "updated": "2026-12-15"
+  }
+}

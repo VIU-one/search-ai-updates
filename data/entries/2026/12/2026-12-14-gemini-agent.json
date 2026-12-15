@@ -1,0 +1,95 @@
+{
+  "id": "2026-12-14-gemini-agent",
+  "kind": "official_update",
+  "engines": [
+    "gemini"
+  ],
+  "confirmation": "official",
+  "name": "Gemini agent launches in the US, Canada, Australia and South Korea",
+  "summary": {
+    "en": "On December 14, 2026 Google launched a new Gemini agent in the Gemini app: one continuous conversation in which Gemini works on tasks in the background, researches products and prices across the web, signs in to sites through Google Password Manager and acts after the user confirms. It is free and rolling out in English in the U.S., Canada and Australia, in French in Canada and in Korean in South Korea; calling businesses and checking out with Google Pay are limited to a few of these countries, and Google plans more countries early in 2027.",
+    "de": "Am 14. Dezember 2026 startete Google in der Gemini-App einen neuen Gemini-Agenten: eine durchgehende Unterhaltung, in der Gemini Aufgaben im Hintergrund erledigt, Produkte und Preise im Web recherchiert, sich über den Google Passwortmanager auf Websites anmeldet und nach Bestätigung handelt. Er ist kostenlos und wird auf Englisch in den USA, Kanada und Australien, auf Französisch in Kanada und auf Koreanisch in Südkorea ausgerollt; Anrufe bei Unternehmen und der Kauf mit Google Pay sind auf einzelne dieser Länder beschränkt. Weitere Länder sollen Anfang 2027 folgen."
+  },
+  "update_types": [
+    "product_launch"
+  ],
+  "start": "2026-12-14",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "rolling_out",
+  "scope": {
+    "surfaces": [
+      "ai_answers",
+      "ai_browser"
+    ],
+    "verticals": [
+      "ecommerce",
+      "local_business"
+    ],
+    "languages": [
+      "en",
+      "fr",
+      "ko"
+    ],
+    "regions": [
+      "US",
+      "CA",
+      "AU",
+      "KR"
+    ]
+  },
+  "impact": {
+    "score": null,
+    "confidence": "low",
+    "basis": "editorial",
+    "notes": {
+      "en": "Relevant for shops and local businesses: the agent compares prices on the web, can call businesses and buy for the user, so the choice of provider can happen inside Gemini. The blog post limits calling to the U.S., Canada, Australia and New Zealand, the release notes name only the U.S.; Google Pay checkout is U.S. only. Not available in Germany yet; no usage data.",
+      "de": "Relevant für Shops und lokale Unternehmen: Der Agent vergleicht Preise im Web, kann Unternehmen anrufen und für den Nutzer kaufen, die Auswahl des Anbieters kann also innerhalb von Gemini fallen. Laut Blogpost sind Anrufe in den USA, Kanada, Australien und Neuseeland möglich, die Release Notes nennen nur die USA; der Kauf mit Google Pay ist nur in den USA möglich. In Deutschland noch nicht verfügbar; Nutzungsdaten gibt es nicht."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/",
+      "publisher": "Google Blog",
+      "title": "Meet the new Gemini agent, built to stay steps ahead",
+      "type": "official",
+      "published": "2026-12-14",
+      "accessed": "2026-12-15",
+      "quote": "Starting today in the U.S., Canada, Australia, and South Korea"
+    },
+    {
+      "url": "https://gemini.google/release-notes/",
+      "publisher": "Gemini Apps release notes",
+      "title": "Gemini Apps release notes (2026.12.14)",
+      "type": "official",
+      "published": "2026-12-14",
+      "accessed": "2026-12-15",
+      "quote": "Rolling out free of charge in English in the U.S., Canada, and Australia, plus French in Canada and Korean in South Korea"
+    },
+    {
+      "url": "https://www.heise.de/news/Gemini-Agent-ist-Googles-Antwort-auf-dots-Muse-und-Claude-Duet-11539665.html",
+      "publisher": "heise online",
+      "title": "Gemini Agent ist Googles Antwort auf dots, Muse und Claude Duet",
+      "type": "news",
+      "published": "2026-12-15",
+      "accessed": "2026-12-15"
+    }
+  ],
+  "related": [
+    "2026-11-17-gemini-tasks-expansion",
+    "2026-10-15-google-universal-cart"
+  ],
+  "tags": [
+    "ai-agent",
+    "agentic-commerce"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-12-15"
+  },
+  "meta": {
+    "created": "2026-12-15",
+    "updated": "2026-12-15"
+  }
+}

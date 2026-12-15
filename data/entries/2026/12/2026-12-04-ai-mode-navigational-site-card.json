@@ -25,7 +25,8 @@
     "verticals": [
       "all"
     ],
-    "languages": "all"
+    "languages": "all",
+    "regions": "global"
   },
   "impact": {
     "score": 1,
@@ -58,6 +59,6 @@
   },
   "meta": {
     "created": "2026-12-08",
-    "updated": "2026-12-08"
+    "updated": "2026-12-15"
   }
 }

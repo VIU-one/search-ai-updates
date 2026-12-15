@@ -1,0 +1,82 @@
+{
+  "id": "2026-09-29-chatgpt-dots-launch",
+  "kind": "official_update",
+  "engines": [
+    "chatgpt"
+  ],
+  "confirmation": "official",
+  "name": "OpenAI launches dots, always-on agents in ChatGPT",
+  "summary": {
+    "en": "On September 29, 2026 OpenAI launched dots in ChatGPT: agents that keep working between conversations on their own cloud computer, with their own browser and the apps the user has connected, for Pro and Business Premium users. Pro access excluded the EEA, the UK and Switzerland at launch. Since November 13, U.S. Pro users can let a dot buy things through ChatGPT Wallet after biometric approval, and on December 2 dots came to Plus.",
+    "de": "Am 29. September 2026 startete OpenAI dots in ChatGPT: Agenten, die zwischen Unterhaltungen weiterarbeiten, mit eigenem Cloud-Rechner, eigenem Browser und den verbundenen Apps des Nutzers, für Pro- und Business-Premium-Nutzer. Der Pro-Zugang schloss zum Start den EWR, das Vereinigte Königreich und die Schweiz aus. Seit dem 13. November können Pro-Nutzer in den USA einen dot nach biometrischer Freigabe über ChatGPT Wallet einkaufen lassen; am 2. Dezember kamen dots zu Plus."
+  },
+  "update_types": [
+    "product_launch"
+  ],
+  "start": "2026-09-29",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "ai_answers",
+      "ai_browser"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global",
+    "regions_excluded": [
+      "EEA",
+      "GB",
+      "CH"
+    ]
+  },
+  "impact": {
+    "score": null,
+    "confidence": "low",
+    "basis": "editorial",
+    "notes": {
+      "en": "Agents that browse, compare and buy on the user's behalf change how sites are found and used; purchases via Wallet are U.S. only. No data on usage or on which sites dots visit.",
+      "de": "Agenten, die im Auftrag des Nutzers surfen, vergleichen und kaufen, verändern, wie Websites gefunden und genutzt werden; Käufe über Wallet gibt es nur in den USA. Daten zur Nutzung oder dazu, welche Websites dots besuchen, gibt es nicht."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://openai.com/index/introducing-dots",
+      "publisher": "OpenAI",
+      "title": "Introducing dots",
+      "type": "official",
+      "published": "2026-09-29",
+      "accessed": "2026-12-15",
+      "quote": "can do nearly anything using their own cloud computer, their own browser, and the apps you've connected"
+    },
+    {
+      "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+      "publisher": "ChatGPT release notes",
+      "title": "ChatGPT release notes (Meet your dot; Introducing ChatGPT Wallet)",
+      "type": "official",
+      "published": "2026-09-29",
+      "accessed": "2026-12-15",
+      "quote": "Pro access excludes the European Economic Area, Switzerland, and the UK at launch."
+    }
+  ],
+  "related": [
+    "2026-12-02-chatgpt-dots-eea-uk-ch",
+    "2025-07-17-chatgpt-agent-launch"
+  ],
+  "tags": [
+    "ai-agent",
+    "agentic-commerce"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-12-15"
+  },
+  "meta": {
+    "created": "2026-12-15",
+    "updated": "2026-12-15"
+  }
+}

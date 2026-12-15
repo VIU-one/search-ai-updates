@@ -24,6 +24,19 @@ Rules:
 - One event affecting several engines on its own (e.g. a model released in ChatGPT and Copilot at the same time) is **one** entry with several engines.
 - **New engine:** add it to `taxonomy.engine` with group, operator, `official_domains` and `official_accounts`.
 - **Relevance:** we cover engines that matter for visibility and traffic in Germany/Europe and globally. We don't cover regional engines without relevance there (e.g. Baidu, Naver).
+- **Markets:** a change is relevant even if it starts in only some countries (often the US first). Record it when it starts, with `scope.regions`. When it later reaches more countries, add them to `scope.regions` of the same entry and name the dates in the summary. Only the launch in Germany/EU gets its own `market_launch` entry, linked via `related`. "Not available in Germany yet" is never a reason to skip.
+
+### Countries and regions (`scope.regions`)
+
+Every new entry states where the change applies, so the data can be filtered by country:
+
+- `"regions": "global"` if the operator names no restriction or says "all countries/markets".
+- Otherwise a list of ISO 3166-1 alpha-2 codes, e.g. `["US"]`, `["US", "CA", "AU"]`. Use `GB` for the United Kingdom, not `UK`. The groups `EU` and `EEA` from `taxonomy.region_group` can be used instead of listing their members.
+- `"regions_excluded"` for "everywhere except …", e.g. `"regions": "global", "regions_excluded": ["EEA", "GB", "CH"]`. Omit it otherwise.
+- Take the countries from the operator's own statement (release notes, help pages, blog). If it says only "starting in the U.S.", use `["US"]` and extend the list when it expands (Germany/EU: separate `market_launch` entry).
+- `scope.languages` works the same way with ISO 639-1 codes (`["en"]`) when the operator limits the change to languages.
+
+The feeds add `countries` (`"global"` or the expanded list of country codes) and `countries_excluded`. An entry applies to country X if `countries` is `"global"` or contains X, and X is not in `countries_excluded`. Some old entries (before 2016) have no regions yet; their `countries` is `null`.
 
 ### What counts as an update for AI engines
 
@@ -110,7 +123,7 @@ The build checks this.
 **Preferred sources** (in this order):
 
 1. The operator: status pages, official blogs, release notes, help-center changelogs, official accounts.
-2. Industry news: Search Engine Roundtable, Search Engine Land, Search Engine Journal, SISTRIX, SEO Südwest, The Verge, TechCrunch, heise …
+2. Industry news: Search Engine Roundtable, Search Engine Land, Search Engine Journal, SISTRIX, SEO Südwest, Abondance (FR), Marketing4eCommerce (ES), The Verge, TechCrunch, heise …
 3. Public tracker and AI visibility pages.
 4. Studies.
 5. Community.

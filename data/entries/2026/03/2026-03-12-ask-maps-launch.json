@@ -1,0 +1,85 @@
+{
+  "id": "2026-03-12-ask-maps-launch",
+  "kind": "official_update",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "official",
+  "name": "Ask Maps: Gemini answers questions in Google Maps (US, India, later more countries)",
+  "summary": {
+    "en": "On March 12, 2026 Google launched Ask Maps, a Gemini-powered way to ask complex questions in Google Maps and get personalised recommendations drawn from community reviews, starting in the U.S. and India on Android and iOS; restaurant reservations can be booked from it. On August 6 Google added food ordering with partners such as Square and Toast, plus hotels and events, in the U.S., and expanded Ask Maps to Australia, Brazil, Canada, Indonesia, Japan, Mexico and more than 150 countries and territories in English.",
+    "de": "Am 12. März 2026 startete Google Ask Maps: In Google Maps lassen sich mit Gemini komplexe Fragen stellen, die Antworten sind persönliche Empfehlungen auf Basis von Rezensionen, zunächst in den USA und Indien auf Android und iOS; Restaurantreservierungen lassen sich direkt buchen. Am 6. August kamen in den USA Essensbestellungen mit Partnern wie Square und Toast sowie Hotels und Veranstaltungen hinzu, und Ask Maps wurde auf Australien, Brasilien, Kanada, Indonesien, Japan, Mexiko und mehr als 150 Länder und Gebiete auf Englisch ausgeweitet."
+  },
+  "update_types": [
+    "product_launch",
+    "local"
+  ],
+  "start": "2026-03-12",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "local_maps"
+    ],
+    "verticals": [
+      "local_business"
+    ],
+    "languages": "all",
+    "regions": [
+      "US",
+      "IN",
+      "AU",
+      "BR",
+      "CA",
+      "ID",
+      "JP",
+      "MX"
+    ]
+  },
+  "impact": {
+    "score": null,
+    "confidence": "low",
+    "basis": "editorial",
+    "notes": {
+      "en": "Relevant for local businesses: recommendations rest on place data and reviews, and bookings or orders can happen inside Maps. The regions list names the countries Google listed; the August expansion also covered more than 150 countries and territories in English without naming them.",
+      "de": "Relevant für lokale Unternehmen: Die Empfehlungen beruhen auf Ortsdaten und Rezensionen, Buchungen oder Bestellungen können direkt in Maps stattfinden. Die Länderliste nennt die Länder, die Google aufgeführt hat; die Erweiterung im August umfasste zusätzlich mehr als 150 nicht genannte Länder und Gebiete auf Englisch."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://blog.google/products-and-platforms/products/maps/ask-maps-immersive-navigation/",
+      "publisher": "Google Blog",
+      "title": "How we're reimagining Maps with Gemini",
+      "type": "official",
+      "published": "2026-03-12",
+      "accessed": "2026-12-15",
+      "quote": "Ask Maps starts rolling out now in the U.S. and India on Android and iOS, with desktop coming soon."
+    },
+    {
+      "url": "https://blog.google/products-and-platforms/products/maps/order-food-in-ask-maps/",
+      "publisher": "Google Blog",
+      "title": "Ask Maps gets more helpful with food ordering and more",
+      "type": "official",
+      "published": "2026-08-06",
+      "accessed": "2026-12-15",
+      "quote": "rolling out now with partners like Square and Toast, with Uber Eats coming soon"
+    }
+  ],
+  "related": [
+    "2026-11-16-ask-maps-europe"
+  ],
+  "tags": [
+    "ask-maps",
+    "local"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-12-15"
+  },
+  "meta": {
+    "created": "2026-12-15",
+    "updated": "2026-12-15"
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "id": "2026-11-17-gemini-tasks-expansion",
+  "kind": "official_update",
+  "engines": [
+    "gemini"
+  ],
+  "confirmation": "official",
+  "name": "Tasks in Gemini free in six countries, with purchases and business calls",
+  "summary": {
+    "en": "On November 17, 2026 Google made Tasks in Gemini free for users in the U.S., Japan, Korea, Canada, Australia and India, running on Gemini 4 Hydrogen. Gemini can carry out multi-step tasks such as booking appointments, managing bills or grocery shopping: it browses websites in an isolated virtual machine, looks up products in Google's Shopping Graph and asks for confirmation before buying through the Agent Payments Protocol with Google Pay. In the U.S. it can also call several businesses at once to compare offers.",
+    "de": "Am 17. November 2026 machte Google Tasks in Gemini für Nutzer in den USA, Japan, Korea, Kanada, Australien und Indien kostenlos, auf Basis von Gemini 4 Hydrogen. Gemini kann mehrstufige Aufgaben erledigen, etwa Termine buchen, Rechnungen verwalten oder Lebensmittel einkaufen: Es bedient Websites in einer isolierten virtuellen Maschine, sucht Produkte im Shopping Graph von Google und fragt vor einem Kauf über das Agent Payments Protocol mit Google Pay nach. In den USA kann es außerdem mehrere Unternehmen gleichzeitig anrufen, um Angebote zu vergleichen."
+  },
+  "update_types": [
+    "product_launch"
+  ],
+  "start": "2026-11-17",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "unknown",
+  "scope": {
+    "surfaces": [
+      "ai_answers",
+      "ai_browser"
+    ],
+    "verticals": [
+      "ecommerce",
+      "local_business"
+    ],
+    "languages": "all",
+    "regions": [
+      "US",
+      "JP",
+      "KR",
+      "CA",
+      "AU",
+      "IN"
+    ]
+  },
+  "impact": {
+    "score": null,
+    "confidence": "low",
+    "basis": "editorial",
+    "notes": {
+      "en": "Agent tasks that end on merchant sites or in a purchase shift the choice of provider into Gemini; product data comes from the Shopping Graph (Merchant Center). Calls to businesses are U.S. only. Not available in the EU; no usage data.",
+      "de": "Agenten-Aufgaben, die auf Händlerseiten oder mit einem Kauf enden, verlagern die Auswahl des Anbieters in Gemini; die Produktdaten stammen aus dem Shopping Graph (Merchant Center). Anrufe bei Unternehmen gibt es nur in den USA. In der EU nicht verfügbar; Nutzungsdaten gibt es nicht."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://blog.google/innovation-and-ai/products/gemini-app/tasks-in-gemini-free-new-features/",
+      "publisher": "Google Blog",
+      "title": "Put Gemini to work for you",
+      "type": "official",
+      "published": "2026-11-17",
+      "accessed": "2026-12-15",
+      "quote": "this update is rolling out free of charge for hundreds of millions of people across the U.S., Japan, Korea, Canada, Australia, and India"
+    },
+    {
+      "url": "https://gemini.google/release-notes/",
+      "publisher": "Gemini Apps release notes",
+      "title": "Gemini Apps release notes (2026.11.17)",
+      "type": "official",
+      "published": "2026-11-17",
+      "accessed": "2026-12-15"
+    }
+  ],
+  "related": [
+    "2026-12-14-gemini-agent",
+    "2026-11-12-gemini-4-hydrogen-search"
+  ],
+  "tags": [
+    "ai-agent",
+    "agentic-commerce"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-12-15"
+  },
+  "meta": {
+    "created": "2026-12-15",
+    "updated": "2026-12-15"
+  }
+}

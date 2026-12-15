@@ -6,8 +6,8 @@
  "license": "CC-BY-4.0",
  "license_url": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "Source: searchVIU Bing Updates – https://www.searchviu.com/en/bing-updates/ (CC BY 4.0)",
- "data_updated": "2026-12-14",
- "taxonomy_version": 2,
+ "data_updated": "2026-12-15",
+ "taxonomy_version": 3,
  "count": 96,
  "entries": [
   {
@@ -42,6 +42,10 @@
     "web_search",
     "ai_answers"
    ],
+   "countries": "global",
+   "countries_excluded": [
+    "CN"
+   ],
    "review": "verified",
    "url": "https://about.ads.microsoft.com/en/blog/post/november-2026/put-ai-to-work-engaging-customers-in-more-places-whats-new-in-microsoft-advertising-this-november"
   },
@@ -72,6 +76,39 @@
     "web_search",
     "ai_answers"
    ],
+   "countries": [
+    "AT",
+    "BE",
+    "BG",
+    "CH",
+    "CY",
+    "CZ",
+    "DE",
+    "DK",
+    "EE",
+    "ES",
+    "FI",
+    "FR",
+    "GB",
+    "GR",
+    "HR",
+    "HU",
+    "IE",
+    "IT",
+    "LT",
+    "LU",
+    "LV",
+    "MT",
+    "NL",
+    "PL",
+    "PT",
+    "RO",
+    "SE",
+    "SI",
+    "SK",
+    "US"
+   ],
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://www.yahooinc.com/press/after-delivering-more-than-3-billion-answers-yahoo-scout-exits-beta-to-underpin-all-of-yahoo-search"
   },
@@ -108,6 +145,8 @@
     "ai_answers",
     "webmaster_tools"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://blogs.bing.com/search/2026/10/your-content-your-choice-clearer-preferences-for-training-and-grounding/"
   },
@@ -143,6 +182,8 @@
    "surfaces": [
     "webmaster_tools"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://blogs.bing.com/webmaster/2026/10/introducing-topics-portfolio-beta-in-ai-performance/"
   },
@@ -177,6 +218,8 @@
    "surfaces": [
     "webmaster_tools"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://www.bing.com/webmasters/help/soap-pox-api-deprecation-s0appox01"
   },
@@ -204,6 +247,8 @@
    "surfaces": [
     "ai_answers"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://support.microsoft.com/en-us/microsoft-365-copilot/learning/changes-microsoft-copilot-app"
   },
@@ -232,6 +277,10 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": [
+    "DE"
+   ],
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://blog.ecosia.org/eusp-germany-rollout/"
   },
@@ -267,6 +316,8 @@
    "surfaces": [
     "webmaster_tools"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://blogs.bing.com/search/June-2026/New-AI-Visibility-Insights-in-Bing-Webmaster-Tools-Intents-Topics-Citation-Share-Compare"
   },
@@ -303,6 +354,8 @@
     "web_search",
     "ai_answers"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://blogs.bing.com/search/2026/11/your-choice-turn-ai-answers-on-or-off-in-bing/"
   },
@@ -337,6 +390,8 @@
    "surfaces": [
     "webmaster_tools"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://www.seroundtable.com/bing-webmaster-tools-ai-reports-backfill-41606.html"
   },
@@ -373,6 +428,10 @@
    "surfaces": [
     "images"
    ],
+   "countries": [
+    "US"
+   ],
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://blogs.bing.com/search/2026/5/A-Smarter-Way-to-Explore-Images-Has-Come-to-Bing/"
   },
@@ -410,6 +469,8 @@
     "web_search",
     "ai_answers"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://blogs.bing.com/search/2026/5/Evolving-role-of-the-index-From-ranking-pages-to-supporting-answers/"
   },
@@ -445,6 +506,8 @@
    "surfaces": [
     "webmaster_tools"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://about.ads.microsoft.com/en/blog/post/march-2026/the-ai-performance-dashboard-your-view-into-where-your-brand-appears-across-the-ai-web"
   },
@@ -481,6 +544,8 @@
     "web_search",
     "ai_answers"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://www.bing.com/webmasters/help/webmaster-guidelines-30fba23a"
   },
@@ -516,6 +581,8 @@
    "surfaces": [
     "webmaster_tools"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://blogs.bing.com/webmaster/February-2026/Introducing-AI-Performance-in-Bing-Webmaster-Tools-Public-Preview"
   },
@@ -552,6 +619,8 @@
     "web_search",
     "ai_answers"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://x.com/JordiRib1/status/2018381010547667210"
   },
@@ -581,6 +650,10 @@
     "ai_answers",
     "web_search"
    ],
+   "countries": [
+    "US"
+   ],
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://www.yahooinc.com/press/introducing-yahoo-scout-a-new-ai-answer-engine"
   },
@@ -617,6 +690,8 @@
     "web_search",
     "ai_answers"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://blogs.bing.com/webmaster/October-2025/Bing-Introduces-Support-for-the-data-nosnippet-HTML-Attribute"
   },
@@ -652,6 +727,8 @@
    "surfaces": [
     "local_maps"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://blogs.bing.com/search/October-2025/Introducing-the-New-Bing-Places-for-Business-Built-for-Business-Owners,-Powered-by-Research"
   },
@@ -686,6 +763,8 @@
    "surfaces": [
     "webmaster_tools"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://www.seroundtable.com/bing-webmaster-tools-sitemaps-index-coverage-missing-40016.html"
   },
@@ -720,6 +799,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://learn.microsoft.com/en-us/lifecycle/announcements/bing-search-api-retirement"
   },
@@ -748,6 +829,10 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": [
+    "FR"
+   ],
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://blog.ecosia.org/launching-our-european-search-index/"
   },
@@ -775,6 +860,8 @@
    "surfaces": [
     "ai_answers"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://news.microsoft.com/source/features/ai/openai-gpt-5/"
   },
@@ -809,6 +896,8 @@
    "surfaces": [
     "webmaster_tools"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://www.seroundtable.com/bing-webmaster-tools-gets-24-months-39906.html"
   },
@@ -845,6 +934,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://blogs.bing.com/webmaster/July-2025/Keeping-Content-Discoverable-with-Sitemaps-in-AI-Powered-Search"
   },
@@ -872,6 +963,8 @@
    "surfaces": [
     "ai_browser"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://blogs.windows.com/msedgedev/2025/07/28/introducing-copilot-mode-in-edge-a-new-way-to-browse-the-web/"
   },
@@ -900,6 +993,8 @@
    "surfaces": [
     "images"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://tech.slashdot.org/story/25/07/18/2046207/duckduckgo-now-lets-you-hide-ai-generated-images-in-search-results"
   },
@@ -937,6 +1032,8 @@
     "web_search",
     "ai_answers"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://blogs.bing.com/search/April-2025/Introducing-Copilot-Search-in-Bing"
   },
@@ -971,6 +1068,8 @@
    "surfaces": [
     "webmaster_tools"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://www.seroundtable.com/bing-webmaster-tools-down-for-hours-39097.html"
   },
@@ -1000,6 +1099,8 @@
     "web_search",
     "ai_answers"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://spreadprivacy.com/ai-feature-upgrade/"
   },
@@ -1035,6 +1136,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://blogs.bing.com/search-quality-insights/December-2024/Bing-s-Transition-to-LLM-SLM-Models-Optimizing-Search-with-TensorRT-LLM"
   },
@@ -1064,6 +1167,11 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": [
+    "DE",
+    "FR"
+   ],
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://blog.ecosia.org/eusp/"
   },
@@ -1098,6 +1206,8 @@
    "surfaces": [
     "webmaster_tools"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://blogs.bing.com/webmaster/October-2024/Bing-Webmaster-Tools-Extends-Search-Performance-Data-to-16-Months"
   },
@@ -1125,6 +1235,8 @@
    "surfaces": [
     "ai_answers"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://blogs.microsoft.com/blog/2024/10/01/an-ai-companion-for-everyone/"
   },
@@ -1162,6 +1274,8 @@
     "web_search",
     "ai_answers"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://blogs.bing.com/search/july-2024/generativesearch"
   },
@@ -1196,6 +1310,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://www.seroundtable.com/bing-search-ranking-algorithm-update-may-29th-37840.html"
   },
@@ -1231,6 +1347,8 @@
     "web_search",
     "ai_answers"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-copilot-fixed-worldwide-after-24-hour-outage/"
   },
@@ -1266,6 +1384,8 @@
    "surfaces": [
     "webmaster_tools"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://blogs.bing.com/webmaster/March-2024/Evolving-SEO-Fresh-New-Features-and-Updates-for-Website-Owners-Announced-at-Pubcon"
   },
@@ -1293,6 +1413,8 @@
    "surfaces": [
     "ai_answers"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://www.businesstoday.in/amp/technology/news/story/microsoft-brings-new-gpt-4-turbo-version-to-copilot-free-tier-check-whats-new-421387-2024-03-14"
   },
@@ -1330,6 +1452,8 @@
     "web_search",
     "ai_answers"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://blogs.bing.com/search-quality-insights/2023/12/Introducing-Deep-Search/"
   },
@@ -1357,6 +1481,8 @@
    "surfaces": [
     "ai_answers"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://blogs.bing.com/search-news/November-2023/Our-vision-to-bring-Microsoft-Copilot-to-everyone-and-more"
   },
@@ -1384,6 +1510,8 @@
    "surfaces": [
     "ai_answers"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://blogs.microsoft.com/blog/2023/09/21/announcing-microsoft-copilot-your-everyday-ai-companion/"
   },
@@ -1419,6 +1547,8 @@
    "surfaces": [
     "webmaster_tools"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://blogs.bing.com/webmaster/september-2023/Bing-Webmaster-Tools-to-Remove-Disavow-Links-Feature-in-October-2023"
   },
@@ -1454,6 +1584,8 @@
    "surfaces": [
     "ai_answers"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://blogs.microsoft.com/blog/2023/05/04/announcing-the-next-wave-of-ai-innovation-with-microsoft-bing-and-edge/"
   },
@@ -1489,6 +1621,8 @@
    "surfaces": [
     "ai_answers"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://blogs.bing.com/search/march_2023/Driving-more-traffic-and-value-to-publishers-from-the-new-Bing"
   },
@@ -1516,6 +1650,8 @@
    "surfaces": [
     "ai_answers"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://blogs.bing.com/search/march_2023/Confirmed-the-new-Bing-runs-on-OpenAI%E2%80%99s-GPT-4"
   },
@@ -1545,6 +1681,8 @@
     "web_search",
     "ai_answers"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://spreadprivacy.com/duckassist-launch/"
   },
@@ -1581,6 +1719,8 @@
     "ai_answers",
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://blogs.microsoft.com/blog/2023/02/07/reinventing-search-with-a-new-ai-powered-microsoft-bing-and-edge-your-copilot-for-the-web/"
   },
@@ -1615,6 +1755,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://blogs.bing.com/webmaster/february-2023/The-Importance-of-Setting-the-lastmod-Tag-in-Your-Sitemap"
   },
@@ -1650,6 +1792,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://blogs.bing.com/search-quality-insights/2023/12/Introducing-Deep-Search/"
   },
@@ -1685,6 +1829,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://blogs.bing.com/webmaster/may-2022/Spring-cleaning-Removed-Bing-anonymous-sitemap-submission"
   },
@@ -1720,6 +1866,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://blogs.bing.com/webmaster/january-2022/IndexNow-Announcing-Sharing-of-Submitted-URLs"
   },
@@ -1755,6 +1903,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://blogs.bing.com/webmaster/october-2021/IndexNow-Instantly-Index-your-web-content-in-Search-Engines"
   },
@@ -1790,6 +1940,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://www.microsoft.com/en-us/research/blog/make-every-feature-binary-a-135b-parameter-sparse-neural-network-for-massively-improved-search-relevance/"
   },
@@ -1825,6 +1977,8 @@
     "web_search",
     "images"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://blogs.bing.com/search/2021_03/Microsoft-Bing-delivers-more-visually-immersive-experiences-that-save-you-time"
   },
@@ -1860,6 +2014,8 @@
    "surfaces": [
     "local_maps"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://www.seroundtable.com/bing-local-drops-yelp-reviews-for-facebook-foursquare-30932.html"
   },
@@ -1895,6 +2051,8 @@
    "surfaces": [
     "webmaster_tools"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://blogs.bing.com/webmaster/2020/10/Site-explorer-SEO-explore-your-site/"
   },
@@ -1930,6 +2088,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://www.seroundtable.com/microsoft-bing-search-having-indexing-issues-30331.html"
   },
@@ -1964,6 +2124,8 @@
    "surfaces": [
     "webmaster_tools"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://www.seroundtable.com/bing-webmaster-tools-drops-geo-targeting-30085.html"
   },
@@ -1999,6 +2161,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://www.bing.com/webmasters/help/webmaster-guidelines-30fba23a"
   },
@@ -2036,6 +2200,8 @@
     "images",
     "video"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://blogs.bing.com/webmaster/april-2020/Announcing-new-options-for-webmasters-to-control-their-snippets-at-Bing"
   },
@@ -2072,6 +2238,8 @@
     "web_search",
     "local_maps"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://blogs.bing.com/webmaster/2020/3/Bing-adopts-schema-org-mark-up-for-Special-Announcements-about-COVID-19/"
   },
@@ -2106,6 +2274,8 @@
    "surfaces": [
     "webmaster_tools"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://blogs.bing.com/webmaster/2020/2/Announcing-the-new-Bing-Webmaster-Tools/"
   },
@@ -2140,6 +2310,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://www.seroundtable.com/bing-search-algorithm-update-in-early-february-29060.html"
   },
@@ -2175,6 +2347,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://blogs.bing.com/webmaster/2020/1/Bing-partners-with-the-ecosystem-to-drive-fresh-signals/"
   },
@@ -2210,6 +2384,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://blogs.bing.com/webmaster/october-2019/The-new-evergreen-Bingbot-simplifying-SEO-by-leveraging-Microsoft-Edge"
   },
@@ -2244,6 +2420,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://www.seroundtable.com/bing-algorithm-ranking-update-27135.html"
   },
@@ -2280,6 +2458,8 @@
     "web_search",
     "webmaster_tools"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://blogs.bing.com/webmaster/january-2019/bingbot-Series-Get-your-content-indexed-fast-by-now-submitting-up-to-10,000-URLs-per-day-to-Bing"
   },
@@ -2315,6 +2495,8 @@
    "surfaces": [
     "webmaster_tools"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://www.seroundtable.com/bing-not-listening-to-submit-url-tool-26482.html"
   },
@@ -2350,6 +2532,8 @@
    "surfaces": [
     "webmaster_tools"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://www.seroundtable.com/bing-drops-public-url-submission-tool-26393.html"
   },
@@ -2384,6 +2568,8 @@
    "surfaces": [
     "webmaster_tools"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://blogs.bing.com/webmaster/july-2018/Intermittent-Webmaster-Tools-API-Issues-Resolved"
   },
@@ -2419,6 +2605,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://www.seroundtable.com/bing-supports-json-ld-for-schema-25359.html"
   },
@@ -2456,6 +2644,10 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": [
+    "GB"
+   ],
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://www.engadget.com/2017-02-20-uk-code-practice-pirate-sites-google-bing.html"
   },
@@ -2490,6 +2682,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://www.seroundtable.com/bing-search-update-october-21004.html"
   },
@@ -2524,6 +2718,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://blogs.bing.com/webmaster/May-2015/Our-approach-to-mobile-friendly-search"
   },
@@ -2551,6 +2747,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://techcrunch.com/2015/04/16/microsoft-and-yahoo-renew-search-allian/"
   },
@@ -2585,6 +2783,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://www.seroundtable.com/bing-search-update-19657.html"
   },
@@ -2619,6 +2819,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://www.seroundtable.com/bing-update-19220.html"
   },
@@ -2653,6 +2855,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://www.seroundtable.com/bing-search-update-18525.html"
   },
@@ -2688,6 +2892,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://www.seroundtable.com/bing-update-17757.html"
   },
@@ -2722,6 +2928,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://www.seroundtable.com/bing-update-16835.html"
   },
@@ -2757,6 +2965,8 @@
    "surfaces": [
     "webmaster_tools"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://www.bing.com/community/site_blogs/b/webmaster/archive/2012/06/27/disavow-links-you-don-t-trust.aspx"
   },
@@ -2792,6 +3002,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://www.seroundtable.com/bing-update-may-15150.html"
   },
@@ -2826,6 +3038,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://www.seroundtable.com/bing-search-update-14925.html"
   },
@@ -2860,6 +3074,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://www.seroundtable.com/bing-update-14354.html"
   },
@@ -2894,6 +3110,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://www.seroundtable.com/bing-update-april2011-13214.html"
   },
@@ -2928,6 +3146,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://www.seroundtable.com/bing-holiday-update-2010-12687.html"
   },
@@ -2962,6 +3182,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://www.seroundtable.com/archives/023297.html"
   },
@@ -2997,6 +3219,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://blogs.bing.com/webmaster/June-2010/Bing-crawler-bingbot-on-the-horizon"
   },
@@ -3031,6 +3255,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://www.seroundtable.com/archives/022840.html"
   },
@@ -3065,6 +3291,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://www.seroundtable.com/archives/021201.html"
   },
@@ -3099,6 +3327,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://www.seroundtable.com/archives/020984.html"
   },
@@ -3133,6 +3363,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://www.seroundtable.com/archives/020549.html"
   },
@@ -3168,6 +3400,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://news.microsoft.com/2009/07/29/microsoft-yahoo-change-search-landscape/"
   },
@@ -3202,6 +3436,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://www.seroundtable.com/archives/020456.html"
   },
@@ -3237,6 +3473,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://news.microsoft.com/2009/05/28/microsofts-new-search-at-bing-com-helps-people-make-better-decisions/"
   }

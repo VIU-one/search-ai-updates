@@ -27,5 +27,8 @@ body:
     attributes: { label: Public sources (URLs), description: "Google statements, articles, public tracker pages." }
     validations: { required: true }
   - type: input
+    id: countries
+    attributes: { label: Countries (optional), placeholder: "global, US, DE, EU, …" }
+  - type: input
     id: verticals
     attributes: { label: Affected verticals (optional), placeholder: "health, ecommerce, …" }

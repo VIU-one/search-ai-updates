@@ -1,0 +1,68 @@
+{
+  "id": "2026-11-30-chatgpt-live-events",
+  "kind": "official_update",
+  "engines": [
+    "chatgpt"
+  ],
+  "confirmation": "official",
+  "name": "ChatGPT finds live events with ticket links (US)",
+  "summary": {
+    "en": "On November 30, 2026 OpenAI started rolling out live event search in ChatGPT in the United States for free and paid users (not Business or Enterprise): it finds concerts, sports, comedy and theater events in a city or at a venue and links to ticket providers, where the tickets are bought. OpenAI named no ticketing partner.",
+    "de": "Am 30. November 2026 begann OpenAI, in den USA eine Suche nach Veranstaltungen in ChatGPT für kostenlose und zahlende Nutzer auszurollen (nicht für Business und Enterprise): Sie findet Konzerte, Sport-, Comedy- und Theaterveranstaltungen in einer Stadt oder an einem Veranstaltungsort und verlinkt auf Ticketanbieter, bei denen die Karten gekauft werden. Einen Ticketpartner nannte OpenAI nicht."
+  },
+  "update_types": [
+    "product_launch"
+  ],
+  "start": "2026-11-30",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "rolling_out",
+  "scope": {
+    "surfaces": [
+      "ai_answers"
+    ],
+    "verticals": [
+      "entertainment"
+    ],
+    "languages": "all",
+    "regions": [
+      "US"
+    ]
+  },
+  "impact": {
+    "score": null,
+    "confidence": "low",
+    "basis": "editorial",
+    "notes": {
+      "en": "A vertical search feature inside ChatGPT that sends users to ticket providers; which providers are shown is not documented. U.S. only.",
+      "de": "Eine vertikale Suchfunktion in ChatGPT, die Nutzer zu Ticketanbietern schickt; welche Anbieter angezeigt werden, ist nicht dokumentiert. Nur USA."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+      "publisher": "ChatGPT release notes",
+      "title": "Find live events in ChatGPT",
+      "type": "official",
+      "published": "2026-11-30",
+      "accessed": "2026-12-15",
+      "quote": "follow a ticket-provider link to buy tickets on the provider's website"
+    }
+  ],
+  "related": [
+    "2026-12-01-chatgpt-movies-showtimes"
+  ],
+  "tags": [
+    "vertical-search",
+    "tickets"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-12-15"
+  },
+  "meta": {
+    "created": "2026-12-15",
+    "updated": "2026-12-15"
+  }
+}

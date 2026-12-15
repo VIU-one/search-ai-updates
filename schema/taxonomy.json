@@ -1,9 +1,10 @@
 {
   "$comment": [
     "Controlled vocabularies. To add a category: add it here (key + en/de label + description), run `python3 scripts/build.py`, done. Never rename or remove a key that is in use — add a new one and migrate entries.",
-    "engine: powered_by = documented dependencies (results/index from another engine), only with a source. official_domains / official_accounts decide which sources may be typed 'official' (subdomains match)."
+    "engine: powered_by = documented dependencies (results/index from another engine), only with a source. official_domains / official_accounts decide which sources may be typed 'official' (subdomains match).",
+    "region_group: groups usable in scope.regions / scope.regions_excluded next to ISO 3166-1 alpha-2 country codes. The build expands them into countries / countries_excluded."
   ],
-  "version": 2,
+  "version": 3,
   "engine_group": {
     "search_engine": {
       "en": "Search engines",
@@ -764,6 +765,25 @@
     "editorial": {
       "en": "Editorial judgement",
       "de": "Redaktionelle Einschätzung"
+    }
+  },
+  "region_group": {
+    "EU": {
+      "en": "European Union",
+      "de": "Europäische Union",
+      "members": [
+        "AT", "BE", "BG", "CY", "CZ", "DE", "DK", "EE", "ES", "FI", "FR", "GR", "HR", "HU",
+        "IE", "IT", "LT", "LU", "LV", "MT", "NL", "PL", "PT", "RO", "SE", "SI", "SK"
+      ]
+    },
+    "EEA": {
+      "en": "European Economic Area (EU, Iceland, Liechtenstein, Norway)",
+      "de": "Europäischer Wirtschaftsraum (EU, Island, Liechtenstein, Norwegen)",
+      "members": [
+        "AT", "BE", "BG", "CY", "CZ", "DE", "DK", "EE", "ES", "FI", "FR", "GR", "HR", "HU",
+        "IE", "IT", "LT", "LU", "LV", "MT", "NL", "PL", "PT", "RO", "SE", "SI", "SK",
+        "IS", "LI", "NO"
+      ]
     }
   }
 }

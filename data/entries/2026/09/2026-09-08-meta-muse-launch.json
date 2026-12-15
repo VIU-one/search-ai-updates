@@ -1,0 +1,99 @@
+{
+  "id": "2026-09-08-meta-muse-launch",
+  "kind": "official_update",
+  "engines": [
+    "meta_ai"
+  ],
+  "confirmation": "official",
+  "name": "Meta launches its AI agent Muse (US, later Singapore, Australia and UK)",
+  "summary": {
+    "en": "On September 8, 2026 Meta launched Muse, a personal AI agent powered by Muse Spark, in the US on iOS, Android, muse.ai and in WhatsApp. Muse can search and compare, open its own browser, fill out forms and book travel, and checks out with Stripe's Link after the user approves. It followed in Singapore (October 27), Australia (November 17) and the UK (November 23), each with local connector partners such as Shopee and Agoda, Kogan and Ticketek, or Marks & Spencer and easyJet.",
+    "de": "Am 8. September 2026 startete Meta in den USA Muse, einen persönlichen KI-Agenten auf Basis von Muse Spark, auf iOS, Android, muse.ai und in WhatsApp. Muse kann suchen und vergleichen, einen eigenen Browser öffnen, Formulare ausfüllen und Reisen buchen und bezahlt nach Freigabe durch den Nutzer mit Link von Stripe. Es folgten Singapur (27. Oktober), Australien (17. November) und das Vereinigte Königreich (23. November), jeweils mit lokalen Partnern wie Shopee und Agoda, Kogan und Ticketek oder Marks & Spencer und easyJet."
+  },
+  "update_types": [
+    "product_launch"
+  ],
+  "start": "2026-09-08",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "ai_answers",
+      "ai_browser"
+    ],
+    "verticals": [
+      "ecommerce",
+      "travel"
+    ],
+    "languages": "all",
+    "regions": [
+      "US",
+      "SG",
+      "AU",
+      "GB"
+    ]
+  },
+  "impact": {
+    "score": null,
+    "confidence": "low",
+    "basis": "editorial",
+    "notes": {
+      "en": "Agentic assistant with reach through WhatsApp; in each market Meta names connector partners whose sites Muse can use directly, which favours them over other providers. No data on usage.",
+      "de": "Agentischer Assistent mit Reichweite über WhatsApp; in jedem Markt nennt Meta Partner, deren Websites Muse direkt nutzen kann, was sie gegenüber anderen Anbietern bevorzugt. Nutzungsdaten gibt es nicht."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://about.fb.com/news/2026/09/introducing-muse-personal-ai-agent/",
+      "publisher": "Meta Newsroom",
+      "title": "Introducing Muse: The World's First Personal AI Agent Built for Everyone",
+      "type": "official",
+      "published": "2026-09-08",
+      "accessed": "2026-12-15",
+      "quote": "is rolling out in the US on iOS, Android, and muse.ai, and coming soon to AI glasses"
+    },
+    {
+      "url": "https://about.fb.com/news/2026/10/muse-is-now-available-in-singapore-the-worlds-first-personal-ai-agent-built-for-everyone/",
+      "publisher": "Meta Newsroom",
+      "title": "Muse Is Now Available in Singapore: The World's First Personal AI Agent Built for Everyone",
+      "type": "official",
+      "published": "2026-10-27",
+      "accessed": "2026-12-15"
+    },
+    {
+      "url": "https://about.fb.com/news/2026/11/muse-is-now-available-in-australia/",
+      "publisher": "Meta Newsroom",
+      "title": "Muse Is Now Available in Australia: The World's First Personal AI Agent Built for Everyone",
+      "type": "official",
+      "published": "2026-11-17",
+      "accessed": "2026-12-15"
+    },
+    {
+      "url": "https://about.fb.com/news/2026/11/introducing-muse-in-the-uk-a-personal-ai-agent-you-control/",
+      "publisher": "Meta Newsroom",
+      "title": "Introducing Muse in the UK: A Personal AI Agent You Control",
+      "type": "official",
+      "published": "2026-11-23",
+      "accessed": "2026-12-15"
+    }
+  ],
+  "related": [
+    "2026-12-07-meta-muse-eu-launch",
+    "2026-04-08-meta-ai-muse-spark"
+  ],
+  "tags": [
+    "muse",
+    "ai-agent",
+    "agentic-commerce"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-12-15"
+  },
+  "meta": {
+    "created": "2026-12-15",
+    "updated": "2026-12-15"
+  }
+}

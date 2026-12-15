@@ -6,10 +6,46 @@
  "license": "CC-BY-4.0",
  "license_url": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "Source: searchVIU Search & AI Updates – https://www.searchviu.com/en/search-ai-updates/ (CC BY 4.0)",
- "data_updated": "2026-12-14",
- "taxonomy_version": 2,
- "count": 739,
+ "data_updated": "2026-12-15",
+ "taxonomy_version": 3,
+ "count": 750,
  "entries": [
+  {
+   "id": "2026-12-14-gemini-agent",
+   "kind": "official_update",
+   "engines": [
+    "gemini"
+   ],
+   "engines_indirect": [],
+   "confirmation": "official",
+   "name": "Gemini agent launches in the US, Canada, Australia and South Korea",
+   "types": [
+    "product_launch"
+   ],
+   "start": "2026-12-14",
+   "end": null,
+   "start_time": null,
+   "end_time": null,
+   "impact": null,
+   "impact_basis": "editorial",
+   "verticals": [
+    "ecommerce",
+    "local_business"
+   ],
+   "surfaces": [
+    "ai_answers",
+    "ai_browser"
+   ],
+   "countries": [
+    "AU",
+    "CA",
+    "KR",
+    "US"
+   ],
+   "countries_excluded": [],
+   "review": "verified",
+   "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/"
+  },
   {
    "id": "2026-12-10-unconfirmed-volatility",
    "kind": "unconfirmed_update",
@@ -38,6 +74,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://www.seroundtable.com/google-pre-core-update-volatility-42744.html"
   },
@@ -69,6 +107,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://searchengineland.com/google-updates-search-quality-raters-guidelines-updated-for-multipart-queries-504142"
   },
@@ -102,6 +142,8 @@
     "web_search",
     "video"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://developers.google.com/search/updates"
   },
@@ -133,6 +175,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://status.search.google.com/incidents/heo3hA3QQ3rnMjqxFW5z"
   },
@@ -162,6 +206,8 @@
     "ai_answers",
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://blog.cloudflare.com/ai-discovery/"
   },
@@ -191,6 +237,36 @@
     "ai_answers",
     "ai_browser"
    ],
+   "countries": [
+    "AT",
+    "BE",
+    "BG",
+    "CY",
+    "CZ",
+    "DE",
+    "DK",
+    "EE",
+    "ES",
+    "FI",
+    "FR",
+    "GR",
+    "HR",
+    "HU",
+    "IE",
+    "IT",
+    "LT",
+    "LU",
+    "LV",
+    "MT",
+    "NL",
+    "PL",
+    "PT",
+    "RO",
+    "SE",
+    "SI",
+    "SK"
+   ],
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu/"
   },
@@ -222,6 +298,8 @@
     "web_search",
     "ai_answers"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://brave.com/blog/search-subdomains/"
   },
@@ -253,6 +331,8 @@
    "surfaces": [
     "search_console"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://support.google.com/webmasters/answer/6211453?hl=en"
   },
@@ -285,6 +365,8 @@
    "surfaces": [
     "ai_mode"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://www.seroundtable.com/google-ai-mode-navigational-site-feature-42688.html"
   },
@@ -318,8 +400,105 @@
     "ai_mode",
     "ai_overviews"
    ],
+   "countries": [
+    "AT",
+    "BE",
+    "BG",
+    "CY",
+    "CZ",
+    "DE",
+    "DK",
+    "EE",
+    "ES",
+    "FI",
+    "FR",
+    "GR",
+    "HR",
+    "HU",
+    "IE",
+    "IS",
+    "IT",
+    "LI",
+    "LT",
+    "LU",
+    "LV",
+    "MT",
+    "NL",
+    "NO",
+    "PL",
+    "PT",
+    "RO",
+    "SE",
+    "SI",
+    "SK"
+   ],
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://developers.google.com/search/updates"
+  },
+  {
+   "id": "2026-12-02-chatgpt-dots-eea-uk-ch",
+   "kind": "official_update",
+   "engines": [
+    "chatgpt"
+   ],
+   "engines_indirect": [],
+   "confirmation": "official",
+   "name": "ChatGPT dots available in the EEA, UK and Switzerland",
+   "types": [
+    "market_launch",
+    "product_launch"
+   ],
+   "start": "2026-12-02",
+   "end": null,
+   "start_time": null,
+   "end_time": null,
+   "impact": null,
+   "impact_basis": "editorial",
+   "verticals": [
+    "all"
+   ],
+   "surfaces": [
+    "ai_answers",
+    "ai_browser"
+   ],
+   "countries": [
+    "AT",
+    "BE",
+    "BG",
+    "CH",
+    "CY",
+    "CZ",
+    "DE",
+    "DK",
+    "EE",
+    "ES",
+    "FI",
+    "FR",
+    "GB",
+    "GR",
+    "HR",
+    "HU",
+    "IE",
+    "IS",
+    "IT",
+    "LI",
+    "LT",
+    "LU",
+    "LV",
+    "MT",
+    "NL",
+    "NO",
+    "PL",
+    "PT",
+    "RO",
+    "SE",
+    "SI",
+    "SK"
+   ],
+   "countries_excluded": [],
+   "review": "verified",
+   "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
   },
   {
    "id": "2026-12-01-search-console-ai-clicks",
@@ -353,6 +532,8 @@
     "ai_mode",
     "discover"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://developers.google.com/search/blog/2026/12/search-generative-ai-insights"
   },
@@ -387,6 +568,10 @@
     "ai_mode",
     "discover"
    ],
+   "countries": [
+    "GB"
+   ],
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://developers.google.com/search/updates"
   },
@@ -424,8 +609,72 @@
     "ai_overviews",
     "ai_mode"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://blog.google/products-and-platforms/products/search/discovery-updates-insights/"
+  },
+  {
+   "id": "2026-12-01-chatgpt-movies-showtimes",
+   "kind": "official_update",
+   "engines": [
+    "chatgpt"
+   ],
+   "engines_indirect": [],
+   "confirmation": "official",
+   "name": "ChatGPT shows movies and showtimes with Fandango ticket links (US)",
+   "types": [
+    "product_launch"
+   ],
+   "start": "2026-12-01",
+   "end": null,
+   "start_time": null,
+   "end_time": null,
+   "impact": null,
+   "impact_basis": "editorial",
+   "verticals": [
+    "entertainment"
+   ],
+   "surfaces": [
+    "ai_answers"
+   ],
+   "countries": [
+    "US"
+   ],
+   "countries_excluded": [],
+   "review": "verified",
+   "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
+  },
+  {
+   "id": "2026-11-30-chatgpt-live-events",
+   "kind": "official_update",
+   "engines": [
+    "chatgpt"
+   ],
+   "engines_indirect": [],
+   "confirmation": "official",
+   "name": "ChatGPT finds live events with ticket links (US)",
+   "types": [
+    "product_launch"
+   ],
+   "start": "2026-11-30",
+   "end": null,
+   "start_time": null,
+   "end_time": null,
+   "impact": null,
+   "impact_basis": "editorial",
+   "verticals": [
+    "entertainment"
+   ],
+   "surfaces": [
+    "ai_answers"
+   ],
+   "countries": [
+    "US"
+   ],
+   "countries_excluded": [],
+   "review": "verified",
+   "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
   },
   {
    "id": "2026-11-24-search-ranking-hub",
@@ -458,6 +707,8 @@
     "ai_overviews",
     "ai_mode"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://developers.google.com/search/updates"
   },
@@ -489,6 +740,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://status.search.google.com/incidents/AXrqxXXdtSjj3672ux7X"
   },
@@ -518,6 +771,8 @@
     "ai_answers",
     "shopping"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://www.seroundtable.com/chatgpt-product-results-may-be-influenced-by-openai-partnerships-42588.html"
   },
@@ -546,6 +801,8 @@
     "ai_answers",
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
   },
@@ -578,6 +835,8 @@
     "ai_mode",
     "ai_overviews"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://blog.google/products-and-platforms/products/search/google-search-personal-intelligence-apps/"
   },
@@ -613,6 +872,10 @@
     "web_search",
     "ai_answers"
    ],
+   "countries": "global",
+   "countries_excluded": [
+    "CN"
+   ],
    "review": "verified",
    "url": "https://about.ads.microsoft.com/en/blog/post/november-2026/put-ai-to-work-engaging-customers-in-more-places-whats-new-in-microsoft-advertising-this-november"
   },
@@ -644,8 +907,88 @@
    "surfaces": [
     "ai_browser"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://www.seroundtable.com/google-agent-bot-42559.html"
+  },
+  {
+   "id": "2026-11-17-gemini-tasks-expansion",
+   "kind": "official_update",
+   "engines": [
+    "gemini"
+   ],
+   "engines_indirect": [],
+   "confirmation": "official",
+   "name": "Tasks in Gemini free in six countries, with purchases and business calls",
+   "types": [
+    "product_launch"
+   ],
+   "start": "2026-11-17",
+   "end": null,
+   "start_time": null,
+   "end_time": null,
+   "impact": null,
+   "impact_basis": "editorial",
+   "verticals": [
+    "ecommerce",
+    "local_business"
+   ],
+   "surfaces": [
+    "ai_answers",
+    "ai_browser"
+   ],
+   "countries": [
+    "AU",
+    "CA",
+    "IN",
+    "JP",
+    "KR",
+    "US"
+   ],
+   "countries_excluded": [],
+   "review": "verified",
+   "url": "https://blog.google/innovation-and-ai/products/gemini-app/tasks-in-gemini-free-new-features/"
+  },
+  {
+   "id": "2026-11-16-ask-maps-europe",
+   "kind": "official_update",
+   "engines": [
+    "google"
+   ],
+   "engines_indirect": [
+    "ecosia",
+    "gemini",
+    "startpage"
+   ],
+   "confirmation": "official",
+   "name": "Ask Maps launches in more than 30 European countries",
+   "types": [
+    "market_launch",
+    "product_launch",
+    "local"
+   ],
+   "start": "2026-11-16",
+   "end": null,
+   "start_time": null,
+   "end_time": null,
+   "impact": null,
+   "impact_basis": "editorial",
+   "verticals": [
+    "local_business"
+   ],
+   "surfaces": [
+    "local_maps"
+   ],
+   "countries": [
+    "AT",
+    "CH",
+    "DE",
+    "FR"
+   ],
+   "countries_excluded": [],
+   "review": "verified",
+   "url": "https://blog.google/products-and-platforms/products/maps/ask-maps-is-coming-to-europe/"
   },
   {
    "id": "2026-11-15-chatgpt-web-results-test",
@@ -673,6 +1016,8 @@
     "ai_answers",
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://www.seo-suedwest.de/11034-chatgpt-testet-blue-links-ueber-den-antworten.html"
   },
@@ -708,6 +1053,8 @@
     "ai_overviews",
     "ai_answers"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://blog.google/products-and-platforms/products/search/gemini-4-hydrogen-search-upgrade/"
   },
@@ -738,6 +1085,39 @@
     "web_search",
     "ai_answers"
    ],
+   "countries": [
+    "AT",
+    "BE",
+    "BG",
+    "CH",
+    "CY",
+    "CZ",
+    "DE",
+    "DK",
+    "EE",
+    "ES",
+    "FI",
+    "FR",
+    "GB",
+    "GR",
+    "HR",
+    "HU",
+    "IE",
+    "IT",
+    "LT",
+    "LU",
+    "LV",
+    "MT",
+    "NL",
+    "PL",
+    "PT",
+    "RO",
+    "SE",
+    "SI",
+    "SK",
+    "US"
+   ],
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://www.yahooinc.com/press/after-delivering-more-than-3-billion-answers-yahoo-scout-exits-beta-to-underpin-all-of-yahoo-search"
   },
@@ -769,6 +1149,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://status.search.google.com/incidents/WLxcJyC6jMWMfryxsKMc"
   },
@@ -798,6 +1180,8 @@
     "ai_answers",
     "webmaster_tools"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://openai.com/index/introducing-businesses-chatgpt"
   },
@@ -832,6 +1216,8 @@
     "ai_overviews",
     "ai_mode"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://support.google.com/webmasters/answer/6211453?hl=en"
   },
@@ -859,6 +1245,8 @@
    "surfaces": [
     "ai_answers"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://www.anthropic.com/claude-fable-and-mythos-5-2"
   },
@@ -890,6 +1278,10 @@
    "surfaces": [
     "ai_overviews"
    ],
+   "countries": [
+    "DE"
+   ],
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://www.sistrix.de/news/ai-overviews-jetzt-bei-ueber-50-der-keywords/"
   },
@@ -921,6 +1313,8 @@
    "surfaces": [
     "search_console"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://www.seroundtable.com/google-performance-reports-spike-clicks-42448.html"
   },
@@ -957,6 +1351,8 @@
     "ai_answers",
     "webmaster_tools"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://blogs.bing.com/search/2026/10/your-content-your-choice-clearer-preferences-for-training-and-grounding/"
   },
@@ -986,6 +1382,8 @@
    "surfaces": [
     "ai_answers"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://developers.google.com/search/blog/2026/10/ai-training-control"
   },
@@ -1018,6 +1416,20 @@
    "surfaces": [
     "ai_mode"
    ],
+   "countries": [
+    "AU",
+    "CA",
+    "IN",
+    "KE",
+    "MY",
+    "NG",
+    "NZ",
+    "PH",
+    "PK",
+    "SG",
+    "US"
+   ],
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://blog.google/products/ads-commerce/ads-in-ai-mode-global/"
   },
@@ -1047,6 +1459,8 @@
     "ai_answers",
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://api-docs.deepseek.com/updates"
   },
@@ -1078,6 +1492,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://www.seroundtable.com/google-search-ranking-volatility-chatter-42317.html"
   },
@@ -1110,6 +1526,10 @@
     "shopping",
     "ai_answers"
    ],
+   "countries": [
+    "US"
+   ],
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://blog.google/products-and-platforms/products/shopping/universal-cart-launch/"
   },
@@ -1143,6 +1563,8 @@
     "ai_mode",
     "ai_overviews"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://blog.google/products-and-platforms/products/search/updates-ai-mode-overviews-explore-web/"
   },
@@ -1176,6 +1598,8 @@
     "ai_answers",
     "ai_mode"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-argon/"
   },
@@ -1211,6 +1635,8 @@
    "surfaces": [
     "webmaster_tools"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://blogs.bing.com/webmaster/2026/10/introducing-topics-portfolio-beta-in-ai-performance/"
   },
@@ -1238,6 +1664,8 @@
    "surfaces": [
     "ai_answers"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://support.google.com/gemini/answer/17004136"
   },
@@ -1265,6 +1693,8 @@
    "surfaces": [
     "ai_answers"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://www.sistrix.com/blog/chatgpt-october-gpt-6-utm-sources/"
   },
@@ -1292,6 +1722,8 @@
    "surfaces": [
     "ai_answers"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://www.anthropic.com/claude-haiku-5-5"
   },
@@ -1321,8 +1753,73 @@
     "ai_answers",
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
+  },
+  {
+   "id": "2026-09-29-chatgpt-dots-launch",
+   "kind": "official_update",
+   "engines": [
+    "chatgpt"
+   ],
+   "engines_indirect": [],
+   "confirmation": "official",
+   "name": "OpenAI launches dots, always-on agents in ChatGPT",
+   "types": [
+    "product_launch"
+   ],
+   "start": "2026-09-29",
+   "end": null,
+   "start_time": null,
+   "end_time": null,
+   "impact": null,
+   "impact_basis": "editorial",
+   "verticals": [
+    "all"
+   ],
+   "surfaces": [
+    "ai_answers",
+    "ai_browser"
+   ],
+   "countries": "global",
+   "countries_excluded": [
+    "AT",
+    "BE",
+    "BG",
+    "CH",
+    "CY",
+    "CZ",
+    "DE",
+    "DK",
+    "EE",
+    "ES",
+    "FI",
+    "FR",
+    "GB",
+    "GR",
+    "HR",
+    "HU",
+    "IE",
+    "IS",
+    "IT",
+    "LI",
+    "LT",
+    "LU",
+    "LV",
+    "MT",
+    "NL",
+    "NO",
+    "PL",
+    "PT",
+    "RO",
+    "SE",
+    "SI",
+    "SK"
+   ],
+   "review": "verified",
+   "url": "https://openai.com/index/introducing-dots"
   },
   {
    "id": "2026-09-28-claude-sonnet-5-5",
@@ -1348,6 +1845,8 @@
    "surfaces": [
     "ai_answers"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://www.anthropic.com/claude-sonnet-5-5"
   },
@@ -1379,6 +1878,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://status.search.google.com/incidents/XhUDXP7A67iHCD2kmbVu"
   },
@@ -1412,6 +1913,8 @@
     "search_console",
     "images"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://developers.google.com/search/blog/2026/09/web-multimodal-in-sc"
   },
@@ -1439,6 +1942,8 @@
    "surfaces": [
     "ai_answers"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://www.anthropic.com/news/claude-opus-5-5"
   },
@@ -1470,8 +1975,46 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://developers.google.com/search/docs/appearance/aggregator-features"
+  },
+  {
+   "id": "2026-09-08-meta-muse-launch",
+   "kind": "official_update",
+   "engines": [
+    "meta_ai"
+   ],
+   "engines_indirect": [],
+   "confirmation": "official",
+   "name": "Meta launches its AI agent Muse (US, later Singapore, Australia and UK)",
+   "types": [
+    "product_launch"
+   ],
+   "start": "2026-09-08",
+   "end": null,
+   "start_time": null,
+   "end_time": null,
+   "impact": null,
+   "impact_basis": "editorial",
+   "verticals": [
+    "ecommerce",
+    "travel"
+   ],
+   "surfaces": [
+    "ai_answers",
+    "ai_browser"
+   ],
+   "countries": [
+    "AU",
+    "GB",
+    "SG",
+    "US"
+   ],
+   "countries_excluded": [],
+   "review": "verified",
+   "url": "https://about.fb.com/news/2026/09/introducing-muse-personal-ai-agent/"
   },
   {
    "id": "2026-09-03-unconfirmed-update-reverted",
@@ -1502,6 +2045,8 @@
     "web_search",
     "discover"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://www.seroundtable.com/google-search-ranking-update-94-42079.html"
   },
@@ -1534,6 +2079,8 @@
    "surfaces": [
     "ai_mode"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://www.seroundtable.com/google-ai-mode-gemini-38-no-links-42011.html"
   },
@@ -1566,6 +2113,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://www.seroundtable.com/third-party-google-rank-tracking-broken-42272.html"
   },
@@ -1593,6 +2142,8 @@
    "surfaces": [
     "ai_answers"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://support.claude.com/en/articles/12138966-release-notes"
   },
@@ -1627,6 +2178,8 @@
    "surfaces": [
     "webmaster_tools"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://www.bing.com/webmasters/help/soap-pox-api-deprecation-s0appox01"
   },
@@ -1662,6 +2215,39 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": [
+    "AT",
+    "BE",
+    "BG",
+    "CY",
+    "CZ",
+    "DE",
+    "DK",
+    "EE",
+    "ES",
+    "FI",
+    "FR",
+    "GR",
+    "HR",
+    "HU",
+    "IE",
+    "IS",
+    "IT",
+    "LI",
+    "LT",
+    "LU",
+    "LV",
+    "MT",
+    "NL",
+    "NO",
+    "PL",
+    "PT",
+    "RO",
+    "SE",
+    "SI",
+    "SK"
+   ],
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://developers.google.com/search/blog/2026/08/update-site-reputation-policy"
   },
@@ -1690,6 +2276,18 @@
    "surfaces": [
     "ai_answers"
    ],
+   "countries": [
+    "AT",
+    "DE",
+    "DK",
+    "ES",
+    "FR",
+    "IT",
+    "NL",
+    "NO",
+    "SE"
+   ],
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://openai.com/index/chatgpt-ads-expands-across-europe/"
   },
@@ -1721,6 +2319,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://www.seroundtable.com/google-rollout-search-updates-announcement-41901.html"
   },
@@ -1748,6 +2348,8 @@
    "surfaces": [
     "ai_answers"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://support.microsoft.com/en-us/microsoft-365-copilot/learning/changes-microsoft-copilot-app"
   },
@@ -1779,6 +2381,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://status.search.google.com/incidents/LEubPCm2octf2uMqCFKE"
   },
@@ -1811,6 +2415,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://www.seroundtable.com/google-search-favicons-breaking-41904.html"
   },
@@ -1843,6 +2449,8 @@
    "surfaces": [
     "ai_mode"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://searchenginejournal.com/google-brings-gemini-3-7-flash-to-ai-mode-in-search/585923"
   },
@@ -1877,6 +2485,8 @@
     "ai_overviews",
     "ai_mode"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://support.google.com/webmasters/answer/6211453?hl=en"
   },
@@ -1909,6 +2519,8 @@
     "search_console",
     "discover"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://support.google.com/webmasters/answer/6211453?hl=en"
   },
@@ -1936,6 +2548,8 @@
    "surfaces": [
     "ai_answers"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://www.seroundtable.com/openai-chatgpt-sources-less-visible-41864.html"
   },
@@ -1964,6 +2578,8 @@
     "ai_answers",
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://openai.com/index/improving-gpt-5-6-sol-in-chatgpt/"
   },
@@ -1995,6 +2611,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://www.seroundtable.com/google-search-ranking-volatility-august-1-41811.html"
   },
@@ -2023,6 +2641,10 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": [
+    "DE"
+   ],
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://blog.ecosia.org/eusp-germany-rollout/"
   },
@@ -2050,8 +2672,47 @@
    "surfaces": [
     "ai_answers"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://www.anthropic.com/news/claude-opus-5"
+  },
+  {
+   "id": "2026-07-22-ai-overviews-ai-mode-france",
+   "kind": "official_update",
+   "engines": [
+    "google"
+   ],
+   "engines_indirect": [
+    "ecosia",
+    "gemini",
+    "startpage"
+   ],
+   "confirmation": "official",
+   "name": "AI Overviews and AI Mode launch in France",
+   "types": [
+    "market_launch",
+    "ai_search"
+   ],
+   "start": "2026-07-22",
+   "end": null,
+   "start_time": null,
+   "end_time": null,
+   "impact": 3,
+   "impact_basis": "editorial",
+   "verticals": [
+    "all"
+   ],
+   "surfaces": [
+    "ai_overviews",
+    "ai_mode"
+   ],
+   "countries": [
+    "FR"
+   ],
+   "countries_excluded": [],
+   "review": "verified",
+   "url": "https://blog.google/intl/fr-fr/nouveautes-produits/explorez-obtenez-des-r%C3%A9ponses/recherche-ia-apercus-mode/"
   },
   {
    "id": "2026-07-14-chatgpt-crawler-user-agent-docs",
@@ -2077,6 +2738,8 @@
    "surfaces": [
     "ai_answers"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://developers.openai.com/api/docs/bots"
   },
@@ -2108,6 +2771,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://www.seroundtable.com/google-search-ranking-volatility-july-11th-41676.html"
   },
@@ -2135,6 +2800,8 @@
    "surfaces": [
     "ai_browser"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
   },
@@ -2162,6 +2829,8 @@
    "surfaces": [
     "ai_answers"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://www.anthropic.com/news/claude-sonnet-5"
   },
@@ -2193,6 +2862,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://status.search.google.com/incidents/YUX1peHev5a4fkxLDiUQ"
   },
@@ -2225,6 +2896,8 @@
     "search_console",
     "discover"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://support.google.com/webmasters/answer/6211453?hl=en"
   },
@@ -2260,6 +2933,8 @@
    "surfaces": [
     "webmaster_tools"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://blogs.bing.com/search/June-2026/New-AI-Visibility-Insights-in-Bing-Webmaster-Tools-Intents-Topics-Citation-Share-Compare"
   },
@@ -2287,6 +2962,8 @@
    "surfaces": [
     "ai_answers"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://gvwire.com/2026/06/10/googles-gemini-down-for-thousands-of-users-downdetector-reports/"
   },
@@ -2314,6 +2991,8 @@
    "surfaces": [
     "ai_answers"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://www.anthropic.com/news/claude-fable-5-mythos-5"
   },
@@ -2345,6 +3024,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://www.seroundtable.com/google-search-ranking-volatility-mid-june-41496.html"
   },
@@ -2381,6 +3062,8 @@
     "web_search",
     "ai_answers"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://blogs.bing.com/search/2026/11/your-choice-turn-ai-answers-on-or-off-in-bing/"
   },
@@ -2416,6 +3099,8 @@
     "ai_mode",
     "discover"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://developers.google.com/search/blog/2026/06/gen-ai-performance-reports"
   },
@@ -2451,6 +3136,8 @@
     "discover",
     "search_console"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://blog.google/products-and-platforms/products/search/new-controls-website-owners/"
   },
@@ -2485,6 +3172,8 @@
    "surfaces": [
     "webmaster_tools"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://www.seroundtable.com/bing-webmaster-tools-ai-reports-backfill-41606.html"
   },
@@ -2512,6 +3201,8 @@
    "surfaces": [
     "ai_answers"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://help.mistral.ai/en/articles/682992-le-chat-is-now-vibe"
   },
@@ -2539,6 +3230,8 @@
    "surfaces": [
     "ai_answers"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://www.anthropic.com/news/claude-opus-4-8"
   },
@@ -2570,6 +3263,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://status.search.google.com/incidents/wdAXJk6LRRihEjpzEeWE"
   },
@@ -2601,6 +3296,8 @@
    "surfaces": [
     "search_console"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://www.seroundtable.com/google-search-console-links-report-broke-41371.html"
   },
@@ -2633,6 +3330,8 @@
     "search_console",
     "discover"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://support.google.com/webmasters/answer/6211453?hl=en"
   },
@@ -2669,6 +3368,10 @@
    "surfaces": [
     "images"
    ],
+   "countries": [
+    "US"
+   ],
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://blogs.bing.com/search/2026/5/A-Smarter-Way-to-Explore-Images-Has-Come-to-Bing/"
   },
@@ -2701,6 +3404,8 @@
     "ai_answers",
     "ai_mode"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-3-5/"
   },
@@ -2735,6 +3440,8 @@
     "ai_overviews",
     "ai_mode"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://developers.google.com/search/updates"
   },
@@ -2766,6 +3473,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://www.seroundtable.com/google-search-ranking-volatility-heated-41293.html"
   },
@@ -2799,6 +3508,8 @@
     "web_search",
     "search_console"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://developers.google.com/search/updates"
   },
@@ -2831,6 +3542,8 @@
     "search_console",
     "discover"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://support.google.com/webmasters/answer/6211453?hl=en"
   },
@@ -2858,6 +3571,8 @@
    "surfaces": [
     "ai_answers"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://www.seroundtable.com/chatgpt-links-up-referrals-41383.html"
   },
@@ -2895,6 +3610,8 @@
     "web_search",
     "ai_answers"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://blogs.bing.com/search/2026/5/Evolving-role-of-the-index-From-ranking-pages-to-supporting-answers/"
   },
@@ -2922,6 +3639,8 @@
    "surfaces": [
     "ai_answers"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://openai.com/index/gpt-5-5-instant/"
   },
@@ -2949,6 +3668,8 @@
    "surfaces": [
     "ai_answers"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://api-docs.deepseek.com/news/news260424"
   },
@@ -2980,6 +3701,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://www.seroundtable.com/google-search-ranking-volatility-heating-up-41205.html"
   },
@@ -3007,6 +3730,8 @@
    "surfaces": [
     "ai_answers"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://developers.openai.com/api/docs/bots"
   },
@@ -3039,6 +3764,8 @@
     "search_console",
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://support.google.com/webmasters/answer/6211453?hl=en"
   },
@@ -3066,6 +3793,8 @@
    "surfaces": [
     "ai_answers"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://www.anthropic.com/news/claude-opus-4-7"
   },
@@ -3094,6 +3823,13 @@
    "surfaces": [
     "ai_answers"
    ],
+   "countries": [
+    "AU",
+    "CA",
+    "GB",
+    "NZ"
+   ],
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
   },
@@ -3126,6 +3862,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://developers.google.com/search/blog/2026/04/back-button-hijacking"
   },
@@ -3153,6 +3891,8 @@
    "surfaces": [
     "ai_answers"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://ai.meta.com/blog/introducing-muse-spark-msl/"
   },
@@ -3184,6 +3924,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://status.search.google.com/incidents/7eTbAa2jWdToLkraZj5y"
   },
@@ -3215,6 +3957,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://status.search.google.com/incidents/VbnSXAH4SmEcxPtx4YSD"
   },
@@ -3244,6 +3988,8 @@
     "ai_answers",
     "shopping"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
   },
@@ -3279,8 +4025,53 @@
    "surfaces": [
     "webmaster_tools"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://about.ads.microsoft.com/en/blog/post/march-2026/the-ai-performance-dashboard-your-view-into-where-your-brand-appears-across-the-ai-web"
+  },
+  {
+   "id": "2026-03-12-ask-maps-launch",
+   "kind": "official_update",
+   "engines": [
+    "google"
+   ],
+   "engines_indirect": [
+    "ecosia",
+    "gemini",
+    "startpage"
+   ],
+   "confirmation": "official",
+   "name": "Ask Maps: Gemini answers questions in Google Maps (US, India, later more countries)",
+   "types": [
+    "product_launch",
+    "local"
+   ],
+   "start": "2026-03-12",
+   "end": null,
+   "start_time": null,
+   "end_time": null,
+   "impact": null,
+   "impact_basis": "editorial",
+   "verticals": [
+    "local_business"
+   ],
+   "surfaces": [
+    "local_maps"
+   ],
+   "countries": [
+    "AU",
+    "BR",
+    "CA",
+    "ID",
+    "IN",
+    "JP",
+    "MX",
+    "US"
+   ],
+   "countries_excluded": [],
+   "review": "verified",
+   "url": "https://blog.google/products-and-platforms/products/maps/ask-maps-immersive-navigation/"
   },
   {
    "id": "2026-03-03-chatgpt-gpt-5-3-instant-default",
@@ -3308,6 +4099,8 @@
     "ai_answers",
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://openai.com/index/gpt-5-3-instant/"
   },
@@ -3339,6 +4132,8 @@
    "surfaces": [
     "search_console"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://support.google.com/webmasters/answer/6211453?hl=en"
   },
@@ -3366,6 +4161,8 @@
    "surfaces": [
     "ai_answers"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://blog.google/innovation-and-ai/products/gemini-app/gemini-drop-february-2026/"
   },
@@ -3402,6 +4199,8 @@
     "web_search",
     "ai_answers"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://www.bing.com/webmasters/help/webmaster-guidelines-30fba23a"
   },
@@ -3433,6 +4232,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://status.search.google.com/incidents/TZF4pLmbzFdoBPP6o3iv"
   },
@@ -3460,6 +4261,8 @@
    "surfaces": [
     "ai_answers"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://privacy.claude.com/en/articles/8896518-does-anthropic-crawl-data-from-the-web-and-how-can-site-owners-block-the-crawler"
   },
@@ -3487,6 +4290,8 @@
    "surfaces": [
     "ai_answers"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://gemini.google/release-notes/"
   },
@@ -3514,6 +4319,8 @@
    "surfaces": [
     "ai_answers"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://www.macrumors.com/2026/02/18/perplexity-abandons-ai-advertising/"
   },
@@ -3541,6 +4348,8 @@
    "surfaces": [
     "ai_answers"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://www.anthropic.com/news/claude-sonnet-4-6"
   },
@@ -3576,6 +4385,8 @@
    "surfaces": [
     "webmaster_tools"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://blogs.bing.com/webmaster/February-2026/Introducing-AI-Performance-in-Bing-Webmaster-Tools-Public-Preview"
   },
@@ -3603,6 +4414,10 @@
    "surfaces": [
     "ai_answers"
    ],
+   "countries": [
+    "US"
+   ],
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://openai.com/index/testing-ads-in-chatgpt/"
   },
@@ -3635,6 +4450,10 @@
    "surfaces": [
     "discover"
    ],
+   "countries": [
+    "US"
+   ],
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://status.search.google.com/incidents/mYbNTqV1ytDc2fA8hUz4"
   },
@@ -3662,6 +4481,8 @@
    "surfaces": [
     "ai_answers"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://www.anthropic.com/news/claude-opus-4-6"
   },
@@ -3690,6 +4511,8 @@
     "ai_answers",
     "news"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://www.seroundtable.com/chatgpt-top-stories-knowledge-panels-40857.html"
   },
@@ -3721,6 +4544,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://www.seroundtable.com/google-search-ranking-volatility-40877.html"
   },
@@ -3757,6 +4582,8 @@
     "web_search",
     "ai_answers"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://x.com/JordiRib1/status/2018381010547667210"
   },
@@ -3792,6 +4619,8 @@
     "ai_overviews",
     "ai_mode"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://www.seroundtable.com/grokipedia-continues-drop-google-ai-search-41139.html"
   },
@@ -3821,6 +4650,10 @@
     "ai_answers",
     "web_search"
    ],
+   "countries": [
+    "US"
+   ],
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://www.yahooinc.com/press/introducing-yahoo-scout-a-new-ai-answer-engine"
   },
@@ -3853,6 +4686,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://www.searchenginejournal.com/is-google-finally-cracking-down-on-self-promotional-listicles"
   },
@@ -3880,6 +4715,8 @@
    "surfaces": [
     "ai_answers"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://openai.com/index/our-approach-to-advertising-and-expanding-access/"
   },
@@ -3911,6 +4748,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://www.seroundtable.com/google-search-ranking-volatility-january-15-40777.html"
   },
@@ -3938,6 +4777,8 @@
    "surfaces": [
     "ai_answers"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://blog.google/products/gemini/gemini-3-flash-gemini-app/"
   },
@@ -3969,6 +4810,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://status.search.google.com/incidents/DsirqJ1gpPRgVQeccPRv"
   },
@@ -3996,6 +4839,8 @@
    "surfaces": [
     "ai_answers"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://openai.com/index/introducing-gpt-5-2/"
   },
@@ -4027,6 +4872,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://developers.google.com/search/updates"
   },
@@ -4058,6 +4905,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://www.seroundtable.com/google-search-ranking-volatility-heated-40542.html"
   },
@@ -4085,6 +4934,8 @@
    "surfaces": [
     "ai_answers"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://digiday.com/media/in-graphic-detail-the-state-of-ai-referral-traffic-in-2025/"
   },
@@ -4113,6 +4964,10 @@
     "ai_answers",
     "shopping"
    ],
+   "countries": [
+    "US"
+   ],
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://www.shopifreaks.com/perplexity-to-make-its-agentic-shopping-available-to-everyone-for-free/"
   },
@@ -4140,6 +4995,8 @@
    "surfaces": [
     "ai_answers"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://www.anthropic.com/news/claude-opus-4-5"
   },
@@ -4169,6 +5026,8 @@
     "ai_answers",
     "shopping"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://openai.com/index/chatgpt-shopping-research/"
   },
@@ -4196,6 +5055,8 @@
    "surfaces": [
     "ai_answers"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://blog.google/products/gemini/gemini-3-gemini-app/"
   },
@@ -4229,6 +5090,10 @@
     "ai_mode",
     "ai_overviews"
    ],
+   "countries": [
+    "US"
+   ],
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://blog.google/products/search/gemini-3-search-ai-mode/"
   },
@@ -4256,6 +5121,8 @@
    "surfaces": [
     "ai_answers"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://openai.com/index/gpt-5-1/"
   },
@@ -4287,6 +5154,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://www.seroundtable.com/google-search-ranking-volatility-nov7-40401.html"
   },
@@ -4320,6 +5189,8 @@
     "web_search",
     "search_console"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://developers.google.com/search/blog/2025/11/update-on-our-efforts"
   },
@@ -4347,6 +5218,8 @@
    "surfaces": [
     "ai_answers"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://www.nytimes.com/2025/10/27/technology/grokipedia-launch-elon-musk.html"
   },
@@ -4375,6 +5248,8 @@
     "ai_browser",
     "ai_answers"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://openai.com/index/introducing-chatgpt-atlas/"
   },
@@ -4411,6 +5286,8 @@
     "web_search",
     "ai_answers"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://blogs.bing.com/webmaster/October-2025/Bing-Introduces-Support-for-the-data-nosnippet-HTML-Attribute"
   },
@@ -4442,6 +5319,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://www.seroundtable.com/google-search-ranking-volatility-heated-40234.html"
   },
@@ -4473,6 +5352,8 @@
    "surfaces": [
     "ai_mode"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://blog.google/products-and-platforms/products/search/ai-mode-expands-languages-locations/"
   },
@@ -4504,6 +5385,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://status.search.google.com/incidents/pW6WN7Ymo49q7z8pKk9w"
   },
@@ -4539,6 +5422,8 @@
    "surfaces": [
     "local_maps"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://blogs.bing.com/search/October-2025/Introducing-the-New-Bing-Places-for-Business-Built-for-Business-Owners,-Powered-by-Research"
   },
@@ -4567,6 +5452,8 @@
    "surfaces": [
     "ai_browser"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://www.engadget.com/ai/perplexitys-comet-ai-browser-is-now-free-for-everyone-170017509.html"
   },
@@ -4594,6 +5481,8 @@
    "surfaces": [
     "ai_answers"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://www.anthropic.com/news/claude-sonnet-4-5"
   },
@@ -4622,6 +5511,10 @@
     "ai_answers",
     "shopping"
    ],
+   "countries": [
+    "US"
+   ],
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://openai.com/index/buy-it-in-chatgpt/"
   },
@@ -4649,6 +5542,10 @@
    "surfaces": [
     "ai_browser"
    ],
+   "countries": [
+    "US"
+   ],
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://blog.google/products/chrome/chrome-reimagined-with-ai/"
   },
@@ -4678,6 +5575,8 @@
     "ai_answers",
     "shopping"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
   },
@@ -4711,6 +5610,8 @@
     "web_search",
     "search_console"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://www.seroundtable.com/google-search-console-reporting-off-40106.html"
   },
@@ -4745,6 +5646,8 @@
    "surfaces": [
     "webmaster_tools"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://www.seroundtable.com/bing-webmaster-tools-sitemaps-index-coverage-missing-40016.html"
   },
@@ -4776,6 +5679,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://status.search.google.com/incidents/a7Aainy6E9rZsmfq82xt"
   },
@@ -4803,6 +5708,8 @@
    "surfaces": [
     "ai_browser"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://claude.com/blog/claude-for-chrome"
   },
@@ -4830,6 +5737,8 @@
    "surfaces": [
     "ai_answers"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://techcrunch.com/2025/08/20/thousands-of-grok-chats-are-now-searchable-on-google/"
   },
@@ -4863,6 +5772,11 @@
     "news",
     "web_search"
    ],
+   "countries": [
+    "IN",
+    "US"
+   ],
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://blog.google/products-and-platforms/products/search/preferred-sources/"
   },
@@ -4897,6 +5811,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://learn.microsoft.com/en-us/lifecycle/announcements/bing-search-api-retirement"
   },
@@ -4925,6 +5841,10 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": [
+    "FR"
+   ],
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://blog.ecosia.org/launching-our-european-search-index/"
   },
@@ -4952,6 +5872,8 @@
    "surfaces": [
     "ai_answers"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://news.microsoft.com/source/features/ai/openai-gpt-5/"
   },
@@ -4979,6 +5901,8 @@
    "surfaces": [
     "ai_answers"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://openai.com/index/introducing-gpt-5/"
   },
@@ -5013,6 +5937,8 @@
    "surfaces": [
     "webmaster_tools"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://www.seroundtable.com/bing-webmaster-tools-gets-24-months-39906.html"
   },
@@ -5040,6 +5966,8 @@
    "surfaces": [
     "ai_answers"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://www.anthropic.com/news/claude-opus-4-1"
   },
@@ -5067,6 +5995,8 @@
    "surfaces": [
     "ai_answers"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://www.perplexity.ai/hub/blog/agents-or-bots-making-sense-of-ai-on-the-open-web"
   },
@@ -5103,6 +6033,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://blogs.bing.com/webmaster/July-2025/Keeping-Content-Discoverable-with-Sitemaps-in-AI-Powered-Search"
   },
@@ -5130,6 +6062,8 @@
    "surfaces": [
     "ai_browser"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://blogs.windows.com/msedgedev/2025/07/28/introducing-copilot-mode-in-edge-a-new-way-to-browse-the-web/"
   },
@@ -5162,6 +6096,10 @@
    "surfaces": [
     "ai_mode"
    ],
+   "countries": [
+    "GB"
+   ],
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://blog.google/around-the-globe/google-europe/united-kingdom/ai-mode-search-uk/"
   },
@@ -5190,6 +6128,8 @@
     "ai_answers",
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://www.seroundtable.com/chatgpt-using-google-search-39825.html"
   },
@@ -5217,6 +6157,8 @@
    "surfaces": [
     "ai_answers"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://www.seroundtable.com/openai-chatgpt-52-less-referral-traffic-39977.html"
   },
@@ -5248,6 +6190,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://www.seroundtable.com/google-search-ranking-volatility-heated-39794.html"
   },
@@ -5276,6 +6220,8 @@
     "ai_answers",
     "ai_browser"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://openai.com/index/introducing-chatgpt-agent/"
   },
@@ -5304,6 +6250,8 @@
    "surfaces": [
     "images"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://tech.slashdot.org/story/25/07/18/2046207/duckduckgo-now-lets-you-hide-ai-generated-images-in-search-results"
   },
@@ -5331,6 +6279,8 @@
    "surfaces": [
     "ai_answers"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://x.ai/news/grok-4"
   },
@@ -5358,6 +6308,8 @@
    "surfaces": [
     "ai_browser"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://www.perplexity.ai/hub/blog/introducing-comet"
   },
@@ -5389,6 +6341,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://status.search.google.com/incidents/riq1AuqETW46NfBCe5NT"
   },
@@ -5416,6 +6370,10 @@
    "surfaces": [
     "ai_answers"
    ],
+   "countries": [
+    "DE"
+   ],
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://www.datenschutz-berlin.de/pressemitteilung/berliner-datenschutzbeauftragte-meldet-ki-app-deepseek-in-deutschland-bei-apple-und-google-als-rechtswidrigen-inhalt/"
   },
@@ -5447,6 +6405,8 @@
    "surfaces": [
     "search_console"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://support.google.com/webmasters/answer/6211453?hl=en"
   },
@@ -5479,6 +6439,10 @@
    "surfaces": [
     "ai_mode"
    ],
+   "countries": [
+    "IN"
+   ],
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://blog.google/intl/en-in/products/google-search-introducing-ai-mode-in-india/"
   },
@@ -5510,6 +6474,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://www.seroundtable.com/google-search-ranking-volatility-39611.html"
   },
@@ -5543,6 +6509,8 @@
     "search_console",
     "ai_mode"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://developers.google.com/search/updates"
   },
@@ -5572,6 +6540,8 @@
     "ai_answers",
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
   },
@@ -5605,6 +6575,8 @@
     "web_search",
     "search_console"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://developers.google.com/search/blog/2025/06/simplifying-search-results"
   },
@@ -5638,6 +6610,8 @@
     "images",
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://status.search.google.com/incidents/wNcefVMLpVGGoFLzgMEg"
   },
@@ -5670,6 +6644,8 @@
     "web_search",
     "news"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://status.search.google.com/incidents/rX6zGEp9vJJxxrY16g4A"
   },
@@ -5697,6 +6673,8 @@
    "surfaces": [
     "ai_answers"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://status.openai.com/incidents/01JXCAW3K3JAE0EP56AEZ7CBG3"
   },
@@ -5725,6 +6703,8 @@
    "surfaces": [
     "ai_answers"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://claude.com/blog/web-search"
   },
@@ -5752,6 +6732,8 @@
    "surfaces": [
     "ai_answers"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://www.anthropic.com/news/claude-4"
   },
@@ -5779,6 +6761,8 @@
    "surfaces": [
     "ai_answers"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://blog.google/products/gemini/gemini-app-updates-io-2025/"
   },
@@ -5812,6 +6796,10 @@
     "ai_overviews",
     "web_search"
    ],
+   "countries": [
+    "US"
+   ],
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://blog.google/products/search/google-search-ai-mode-update/"
   },
@@ -5844,6 +6832,8 @@
     "search_console",
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://support.google.com/webmasters/answer/6211453?hl=en"
   },
@@ -5875,6 +6865,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://www.seroundtable.com/google-search-ranking-volatility-39383.html"
   },
@@ -5902,6 +6894,8 @@
    "surfaces": [
     "ai_answers"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://about.fb.com/news/2025/04/introducing-meta-ai-app-new-way-access-ai-assistant/"
   },
@@ -5931,6 +6925,8 @@
     "ai_answers",
     "shopping"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://help.openai.com/en/articles/11128490-shopping-with-chatgpt-search"
   },
@@ -5959,6 +6955,8 @@
    "surfaces": [
     "ai_answers"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://developers.google.com/search/docs/crawling-indexing/google-common-crawlers"
   },
@@ -5991,6 +6989,10 @@
     "web_search",
     "ai_overviews"
    ],
+   "countries": [
+    "US"
+   ],
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://ahrefs.com/blog/ai-overviews-reduce-clicks/"
   },
@@ -6020,6 +7022,8 @@
     "ai_answers",
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://openai.com/index/introducing-o3-and-o4-mini/"
   },
@@ -6048,6 +7052,12 @@
    "surfaces": [
     "ai_answers"
    ],
+   "countries": [
+    "BR",
+    "JP",
+    "US"
+   ],
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://claude.com/blog/research"
   },
@@ -6079,6 +7089,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://www.seroundtable.com/google-search-ranking-volatility-39217.html"
   },
@@ -6116,8 +7128,54 @@
     "web_search",
     "ai_answers"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://blogs.bing.com/search/April-2025/Introducing-Copilot-Search-in-Bing"
+  },
+  {
+   "id": "2025-03-26-ai-overviews-germany-europe",
+   "kind": "official_update",
+   "engines": [
+    "google"
+   ],
+   "engines_indirect": [
+    "ecosia",
+    "gemini",
+    "startpage"
+   ],
+   "confirmation": "official",
+   "name": "AI Overviews launch in Germany and eight more European countries",
+   "types": [
+    "market_launch",
+    "ai_search"
+   ],
+   "start": "2025-03-26",
+   "end": null,
+   "start_time": null,
+   "end_time": null,
+   "impact": 3,
+   "impact_basis": "editorial",
+   "verticals": [
+    "all"
+   ],
+   "surfaces": [
+    "ai_overviews"
+   ],
+   "countries": [
+    "AT",
+    "BE",
+    "CH",
+    "DE",
+    "ES",
+    "IE",
+    "IT",
+    "PL",
+    "PT"
+   ],
+   "countries_excluded": [],
+   "review": "verified",
+   "url": "https://blog.google/intl/de-de/produkte/suchen-entdecken/uebersicht-mit-ki-start/"
   },
   {
    "id": "2025-03-20-meta-ai-europe",
@@ -6143,6 +7201,40 @@
    "surfaces": [
     "ai_answers"
    ],
+   "countries": [
+    "AT",
+    "BE",
+    "BG",
+    "CH",
+    "CY",
+    "CZ",
+    "DE",
+    "DK",
+    "EE",
+    "ES",
+    "FI",
+    "FR",
+    "GR",
+    "HR",
+    "HU",
+    "IE",
+    "IS",
+    "IT",
+    "LT",
+    "LU",
+    "LV",
+    "MT",
+    "NL",
+    "NO",
+    "PL",
+    "PT",
+    "RO",
+    "RS",
+    "SE",
+    "SI",
+    "SK"
+   ],
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://techcrunch.com/2025/03/20/meta-ai-is-finally-coming-to-the-eu-but-with-limitations/"
   },
@@ -6172,6 +7264,10 @@
    "surfaces": [
     "ai_answers"
    ],
+   "countries": [
+    "US"
+   ],
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://claude.com/blog/web-search"
   },
@@ -6206,6 +7302,8 @@
    "surfaces": [
     "webmaster_tools"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://www.seroundtable.com/bing-webmaster-tools-down-for-hours-39097.html"
   },
@@ -6237,6 +7335,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://status.search.google.com/incidents/zpmwuSwifjDjfrVdaZUx"
   },
@@ -6266,6 +7366,8 @@
     "web_search",
     "ai_answers"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://spreadprivacy.com/ai-feature-upgrade/"
   },
@@ -6298,6 +7400,10 @@
     "ai_mode",
     "ai_overviews"
    ],
+   "countries": [
+    "US"
+   ],
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://blog.google/products/search/ai-mode-search/"
   },
@@ -6325,6 +7431,8 @@
    "surfaces": [
     "ai_answers"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://openai.com/index/introducing-gpt-4-5/"
   },
@@ -6356,6 +7464,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://www.seroundtable.com/google-search-ranking-volatility-march-1-39009.html"
   },
@@ -6383,6 +7493,8 @@
    "surfaces": [
     "ai_answers"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://www.anthropic.com/news/claude-3-7-sonnet"
   },
@@ -6411,6 +7523,8 @@
    "surfaces": [
     "ai_answers"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://x.ai/news/grok-3"
   },
@@ -6438,6 +7552,8 @@
    "surfaces": [
     "ai_answers"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://www.perplexity.ai/hub/blog/introducing-perplexity-deep-research"
   },
@@ -6465,6 +7581,8 @@
    "surfaces": [
     "ai_answers"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://mistral.ai/news/all-new-le-chat"
   },
@@ -6493,6 +7611,8 @@
     "ai_answers",
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://openai.com/index/introducing-chatgpt-search/"
   },
@@ -6524,6 +7644,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://www.seroundtable.com/google-search-ranking-volatility-38859.html"
   },
@@ -6551,6 +7673,8 @@
    "surfaces": [
     "ai_answers"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://blog.google/feed/gemini-app-model-update-january-2025/"
   },
@@ -6578,6 +7702,10 @@
    "surfaces": [
     "ai_answers"
    ],
+   "countries": [
+    "IT"
+   ],
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://www.reuters.com/technology/artificial-intelligence/italys-privacy-watchdog-blocks-chinese-ai-app-deepseek-2025-01-30/"
   },
@@ -6609,6 +7737,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://developers.google.com/search/blog/2025/01/simplifying-breadcrumbs"
   },
@@ -6642,6 +7772,13 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": [
+    "DE",
+    "ES",
+    "FR",
+    "IT"
+   ],
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://www.seroundtable.com/google-expands-site-reputation-abuse-enforcement-eu-38789.html"
   },
@@ -6673,6 +7810,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://www.seroundtable.com/google-search-ranking-volatility-heats-up-38780.html"
   },
@@ -6701,6 +7840,8 @@
    "surfaces": [
     "ai_answers"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://api-docs.deepseek.com/news/news250120"
   },
@@ -6728,6 +7869,8 @@
    "surfaces": [
     "ai_answers"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://mistral.ai/news/mistral-afp"
   },
@@ -6760,6 +7903,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://www.seroundtable.com/google-blocking-seo-rank-checking-tools-volatility-continues-38759.html"
   },
@@ -6791,6 +7936,8 @@
    "surfaces": [
     "local_maps"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://www.seroundtable.com/january-2025-google-local-ranking-update-38685.html"
   },
@@ -6818,6 +7965,8 @@
    "surfaces": [
     "ai_answers"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://status.openai.com/incidents/6bwlxnvdncnm"
   },
@@ -6849,6 +7998,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://status.search.google.com/incidents/UUq2WSouY7PhSm8zvtD1"
   },
@@ -6884,6 +8035,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://blogs.bing.com/search-quality-insights/December-2024/Bing-s-Transition-to-LLM-SLM-Models-Optimizing-Search-with-TensorRT-LLM"
   },
@@ -6913,6 +8066,8 @@
     "ai_answers",
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://openai.com/index/introducing-chatgpt-search/"
   },
@@ -6944,6 +8099,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://www.seroundtable.com/google-core-updates-more-often-38569.html"
   },
@@ -6975,6 +8132,8 @@
    "surfaces": [
     "images"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://status.search.google.com/incidents/kdTQ3CitewEHCy5vuhTD"
   },
@@ -7006,6 +8165,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://status.search.google.com/incidents/V9nDKuo6nWKh2ThBALgA"
   },
@@ -7036,6 +8197,8 @@
     "ai_answers",
     "ai_browser"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://blog.google/products/gemini/google-gemini-deep-research/"
   },
@@ -7063,6 +8226,8 @@
    "surfaces": [
     "ai_answers"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://status.openai.com/incidents/ctrsv3lwd797"
   },
@@ -7094,6 +8259,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://status.search.google.com/incidents/iGN9Cz8C64gm57ZXwxze"
   },
@@ -7121,6 +8288,8 @@
    "surfaces": [
     "ai_answers"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://www.theverge.com/2024/12/6/24314860/x-grok-ai-chatbot-available-all-users"
   },
@@ -7156,6 +8325,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://developers.google.com/search/blog/2024/11/site-reputation-abuse"
   },
@@ -7184,6 +8355,10 @@
     "ai_answers",
     "shopping"
    ],
+   "countries": [
+    "US"
+   ],
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://www.perplexity.ai/hub/blog/shop-like-a-pro"
   },
@@ -7213,6 +8388,8 @@
    "surfaces": [
     "ai_answers"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://mistral.ai/news/mistral-chat"
   },
@@ -7241,6 +8418,8 @@
    "surfaces": [
     "ai_answers"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://x.com/512x512/status/1857621134306586880"
   },
@@ -7268,6 +8447,10 @@
    "surfaces": [
     "ai_answers"
    ],
+   "countries": [
+    "US"
+   ],
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://searchengineland.com/perplexity-begins-testing-ads-448277"
   },
@@ -7297,6 +8480,11 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": [
+    "DE",
+    "FR"
+   ],
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://blog.ecosia.org/eusp/"
   },
@@ -7328,6 +8516,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://status.search.google.com/incidents/G7rp11wqTaTGn6JjiPF3"
   },
@@ -7359,6 +8549,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://www.seroundtable.com/halloween-2024-google-search-ranking-update-38338.html"
   },
@@ -7389,6 +8581,8 @@
     "ai_answers",
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://openai.com/index/introducing-chatgpt-search/"
   },
@@ -7422,6 +8616,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://www.seroundtable.com/google-content-difference-main-content-38305.html"
   },
@@ -7455,6 +8651,8 @@
     "web_search",
     "ai_overviews"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://blog.google/products/search/ai-overviews-search-october-2024/"
   },
@@ -7482,6 +8680,8 @@
    "surfaces": [
     "ai_answers"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://www.anthropic.com/news/3-5-models-and-computer-use"
   },
@@ -7516,6 +8716,8 @@
    "surfaces": [
     "webmaster_tools"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://blogs.bing.com/webmaster/October-2024/Bing-Webmaster-Tools-Extends-Search-Performance-Data-to-16-Months"
   },
@@ -7547,6 +8749,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://www.seroundtable.com/google-search-ranking-volatility-38228.html"
   },
@@ -7574,6 +8778,8 @@
    "surfaces": [
     "ai_answers"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://blogs.microsoft.com/blog/2024/10/01/an-ai-companion-for-everyone/"
   },
@@ -7605,6 +8811,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://status.search.google.com/incidents/8FqjYCvePmrsF9P5assw"
   },
@@ -7636,6 +8844,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://www.seroundtable.com/google-search-ranking-volatility-continues-october-38179.html"
   },
@@ -7667,6 +8877,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://status.search.google.com/incidents/42XCLGtpuCZkzqe4dc6S"
   },
@@ -7698,6 +8910,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://status.search.google.com/incidents/gVx6b2o78zke7GrMidGy"
   },
@@ -7730,6 +8944,8 @@
     "search_console",
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://support.google.com/webmasters/answer/6211453?hl=en"
   },
@@ -7763,6 +8979,8 @@
     "web_search",
     "local_maps"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://www.seroundtable.com/google-diversity-local-update-38929.html"
   },
@@ -7796,6 +9014,8 @@
     "web_search",
     "images"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://blog.google/products/search/google-search-explicit-deep-fake-content-update/"
   },
@@ -7824,6 +9044,8 @@
    "surfaces": [
     "ai_answers"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://www.semafor.com/article/07/30/2024/perplexity-announces-revenue-sharing-deal-with-publishers"
   },
@@ -7852,6 +9074,8 @@
    "surfaces": [
     "ai_answers"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://blog.google/products-and-platforms/products/gemini/google-gemini-new-features-july-2024/"
   },
@@ -7880,6 +9104,8 @@
    "surfaces": [
     "ai_answers"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://openai.com/index/searchgpt-prototype/"
   },
@@ -7917,6 +9143,8 @@
     "web_search",
     "ai_answers"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://blogs.bing.com/search/july-2024/generativesearch"
   },
@@ -7944,6 +9172,8 @@
    "surfaces": [
     "ai_answers"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://openai.com/index/gpt-4o-mini-advancing-cost-efficient-intelligence/"
   },
@@ -7975,6 +9205,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://www.seroundtable.com/ongoing-google-search-ranking-volatility-37804.html"
   },
@@ -8007,6 +9239,8 @@
     "web_search",
     "news"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://status.search.google.com/incidents/mFyYTxqTvS3Gp9fD3JP2"
   },
@@ -8034,6 +9268,8 @@
    "surfaces": [
     "ai_answers"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://developers.facebook.com/docs/sharing/webmasters/web-crawlers/"
   },
@@ -8065,6 +9301,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://www.seroundtable.com/weekend-google-search-ranking-volatility-37649.html"
   },
@@ -8096,6 +9334,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://status.search.google.com/incidents/QdUeCQx3LRVbzQ3E7FiD"
   },
@@ -8127,6 +9367,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://status.search.google.com/incidents/Gjz5TP3aaDRmKsSWgWF4"
   },
@@ -8154,6 +9396,8 @@
    "surfaces": [
     "ai_answers"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://www.anthropic.com/news/claude-3-5-sonnet"
   },
@@ -8181,6 +9425,8 @@
    "surfaces": [
     "ai_answers"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://www.wired.com/story/perplexity-is-a-bullshit-machine/"
   },
@@ -8208,6 +9454,10 @@
    "surfaces": [
     "ai_answers"
    ],
+   "countries": [
+    "DE"
+   ],
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://heise.de/-9766269"
   },
@@ -8235,6 +9485,8 @@
    "surfaces": [
     "ai_answers"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://status.openai.com/incidents/rs49lmsh6xxw"
   },
@@ -8268,6 +9520,8 @@
     "discover",
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://status.search.google.com/incidents/6xK73KdB1GVcQc2kRtEm"
   },
@@ -8296,6 +9550,8 @@
    "surfaces": [
     "ai_answers"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://www.perplexity.ai/hub/blog/perplexity-pages"
   },
@@ -8330,6 +9586,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://www.seroundtable.com/bing-search-ranking-algorithm-update-may-29th-37840.html"
   },
@@ -8361,6 +9619,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://sparktoro.com/blog/an-anonymous-source-shared-thousands-of-leaked-google-search-api-documents-with-me-everyone-in-seo-should-see-them/"
   },
@@ -8396,6 +9656,8 @@
     "web_search",
     "ai_answers"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-copilot-fixed-worldwide-after-24-hour-outage/"
   },
@@ -8428,6 +9690,8 @@
     "search_console",
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://support.google.com/webmasters/answer/6211453?hl=en"
   },
@@ -8455,6 +9719,36 @@
    "surfaces": [
     "ai_answers"
    ],
+   "countries": [
+    "AT",
+    "BE",
+    "BG",
+    "CY",
+    "CZ",
+    "DE",
+    "DK",
+    "EE",
+    "ES",
+    "FI",
+    "FR",
+    "GR",
+    "HR",
+    "HU",
+    "IE",
+    "IT",
+    "LT",
+    "LU",
+    "LV",
+    "MT",
+    "NL",
+    "PL",
+    "PT",
+    "RO",
+    "SE",
+    "SI",
+    "SK"
+   ],
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://www.socialmediatoday.com/news/xs-formally-twitter-grok-ai-chatbot-available-eu-users/716282/"
   },
@@ -8482,6 +9776,36 @@
    "surfaces": [
     "ai_answers"
    ],
+   "countries": [
+    "AT",
+    "BE",
+    "BG",
+    "CY",
+    "CZ",
+    "DE",
+    "DK",
+    "EE",
+    "ES",
+    "FI",
+    "FR",
+    "GR",
+    "HR",
+    "HU",
+    "IE",
+    "IT",
+    "LT",
+    "LU",
+    "LV",
+    "MT",
+    "NL",
+    "PL",
+    "PT",
+    "RO",
+    "SE",
+    "SI",
+    "SK"
+   ],
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://www.anthropic.com/news/claude-europe"
   },
@@ -8515,6 +9839,10 @@
     "web_search",
     "ai_overviews"
    ],
+   "countries": [
+    "US"
+   ],
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://blog.google/products/search/generative-ai-google-search-may-2024/"
   },
@@ -8543,6 +9871,8 @@
    "surfaces": [
     "ai_answers"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://openai.com/index/hello-gpt-4o/"
   },
@@ -8576,6 +9906,10 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": [
+    "US"
+   ],
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://www.seroundtable.com/google-enforcing-site-reputation-abuse-policy-37346.html"
   },
@@ -8607,6 +9941,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://www.seroundtable.com/google-search-ranking-update-volatility-may-9-37363.html"
   },
@@ -8635,6 +9971,23 @@
    "surfaces": [
     "ai_answers"
    ],
+   "countries": [
+    "AU",
+    "CA",
+    "GH",
+    "JM",
+    "MW",
+    "NG",
+    "NZ",
+    "PK",
+    "SG",
+    "UG",
+    "US",
+    "ZA",
+    "ZM",
+    "ZW"
+   ],
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://about.fb.com/news/2024/04/meta-ai-assistant-built-with-llama-3/"
   },
@@ -8666,6 +10019,8 @@
     "web_search",
     "ai_answers"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://brave.com/blog/answer-with-ai/"
   },
@@ -8698,6 +10053,8 @@
     "search_console",
     "images"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://support.google.com/webmasters/answer/6211453?hl=en"
   },
@@ -8733,6 +10090,8 @@
    "surfaces": [
     "webmaster_tools"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://blogs.bing.com/webmaster/March-2024/Evolving-SEO-Fresh-New-Features-and-Updates-for-Website-Owners-Announced-at-Pubcon"
   },
@@ -8767,6 +10126,8 @@
     "web_search",
     "search_console"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://developers.google.com/search/blog/2023/05/introducing-inp"
   },
@@ -8794,6 +10155,8 @@
    "surfaces": [
     "ai_answers"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://www.businesstoday.in/amp/technology/news/story/microsoft-brings-new-gpt-4-turbo-version-to-copilot-free-tier-check-whats-new-421387-2024-03-14"
   },
@@ -8825,6 +10188,8 @@
    "surfaces": [
     "search_console"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://support.google.com/webmasters/answer/6211453?hl=en"
   },
@@ -8856,6 +10221,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://www.searchenginejournal.com/google-updates-search-quality-evaluator-guidelines/510521/"
   },
@@ -8888,6 +10255,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://developers.google.com/search/blog/2024/03/core-update-spam-policies"
   },
@@ -8919,6 +10288,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://status.search.google.com/incidents/iXz2PJfodvyjaVUeqxZE"
   },
@@ -8951,6 +10322,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://status.search.google.com/incidents/1jW2F89qC2NxJBWGiKxE"
   },
@@ -8983,6 +10356,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://developers.google.com/search/blog/2024/03/core-update-spam-policies"
   },
@@ -9015,6 +10390,8 @@
     "search_console",
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://support.google.com/webmasters/answer/6211453?hl=en"
   },
@@ -9042,6 +10419,8 @@
    "surfaces": [
     "ai_answers"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://www.anthropic.com/news/claude-3-family"
   },
@@ -9069,6 +10448,8 @@
    "surfaces": [
     "ai_answers"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://mistral.ai/news/le-chat-mistral"
   },
@@ -9100,6 +10481,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://www.seroundtable.com/massive-volatility-reported-google-search-ranking-update-36952.html"
   },
@@ -9131,6 +10514,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://www.seroundtable.com/google-search-ranking-algorithm-update-36902.html"
   },
@@ -9159,6 +10544,8 @@
    "surfaces": [
     "ai_answers"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://blog.google/products-and-platforms/products/gemini/bard-gemini-advanced-app/"
   },
@@ -9191,6 +10578,8 @@
     "web_search",
     "news"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://status.search.google.com/incidents/Jh8ty34prbHLqSRiWKqm"
   },
@@ -9223,6 +10612,8 @@
     "search_console",
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://support.google.com/webmasters/answer/6211453?hl=en"
   },
@@ -9254,6 +10645,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://status.search.google.com/incidents/hySMmncEDZ7Xpaf9i32C"
   },
@@ -9285,6 +10678,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://www.seroundtable.com/google-search-volatility-friday-january-5th-36676.html"
   },
@@ -9316,6 +10711,8 @@
    "surfaces": [
     "local_maps"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://www.seroundtable.com/google-local-ranking-algorithm-update-jan4-36671.html"
   },
@@ -9347,6 +10744,10 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": [
+    "US"
+   ],
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://www.sistrix.com/blog/reddit-domain-analysis/"
   },
@@ -9378,6 +10779,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://status.search.google.com/incidents/ABYXX7927AzqGbGTk5tm"
   },
@@ -9405,6 +10808,8 @@
    "surfaces": [
     "ai_answers"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://blog.google/products-and-platforms/products/gemini/google-bard-try-gemini-ai/"
   },
@@ -9442,6 +10847,8 @@
     "web_search",
     "ai_answers"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://blogs.bing.com/search-quality-insights/2023/12/Introducing-Deep-Search/"
   },
@@ -9475,6 +10882,8 @@
     "web_search",
     "video"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://support.google.com/webmasters/answer/6211453?hl=en"
   },
@@ -9506,6 +10915,8 @@
    "surfaces": [
     "search_console"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://support.google.com/webmasters/answer/6211453?hl=en"
   },
@@ -9533,6 +10944,8 @@
    "surfaces": [
     "ai_answers"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://www.anthropic.com/news/claude-2-1"
   },
@@ -9564,6 +10977,8 @@
    "surfaces": [
     "search_console"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://support.google.com/webmasters/answer/6211453?hl=en"
   },
@@ -9596,6 +11011,8 @@
     "web_search",
     "search_console"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://developers.google.com/search/blog/2023/11/new-course-info-markup"
   },
@@ -9623,6 +11040,8 @@
    "surfaces": [
     "ai_answers"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://blogs.bing.com/search-news/November-2023/Our-vision-to-bring-Microsoft-Copilot-to-everyone-and-more"
   },
@@ -9655,6 +11074,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://status.search.google.com/incidents/VqRTcmyQCwfpuYeaVNfn"
   },
@@ -9682,6 +11103,10 @@
    "surfaces": [
     "ai_answers"
    ],
+   "countries": [
+    "US"
+   ],
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://x.ai/news/grok"
   },
@@ -9713,6 +11138,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://status.search.google.com/incidents/WtY1CQgfqrr2cjxKbyUk"
   },
@@ -9744,6 +11171,8 @@
    "surfaces": [
     "local_maps"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://searchengineland.com/google-local-search-ranking-algorithm-strengthens-openness-signal-435834"
   },
@@ -9777,6 +11206,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://developers.google.com/search/blog/2023/10/mobile-first-is-here"
   },
@@ -9808,6 +11239,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://status.search.google.com/incidents/gNEys4Y3VYpGXWNndADm"
   },
@@ -9839,6 +11272,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://status.search.google.com/incidents/VKyoS53ULWzSp8BoDxqk"
   },
@@ -9870,6 +11305,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://status.search.google.com/incidents/hJzAUmMsBkMsVpBBatXZ"
   },
@@ -9902,6 +11339,8 @@
    "surfaces": [
     "discover"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://status.search.google.com/incidents/fCUAy6TvbDMkkLAGcwkj"
   },
@@ -9933,6 +11372,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://status.search.google.com/incidents/NzcEhGMDhbQEdXCS35xL"
   },
@@ -9960,6 +11401,8 @@
    "surfaces": [
     "ai_answers"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://blog.google/innovation-and-ai/products/an-update-on-web-publisher-controls/"
   },
@@ -9988,6 +11431,10 @@
    "surfaces": [
     "ai_answers"
    ],
+   "countries": [
+    "US"
+   ],
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://about.fb.com/news/2023/09/introducing-ai-powered-assistants-characters-and-creative-tools/"
   },
@@ -10016,6 +11463,8 @@
    "surfaces": [
     "ai_answers"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
   },
@@ -10043,6 +11492,8 @@
    "surfaces": [
     "ai_answers"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://blogs.microsoft.com/blog/2023/09/21/announcing-microsoft-copilot-your-everyday-ai-companion/"
   },
@@ -10078,6 +11529,8 @@
    "surfaces": [
     "webmaster_tools"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://blogs.bing.com/webmaster/september-2023/Bing-Webmaster-Tools-to-Remove-Disavow-Links-Feature-in-October-2023"
   },
@@ -10107,6 +11560,8 @@
    "surfaces": [
     "ai_answers"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://blog.google/intl/en-in/google-bard-new-features-update-sept-2023/"
   },
@@ -10138,6 +11593,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://status.search.google.com/incidents/53diuQvcEsgzqXTPBb8p"
   },
@@ -10170,6 +11627,8 @@
     "search_console",
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://support.google.com/webmasters/answer/6211453?hl=en"
   },
@@ -10202,6 +11661,8 @@
     "search_console",
     "images"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://support.google.com/webmasters/answer/6211453?hl=en"
   },
@@ -10233,6 +11694,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://status.search.google.com/incidents/nBtYtBeex4GYBbdDS2LX"
   },
@@ -10266,6 +11729,8 @@
     "web_search",
     "search_console"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://developers.google.com/search/blog/2023/08/howto-faq-changes"
   },
@@ -10293,6 +11758,8 @@
    "surfaces": [
     "ai_answers"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://developers.openai.com/api/docs/bots"
   },
@@ -10320,6 +11787,16 @@
    "surfaces": [
     "ai_answers"
    ],
+   "countries": [
+    "AT",
+    "BR",
+    "DE",
+    "ES",
+    "FR",
+    "IT",
+    "NL"
+   ],
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://blog.google/products/gemini/google-bard-new-features-update-july-2023/"
   },
@@ -10348,6 +11825,11 @@
    "surfaces": [
     "ai_answers"
    ],
+   "countries": [
+    "GB",
+    "US"
+   ],
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://www.anthropic.com/news/claude-2"
   },
@@ -10379,6 +11861,8 @@
    "surfaces": [
     "search_console"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://support.google.com/webmasters/answer/6211453?hl=en"
   },
@@ -10411,6 +11895,8 @@
    "surfaces": [
     "news"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://status.search.google.com/incidents/QfKM8nXdV39zGE5w2eH1"
   },
@@ -10442,6 +11928,8 @@
    "surfaces": [
     "search_console"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://support.google.com/webmasters/answer/6211453?hl=en"
   },
@@ -10473,6 +11961,8 @@
    "surfaces": [
     "search_console"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://support.google.com/webmasters/answer/6211453?hl=en"
   },
@@ -10504,6 +11994,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://www.seroundtable.com/google-search-algorithm-ranking-update-35507.html"
   },
@@ -10537,6 +12029,8 @@
     "web_search",
     "news"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://developers.google.com/search/blog/2023/05/understanding-news-topic-authority"
   },
@@ -10565,6 +12059,8 @@
    "surfaces": [
     "ai_answers"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
   },
@@ -10597,6 +12093,10 @@
     "web_search",
     "ai_overviews"
    ],
+   "countries": [
+    "US"
+   ],
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://blog.google/products/search/generative-ai-search/"
   },
@@ -10626,6 +12126,8 @@
    "surfaces": [
     "ai_answers"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://blog.google/technology/ai/google-bard-updates-io-2023/"
   },
@@ -10659,6 +12161,8 @@
     "web_search",
     "video"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://support.google.com/webmasters/answer/6211453?hl=en"
   },
@@ -10690,6 +12194,8 @@
    "surfaces": [
     "search_console"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://support.google.com/webmasters/answer/6211453?hl=en"
   },
@@ -10725,6 +12231,8 @@
    "surfaces": [
     "ai_answers"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://blogs.microsoft.com/blog/2023/05/04/announcing-the-next-wave-of-ai-innovation-with-microsoft-bing-and-edge/"
   },
@@ -10756,6 +12264,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://www.seroundtable.com/unconfirmed-google-search-ranking-algorithm-update-35328.html"
   },
@@ -10788,6 +12298,8 @@
     "images",
     "video"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://brave.com/blog/search-independence/"
   },
@@ -10820,6 +12332,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://developers.google.com/search/docs/crawling-indexing/overview-google-crawlers"
   },
@@ -10851,6 +12365,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://developers.google.com/search/blog/2023/04/page-experience-in-search"
   },
@@ -10882,6 +12398,8 @@
    "surfaces": [
     "search_console"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://support.google.com/webmasters/answer/6211453?hl=en"
   },
@@ -10915,6 +12433,8 @@
     "web_search",
     "video"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://support.google.com/webmasters/answer/6211453?hl=en"
   },
@@ -10949,6 +12469,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://status.search.google.com/incidents/5XRfC46rorevFt8yN8iR"
   },
@@ -10981,6 +12503,8 @@
     "search_console",
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://support.google.com/webmasters/answer/6211453?hl=en"
   },
@@ -11009,6 +12533,10 @@
    "surfaces": [
     "ai_answers"
    ],
+   "countries": [
+    "IT"
+   ],
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://www.garanteprivacy.it/home/docweb/-/docweb-display/docweb/9870847"
   },
@@ -11044,6 +12572,8 @@
    "surfaces": [
     "ai_answers"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://blogs.bing.com/search/march_2023/Driving-more-traffic-and-value-to-publishers-from-the-new-Bing"
   },
@@ -11076,6 +12606,8 @@
    "surfaces": [
     "search_console"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://support.google.com/webmasters/answer/6211453?hl=en"
   },
@@ -11103,6 +12635,11 @@
    "surfaces": [
     "ai_answers"
    ],
+   "countries": [
+    "GB",
+    "US"
+   ],
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://blog.google/technology/ai/try-bard/"
   },
@@ -11134,6 +12671,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://status.search.google.com/incidents/Cou8Tr74r7EXNthuEsaG"
   },
@@ -11161,6 +12700,8 @@
    "surfaces": [
     "ai_answers"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://openai.com/index/gpt-4-research/"
   },
@@ -11188,6 +12729,8 @@
    "surfaces": [
     "ai_answers"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://blogs.bing.com/search/march_2023/Confirmed-the-new-Bing-runs-on-OpenAI%E2%80%99s-GPT-4"
   },
@@ -11217,6 +12760,8 @@
     "web_search",
     "ai_answers"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://spreadprivacy.com/duckassist-launch/"
   },
@@ -11248,6 +12793,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://developers.google.com/search/docs/appearance/site-names"
   },
@@ -11280,6 +12827,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://status.search.google.com/incidents/NDjZ11MEUJb5i62hy5aN"
   },
@@ -11312,6 +12861,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://developers.google.com/search/blog/2023/02/google-search-and-ai-content"
   },
@@ -11348,6 +12899,8 @@
     "ai_answers",
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://blogs.microsoft.com/blog/2023/02/07/reinventing-search-with-a-new-ai-powered-microsoft-bing-and-edge-your-copilot-for-the-web/"
   },
@@ -11379,6 +12932,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://www.seroundtable.com/february-4th-google-search-ranking-algorithm-update-34859.html"
   },
@@ -11413,6 +12968,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://blogs.bing.com/webmaster/february-2023/The-Importance-of-Setting-the-lastmod-Tag-in-Your-Sitemap"
   },
@@ -11444,6 +13001,8 @@
    "surfaces": [
     "search_console"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://support.google.com/webmasters/answer/6211453?hl=en"
   },
@@ -11479,6 +13038,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://blogs.bing.com/search-quality-insights/2023/12/Introducing-Deep-Search/"
   },
@@ -11511,6 +13072,8 @@
     "search_console",
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://support.google.com/webmasters/answer/6211453?hl=en"
   },
@@ -11542,6 +13105,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://www.seroundtable.com/google-search-ranking-algorithm-update-34682.html"
   },
@@ -11573,6 +13138,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://developers.google.com/search/blog/2022/12/google-raters-guidelines-e-e-a-t"
   },
@@ -11604,6 +13171,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://developers.google.com/search/blog/2022/12/status-dashboard"
   },
@@ -11636,6 +13205,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://status.search.google.com/incidents/CxXUEK28vCKqkNocPhKR"
   },
@@ -11663,6 +13234,8 @@
    "surfaces": [
     "ai_answers"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://en.wikipedia.org/wiki/Perplexity_AI"
   },
@@ -11695,6 +13268,8 @@
     "search_console",
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://support.google.com/webmasters/answer/6211453?hl=en"
   },
@@ -11726,6 +13301,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://status.search.google.com/incidents/XMdX5PmbMvKW4fv3CRvn"
   },
@@ -11754,6 +13331,8 @@
    "surfaces": [
     "ai_answers"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://openai.com/index/chatgpt/"
   },
@@ -11786,6 +13365,8 @@
     "search_console",
     "discover"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://support.google.com/webmasters/answer/6211453?hl=en"
   },
@@ -11817,6 +13398,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://www.seroundtable.com/google-search-ranking-algorithm-update-november-4th-and-5th-34365.html"
   },
@@ -11848,6 +13431,8 @@
    "surfaces": [
     "search_console"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://support.google.com/webmasters/answer/6211453?hl=en"
   },
@@ -11880,6 +13465,8 @@
     "search_console",
     "discover"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://support.google.com/webmasters/answer/6211453?hl=en"
   },
@@ -11911,6 +13498,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://www.seroundtable.com/google-search-ranking-algorithm-update-oct-22-34289.html"
   },
@@ -11942,6 +13531,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://status.search.google.com/incidents/SAeYuxVSo39HHotQNXHr"
   },
@@ -11973,6 +13564,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://www.seroundtable.com/video-10-14-2022-34255.html"
   },
@@ -12005,6 +13598,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://developers.google.com/search/docs/essentials"
   },
@@ -12037,6 +13632,8 @@
     "search_console",
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://support.google.com/webmasters/answer/6211453?hl=en"
   },
@@ -12069,6 +13666,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://status.search.google.com/incidents/ZYwuBXDhkwaoop2V5epM"
   },
@@ -12100,6 +13699,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://status.search.google.com/incidents/Y2Cg5k2xLJvfNqR58kEt"
   },
@@ -12131,6 +13732,8 @@
    "surfaces": [
     "search_console"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://support.google.com/webmasters/answer/6211453?hl=en"
   },
@@ -12162,6 +13765,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://status.search.google.com/incidents/sbKc4YSptrSxcUZFDKwU"
   },
@@ -12194,6 +13799,8 @@
     "search_console",
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://support.google.com/webmasters/answer/6211453?hl=en"
   },
@@ -12225,6 +13832,8 @@
    "surfaces": [
     "search_console"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://support.google.com/webmasters/answer/6211453?hl=en"
   },
@@ -12257,6 +13866,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://status.search.google.com/incidents/Xiid524od7fpCak86sNS"
   },
@@ -12289,6 +13900,8 @@
     "search_console",
     "discover"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://support.google.com/webmasters/answer/6211453?hl=en"
   },
@@ -12320,6 +13933,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://status.search.google.com/incidents/GHwLLtDS64a7nDng8xhD"
   },
@@ -12353,6 +13968,8 @@
     "web_search",
     "news"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://support.google.com/webmasters/answer/6211453?hl=en"
   },
@@ -12388,6 +14005,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://blogs.bing.com/webmaster/may-2022/Spring-cleaning-Removed-Bing-anonymous-sitemap-submission"
   },
@@ -12420,6 +14039,8 @@
     "search_console",
     "news"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://support.google.com/webmasters/answer/6211453?hl=en"
   },
@@ -12451,6 +14072,8 @@
    "surfaces": [
     "search_console"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://support.google.com/webmasters/answer/6211453?hl=en"
   },
@@ -12483,6 +14106,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://status.search.google.com/incidents/iYWoNu4QXRsQUrzxrbLv"
   },
@@ -12514,6 +14139,8 @@
    "surfaces": [
     "search_console"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://support.google.com/webmasters/answer/6211453?hl=en"
   },
@@ -12545,6 +14172,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://www.seroundtable.com/google-search-ranking-algorithm-update-spring-2022-33112.html"
   },
@@ -12576,6 +14205,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://www.seroundtable.com/google-search-ranking-algorithm-update-march4-33035.html"
   },
@@ -12608,6 +14239,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://status.search.google.com/incidents/zDCQR5mxLU3ZrQeQvwqN"
   },
@@ -12642,6 +14275,8 @@
     "discover",
     "news"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://support.google.com/webmasters/answer/6211453?hl=en"
   },
@@ -12673,6 +14308,8 @@
    "surfaces": [
     "search_console"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://support.google.com/webmasters/answer/6211453?hl=en"
   },
@@ -12705,6 +14342,8 @@
     "search_console",
     "images"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://support.google.com/webmasters/answer/6211453?hl=en"
   },
@@ -12737,6 +14376,8 @@
     "search_console",
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://support.google.com/webmasters/answer/6211453?hl=en"
   },
@@ -12772,6 +14413,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://blogs.bing.com/webmaster/january-2022/IndexNow-Announcing-Sharing-of-Submitted-URLs"
   },
@@ -12803,6 +14446,8 @@
    "surfaces": [
     "search_console"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://support.google.com/webmasters/answer/6211453?hl=en"
   },
@@ -12834,6 +14479,8 @@
    "surfaces": [
     "search_console"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://support.google.com/webmasters/answer/6211453?hl=en"
   },
@@ -12866,6 +14513,8 @@
     "search_console",
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://support.google.com/webmasters/answer/6211453?hl=en"
   },
@@ -12898,6 +14547,8 @@
     "search_console",
     "news"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://support.google.com/webmasters/answer/6211453?hl=en"
   },
@@ -12929,6 +14580,8 @@
    "surfaces": [
     "search_console"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://support.google.com/webmasters/answer/6211453?hl=en"
   },
@@ -12961,6 +14614,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://status.search.google.com/incidents/hgwP7ei5H1uKbYSeZrBZ"
   },
@@ -12992,6 +14647,8 @@
    "surfaces": [
     "local_maps"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://twitter.com/googlesearchc/status/1471546117125029889"
   },
@@ -13023,6 +14680,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://status.search.google.com/incidents/FncPfR7zRSZ3diemah4o"
   },
@@ -13055,6 +14714,8 @@
     "search_console",
     "news"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://support.google.com/webmasters/answer/6211453?hl=en"
   },
@@ -13086,6 +14747,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://status.search.google.com/incidents/AFdXceQVsh1GEfKFvHyD"
   },
@@ -13117,6 +14780,8 @@
    "surfaces": [
     "search_console"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://support.google.com/webmasters/answer/6211453?hl=en"
   },
@@ -13148,6 +14813,8 @@
    "surfaces": [
     "search_console"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://support.google.com/webmasters/answer/6211453?hl=en"
   },
@@ -13183,6 +14850,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://blogs.bing.com/webmaster/october-2021/IndexNow-Instantly-Index-your-web-content-in-Search-Engines"
   },
@@ -13214,6 +14883,8 @@
    "surfaces": [
     "search_console"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://support.google.com/webmasters/answer/6211453?hl=en"
   },
@@ -13246,6 +14917,8 @@
     "search_console",
     "news"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://support.google.com/webmasters/answer/6211453?hl=en"
   },
@@ -13279,6 +14952,8 @@
     "web_search",
     "discover"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://support.google.com/webmasters/answer/6211453?hl=en"
   },
@@ -13310,6 +14985,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://www.seroundtable.com/google-search-ranking-algorithm-update-31887.html"
   },
@@ -13345,6 +15022,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://www.microsoft.com/en-us/research/blog/make-every-feature-binary-a-135b-parameter-sparse-neural-network-for-massively-improved-search-relevance/"
   },
@@ -13376,6 +15055,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://developers.google.com/search/blog/2021/07/link-tagging-and-link-spam-update"
   },
@@ -13408,6 +15089,8 @@
     "search_console",
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://support.google.com/webmasters/answer/6211453?hl=en"
   },
@@ -13439,6 +15122,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://twitter.com/searchliaison/status/1410629484911349761"
   },
@@ -13471,6 +15156,8 @@
     "search_console",
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://support.google.com/webmasters/answer/6211453?hl=en"
   },
@@ -13503,6 +15190,8 @@
     "web_search",
     "images"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://status.search.google.com/incidents/hPHsygfNsCazcqZWPzBX"
   },
@@ -13535,6 +15224,8 @@
     "web_search",
     "images"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://status.search.google.com/incidents/ksdhue6JuzLVA7ECzhKs"
   },
@@ -13565,6 +15256,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://brave.com/brave-search-beta/"
   },
@@ -13597,6 +15290,8 @@
     "web_search",
     "news"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://developers.google.com/search/blog/2021/04/more-details-page-experience"
   },
@@ -13628,6 +15323,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://blog.google/products/search/improving-search-better-protect-people-harassment/"
   },
@@ -13659,6 +15356,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://twitter.com/searchliaison/status/1400135428909371398"
   },
@@ -13691,6 +15390,8 @@
    "surfaces": [
     "search_console"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://support.google.com/webmasters/answer/6211453?hl=en"
   },
@@ -13722,6 +15423,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://blog.google/products/search/introducing-mum/"
   },
@@ -13753,6 +15456,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://www.seroundtable.com/google-search-ranking-algorithm-update-31435.html"
   },
@@ -13784,6 +15489,8 @@
    "surfaces": [
     "search_console"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://support.google.com/webmasters/answer/6211453?hl=en"
   },
@@ -13816,6 +15523,8 @@
    "surfaces": [
     "search_console"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://support.google.com/webmasters/answer/6211453?hl=en"
   },
@@ -13848,6 +15557,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://status.search.google.com/incidents/XpAy5zGc6VS78tDGbMaP"
   },
@@ -13880,6 +15591,8 @@
     "search_console",
     "images"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://support.google.com/webmasters/answer/6211453?hl=en"
   },
@@ -13911,6 +15624,8 @@
    "surfaces": [
     "search_console"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://support.google.com/webmasters/answer/6211453?hl=en"
   },
@@ -13942,6 +15657,8 @@
    "surfaces": [
     "search_console"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://support.google.com/webmasters/answer/6211453?hl=en"
   },
@@ -13977,6 +15694,8 @@
     "web_search",
     "images"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://blogs.bing.com/search/2021_03/Microsoft-Bing-delivers-more-visually-immersive-experiences-that-save-you-time"
   },
@@ -14008,6 +15727,8 @@
    "surfaces": [
     "search_console"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://support.google.com/webmasters/answer/6211453?hl=en"
   },
@@ -14039,6 +15760,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://searchengineland.com/google-search-may-be-showing-featured-snippets-less-often-346414"
   },
@@ -14071,6 +15794,8 @@
    "surfaces": [
     "search_console"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://support.google.com/webmasters/answer/6211453?hl=en"
   },
@@ -14103,6 +15828,8 @@
     "search_console",
     "discover"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://support.google.com/webmasters/answer/6211453?hl=en"
   },
@@ -14138,6 +15865,8 @@
    "surfaces": [
     "local_maps"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://www.seroundtable.com/bing-local-drops-yelp-reviews-for-facebook-foursquare-30932.html"
   },
@@ -14169,6 +15898,10 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": [
+    "US"
+   ],
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://blog.google/products/search/search-on/"
   },
@@ -14200,6 +15933,8 @@
    "surfaces": [
     "search_console"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://support.google.com/webmasters/answer/6211453?hl=en"
   },
@@ -14231,6 +15966,8 @@
    "surfaces": [
     "search_console"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://support.google.com/webmasters/answer/6211453?hl=en"
   },
@@ -14262,6 +15999,8 @@
    "surfaces": [
     "search_console"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://support.google.com/webmasters/answer/6211453?hl=en"
   },
@@ -14293,6 +16032,8 @@
    "surfaces": [
     "search_console"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://support.google.com/webmasters/answer/6211453?hl=en"
   },
@@ -14324,6 +16065,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://www.seroundtable.com/google-search-ranking-update-signals-30726.html"
   },
@@ -14355,6 +16098,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://twitter.com/searchliaison/status/1334521448074006530"
   },
@@ -14386,6 +16131,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://twitter.com/dannysullivan/status/1347997378888953856"
   },
@@ -14417,6 +16164,8 @@
    "surfaces": [
     "images"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://twitter.com/searchliaison/status/1359927640409341952"
   },
@@ -14449,6 +16198,8 @@
     "search_console",
     "discover"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://support.google.com/webmasters/answer/6211453?hl=en"
   },
@@ -14480,6 +16231,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://blog.google/products/search/search-on/"
   },
@@ -14511,6 +16264,8 @@
    "surfaces": [
     "search_console"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://support.google.com/webmasters/answer/6211453?hl=en"
   },
@@ -14543,6 +16298,8 @@
     "search_console",
     "discover"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://support.google.com/webmasters/answer/6211453?hl=en"
   },
@@ -14578,6 +16335,8 @@
    "surfaces": [
     "webmaster_tools"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://blogs.bing.com/webmaster/2020/10/Site-explorer-SEO-explore-your-site/"
   },
@@ -14613,6 +16372,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://www.seroundtable.com/microsoft-bing-search-having-indexing-issues-30331.html"
   },
@@ -14645,6 +16406,8 @@
     "search_console",
     "discover"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://support.google.com/webmasters/answer/6211453?hl=en"
   },
@@ -14679,6 +16442,8 @@
    "surfaces": [
     "webmaster_tools"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://www.seroundtable.com/bing-webmaster-tools-drops-geo-targeting-30085.html"
   },
@@ -14711,6 +16476,8 @@
     "web_search",
     "news"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://twitter.com/searchliaison/status/1312185795315331072"
   },
@@ -14742,6 +16509,8 @@
    "surfaces": [
     "search_console"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://support.google.com/webmasters/answer/6211453?hl=en"
   },
@@ -14773,6 +16542,8 @@
    "surfaces": [
     "search_console"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://support.google.com/webmasters/answer/6211453?hl=en"
   },
@@ -14804,6 +16575,8 @@
    "surfaces": [
     "search_console"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://support.google.com/webmasters/answer/6211453?hl=en"
   },
@@ -14836,6 +16609,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://x.com/googlesearchc/status/1293212810474921985"
   },
@@ -14867,6 +16642,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://www.seroundtable.com/august-2020-google-webmaster-report-29895.html"
   },
@@ -14898,6 +16675,8 @@
    "surfaces": [
     "search_console"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://support.google.com/webmasters/answer/6211453?hl=en"
   },
@@ -14933,6 +16712,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://www.bing.com/webmasters/help/webmaster-guidelines-30fba23a"
   },
@@ -14964,6 +16745,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://www.seroundtable.com/big-google-search-ranking-algorithm-update-29662.html"
   },
@@ -14995,6 +16778,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://developers.google.com/search/blog/2020/05/evaluating-page-experience"
   },
@@ -15027,6 +16812,8 @@
     "search_console",
     "discover"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://support.google.com/webmasters/answer/6211453?hl=en"
   },
@@ -15058,6 +16845,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://status.search.google.com/incidents/Zxo8wy939SNBHyU8oLVB"
   },
@@ -15090,6 +16879,8 @@
    "surfaces": [
     "local_maps"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://twitter.com/dannysullivan/status/1266127213058912256"
   },
@@ -15121,6 +16912,8 @@
    "surfaces": [
     "search_console"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://support.google.com/webmasters/answer/6211453?hl=en"
   },
@@ -15152,6 +16945,8 @@
    "surfaces": [
     "search_console"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://support.google.com/webmasters/answer/6211453?hl=en"
   },
@@ -15189,6 +16984,8 @@
     "images",
     "video"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://blogs.bing.com/webmaster/april-2020/Announcing-new-options-for-webmasters-to-control-their-snippets-at-Bing"
   },
@@ -15225,6 +17022,8 @@
     "web_search",
     "local_maps"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://blogs.bing.com/webmaster/2020/3/Bing-adopts-schema-org-mark-up-for-Special-Announcements-about-COVID-19/"
   },
@@ -15256,6 +17055,8 @@
    "surfaces": [
     "search_console"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://support.google.com/webmasters/answer/6211453?hl=en"
   },
@@ -15287,6 +17088,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://www.seroundtable.com/march-10th-google-search-algorithm-update-29139.html"
   },
@@ -15319,6 +17122,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://developers.google.com/search/blog/2020/03/announcing-mobile-first-indexing-for"
   },
@@ -15353,6 +17158,8 @@
    "surfaces": [
     "webmaster_tools"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://blogs.bing.com/webmaster/2020/2/Announcing-the-new-Bing-Webmaster-Tools/"
   },
@@ -15384,6 +17191,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://www.seroundtable.com/big-google-search-ranking-algorithm-update-28970.html"
   },
@@ -15418,6 +17227,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://www.seroundtable.com/bing-search-algorithm-update-in-early-february-29060.html"
   },
@@ -15449,6 +17260,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://twitter.com/searchliaison/status/1220403697173221376"
   },
@@ -15480,6 +17293,8 @@
    "surfaces": [
     "search_console"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://support.google.com/webmasters/answer/6211453?hl=en"
   },
@@ -15511,6 +17326,8 @@
    "surfaces": [
     "search_console"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://support.google.com/webmasters/answer/6211453?hl=en"
   },
@@ -15542,6 +17359,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://status.search.google.com/incidents/83SMkJB19GPof44zYoXQ"
   },
@@ -15577,6 +17396,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://blogs.bing.com/webmaster/2020/1/Bing-partners-with-the-ecosystem-to-drive-fresh-signals/"
   },
@@ -15608,6 +17429,8 @@
    "surfaces": [
     "search_console"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://support.google.com/webmasters/answer/6211453?hl=en"
   },
@@ -15639,6 +17462,8 @@
    "surfaces": [
     "search_console"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://support.google.com/webmasters/answer/6211453?hl=en"
   },
@@ -15670,6 +17495,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://twitter.com/searchliaison/status/1204152378292867074"
   },
@@ -15702,6 +17529,8 @@
     "search_console",
     "discover"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://support.google.com/webmasters/answer/6211453?hl=en"
   },
@@ -15733,6 +17562,8 @@
    "surfaces": [
     "search_console"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://support.google.com/webmasters/answer/6211453?hl=en"
   },
@@ -15764,6 +17595,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://twitter.com/g33konaut/status/1274377661951983624"
   },
@@ -15796,6 +17629,8 @@
     "search_console",
     "images"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://support.google.com/webmasters/answer/6211453?hl=en"
   },
@@ -15827,6 +17662,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://twitter.com/searchliaison/status/1194365014703923200"
   },
@@ -15859,6 +17696,8 @@
    "surfaces": [
     "local_maps"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://twitter.com/searchliaison/status/1201549328801648643"
   },
@@ -15890,6 +17729,10 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": [
+    "US"
+   ],
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://blog.google/products/search/search-language-understanding-bert/"
   },
@@ -15921,6 +17764,8 @@
    "surfaces": [
     "search_console"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://support.google.com/webmasters/answer/6211453?hl=en"
   },
@@ -15956,6 +17801,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://blogs.bing.com/webmaster/october-2019/The-new-evergreen-Bingbot-simplifying-SEO-by-leveraging-Microsoft-Edge"
   },
@@ -15987,6 +17834,8 @@
    "surfaces": [
     "search_console"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://support.google.com/webmasters/answer/6211453?hl=en"
   },
@@ -16018,6 +17867,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://twitter.com/searchliaison/status/1176473923833225221"
   },
@@ -16049,6 +17900,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://developers.google.com/search/blog/2019/09/making-review-rich-results-more-helpful"
   },
@@ -16080,6 +17933,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://developers.google.com/search/blog/2019/09/evolving-nofollow-new-ways-to-identify"
   },
@@ -16111,6 +17966,8 @@
    "surfaces": [
     "search_console"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://support.google.com/webmasters/answer/6211453?hl=en"
   },
@@ -16143,6 +18000,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://developers.google.com/search/blog/2019/08/core-updates"
   },
@@ -16174,6 +18033,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://www.seroundtable.com/google-seo-update-27883.html"
   },
@@ -16206,6 +18067,8 @@
     "search_console",
     "images"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://support.google.com/webmasters/answer/6211453?hl=en"
   },
@@ -16237,6 +18100,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://twitter.com/searchliaison/status/1136739064193998848"
   },
@@ -16268,6 +18133,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://twitter.com/searchliaison/status/1135275028834947073"
   },
@@ -16300,6 +18167,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://developers.google.com/search/blog/2019/05/mobile-first-indexing-by-default-for"
   },
@@ -16332,6 +18201,8 @@
     "web_search",
     "news"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://developers.google.com/search/blog/2019/08/when-indexing-goes-wrong-how-google"
   },
@@ -16363,6 +18234,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://searchengineland.com/google-updates-search-quality-evaluator-guidelines-317189"
   },
@@ -16394,6 +18267,8 @@
    "surfaces": [
     "search_console"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://support.google.com/webmasters/answer/6211453?hl=en"
   },
@@ -16425,6 +18300,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://developers.google.com/search/blog/2019/08/when-indexing-goes-wrong-how-google"
   },
@@ -16456,6 +18333,8 @@
    "surfaces": [
     "search_console"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://support.google.com/webmasters/answer/6211453?hl=en"
   },
@@ -16488,6 +18367,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://searchengineland.com/google-no-longer-supports-relnext-prev-314319"
   },
@@ -16519,6 +18400,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://twitter.com/searchliaison/status/1106445826925064192"
   },
@@ -16550,6 +18433,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://www.seroundtable.com/google-search-ranking-algorithm-update-27110.html"
   },
@@ -16582,6 +18467,8 @@
     "search_console",
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://support.google.com/webmasters/answer/6211453?hl=en"
   },
@@ -16616,6 +18503,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://www.seroundtable.com/bing-algorithm-ranking-update-27135.html"
   },
@@ -16652,6 +18541,8 @@
     "web_search",
     "webmaster_tools"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://blogs.bing.com/webmaster/january-2019/bingbot-Series-Get-your-content-indexed-fast-by-now-submitting-up-to-10,000-URLs-per-day-to-Bing"
   },
@@ -16683,6 +18574,8 @@
    "surfaces": [
     "search_console"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://support.google.com/webmasters/answer/6211453?hl=en"
   },
@@ -16715,6 +18608,8 @@
     "search_console",
     "images"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://support.google.com/webmasters/answer/6211453?hl=en"
   },
@@ -16746,6 +18641,8 @@
    "surfaces": [
     "search_console"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://support.google.com/webmasters/answer/6211453?hl=en"
   },
@@ -16777,6 +18674,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://www.seroundtable.com/google-halloween-search-ranking-update-26613.html"
   },
@@ -16812,6 +18711,8 @@
    "surfaces": [
     "webmaster_tools"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://www.seroundtable.com/bing-not-listening-to-submit-url-tool-26482.html"
   },
@@ -16843,6 +18744,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://twitter.com/dannysullivan/status/1046145741243047936"
   },
@@ -16874,6 +18777,8 @@
    "surfaces": [
     "images"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://blog.google/products/search/making-visual-content-more-useful-search/"
   },
@@ -16906,6 +18811,8 @@
    "surfaces": [
     "discover"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://blog.google/products/search/introducing-google-discover/"
   },
@@ -16941,6 +18848,8 @@
    "surfaces": [
     "webmaster_tools"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://www.seroundtable.com/bing-drops-public-url-submission-tool-26393.html"
   },
@@ -16972,6 +18881,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://twitter.com/searchliaison/status/1024691872025833472"
   },
@@ -17003,6 +18914,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://security.googleblog.com/2017/04/next-steps-toward-more-connection.html"
   },
@@ -17034,6 +18947,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://www.seroundtable.com/google-updated-quality-raters-guidelines-26101.html"
   },
@@ -17065,6 +18980,8 @@
    "surfaces": [
     "search_console"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://support.google.com/webmasters/answer/6211453?hl=en"
   },
@@ -17097,6 +19014,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://developers.google.com/search/blog/2018/01/using-page-speed-in-mobile-search"
   },
@@ -17131,6 +19050,8 @@
    "surfaces": [
     "webmaster_tools"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://blogs.bing.com/webmaster/july-2018/Intermittent-Webmaster-Tools-API-Issues-Resolved"
   },
@@ -17163,6 +19084,8 @@
     "search_console",
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://support.google.com/webmasters/answer/6211453?hl=en"
   },
@@ -17194,6 +19117,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://searchengineland.com/google-confirms-it-shortened-search-results-snippets-after-expanding-them-last-december-298196"
   },
@@ -17225,6 +19150,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://twitter.com/searchliaison/status/987397051997663232"
   },
@@ -17257,6 +19184,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://developers.google.com/search/blog/2018/03/rolling-out-mobile-first-indexing"
   },
@@ -17292,6 +19221,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://www.seroundtable.com/bing-supports-json-ld-for-schema-25359.html"
   },
@@ -17323,6 +19254,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://twitter.com/searchliaison/status/973241540486164480"
   },
@@ -17354,6 +19287,8 @@
    "surfaces": [
     "search_console"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://developers.google.com/search/blog/2018/01/introducing-new-search-console"
   },
@@ -17386,6 +19321,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://searchengineland.com/google-confirms-mid-december-search-ranking-algorithm-update-288682"
   },
@@ -17417,6 +19354,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://searchengineland.com/google-officially-increases-length-snippets-search-results-287596"
   },
@@ -17448,6 +19387,8 @@
    "surfaces": [
     "local_maps"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://searchengineland.com/august-22-2017-hawk-google-local-algorithm-update-282269"
   },
@@ -17479,6 +19420,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://www.seroundtable.com/june-25th-google-search-algorithm-update-24062.html"
   },
@@ -17511,6 +19454,10 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": [
+    "US"
+   ],
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://blog.google/products/search/connecting-more-americans-jobs/"
   },
@@ -17543,6 +19490,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://www.seroundtable.com/google-algorithm-update-may-17-23880.html"
   },
@@ -17575,6 +19524,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://blog.google/products/search/our-latest-quality-improvements-search/"
   },
@@ -17606,6 +19557,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://twitter.com/methode/status/845282306206007296"
   },
@@ -17643,6 +19596,10 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": [
+    "GB"
+   ],
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://www.engadget.com/2017-02-20-uk-code-practice-pirate-sites-google-bing.html"
   },
@@ -17675,6 +19632,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://www.seroundtable.com/google-algorithm-update-targets-pbn-23358.html"
   },
@@ -17707,6 +19666,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://developers.google.com/search/blog/2016/08/helping-users-easily-access-content-on"
   },
@@ -17738,6 +19699,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://www.seroundtable.com/google-search-update-22988.html"
   },
@@ -17770,6 +19733,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://developers.google.com/search/blog/2016/11/mobile-first-indexing"
   },
@@ -17801,6 +19766,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://developers.google.com/search/blog/2016/09/penguin-is-now-part-of-our-core"
   },
@@ -17832,6 +19799,8 @@
    "surfaces": [
     "local_maps"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://searchengineland.com/everything-need-know-googles-possum-algorithm-update-258900"
   },
@@ -17863,6 +19832,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://www.gsqi.com/marketing-blog/june-2016-google-algorithm-update/"
   },
@@ -17894,6 +19865,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://developers.google.com/search/blog/2016/03/continuing-to-make-web-more-mobile"
   },
@@ -17925,6 +19898,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://searchengineland.com/google-has-confirmed-they-are-removing-toolbar-pagerank-244230"
   },
@@ -17956,6 +19931,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://www.gsqi.com/marketing-blog/march-2016-google-algorithm-update/"
   },
@@ -17988,6 +19965,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://searchengineland.com/google-no-ads-right-side-of-desktop-search-results-242997"
   },
@@ -18020,6 +19999,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://twitter.com/methode/status/686843053659799552"
   },
@@ -18051,6 +20032,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://developers.google.com/search/blog/2015/11/updating-our-search-quality-rating"
   },
@@ -18082,6 +20065,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://www.gsqi.com/marketing-blog/november-19-google-algorithm-update/"
   },
@@ -18114,6 +20099,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://developers.google.com/search/blog/2015/09/mobile-friendly-web-pages-using-app"
   },
@@ -18145,6 +20132,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": null,
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://blog.google/products/search/how-ai-powers-great-search-results/"
   },
@@ -18176,6 +20165,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://www.seroundtable.com/google-update-21059.html"
   },
@@ -18209,6 +20200,8 @@
     "web_search",
     "news"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://googleblog.blogspot.com/2015/10/introducing-accelerated-mobile-pages.html"
   },
@@ -18240,6 +20233,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://developers.google.com/search/blog/2015/10/an-update-on-how-we-tackle-hacked-spam"
   },
@@ -18274,6 +20269,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://www.seroundtable.com/bing-search-update-october-21004.html"
   },
@@ -18305,6 +20302,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://developers.google.com/search/blog/2015/09/repeated-violations-of-webmaster"
   },
@@ -18336,6 +20335,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://www.gsqi.com/marketing-blog/google-algorithm-updates-september-2015/"
   },
@@ -18369,6 +20370,8 @@
     "local_maps",
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://searchengineland.com/google-updates-the-local-pack-showing-3-instead-of-7-local-results-227368"
   },
@@ -18400,6 +20403,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://twitter.com/methode/status/624561137003053056"
   },
@@ -18434,6 +20439,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://blogs.bing.com/webmaster/May-2015/Our-approach-to-mobile-friendly-search"
   },
@@ -18466,6 +20473,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": null,
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://searchengineland.com/the-quality-update-google-confirms-changing-how-quality-is-assessed-resulting-in-rankings-shake-up-221118"
   },
@@ -18497,6 +20506,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://developers.google.com/search/blog/2015/02/finding-more-mobile-friendly-search"
   },
@@ -18524,6 +20535,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://techcrunch.com/2015/04/16/microsoft-and-yahoo-renew-search-allian/"
   },
@@ -18555,6 +20568,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://developers.google.com/search/blog/2015/03/an-update-on-doorway-pages"
   },
@@ -18586,6 +20601,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://www.seroundtable.com/google-update-was-19826.html"
   },
@@ -18620,6 +20637,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://www.seroundtable.com/bing-search-update-19657.html"
   },
@@ -18652,6 +20671,12 @@
     "local_maps",
     "web_search"
    ],
+   "countries": [
+    "AU",
+    "CA",
+    "GB"
+   ],
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://searchengineland.com/google-pigeon-update-194292"
   },
@@ -18684,6 +20709,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://developers.google.com/search/blog/2014/11/helping-users-find-mobile-friendly-pages"
   },
@@ -18715,6 +20742,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://publicpolicy.googleblog.com/2014/10/continued-progress-on-fighting-piracy.html"
   },
@@ -18747,6 +20776,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://plus.google.com/+PierreFar/posts/NURBpsNpef4"
   },
@@ -18778,6 +20809,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://plus.google.com/+PierreFar/posts/7CWs3a3yoeY"
   },
@@ -18812,6 +20845,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://www.seroundtable.com/bing-update-19220.html"
   },
@@ -18843,6 +20878,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://www.seroundtable.com/google-authorship-dead-19077.html"
   },
@@ -18874,6 +20911,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://developers.google.com/search/blog/2014/08/https-as-ranking-signal"
   },
@@ -18906,6 +20945,10 @@
     "web_search",
     "local_maps"
    ],
+   "countries": [
+    "US"
+   ],
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://searchengineland.com/google-makes-significant-changes-local-search-ranking-algorithm-197778"
   },
@@ -18937,6 +20980,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://www.seroundtable.com/google-author-images-gone-18763.html"
   },
@@ -18968,6 +21013,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": null,
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://twitter.com/mattcutts/status/477188865808023552"
   },
@@ -18999,6 +21046,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": null,
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://twitter.com/mattcutts/status/468891756982185985"
   },
@@ -19030,6 +21079,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": null,
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://twitter.com/mattcutts/status/468908055229648896"
   },
@@ -19064,6 +21115,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://www.seroundtable.com/bing-search-update-18525.html"
   },
@@ -19095,6 +21148,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://www.seroundtable.com/google-bug-slashfilm-18169.html"
   },
@@ -19126,6 +21181,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://twitter.com/mattcutts/statuses/432940645200588800"
   },
@@ -19158,6 +21215,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://searchengineland.com/google-has-officially-penalized-rap-genius-for-link-schemes-180777"
   },
@@ -19193,6 +21252,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://www.seroundtable.com/bing-update-17757.html"
   },
@@ -19225,6 +21286,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": null,
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://twitter.com/mattcutts/status/386231794883780609"
   },
@@ -19256,6 +21319,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": null,
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://developers.google.com/search/docs/appearance/ranking-systems-guide"
   },
@@ -19287,6 +21352,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://searchengineland.com/google-confirms-panda-update-is-rolling-out-this-one-is-more-finely-targeted-167219"
   },
@@ -19318,6 +21385,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://twitter.com/mattcutts/status/344574964365672448"
   },
@@ -19350,6 +21419,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://www.mattcutts.com/blog/penguin-2-0-rolled-out-today/"
   },
@@ -19384,6 +21455,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://www.seroundtable.com/bing-update-16835.html"
   },
@@ -19415,6 +21488,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://www.seroundtable.com/google-update-now-16762.html"
   },
@@ -19446,6 +21521,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://www.seroundtable.com/google-panda-25-16506.html"
   },
@@ -19477,6 +21554,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://twitter.com/google/status/293780801001230336"
   },
@@ -19508,6 +21587,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": null,
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://searchengineland.com/official-google-panda-update-23-impacting-1-3-of-queries-143271"
   },
@@ -19539,6 +21620,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": null,
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://www.seroundtable.com/google-update-16088.html"
   },
@@ -19571,6 +21654,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": null,
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://search.googleblog.com/2012/12/get-smarter-answers-from-knowledge_4.html"
   },
@@ -19602,6 +21687,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": null,
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://www.seroundtable.com/google-panda-22-confirmed-16017.html"
   },
@@ -19633,6 +21720,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": null,
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://twitter.com/google/status/265896345259360256"
   },
@@ -19665,6 +21754,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://developers.google.com/search/blog/2012/10/a-new-tool-to-disavow-links"
   },
@@ -19696,6 +21787,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": null,
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://twitter.com/mattcutts/status/255737483566927872"
   },
@@ -19728,6 +21821,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": null,
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://twitter.com/mattcutts/status/254335294063656960"
   },
@@ -19761,6 +21856,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": null,
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://search.googleblog.com/2012/10/search-quality-highlights-65-changes.html"
   },
@@ -19793,6 +21890,10 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": [
+    "US"
+   ],
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://developers.google.com/search/docs/appearance/ranking-systems-guide"
   },
@@ -19824,6 +21925,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": null,
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://www.seroundtable.com/google-panda-20-15789.html"
   },
@@ -19855,6 +21958,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": null,
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://twitter.com/google/status/248060554227367936"
   },
@@ -19887,6 +21992,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": null,
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://seroundtable.com/google-panda-four-15705.html"
   },
@@ -19918,6 +22025,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": null,
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://twitter.com/google/status/238316733197328384"
   },
@@ -19949,6 +22058,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": null,
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://searchengineland.com/7-new-10-google-showing-fewer-results-131006"
   },
@@ -19981,6 +22092,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": null,
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://search.googleblog.com/2012/08/search-quality-highlights-86-changes.html"
   },
@@ -20012,6 +22125,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": null,
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://search.googleblog.com/2012/08/an-update-to-our-search-algorithms.html"
   },
@@ -20043,6 +22158,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": null,
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://twitter.com/google/status/227901862706298880"
   },
@@ -20075,6 +22192,8 @@
    "surfaces": [
     "webmaster_tools"
    ],
+   "countries": null,
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://developers.google.com/search/blog/2012/07/behold-google-index-secrets-revealed"
   },
@@ -20109,6 +22228,8 @@
     "web_search",
     "webmaster_tools"
    ],
+   "countries": null,
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://developers.google.com/search/blog/2012/07/new-notifications-about-inbound-links"
   },
@@ -20140,6 +22261,11 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": [
+    "JP",
+    "KR"
+   ],
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://www.seroundtable.com/google-panda-japan-korea-15446.html"
   },
@@ -20175,6 +22301,8 @@
    "surfaces": [
     "webmaster_tools"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://www.bing.com/community/site_blogs/b/webmaster/archive/2012/06/27/disavow-links-you-don-t-trust.aspx"
   },
@@ -20206,6 +22334,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": null,
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://twitter.com/google/status/217366321879453696"
   },
@@ -20237,6 +22367,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": null,
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://twitter.com/google/status/212205487037493249"
   },
@@ -20269,6 +22401,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": null,
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://www.seroundtable.com/google-penguin-11-15206.html"
   },
@@ -20301,6 +22435,10 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": [
+    "US"
+   ],
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://blog.google/products/search/introducing-knowledge-graph-things-not/"
   },
@@ -20336,6 +22474,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://www.seroundtable.com/bing-update-may-15150.html"
   },
@@ -20367,6 +22507,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": null,
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://www.seroundtable.com/google-panda-36-15107.html"
   },
@@ -20399,6 +22541,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://developers.google.com/search/blog/2012/04/another-step-to-reward-high-quality"
   },
@@ -20430,6 +22574,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": null,
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://twitter.com/mattcutts/status/195343517042753537"
   },
@@ -20462,6 +22608,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": null,
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://www.seroundtable.com/google-parked-domain-classifier-bug-15036.html"
   },
@@ -20495,6 +22643,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": null,
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://search.googleblog.com/2012/04/search-quality-highlights-50-changes.html"
   },
@@ -20529,6 +22679,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://www.seroundtable.com/bing-search-update-14925.html"
   },
@@ -20560,6 +22712,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": null,
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://twitter.com/google/status/183312403100995584"
   },
@@ -20591,6 +22745,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": null,
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://searchengineland.com/too-much-seo-googles-working-on-an-over-optimization-penalty-for-that-115627"
   },
@@ -20622,6 +22778,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": null,
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://search.googleblog.com/2012/02/search-quality-highlights-40-changes.html"
   },
@@ -20654,6 +22812,8 @@
     "web_search",
     "local_maps"
    ],
+   "countries": null,
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://search.googleblog.com/2012/02/search-quality-highlights-40-changes.html"
   },
@@ -20686,6 +22846,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://developers.google.com/search/blog/2012/01/page-layout-algorithm-improvement"
   },
@@ -20717,6 +22879,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": null,
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://www.seroundtable.com/google-panda-32-update-14632.html"
   },
@@ -20749,6 +22913,10 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": [
+    "US"
+   ],
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://googleblog.blogspot.com/2012/01/search-plus-your-world.html"
   },
@@ -20783,6 +22951,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://www.seroundtable.com/bing-update-14354.html"
   },
@@ -20814,6 +22984,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": null,
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://www.seroundtable.com/google-panda-31-14348.html"
   },
@@ -20848,6 +23020,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": null,
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://search.googleblog.com/2011/11/ten-recent-algorithm-changes.html"
   },
@@ -20879,6 +23053,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": null,
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://search.googleblog.com/2011/11/giving-you-fresher-more-recent-search.html"
   },
@@ -20910,6 +23086,10 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": [
+    "US"
+   ],
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://googleblog.blogspot.com/2011/10/making-search-more-secure.html"
   },
@@ -20941,6 +23121,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": null,
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://twitter.com/mattcutts/status/124905069748559872"
   },
@@ -20972,6 +23154,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": null,
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://searchengineland.com/confirmed-google-panda-2-5-update-arrived-this-week-95222"
   },
@@ -21003,6 +23187,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": null,
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://developers.google.com/search/blog/2011/09/pagination-with-relnext-and-relprev"
   },
@@ -21034,6 +23220,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": null,
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://search.googleblog.com/2011/08/evolution-of-sitelinks-expanded-and.html"
   },
@@ -21065,6 +23253,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://developers.google.com/search/blog/2011/08/high-quality-sites-algorithm-launched"
   },
@@ -21096,6 +23286,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": null,
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://www.seroundtable.com/panda-23-13766.html"
   },
@@ -21128,6 +23320,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": null,
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://searchengineland.com/official-google-panda-update-2-2-is-live-82611"
   },
@@ -21159,6 +23353,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": null,
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://developers.google.com/search/blog/2011/06/authorship-markup-and-web-search"
   },
@@ -21190,6 +23386,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": null,
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://developers.google.com/search/blog/2011/06/introducing-schemaorg-search-engines"
   },
@@ -21221,6 +23419,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": null,
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://searchengineland.com/its-panda-update-2-not-3-google-says-76508"
   },
@@ -21252,6 +23452,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://developers.google.com/search/blog/2011/05/more-guidance-on-building-high-quality"
   },
@@ -21283,6 +23485,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://developers.google.com/search/blog/2011/04/high-quality-sites-algorithm-goes"
   },
@@ -21317,6 +23521,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://www.seroundtable.com/bing-update-april2011-13214.html"
   },
@@ -21349,6 +23555,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": null,
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://googleblog.blogspot.com/2011/03/1s-right-recommendations-right-when-you.html"
   },
@@ -21380,6 +23588,10 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": [
+    "US"
+   ],
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://googleblog.blogspot.com/2011/02/finding-more-high-quality-sites-in.html"
   },
@@ -21412,6 +23624,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": null,
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://googleblog.blogspot.com/2011/01/google-search-and-search-engine-spam.html"
   },
@@ -21446,6 +23660,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://www.seroundtable.com/bing-holiday-update-2010-12687.html"
   },
@@ -21477,6 +23693,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": null,
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://googleblog.blogspot.com/2010/12/being-bad-to-your-customers-is-bad-for.html"
   },
@@ -21511,6 +23729,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://www.seroundtable.com/archives/023297.html"
   },
@@ -21542,6 +23762,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": null,
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://googleblog.blogspot.com/2010/11/beyond-instant-results-instant-previews.html"
   },
@@ -21575,6 +23797,8 @@
     "web_search",
     "local_maps"
    ],
+   "countries": null,
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://googleblog.blogspot.com/2010/10/place-search-faster-easier-way-to-find.html"
   },
@@ -21610,6 +23834,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://blogs.bing.com/webmaster/June-2010/Bing-crawler-bingbot-on-the-horizon"
   },
@@ -21642,6 +23868,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": null,
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://googleblog.blogspot.com/2010/09/search-now-faster-than-speed-of-type.html"
   },
@@ -21676,6 +23904,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://www.seroundtable.com/archives/022840.html"
   },
@@ -21708,6 +23938,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": null,
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://searchengineland.com/google-now-showing-3-or-more-results-from-same-domain-49066"
   },
@@ -21740,6 +23972,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": null,
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://developers.google.com/search/blog/2010/06/our-new-search-index-caffeine"
   },
@@ -21771,6 +24005,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": null,
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://developers.google.com/search/blog/2010/06/caffeine-oder-mayday-anderungen-bei-den?hl=de"
   },
@@ -21802,6 +24038,10 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": [
+    "US"
+   ],
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://developers.google.com/search/blog/2010/04/using-site-speed-in-web-search-ranking"
   },
@@ -21834,6 +24074,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": null,
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://googleblog.blogspot.com/2009/12/relevance-meets-real-time-web.html"
   },
@@ -21868,6 +24110,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://www.seroundtable.com/archives/021201.html"
   },
@@ -21902,6 +24146,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://www.seroundtable.com/archives/020984.html"
   },
@@ -21933,6 +24179,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": null,
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://developers.google.com/search/blog/2009/09/google-does-not-use-keywords-meta-tag"
   },
@@ -21967,6 +24215,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://www.seroundtable.com/archives/020549.html"
   },
@@ -22002,6 +24252,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://news.microsoft.com/2009/07/29/microsoft-yahoo-change-search-landscape/"
   },
@@ -22036,6 +24288,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://www.seroundtable.com/archives/020456.html"
   },
@@ -22067,6 +24321,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": null,
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://www.mattcutts.com/blog/pagerank-sculpting/"
   },
@@ -22102,6 +24358,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://news.microsoft.com/2009/05/28/microsofts-new-search-at-bing-com-helps-people-make-better-decisions/"
   },
@@ -22133,6 +24391,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": null,
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://developers.google.com/search/blog/2009/05/introducing-rich-snippets"
   },
@@ -22164,6 +24424,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": null,
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://developers.google.com/search/blog/2009/02/specify-your-canonical"
   },
@@ -22195,6 +24457,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": null,
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://www.youtube.com/watch?v=LMfWPWUh5uU"
   },
@@ -22228,6 +24492,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": null,
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://googleblog.blogspot.com/2008/08/at-loss-for-words.html"
   },
@@ -22259,6 +24525,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": null,
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://seroundtable.com/archives/016754.html"
   },
@@ -22291,6 +24559,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": null,
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://searchengineland.com/official-selling-paid-links-can-hurt-your-pagerank-or-rankings-on-google-12360"
   },
@@ -22322,6 +24592,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": null,
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://www.seroundtable.com/archives/013882.html"
   },
@@ -22358,6 +24630,8 @@
     "video",
     "local_maps"
    ],
+   "countries": null,
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://googleblog.blogspot.com/2007/05/universal-search-best-answer-is-still.html"
   },
@@ -22389,6 +24663,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": null,
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://www.mattcutts.com/blog/explaining-algorithm-updates-and-data-refreshes/"
   },
@@ -22421,6 +24697,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": null,
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://www.mattcutts.com/blog/bigdaddy/"
   },
@@ -22452,6 +24730,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": null,
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://www.mattcutts.com/blog/update-jagger-contacting-google/"
   },
@@ -22483,6 +24763,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": null,
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://www.mattcutts.com/blog/whats-an-update/"
   },
@@ -22515,6 +24797,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": null,
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://googleblog.blogspot.com/2005/06/search-gets-personal.html"
   },
@@ -22548,6 +24832,8 @@
     "web_search",
     "webmaster_tools"
    ],
+   "countries": null,
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://googleblog.blogspot.com/2005/06/webmaster-friendly.html"
   },
@@ -22580,6 +24866,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": null,
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://www.seroundtable.com/archives/002027.html"
   },
@@ -22612,6 +24900,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": null,
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://searchenginewatch.com/2005/02/11/googles-feb-2005-update/"
   },
@@ -22643,6 +24933,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": null,
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://googleblog.blogspot.com/2005/01/preventing-comment-spam.html"
   },
@@ -22677,6 +24969,10 @@
     "local_maps",
     "web_search"
    ],
+   "countries": [
+    "US"
+   ],
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://money.cnn.com/2004/03/24/technology/techinvestor/hellweg/index.htm"
   },
@@ -22710,6 +25006,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": null,
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://www.sitepoint.com/brandy-google-update/"
   },
@@ -22742,6 +25040,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": null,
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://www.searchenginejournal.com/the-latest-on-update-austin-googles-january-update/237/"
   },
@@ -22773,6 +25073,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": null,
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://seroundtable.com/archives/000008.html"
   },
@@ -22806,6 +25108,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": null,
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://www.seroundtable.com/archives/000003.html"
   },
@@ -22838,6 +25142,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": null,
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://developers.google.com/search/blog/2007/12/ultimate-fate-of-supplemental-results"
   },
@@ -22870,6 +25176,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": null,
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://www.mattcutts.com/blog/explaining-algorithm-updates-and-data-refreshes/"
   },
@@ -22902,6 +25210,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": null,
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://www.seroundtable.com/archives/000053.html"
   },
@@ -22934,6 +25244,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": null,
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://www.seroundtable.com/archives/000053.html"
   },
@@ -22965,6 +25277,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": null,
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://www.seroundtable.com/archives/000053.html"
   },
@@ -22996,6 +25310,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": null,
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://www.seroundtable.com/archives/000053.html"
   }

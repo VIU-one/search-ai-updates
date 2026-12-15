@@ -6,10 +6,46 @@
  "license": "CC-BY-4.0",
  "license_url": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "Source: searchVIU AI Updates – https://www.searchviu.com/en/ai-updates/ (CC BY 4.0)",
- "data_updated": "2026-12-14",
- "taxonomy_version": 2,
- "count": 202,
+ "data_updated": "2026-12-15",
+ "taxonomy_version": 3,
+ "count": 211,
  "entries": [
+  {
+   "id": "2026-12-14-gemini-agent",
+   "kind": "official_update",
+   "engines": [
+    "gemini"
+   ],
+   "engines_indirect": [],
+   "confirmation": "official",
+   "name": "Gemini agent launches in the US, Canada, Australia and South Korea",
+   "types": [
+    "product_launch"
+   ],
+   "start": "2026-12-14",
+   "end": null,
+   "start_time": null,
+   "end_time": null,
+   "impact": null,
+   "impact_basis": "editorial",
+   "verticals": [
+    "ecommerce",
+    "local_business"
+   ],
+   "surfaces": [
+    "ai_answers",
+    "ai_browser"
+   ],
+   "countries": [
+    "AU",
+    "CA",
+    "KR",
+    "US"
+   ],
+   "countries_excluded": [],
+   "review": "verified",
+   "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/"
+  },
   {
    "id": "2026-12-08-cloudflare-page-insights-default",
    "kind": "announcement",
@@ -36,6 +72,8 @@
     "ai_answers",
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://blog.cloudflare.com/ai-discovery/"
   },
@@ -65,6 +103,36 @@
     "ai_answers",
     "ai_browser"
    ],
+   "countries": [
+    "AT",
+    "BE",
+    "BG",
+    "CY",
+    "CZ",
+    "DE",
+    "DK",
+    "EE",
+    "ES",
+    "FI",
+    "FR",
+    "GR",
+    "HR",
+    "HU",
+    "IE",
+    "IT",
+    "LT",
+    "LU",
+    "LV",
+    "MT",
+    "NL",
+    "PL",
+    "PT",
+    "RO",
+    "SE",
+    "SI",
+    "SK"
+   ],
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu/"
   },
@@ -96,6 +164,8 @@
     "web_search",
     "ai_answers"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://brave.com/blog/search-subdomains/"
   },
@@ -128,6 +198,8 @@
    "surfaces": [
     "ai_mode"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://www.seroundtable.com/google-ai-mode-navigational-site-feature-42688.html"
   },
@@ -161,8 +233,105 @@
     "ai_mode",
     "ai_overviews"
    ],
+   "countries": [
+    "AT",
+    "BE",
+    "BG",
+    "CY",
+    "CZ",
+    "DE",
+    "DK",
+    "EE",
+    "ES",
+    "FI",
+    "FR",
+    "GR",
+    "HR",
+    "HU",
+    "IE",
+    "IS",
+    "IT",
+    "LI",
+    "LT",
+    "LU",
+    "LV",
+    "MT",
+    "NL",
+    "NO",
+    "PL",
+    "PT",
+    "RO",
+    "SE",
+    "SI",
+    "SK"
+   ],
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://developers.google.com/search/updates"
+  },
+  {
+   "id": "2026-12-02-chatgpt-dots-eea-uk-ch",
+   "kind": "official_update",
+   "engines": [
+    "chatgpt"
+   ],
+   "engines_indirect": [],
+   "confirmation": "official",
+   "name": "ChatGPT dots available in the EEA, UK and Switzerland",
+   "types": [
+    "market_launch",
+    "product_launch"
+   ],
+   "start": "2026-12-02",
+   "end": null,
+   "start_time": null,
+   "end_time": null,
+   "impact": null,
+   "impact_basis": "editorial",
+   "verticals": [
+    "all"
+   ],
+   "surfaces": [
+    "ai_answers",
+    "ai_browser"
+   ],
+   "countries": [
+    "AT",
+    "BE",
+    "BG",
+    "CH",
+    "CY",
+    "CZ",
+    "DE",
+    "DK",
+    "EE",
+    "ES",
+    "FI",
+    "FR",
+    "GB",
+    "GR",
+    "HR",
+    "HU",
+    "IE",
+    "IS",
+    "IT",
+    "LI",
+    "LT",
+    "LU",
+    "LV",
+    "MT",
+    "NL",
+    "NO",
+    "PL",
+    "PT",
+    "RO",
+    "SE",
+    "SI",
+    "SK"
+   ],
+   "countries_excluded": [],
+   "review": "verified",
+   "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
   },
   {
    "id": "2026-12-01-search-console-ai-clicks",
@@ -196,6 +365,8 @@
     "ai_mode",
     "discover"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://developers.google.com/search/blog/2026/12/search-generative-ai-insights"
   },
@@ -230,6 +401,10 @@
     "ai_mode",
     "discover"
    ],
+   "countries": [
+    "GB"
+   ],
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://developers.google.com/search/updates"
   },
@@ -267,8 +442,72 @@
     "ai_overviews",
     "ai_mode"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://blog.google/products-and-platforms/products/search/discovery-updates-insights/"
+  },
+  {
+   "id": "2026-12-01-chatgpt-movies-showtimes",
+   "kind": "official_update",
+   "engines": [
+    "chatgpt"
+   ],
+   "engines_indirect": [],
+   "confirmation": "official",
+   "name": "ChatGPT shows movies and showtimes with Fandango ticket links (US)",
+   "types": [
+    "product_launch"
+   ],
+   "start": "2026-12-01",
+   "end": null,
+   "start_time": null,
+   "end_time": null,
+   "impact": null,
+   "impact_basis": "editorial",
+   "verticals": [
+    "entertainment"
+   ],
+   "surfaces": [
+    "ai_answers"
+   ],
+   "countries": [
+    "US"
+   ],
+   "countries_excluded": [],
+   "review": "verified",
+   "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
+  },
+  {
+   "id": "2026-11-30-chatgpt-live-events",
+   "kind": "official_update",
+   "engines": [
+    "chatgpt"
+   ],
+   "engines_indirect": [],
+   "confirmation": "official",
+   "name": "ChatGPT finds live events with ticket links (US)",
+   "types": [
+    "product_launch"
+   ],
+   "start": "2026-11-30",
+   "end": null,
+   "start_time": null,
+   "end_time": null,
+   "impact": null,
+   "impact_basis": "editorial",
+   "verticals": [
+    "entertainment"
+   ],
+   "surfaces": [
+    "ai_answers"
+   ],
+   "countries": [
+    "US"
+   ],
+   "countries_excluded": [],
+   "review": "verified",
+   "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
   },
   {
    "id": "2026-11-24-search-ranking-hub",
@@ -301,6 +540,8 @@
     "ai_overviews",
     "ai_mode"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://developers.google.com/search/updates"
   },
@@ -330,6 +571,8 @@
     "ai_answers",
     "shopping"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://www.seroundtable.com/chatgpt-product-results-may-be-influenced-by-openai-partnerships-42588.html"
   },
@@ -358,6 +601,8 @@
     "ai_answers",
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
   },
@@ -390,6 +635,8 @@
     "ai_mode",
     "ai_overviews"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://blog.google/products-and-platforms/products/search/google-search-personal-intelligence-apps/"
   },
@@ -425,6 +672,10 @@
     "web_search",
     "ai_answers"
    ],
+   "countries": "global",
+   "countries_excluded": [
+    "CN"
+   ],
    "review": "verified",
    "url": "https://about.ads.microsoft.com/en/blog/post/november-2026/put-ai-to-work-engaging-customers-in-more-places-whats-new-in-microsoft-advertising-this-november"
   },
@@ -456,8 +707,48 @@
    "surfaces": [
     "ai_browser"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://www.seroundtable.com/google-agent-bot-42559.html"
+  },
+  {
+   "id": "2026-11-17-gemini-tasks-expansion",
+   "kind": "official_update",
+   "engines": [
+    "gemini"
+   ],
+   "engines_indirect": [],
+   "confirmation": "official",
+   "name": "Tasks in Gemini free in six countries, with purchases and business calls",
+   "types": [
+    "product_launch"
+   ],
+   "start": "2026-11-17",
+   "end": null,
+   "start_time": null,
+   "end_time": null,
+   "impact": null,
+   "impact_basis": "editorial",
+   "verticals": [
+    "ecommerce",
+    "local_business"
+   ],
+   "surfaces": [
+    "ai_answers",
+    "ai_browser"
+   ],
+   "countries": [
+    "AU",
+    "CA",
+    "IN",
+    "JP",
+    "KR",
+    "US"
+   ],
+   "countries_excluded": [],
+   "review": "verified",
+   "url": "https://blog.google/innovation-and-ai/products/gemini-app/tasks-in-gemini-free-new-features/"
   },
   {
    "id": "2026-11-15-chatgpt-web-results-test",
@@ -485,6 +776,8 @@
     "ai_answers",
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://www.seo-suedwest.de/11034-chatgpt-testet-blue-links-ueber-den-antworten.html"
   },
@@ -520,6 +813,8 @@
     "ai_overviews",
     "ai_answers"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://blog.google/products-and-platforms/products/search/gemini-4-hydrogen-search-upgrade/"
   },
@@ -550,6 +845,39 @@
     "web_search",
     "ai_answers"
    ],
+   "countries": [
+    "AT",
+    "BE",
+    "BG",
+    "CH",
+    "CY",
+    "CZ",
+    "DE",
+    "DK",
+    "EE",
+    "ES",
+    "FI",
+    "FR",
+    "GB",
+    "GR",
+    "HR",
+    "HU",
+    "IE",
+    "IT",
+    "LT",
+    "LU",
+    "LV",
+    "MT",
+    "NL",
+    "PL",
+    "PT",
+    "RO",
+    "SE",
+    "SI",
+    "SK",
+    "US"
+   ],
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://www.yahooinc.com/press/after-delivering-more-than-3-billion-answers-yahoo-scout-exits-beta-to-underpin-all-of-yahoo-search"
   },
@@ -579,6 +907,8 @@
     "ai_answers",
     "webmaster_tools"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://openai.com/index/introducing-businesses-chatgpt"
   },
@@ -613,6 +943,8 @@
     "ai_overviews",
     "ai_mode"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://support.google.com/webmasters/answer/6211453?hl=en"
   },
@@ -640,6 +972,8 @@
    "surfaces": [
     "ai_answers"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://www.anthropic.com/claude-fable-and-mythos-5-2"
   },
@@ -671,6 +1005,10 @@
    "surfaces": [
     "ai_overviews"
    ],
+   "countries": [
+    "DE"
+   ],
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://www.sistrix.de/news/ai-overviews-jetzt-bei-ueber-50-der-keywords/"
   },
@@ -707,6 +1045,8 @@
     "ai_answers",
     "webmaster_tools"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://blogs.bing.com/search/2026/10/your-content-your-choice-clearer-preferences-for-training-and-grounding/"
   },
@@ -736,6 +1076,8 @@
    "surfaces": [
     "ai_answers"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://developers.google.com/search/blog/2026/10/ai-training-control"
   },
@@ -768,6 +1110,20 @@
    "surfaces": [
     "ai_mode"
    ],
+   "countries": [
+    "AU",
+    "CA",
+    "IN",
+    "KE",
+    "MY",
+    "NG",
+    "NZ",
+    "PH",
+    "PK",
+    "SG",
+    "US"
+   ],
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://blog.google/products/ads-commerce/ads-in-ai-mode-global/"
   },
@@ -797,6 +1153,8 @@
     "ai_answers",
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://api-docs.deepseek.com/updates"
   },
@@ -829,6 +1187,10 @@
     "shopping",
     "ai_answers"
    ],
+   "countries": [
+    "US"
+   ],
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://blog.google/products-and-platforms/products/shopping/universal-cart-launch/"
   },
@@ -862,6 +1224,8 @@
     "ai_mode",
     "ai_overviews"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://blog.google/products-and-platforms/products/search/updates-ai-mode-overviews-explore-web/"
   },
@@ -895,6 +1259,8 @@
     "ai_answers",
     "ai_mode"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-argon/"
   },
@@ -922,6 +1288,8 @@
    "surfaces": [
     "ai_answers"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://support.google.com/gemini/answer/17004136"
   },
@@ -949,6 +1317,8 @@
    "surfaces": [
     "ai_answers"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://www.sistrix.com/blog/chatgpt-october-gpt-6-utm-sources/"
   },
@@ -976,6 +1346,8 @@
    "surfaces": [
     "ai_answers"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://www.anthropic.com/claude-haiku-5-5"
   },
@@ -1005,8 +1377,73 @@
     "ai_answers",
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
+  },
+  {
+   "id": "2026-09-29-chatgpt-dots-launch",
+   "kind": "official_update",
+   "engines": [
+    "chatgpt"
+   ],
+   "engines_indirect": [],
+   "confirmation": "official",
+   "name": "OpenAI launches dots, always-on agents in ChatGPT",
+   "types": [
+    "product_launch"
+   ],
+   "start": "2026-09-29",
+   "end": null,
+   "start_time": null,
+   "end_time": null,
+   "impact": null,
+   "impact_basis": "editorial",
+   "verticals": [
+    "all"
+   ],
+   "surfaces": [
+    "ai_answers",
+    "ai_browser"
+   ],
+   "countries": "global",
+   "countries_excluded": [
+    "AT",
+    "BE",
+    "BG",
+    "CH",
+    "CY",
+    "CZ",
+    "DE",
+    "DK",
+    "EE",
+    "ES",
+    "FI",
+    "FR",
+    "GB",
+    "GR",
+    "HR",
+    "HU",
+    "IE",
+    "IS",
+    "IT",
+    "LI",
+    "LT",
+    "LU",
+    "LV",
+    "MT",
+    "NL",
+    "NO",
+    "PL",
+    "PT",
+    "RO",
+    "SE",
+    "SI",
+    "SK"
+   ],
+   "review": "verified",
+   "url": "https://openai.com/index/introducing-dots"
   },
   {
    "id": "2026-09-28-claude-sonnet-5-5",
@@ -1032,6 +1469,8 @@
    "surfaces": [
     "ai_answers"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://www.anthropic.com/claude-sonnet-5-5"
   },
@@ -1059,8 +1498,46 @@
    "surfaces": [
     "ai_answers"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://www.anthropic.com/news/claude-opus-5-5"
+  },
+  {
+   "id": "2026-09-08-meta-muse-launch",
+   "kind": "official_update",
+   "engines": [
+    "meta_ai"
+   ],
+   "engines_indirect": [],
+   "confirmation": "official",
+   "name": "Meta launches its AI agent Muse (US, later Singapore, Australia and UK)",
+   "types": [
+    "product_launch"
+   ],
+   "start": "2026-09-08",
+   "end": null,
+   "start_time": null,
+   "end_time": null,
+   "impact": null,
+   "impact_basis": "editorial",
+   "verticals": [
+    "ecommerce",
+    "travel"
+   ],
+   "surfaces": [
+    "ai_answers",
+    "ai_browser"
+   ],
+   "countries": [
+    "AU",
+    "GB",
+    "SG",
+    "US"
+   ],
+   "countries_excluded": [],
+   "review": "verified",
+   "url": "https://about.fb.com/news/2026/09/introducing-muse-personal-ai-agent/"
   },
   {
    "id": "2026-09-03-ai-mode-missing-citations",
@@ -1091,6 +1568,8 @@
    "surfaces": [
     "ai_mode"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://www.seroundtable.com/google-ai-mode-gemini-38-no-links-42011.html"
   },
@@ -1118,6 +1597,8 @@
    "surfaces": [
     "ai_answers"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://support.claude.com/en/articles/12138966-release-notes"
   },
@@ -1146,6 +1627,18 @@
    "surfaces": [
     "ai_answers"
    ],
+   "countries": [
+    "AT",
+    "DE",
+    "DK",
+    "ES",
+    "FR",
+    "IT",
+    "NL",
+    "NO",
+    "SE"
+   ],
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://openai.com/index/chatgpt-ads-expands-across-europe/"
   },
@@ -1173,6 +1666,8 @@
    "surfaces": [
     "ai_answers"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://support.microsoft.com/en-us/microsoft-365-copilot/learning/changes-microsoft-copilot-app"
   },
@@ -1205,6 +1700,8 @@
    "surfaces": [
     "ai_mode"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://searchenginejournal.com/google-brings-gemini-3-7-flash-to-ai-mode-in-search/585923"
   },
@@ -1239,6 +1736,8 @@
     "ai_overviews",
     "ai_mode"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://support.google.com/webmasters/answer/6211453?hl=en"
   },
@@ -1266,6 +1765,8 @@
    "surfaces": [
     "ai_answers"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://www.seroundtable.com/openai-chatgpt-sources-less-visible-41864.html"
   },
@@ -1294,6 +1795,8 @@
     "ai_answers",
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://openai.com/index/improving-gpt-5-6-sol-in-chatgpt/"
   },
@@ -1321,8 +1824,47 @@
    "surfaces": [
     "ai_answers"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://www.anthropic.com/news/claude-opus-5"
+  },
+  {
+   "id": "2026-07-22-ai-overviews-ai-mode-france",
+   "kind": "official_update",
+   "engines": [
+    "google"
+   ],
+   "engines_indirect": [
+    "ecosia",
+    "gemini",
+    "startpage"
+   ],
+   "confirmation": "official",
+   "name": "AI Overviews and AI Mode launch in France",
+   "types": [
+    "market_launch",
+    "ai_search"
+   ],
+   "start": "2026-07-22",
+   "end": null,
+   "start_time": null,
+   "end_time": null,
+   "impact": 3,
+   "impact_basis": "editorial",
+   "verticals": [
+    "all"
+   ],
+   "surfaces": [
+    "ai_overviews",
+    "ai_mode"
+   ],
+   "countries": [
+    "FR"
+   ],
+   "countries_excluded": [],
+   "review": "verified",
+   "url": "https://blog.google/intl/fr-fr/nouveautes-produits/explorez-obtenez-des-r%C3%A9ponses/recherche-ia-apercus-mode/"
   },
   {
    "id": "2026-07-14-chatgpt-crawler-user-agent-docs",
@@ -1348,6 +1890,8 @@
    "surfaces": [
     "ai_answers"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://developers.openai.com/api/docs/bots"
   },
@@ -1375,6 +1919,8 @@
    "surfaces": [
     "ai_browser"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
   },
@@ -1402,6 +1948,8 @@
    "surfaces": [
     "ai_answers"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://www.anthropic.com/news/claude-sonnet-5"
   },
@@ -1429,6 +1977,8 @@
    "surfaces": [
     "ai_answers"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://gvwire.com/2026/06/10/googles-gemini-down-for-thousands-of-users-downdetector-reports/"
   },
@@ -1456,6 +2006,8 @@
    "surfaces": [
     "ai_answers"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://www.anthropic.com/news/claude-fable-5-mythos-5"
   },
@@ -1492,6 +2044,8 @@
     "web_search",
     "ai_answers"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://blogs.bing.com/search/2026/11/your-choice-turn-ai-answers-on-or-off-in-bing/"
   },
@@ -1527,6 +2081,8 @@
     "ai_mode",
     "discover"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://developers.google.com/search/blog/2026/06/gen-ai-performance-reports"
   },
@@ -1562,6 +2118,8 @@
     "discover",
     "search_console"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://blog.google/products-and-platforms/products/search/new-controls-website-owners/"
   },
@@ -1589,6 +2147,8 @@
    "surfaces": [
     "ai_answers"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://help.mistral.ai/en/articles/682992-le-chat-is-now-vibe"
   },
@@ -1616,6 +2176,8 @@
    "surfaces": [
     "ai_answers"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://www.anthropic.com/news/claude-opus-4-8"
   },
@@ -1652,6 +2214,10 @@
    "surfaces": [
     "images"
    ],
+   "countries": [
+    "US"
+   ],
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://blogs.bing.com/search/2026/5/A-Smarter-Way-to-Explore-Images-Has-Come-to-Bing/"
   },
@@ -1684,6 +2250,8 @@
     "ai_answers",
     "ai_mode"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-3-5/"
   },
@@ -1718,6 +2286,8 @@
     "ai_overviews",
     "ai_mode"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://developers.google.com/search/updates"
   },
@@ -1745,6 +2315,8 @@
    "surfaces": [
     "ai_answers"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://www.seroundtable.com/chatgpt-links-up-referrals-41383.html"
   },
@@ -1782,6 +2354,8 @@
     "web_search",
     "ai_answers"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://blogs.bing.com/search/2026/5/Evolving-role-of-the-index-From-ranking-pages-to-supporting-answers/"
   },
@@ -1809,6 +2383,8 @@
    "surfaces": [
     "ai_answers"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://openai.com/index/gpt-5-5-instant/"
   },
@@ -1836,6 +2412,8 @@
    "surfaces": [
     "ai_answers"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://api-docs.deepseek.com/news/news260424"
   },
@@ -1863,6 +2441,8 @@
    "surfaces": [
     "ai_answers"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://developers.openai.com/api/docs/bots"
   },
@@ -1890,6 +2470,8 @@
    "surfaces": [
     "ai_answers"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://www.anthropic.com/news/claude-opus-4-7"
   },
@@ -1918,6 +2500,13 @@
    "surfaces": [
     "ai_answers"
    ],
+   "countries": [
+    "AU",
+    "CA",
+    "GB",
+    "NZ"
+   ],
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
   },
@@ -1945,6 +2534,8 @@
    "surfaces": [
     "ai_answers"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://ai.meta.com/blog/introducing-muse-spark-msl/"
   },
@@ -1974,6 +2565,8 @@
     "ai_answers",
     "shopping"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
   },
@@ -2003,6 +2596,8 @@
     "ai_answers",
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://openai.com/index/gpt-5-3-instant/"
   },
@@ -2030,6 +2625,8 @@
    "surfaces": [
     "ai_answers"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://blog.google/innovation-and-ai/products/gemini-app/gemini-drop-february-2026/"
   },
@@ -2066,6 +2663,8 @@
     "web_search",
     "ai_answers"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://www.bing.com/webmasters/help/webmaster-guidelines-30fba23a"
   },
@@ -2093,6 +2692,8 @@
    "surfaces": [
     "ai_answers"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://privacy.claude.com/en/articles/8896518-does-anthropic-crawl-data-from-the-web-and-how-can-site-owners-block-the-crawler"
   },
@@ -2120,6 +2721,8 @@
    "surfaces": [
     "ai_answers"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://gemini.google/release-notes/"
   },
@@ -2147,6 +2750,8 @@
    "surfaces": [
     "ai_answers"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://www.macrumors.com/2026/02/18/perplexity-abandons-ai-advertising/"
   },
@@ -2174,6 +2779,8 @@
    "surfaces": [
     "ai_answers"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://www.anthropic.com/news/claude-sonnet-4-6"
   },
@@ -2201,6 +2808,10 @@
    "surfaces": [
     "ai_answers"
    ],
+   "countries": [
+    "US"
+   ],
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://openai.com/index/testing-ads-in-chatgpt/"
   },
@@ -2228,6 +2839,8 @@
    "surfaces": [
     "ai_answers"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://www.anthropic.com/news/claude-opus-4-6"
   },
@@ -2256,6 +2869,8 @@
     "ai_answers",
     "news"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://www.seroundtable.com/chatgpt-top-stories-knowledge-panels-40857.html"
   },
@@ -2292,6 +2907,8 @@
     "web_search",
     "ai_answers"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://x.com/JordiRib1/status/2018381010547667210"
   },
@@ -2327,6 +2944,8 @@
     "ai_overviews",
     "ai_mode"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://www.seroundtable.com/grokipedia-continues-drop-google-ai-search-41139.html"
   },
@@ -2356,6 +2975,10 @@
     "ai_answers",
     "web_search"
    ],
+   "countries": [
+    "US"
+   ],
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://www.yahooinc.com/press/introducing-yahoo-scout-a-new-ai-answer-engine"
   },
@@ -2383,6 +3006,8 @@
    "surfaces": [
     "ai_answers"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://openai.com/index/our-approach-to-advertising-and-expanding-access/"
   },
@@ -2410,6 +3035,8 @@
    "surfaces": [
     "ai_answers"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://blog.google/products/gemini/gemini-3-flash-gemini-app/"
   },
@@ -2437,6 +3064,8 @@
    "surfaces": [
     "ai_answers"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://openai.com/index/introducing-gpt-5-2/"
   },
@@ -2464,6 +3093,8 @@
    "surfaces": [
     "ai_answers"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://digiday.com/media/in-graphic-detail-the-state-of-ai-referral-traffic-in-2025/"
   },
@@ -2492,6 +3123,10 @@
     "ai_answers",
     "shopping"
    ],
+   "countries": [
+    "US"
+   ],
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://www.shopifreaks.com/perplexity-to-make-its-agentic-shopping-available-to-everyone-for-free/"
   },
@@ -2519,6 +3154,8 @@
    "surfaces": [
     "ai_answers"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://www.anthropic.com/news/claude-opus-4-5"
   },
@@ -2548,6 +3185,8 @@
     "ai_answers",
     "shopping"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://openai.com/index/chatgpt-shopping-research/"
   },
@@ -2575,6 +3214,8 @@
    "surfaces": [
     "ai_answers"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://blog.google/products/gemini/gemini-3-gemini-app/"
   },
@@ -2608,6 +3249,10 @@
     "ai_mode",
     "ai_overviews"
    ],
+   "countries": [
+    "US"
+   ],
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://blog.google/products/search/gemini-3-search-ai-mode/"
   },
@@ -2635,6 +3280,8 @@
    "surfaces": [
     "ai_answers"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://openai.com/index/gpt-5-1/"
   },
@@ -2662,6 +3309,8 @@
    "surfaces": [
     "ai_answers"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://www.nytimes.com/2025/10/27/technology/grokipedia-launch-elon-musk.html"
   },
@@ -2690,6 +3339,8 @@
     "ai_browser",
     "ai_answers"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://openai.com/index/introducing-chatgpt-atlas/"
   },
@@ -2726,6 +3377,8 @@
     "web_search",
     "ai_answers"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://blogs.bing.com/webmaster/October-2025/Bing-Introduces-Support-for-the-data-nosnippet-HTML-Attribute"
   },
@@ -2757,6 +3410,8 @@
    "surfaces": [
     "ai_mode"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://blog.google/products-and-platforms/products/search/ai-mode-expands-languages-locations/"
   },
@@ -2785,6 +3440,8 @@
    "surfaces": [
     "ai_browser"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://www.engadget.com/ai/perplexitys-comet-ai-browser-is-now-free-for-everyone-170017509.html"
   },
@@ -2812,6 +3469,8 @@
    "surfaces": [
     "ai_answers"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://www.anthropic.com/news/claude-sonnet-4-5"
   },
@@ -2840,6 +3499,10 @@
     "ai_answers",
     "shopping"
    ],
+   "countries": [
+    "US"
+   ],
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://openai.com/index/buy-it-in-chatgpt/"
   },
@@ -2867,6 +3530,10 @@
    "surfaces": [
     "ai_browser"
    ],
+   "countries": [
+    "US"
+   ],
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://blog.google/products/chrome/chrome-reimagined-with-ai/"
   },
@@ -2896,6 +3563,8 @@
     "ai_answers",
     "shopping"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
   },
@@ -2923,6 +3592,8 @@
    "surfaces": [
     "ai_browser"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://claude.com/blog/claude-for-chrome"
   },
@@ -2950,6 +3621,8 @@
    "surfaces": [
     "ai_answers"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://techcrunch.com/2025/08/20/thousands-of-grok-chats-are-now-searchable-on-google/"
   },
@@ -2977,6 +3650,8 @@
    "surfaces": [
     "ai_answers"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://news.microsoft.com/source/features/ai/openai-gpt-5/"
   },
@@ -3004,6 +3679,8 @@
    "surfaces": [
     "ai_answers"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://openai.com/index/introducing-gpt-5/"
   },
@@ -3031,6 +3708,8 @@
    "surfaces": [
     "ai_answers"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://www.anthropic.com/news/claude-opus-4-1"
   },
@@ -3058,6 +3737,8 @@
    "surfaces": [
     "ai_answers"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://www.perplexity.ai/hub/blog/agents-or-bots-making-sense-of-ai-on-the-open-web"
   },
@@ -3094,6 +3775,8 @@
    "surfaces": [
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://blogs.bing.com/webmaster/July-2025/Keeping-Content-Discoverable-with-Sitemaps-in-AI-Powered-Search"
   },
@@ -3121,6 +3804,8 @@
    "surfaces": [
     "ai_browser"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://blogs.windows.com/msedgedev/2025/07/28/introducing-copilot-mode-in-edge-a-new-way-to-browse-the-web/"
   },
@@ -3153,6 +3838,10 @@
    "surfaces": [
     "ai_mode"
    ],
+   "countries": [
+    "GB"
+   ],
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://blog.google/around-the-globe/google-europe/united-kingdom/ai-mode-search-uk/"
   },
@@ -3181,6 +3870,8 @@
     "ai_answers",
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://www.seroundtable.com/chatgpt-using-google-search-39825.html"
   },
@@ -3208,6 +3899,8 @@
    "surfaces": [
     "ai_answers"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://www.seroundtable.com/openai-chatgpt-52-less-referral-traffic-39977.html"
   },
@@ -3236,6 +3929,8 @@
     "ai_answers",
     "ai_browser"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://openai.com/index/introducing-chatgpt-agent/"
   },
@@ -3263,6 +3958,8 @@
    "surfaces": [
     "ai_answers"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://x.ai/news/grok-4"
   },
@@ -3290,6 +3987,8 @@
    "surfaces": [
     "ai_browser"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://www.perplexity.ai/hub/blog/introducing-comet"
   },
@@ -3317,6 +4016,10 @@
    "surfaces": [
     "ai_answers"
    ],
+   "countries": [
+    "DE"
+   ],
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://www.datenschutz-berlin.de/pressemitteilung/berliner-datenschutzbeauftragte-meldet-ki-app-deepseek-in-deutschland-bei-apple-und-google-als-rechtswidrigen-inhalt/"
   },
@@ -3349,6 +4052,10 @@
    "surfaces": [
     "ai_mode"
    ],
+   "countries": [
+    "IN"
+   ],
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://blog.google/intl/en-in/products/google-search-introducing-ai-mode-in-india/"
   },
@@ -3382,6 +4089,8 @@
     "search_console",
     "ai_mode"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://developers.google.com/search/updates"
   },
@@ -3411,6 +4120,8 @@
     "ai_answers",
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
   },
@@ -3438,6 +4149,8 @@
    "surfaces": [
     "ai_answers"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://status.openai.com/incidents/01JXCAW3K3JAE0EP56AEZ7CBG3"
   },
@@ -3466,6 +4179,8 @@
    "surfaces": [
     "ai_answers"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://claude.com/blog/web-search"
   },
@@ -3493,6 +4208,8 @@
    "surfaces": [
     "ai_answers"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://www.anthropic.com/news/claude-4"
   },
@@ -3520,6 +4237,8 @@
    "surfaces": [
     "ai_answers"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://blog.google/products/gemini/gemini-app-updates-io-2025/"
   },
@@ -3553,6 +4272,10 @@
     "ai_overviews",
     "web_search"
    ],
+   "countries": [
+    "US"
+   ],
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://blog.google/products/search/google-search-ai-mode-update/"
   },
@@ -3580,6 +4303,8 @@
    "surfaces": [
     "ai_answers"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://about.fb.com/news/2025/04/introducing-meta-ai-app-new-way-access-ai-assistant/"
   },
@@ -3609,6 +4334,8 @@
     "ai_answers",
     "shopping"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://help.openai.com/en/articles/11128490-shopping-with-chatgpt-search"
   },
@@ -3637,6 +4364,8 @@
    "surfaces": [
     "ai_answers"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://developers.google.com/search/docs/crawling-indexing/google-common-crawlers"
   },
@@ -3669,6 +4398,10 @@
     "web_search",
     "ai_overviews"
    ],
+   "countries": [
+    "US"
+   ],
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://ahrefs.com/blog/ai-overviews-reduce-clicks/"
   },
@@ -3698,6 +4431,8 @@
     "ai_answers",
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://openai.com/index/introducing-o3-and-o4-mini/"
   },
@@ -3726,6 +4461,12 @@
    "surfaces": [
     "ai_answers"
    ],
+   "countries": [
+    "BR",
+    "JP",
+    "US"
+   ],
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://claude.com/blog/research"
   },
@@ -3763,8 +4504,54 @@
     "web_search",
     "ai_answers"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://blogs.bing.com/search/April-2025/Introducing-Copilot-Search-in-Bing"
+  },
+  {
+   "id": "2025-03-26-ai-overviews-germany-europe",
+   "kind": "official_update",
+   "engines": [
+    "google"
+   ],
+   "engines_indirect": [
+    "ecosia",
+    "gemini",
+    "startpage"
+   ],
+   "confirmation": "official",
+   "name": "AI Overviews launch in Germany and eight more European countries",
+   "types": [
+    "market_launch",
+    "ai_search"
+   ],
+   "start": "2025-03-26",
+   "end": null,
+   "start_time": null,
+   "end_time": null,
+   "impact": 3,
+   "impact_basis": "editorial",
+   "verticals": [
+    "all"
+   ],
+   "surfaces": [
+    "ai_overviews"
+   ],
+   "countries": [
+    "AT",
+    "BE",
+    "CH",
+    "DE",
+    "ES",
+    "IE",
+    "IT",
+    "PL",
+    "PT"
+   ],
+   "countries_excluded": [],
+   "review": "verified",
+   "url": "https://blog.google/intl/de-de/produkte/suchen-entdecken/uebersicht-mit-ki-start/"
   },
   {
    "id": "2025-03-20-meta-ai-europe",
@@ -3790,6 +4577,40 @@
    "surfaces": [
     "ai_answers"
    ],
+   "countries": [
+    "AT",
+    "BE",
+    "BG",
+    "CH",
+    "CY",
+    "CZ",
+    "DE",
+    "DK",
+    "EE",
+    "ES",
+    "FI",
+    "FR",
+    "GR",
+    "HR",
+    "HU",
+    "IE",
+    "IS",
+    "IT",
+    "LT",
+    "LU",
+    "LV",
+    "MT",
+    "NL",
+    "NO",
+    "PL",
+    "PT",
+    "RO",
+    "RS",
+    "SE",
+    "SI",
+    "SK"
+   ],
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://techcrunch.com/2025/03/20/meta-ai-is-finally-coming-to-the-eu-but-with-limitations/"
   },
@@ -3819,6 +4640,10 @@
    "surfaces": [
     "ai_answers"
    ],
+   "countries": [
+    "US"
+   ],
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://claude.com/blog/web-search"
   },
@@ -3848,6 +4673,8 @@
     "web_search",
     "ai_answers"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://spreadprivacy.com/ai-feature-upgrade/"
   },
@@ -3880,6 +4707,10 @@
     "ai_mode",
     "ai_overviews"
    ],
+   "countries": [
+    "US"
+   ],
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://blog.google/products/search/ai-mode-search/"
   },
@@ -3907,6 +4738,8 @@
    "surfaces": [
     "ai_answers"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://openai.com/index/introducing-gpt-4-5/"
   },
@@ -3934,6 +4767,8 @@
    "surfaces": [
     "ai_answers"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://www.anthropic.com/news/claude-3-7-sonnet"
   },
@@ -3962,6 +4797,8 @@
    "surfaces": [
     "ai_answers"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://x.ai/news/grok-3"
   },
@@ -3989,6 +4826,8 @@
    "surfaces": [
     "ai_answers"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://www.perplexity.ai/hub/blog/introducing-perplexity-deep-research"
   },
@@ -4016,6 +4855,8 @@
    "surfaces": [
     "ai_answers"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://mistral.ai/news/all-new-le-chat"
   },
@@ -4044,6 +4885,8 @@
     "ai_answers",
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://openai.com/index/introducing-chatgpt-search/"
   },
@@ -4071,6 +4914,8 @@
    "surfaces": [
     "ai_answers"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://blog.google/feed/gemini-app-model-update-january-2025/"
   },
@@ -4098,6 +4943,10 @@
    "surfaces": [
     "ai_answers"
    ],
+   "countries": [
+    "IT"
+   ],
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://www.reuters.com/technology/artificial-intelligence/italys-privacy-watchdog-blocks-chinese-ai-app-deepseek-2025-01-30/"
   },
@@ -4126,6 +4975,8 @@
    "surfaces": [
     "ai_answers"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://api-docs.deepseek.com/news/news250120"
   },
@@ -4153,6 +5004,8 @@
    "surfaces": [
     "ai_answers"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://mistral.ai/news/mistral-afp"
   },
@@ -4180,6 +5033,8 @@
    "surfaces": [
     "ai_answers"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://status.openai.com/incidents/6bwlxnvdncnm"
   },
@@ -4209,6 +5064,8 @@
     "ai_answers",
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://openai.com/index/introducing-chatgpt-search/"
   },
@@ -4239,6 +5096,8 @@
     "ai_answers",
     "ai_browser"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://blog.google/products/gemini/google-gemini-deep-research/"
   },
@@ -4266,6 +5125,8 @@
    "surfaces": [
     "ai_answers"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://status.openai.com/incidents/ctrsv3lwd797"
   },
@@ -4293,6 +5154,8 @@
    "surfaces": [
     "ai_answers"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://www.theverge.com/2024/12/6/24314860/x-grok-ai-chatbot-available-all-users"
   },
@@ -4321,6 +5184,10 @@
     "ai_answers",
     "shopping"
    ],
+   "countries": [
+    "US"
+   ],
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://www.perplexity.ai/hub/blog/shop-like-a-pro"
   },
@@ -4350,6 +5217,8 @@
    "surfaces": [
     "ai_answers"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://mistral.ai/news/mistral-chat"
   },
@@ -4378,6 +5247,8 @@
    "surfaces": [
     "ai_answers"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://x.com/512x512/status/1857621134306586880"
   },
@@ -4405,6 +5276,10 @@
    "surfaces": [
     "ai_answers"
    ],
+   "countries": [
+    "US"
+   ],
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://searchengineland.com/perplexity-begins-testing-ads-448277"
   },
@@ -4435,6 +5310,8 @@
     "ai_answers",
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://openai.com/index/introducing-chatgpt-search/"
   },
@@ -4468,6 +5345,8 @@
     "web_search",
     "ai_overviews"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://blog.google/products/search/ai-overviews-search-october-2024/"
   },
@@ -4495,6 +5374,8 @@
    "surfaces": [
     "ai_answers"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://www.anthropic.com/news/3-5-models-and-computer-use"
   },
@@ -4522,6 +5403,8 @@
    "surfaces": [
     "ai_answers"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://blogs.microsoft.com/blog/2024/10/01/an-ai-companion-for-everyone/"
   },
@@ -4550,6 +5433,8 @@
    "surfaces": [
     "ai_answers"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://www.semafor.com/article/07/30/2024/perplexity-announces-revenue-sharing-deal-with-publishers"
   },
@@ -4578,6 +5463,8 @@
    "surfaces": [
     "ai_answers"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://blog.google/products-and-platforms/products/gemini/google-gemini-new-features-july-2024/"
   },
@@ -4606,6 +5493,8 @@
    "surfaces": [
     "ai_answers"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://openai.com/index/searchgpt-prototype/"
   },
@@ -4643,6 +5532,8 @@
     "web_search",
     "ai_answers"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://blogs.bing.com/search/july-2024/generativesearch"
   },
@@ -4670,6 +5561,8 @@
    "surfaces": [
     "ai_answers"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://openai.com/index/gpt-4o-mini-advancing-cost-efficient-intelligence/"
   },
@@ -4697,6 +5590,8 @@
    "surfaces": [
     "ai_answers"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://developers.facebook.com/docs/sharing/webmasters/web-crawlers/"
   },
@@ -4724,6 +5619,8 @@
    "surfaces": [
     "ai_answers"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://www.anthropic.com/news/claude-3-5-sonnet"
   },
@@ -4751,6 +5648,8 @@
    "surfaces": [
     "ai_answers"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://www.wired.com/story/perplexity-is-a-bullshit-machine/"
   },
@@ -4778,6 +5677,10 @@
    "surfaces": [
     "ai_answers"
    ],
+   "countries": [
+    "DE"
+   ],
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://heise.de/-9766269"
   },
@@ -4805,6 +5708,8 @@
    "surfaces": [
     "ai_answers"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://status.openai.com/incidents/rs49lmsh6xxw"
   },
@@ -4833,6 +5738,8 @@
    "surfaces": [
     "ai_answers"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://www.perplexity.ai/hub/blog/perplexity-pages"
   },
@@ -4868,6 +5775,8 @@
     "web_search",
     "ai_answers"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-copilot-fixed-worldwide-after-24-hour-outage/"
   },
@@ -4895,6 +5804,36 @@
    "surfaces": [
     "ai_answers"
    ],
+   "countries": [
+    "AT",
+    "BE",
+    "BG",
+    "CY",
+    "CZ",
+    "DE",
+    "DK",
+    "EE",
+    "ES",
+    "FI",
+    "FR",
+    "GR",
+    "HR",
+    "HU",
+    "IE",
+    "IT",
+    "LT",
+    "LU",
+    "LV",
+    "MT",
+    "NL",
+    "PL",
+    "PT",
+    "RO",
+    "SE",
+    "SI",
+    "SK"
+   ],
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://www.socialmediatoday.com/news/xs-formally-twitter-grok-ai-chatbot-available-eu-users/716282/"
   },
@@ -4922,6 +5861,36 @@
    "surfaces": [
     "ai_answers"
    ],
+   "countries": [
+    "AT",
+    "BE",
+    "BG",
+    "CY",
+    "CZ",
+    "DE",
+    "DK",
+    "EE",
+    "ES",
+    "FI",
+    "FR",
+    "GR",
+    "HR",
+    "HU",
+    "IE",
+    "IT",
+    "LT",
+    "LU",
+    "LV",
+    "MT",
+    "NL",
+    "PL",
+    "PT",
+    "RO",
+    "SE",
+    "SI",
+    "SK"
+   ],
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://www.anthropic.com/news/claude-europe"
   },
@@ -4955,6 +5924,10 @@
     "web_search",
     "ai_overviews"
    ],
+   "countries": [
+    "US"
+   ],
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://blog.google/products/search/generative-ai-google-search-may-2024/"
   },
@@ -4983,6 +5956,8 @@
    "surfaces": [
     "ai_answers"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://openai.com/index/hello-gpt-4o/"
   },
@@ -5011,6 +5986,23 @@
    "surfaces": [
     "ai_answers"
    ],
+   "countries": [
+    "AU",
+    "CA",
+    "GH",
+    "JM",
+    "MW",
+    "NG",
+    "NZ",
+    "PK",
+    "SG",
+    "UG",
+    "US",
+    "ZA",
+    "ZM",
+    "ZW"
+   ],
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://about.fb.com/news/2024/04/meta-ai-assistant-built-with-llama-3/"
   },
@@ -5042,6 +6034,8 @@
     "web_search",
     "ai_answers"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://brave.com/blog/answer-with-ai/"
   },
@@ -5069,6 +6063,8 @@
    "surfaces": [
     "ai_answers"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://www.businesstoday.in/amp/technology/news/story/microsoft-brings-new-gpt-4-turbo-version-to-copilot-free-tier-check-whats-new-421387-2024-03-14"
   },
@@ -5096,6 +6092,8 @@
    "surfaces": [
     "ai_answers"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://www.anthropic.com/news/claude-3-family"
   },
@@ -5123,6 +6121,8 @@
    "surfaces": [
     "ai_answers"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://mistral.ai/news/le-chat-mistral"
   },
@@ -5151,6 +6151,8 @@
    "surfaces": [
     "ai_answers"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://blog.google/products-and-platforms/products/gemini/bard-gemini-advanced-app/"
   },
@@ -5178,6 +6180,8 @@
    "surfaces": [
     "ai_answers"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://blog.google/products-and-platforms/products/gemini/google-bard-try-gemini-ai/"
   },
@@ -5215,6 +6219,8 @@
     "web_search",
     "ai_answers"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://blogs.bing.com/search-quality-insights/2023/12/Introducing-Deep-Search/"
   },
@@ -5242,6 +6248,8 @@
    "surfaces": [
     "ai_answers"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://www.anthropic.com/news/claude-2-1"
   },
@@ -5269,6 +6277,8 @@
    "surfaces": [
     "ai_answers"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://blogs.bing.com/search-news/November-2023/Our-vision-to-bring-Microsoft-Copilot-to-everyone-and-more"
   },
@@ -5296,6 +6306,10 @@
    "surfaces": [
     "ai_answers"
    ],
+   "countries": [
+    "US"
+   ],
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://x.ai/news/grok"
   },
@@ -5323,6 +6337,8 @@
    "surfaces": [
     "ai_answers"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://blog.google/innovation-and-ai/products/an-update-on-web-publisher-controls/"
   },
@@ -5351,6 +6367,10 @@
    "surfaces": [
     "ai_answers"
    ],
+   "countries": [
+    "US"
+   ],
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://about.fb.com/news/2023/09/introducing-ai-powered-assistants-characters-and-creative-tools/"
   },
@@ -5379,6 +6399,8 @@
    "surfaces": [
     "ai_answers"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
   },
@@ -5406,6 +6428,8 @@
    "surfaces": [
     "ai_answers"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://blogs.microsoft.com/blog/2023/09/21/announcing-microsoft-copilot-your-everyday-ai-companion/"
   },
@@ -5435,6 +6459,8 @@
    "surfaces": [
     "ai_answers"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://blog.google/intl/en-in/google-bard-new-features-update-sept-2023/"
   },
@@ -5462,6 +6488,8 @@
    "surfaces": [
     "ai_answers"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://developers.openai.com/api/docs/bots"
   },
@@ -5489,6 +6517,16 @@
    "surfaces": [
     "ai_answers"
    ],
+   "countries": [
+    "AT",
+    "BR",
+    "DE",
+    "ES",
+    "FR",
+    "IT",
+    "NL"
+   ],
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://blog.google/products/gemini/google-bard-new-features-update-july-2023/"
   },
@@ -5517,6 +6555,11 @@
    "surfaces": [
     "ai_answers"
    ],
+   "countries": [
+    "GB",
+    "US"
+   ],
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://www.anthropic.com/news/claude-2"
   },
@@ -5545,6 +6588,8 @@
    "surfaces": [
     "ai_answers"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
   },
@@ -5577,6 +6622,10 @@
     "web_search",
     "ai_overviews"
    ],
+   "countries": [
+    "US"
+   ],
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://blog.google/products/search/generative-ai-search/"
   },
@@ -5606,6 +6655,8 @@
    "surfaces": [
     "ai_answers"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://blog.google/technology/ai/google-bard-updates-io-2023/"
   },
@@ -5641,6 +6692,8 @@
    "surfaces": [
     "ai_answers"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://blogs.microsoft.com/blog/2023/05/04/announcing-the-next-wave-of-ai-innovation-with-microsoft-bing-and-edge/"
   },
@@ -5669,6 +6722,10 @@
    "surfaces": [
     "ai_answers"
    ],
+   "countries": [
+    "IT"
+   ],
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://www.garanteprivacy.it/home/docweb/-/docweb-display/docweb/9870847"
   },
@@ -5704,6 +6761,8 @@
    "surfaces": [
     "ai_answers"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://blogs.bing.com/search/march_2023/Driving-more-traffic-and-value-to-publishers-from-the-new-Bing"
   },
@@ -5731,6 +6790,11 @@
    "surfaces": [
     "ai_answers"
    ],
+   "countries": [
+    "GB",
+    "US"
+   ],
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://blog.google/technology/ai/try-bard/"
   },
@@ -5758,6 +6822,8 @@
    "surfaces": [
     "ai_answers"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://openai.com/index/gpt-4-research/"
   },
@@ -5785,6 +6851,8 @@
    "surfaces": [
     "ai_answers"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://blogs.bing.com/search/march_2023/Confirmed-the-new-Bing-runs-on-OpenAI%E2%80%99s-GPT-4"
   },
@@ -5814,6 +6882,8 @@
     "web_search",
     "ai_answers"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://spreadprivacy.com/duckassist-launch/"
   },
@@ -5850,6 +6920,8 @@
     "ai_answers",
     "web_search"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://blogs.microsoft.com/blog/2023/02/07/reinventing-search-with-a-new-ai-powered-microsoft-bing-and-edge-your-copilot-for-the-web/"
   },
@@ -5877,6 +6949,8 @@
    "surfaces": [
     "ai_answers"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://en.wikipedia.org/wiki/Perplexity_AI"
   },
@@ -5905,6 +6979,8 @@
    "surfaces": [
     "ai_answers"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "review": "verified",
    "url": "https://openai.com/index/chatgpt/"
   }

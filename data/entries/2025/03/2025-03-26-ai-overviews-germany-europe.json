@@ -1,0 +1,88 @@
+{
+  "id": "2025-03-26-ai-overviews-germany-europe",
+  "kind": "official_update",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "official",
+  "name": "AI Overviews launch in Germany and eight more European countries",
+  "summary": {
+    "en": "On March 26, 2025 Google launched AI Overviews ('Übersicht mit KI') for signed-in users aged 18 and older in Germany, Austria, Switzerland, Belgium, Ireland, Italy, Poland, Portugal and Spain. In Germany and Austria they appear in German and English, in Switzerland also in French and Italian; in Belgium only in English at first.",
+    "de": "Am 26. März 2025 startete Google die Übersicht mit KI (AI Overviews) für angemeldete Nutzer ab 18 Jahren in Deutschland, Österreich, der Schweiz, Belgien, Irland, Italien, Polen, Portugal und Spanien. In Deutschland und Österreich erscheinen sie auf Deutsch und Englisch, in der Schweiz auch auf Französisch und Italienisch; in Belgien zunächst nur auf Englisch."
+  },
+  "update_types": [
+    "market_launch",
+    "ai_search"
+  ],
+  "start": "2025-03-26",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "ai_overviews"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": [
+      "de",
+      "en",
+      "fr",
+      "it",
+      "pl",
+      "pt",
+      "es"
+    ],
+    "regions": [
+      "DE",
+      "AT",
+      "CH",
+      "BE",
+      "IE",
+      "IT",
+      "PL",
+      "PT",
+      "ES"
+    ]
+  },
+  "impact": {
+    "score": 3,
+    "confidence": "low",
+    "basis": "editorial",
+    "notes": {
+      "en": "Start of AI Overviews in the DACH region. How often they appear grew over time: SISTRIX measured them for more than half of German keywords from November 2026 (see related entry).",
+      "de": "Start der AI Overviews im DACH-Raum. Wie oft sie erscheinen, wuchs mit der Zeit: SISTRIX maß sie ab November 2026 bei mehr als der Hälfte der deutschen Keywords (siehe verknüpfter Eintrag)."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://blog.google/intl/de-de/produkte/suchen-entdecken/uebersicht-mit-ki-start/",
+      "publisher": "Google Blog Deutschland",
+      "title": "Übersicht mit KI startet in Deutschland und weiteren Ländern",
+      "type": "official",
+      "published": "2025-03-26",
+      "accessed": "2026-12-15",
+      "quote": "angemeldete Nutzer*innen ab 18 Jahren in diesen Ländern ab sofort Übersicht mit KI"
+    }
+  ],
+  "related": [
+    "2024-05-14-ai-overviews-launch-us",
+    "2024-10-28-ai-overviews-100-countries",
+    "2026-11-02-ai-overviews-majority-germany",
+    "2026-07-22-ai-overviews-ai-mode-france"
+  ],
+  "tags": [
+    "germany",
+    "europe"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-12-15"
+  },
+  "meta": {
+    "created": "2026-12-15",
+    "updated": "2026-12-15"
+  }
+}

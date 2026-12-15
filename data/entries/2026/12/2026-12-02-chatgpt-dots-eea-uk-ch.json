@@ -1,0 +1,80 @@
+{
+  "id": "2026-12-02-chatgpt-dots-eea-uk-ch",
+  "kind": "official_update",
+  "engines": [
+    "chatgpt"
+  ],
+  "confirmation": "official",
+  "name": "ChatGPT dots available in the EEA, UK and Switzerland",
+  "summary": {
+    "en": "On December 2, 2026 OpenAI made dots, its always-on agents in ChatGPT, available to Pro users aged 18 and older in the EEA, the UK and Switzerland, and to Plus users in supported regions. According to an update to OpenAI's launch post, dots were available globally on Plus, Pro and all Business plans by December 14, including in the EEA, the UK and Switzerland. Purchases through ChatGPT Wallet remain limited to the U.S.",
+    "de": "Am 2. Dezember 2026 machte OpenAI dots, seine dauerhaft arbeitenden Agenten in ChatGPT, für Pro-Nutzer ab 18 Jahren im EWR, im Vereinigten Königreich und in der Schweiz verfügbar, außerdem für Plus-Nutzer in unterstützten Regionen. Laut einem Nachtrag zum Startbeitrag von OpenAI waren dots bis zum 14. Dezember weltweit in Plus, Pro und allen Business-Tarifen verfügbar, auch im EWR, im Vereinigten Königreich und in der Schweiz. Käufe über ChatGPT Wallet bleiben auf die USA beschränkt."
+  },
+  "update_types": [
+    "market_launch",
+    "product_launch"
+  ],
+  "start": "2026-12-02",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "ai_answers",
+      "ai_browser"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": [
+      "EEA",
+      "GB",
+      "CH"
+    ]
+  },
+  "impact": {
+    "score": null,
+    "confidence": "low",
+    "basis": "editorial",
+    "notes": {
+      "en": "First availability of OpenAI's browsing agents in Germany and the rest of the EEA; no usage data.",
+      "de": "Erste Verfügbarkeit der surfenden Agenten von OpenAI in Deutschland und dem übrigen EWR; Nutzungsdaten gibt es nicht."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+      "publisher": "ChatGPT release notes",
+      "title": "Dots are now available on Plus in supported regions and on Pro in the EEA, UK, and Switzerland",
+      "type": "official",
+      "published": "2026-12-02",
+      "accessed": "2026-12-15",
+      "quote": "ChatGPT Pro users aged 18 and older can now also use dots in the European Economic Area (EEA), the UK, and Switzerland."
+    },
+    {
+      "url": "https://openai.com/index/introducing-dots",
+      "publisher": "OpenAI",
+      "title": "Introducing dots",
+      "type": "official",
+      "published": "2026-09-29",
+      "accessed": "2026-12-15"
+    }
+  ],
+  "related": [
+    "2026-09-29-chatgpt-dots-launch"
+  ],
+  "tags": [
+    "ai-agent",
+    "europe"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-12-15"
+  },
+  "meta": {
+    "created": "2026-12-15",
+    "updated": "2026-12-15"
+  }
+}

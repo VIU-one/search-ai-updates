@@ -1,0 +1,92 @@
+{
+  "id": "2026-11-16-ask-maps-europe",
+  "kind": "official_update",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "official",
+  "name": "Ask Maps launches in more than 30 European countries",
+  "summary": {
+    "en": "On November 16, 2026 Google brought Ask Maps ('Frag Maps' in German) to more than 30 European countries, including Germany, Austria, Switzerland and France. It answers questions about places using information on more than 300 million places and reviews from over 500 million users, and can plan trips with tips, weather and parking information. Google did not list all countries or say whether reservations and food ordering, available in the U.S., work in Europe.",
+    "de": "Am 16. November 2026 brachte Google Ask Maps (auf Deutsch „Frag Maps“) in mehr als 30 europäische Länder, darunter Deutschland, Österreich, die Schweiz und Frankreich. Es beantwortet Fragen zu Orten auf Basis von Informationen zu mehr als 300 Millionen Orten und Rezensionen von über 500 Millionen Nutzern und kann Ausflüge mit Tipps, Wetter- und Parkinformationen planen. Google nannte weder alle Länder noch, ob Reservierungen und Essensbestellungen, die es in den USA gibt, auch in Europa funktionieren."
+  },
+  "update_types": [
+    "market_launch",
+    "product_launch",
+    "local"
+  ],
+  "start": "2026-11-16",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "local_maps"
+    ],
+    "verticals": [
+      "local_business"
+    ],
+    "languages": "all",
+    "regions": [
+      "DE",
+      "AT",
+      "CH",
+      "FR"
+    ]
+  },
+  "impact": {
+    "score": null,
+    "confidence": "low",
+    "basis": "editorial",
+    "notes": {
+      "en": "Relevant for local businesses in Germany: answers and recommendations in Maps draw on place data and reviews. Only the countries named by Google are listed; the full list of 30+ countries is not public.",
+      "de": "Relevant für lokale Unternehmen in Deutschland: Antworten und Empfehlungen in Maps beruhen auf Ortsdaten und Rezensionen. Aufgeführt sind nur die von Google genannten Länder; die vollständige Liste der über 30 Länder ist nicht öffentlich."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://blog.google/products-and-platforms/products/maps/ask-maps-is-coming-to-europe/",
+      "publisher": "Google Blog",
+      "title": "Ask Maps is coming to Europe",
+      "type": "official",
+      "published": "2026-11-16",
+      "accessed": "2026-12-15",
+      "quote": "Now, Ask Maps is expanding to 30+ countries across Europe."
+    },
+    {
+      "url": "https://blog.google/intl/de-de/produkte/suchen-entdecken/ask-maps-kommt-nach-deutschland-osterreich-und-in-die-schweiz/",
+      "publisher": "Google Blog Deutschland",
+      "title": "Frag Maps kommt nach Deutschland, Österreich und in die Schweiz",
+      "type": "official",
+      "published": "2026-11-17",
+      "accessed": "2026-12-15",
+      "quote": "auf über 30 Länder in ganz Europa - darunter auch Deutschland, Österreich und die Schweiz"
+    },
+    {
+      "url": "https://blog.google/intl/fr-fr/nouveautes-produits/explorez-obtenez-des-reponses/demander-a-maps-arrive-en-europe/",
+      "publisher": "Google France Blog",
+      "title": "Demander à Maps arrive en Europe",
+      "type": "official",
+      "published": "2026-11-16",
+      "accessed": "2026-12-15",
+      "quote": "Demander à Maps est maintenant disponible dans plus de 30 pays à travers l'Europe, dont la France."
+    }
+  ],
+  "related": [
+    "2026-03-12-ask-maps-launch"
+  ],
+  "tags": [
+    "ask-maps",
+    "local",
+    "europe"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-12-15"
+  },
+  "meta": {
+    "created": "2026-12-15",
+    "updated": "2026-12-15"
+  }
+}

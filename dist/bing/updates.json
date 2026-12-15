@@ -6,8 +6,8 @@
  "license": "CC-BY-4.0",
  "license_url": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "Source: searchVIU Bing Updates – https://www.searchviu.com/en/bing-updates/ (CC BY 4.0)",
- "data_updated": "2026-12-14",
- "taxonomy_version": 2,
+ "data_updated": "2026-12-15",
+ "taxonomy_version": 3,
  "count": 96,
  "entries": [
   {
@@ -38,7 +38,10 @@
      "all"
     ],
     "languages": "all",
-    "regions": "global"
+    "regions": "global",
+    "regions_excluded": [
+     "CN"
+    ]
    },
    "impact": {
     "score": 1,
@@ -85,6 +88,10 @@
     "by": "searchviu",
     "date": "2026-12-08"
    },
+   "countries": "global",
+   "countries_excluded": [
+    "CN"
+   ],
    "engines_indirect": [
     "copilot",
     "duckduckgo",
@@ -101,7 +108,7 @@
    "duration_days": null,
    "primary_source": "https://about.ads.microsoft.com/en/blog/post/november-2026/put-ai-to-work-engaging-customers-in-more-places-whats-new-in-microsoft-advertising-this-november",
    "created": "2026-12-08",
-   "updated": "2026-12-08"
+   "updated": "2026-12-15"
   },
   {
    "id": "2026-11-10-yahoo-pivot-search",
@@ -189,6 +196,39 @@
     "by": "searchviu",
     "date": "2026-12-08"
    },
+   "countries": [
+    "AT",
+    "BE",
+    "BG",
+    "CH",
+    "CY",
+    "CZ",
+    "DE",
+    "DK",
+    "EE",
+    "ES",
+    "FI",
+    "FR",
+    "GB",
+    "GR",
+    "HR",
+    "HU",
+    "IE",
+    "IT",
+    "LT",
+    "LU",
+    "LV",
+    "MT",
+    "NL",
+    "PL",
+    "PT",
+    "RO",
+    "SE",
+    "SI",
+    "SK",
+    "US"
+   ],
+   "countries_excluded": [],
    "engines_indirect": [],
    "engine_groups": [
     "search_engine"
@@ -283,6 +323,8 @@
     "by": "searchviu",
     "date": "2026-12-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "duckduckgo",
     "ecosia",
@@ -328,7 +370,8 @@
     "verticals": [
      "all"
     ],
-    "languages": "all"
+    "languages": "all",
+    "regions": "global"
    },
    "impact": {
     "score": 0,
@@ -362,6 +405,8 @@
     "by": "searchviu",
     "date": "2026-12-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "copilot",
     "duckduckgo",
@@ -378,7 +423,7 @@
    "duration_days": null,
    "primary_source": "https://blogs.bing.com/webmaster/2026/10/introducing-topics-portfolio-beta-in-ai-performance/",
    "created": "2026-12-08",
-   "updated": "2026-12-08"
+   "updated": "2026-12-15"
   },
   {
    "id": "2026-08-31-bing-webmaster-tools-soap-pox-api-retirement",
@@ -445,6 +490,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "copilot",
     "duckduckgo",
@@ -540,6 +587,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [],
    "engine_groups": [
     "ai_assistant"
@@ -619,6 +668,10 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": [
+    "DE"
+   ],
+   "countries_excluded": [],
    "engines_indirect": [],
    "engine_groups": [
     "search_engine"
@@ -700,6 +753,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "copilot",
     "duckduckgo",
@@ -785,6 +840,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "copilot",
     "duckduckgo",
@@ -864,6 +921,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "copilot",
     "duckduckgo",
@@ -950,6 +1009,10 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": [
+    "US"
+   ],
+   "countries_excluded": [],
    "engines_indirect": [
     "copilot",
     "duckduckgo",
@@ -1038,6 +1101,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "copilot",
     "duckduckgo",
@@ -1127,6 +1192,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "copilot",
     "duckduckgo",
@@ -1215,6 +1282,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "copilot",
     "duckduckgo",
@@ -1300,6 +1369,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "copilot",
     "duckduckgo",
@@ -1386,6 +1457,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "copilot",
     "duckduckgo",
@@ -1486,6 +1559,10 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": [
+    "US"
+   ],
+   "countries_excluded": [],
    "engines_indirect": [],
    "engine_groups": [
     "search_engine"
@@ -1564,6 +1641,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "copilot",
     "duckduckgo",
@@ -1648,6 +1727,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "copilot",
     "duckduckgo",
@@ -1724,6 +1805,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "copilot",
     "duckduckgo",
@@ -1808,6 +1891,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "copilot",
     "duckduckgo",
@@ -1909,6 +1994,10 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": [
+    "FR"
+   ],
+   "countries_excluded": [],
    "engines_indirect": [],
    "engine_groups": [
     "search_engine"
@@ -1977,6 +2066,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [],
    "engine_groups": [
     "ai_assistant"
@@ -2052,6 +2143,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "copilot",
     "duckduckgo",
@@ -2133,6 +2226,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "copilot",
     "duckduckgo",
@@ -2211,6 +2306,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [],
    "engine_groups": [
     "ai_assistant"
@@ -2287,6 +2384,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [],
    "engine_groups": [
     "search_engine"
@@ -2363,6 +2462,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "duckduckgo",
     "ecosia",
@@ -2438,6 +2539,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "copilot",
     "duckduckgo",
@@ -2520,6 +2623,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [],
    "engine_groups": [
     "search_engine"
@@ -2601,6 +2706,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "copilot",
     "duckduckgo",
@@ -2693,6 +2800,11 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": [
+    "DE",
+    "FR"
+   ],
+   "countries_excluded": [],
    "engines_indirect": [],
    "engine_groups": [
     "search_engine"
@@ -2771,6 +2883,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "copilot",
     "duckduckgo",
@@ -2850,6 +2964,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [],
    "engine_groups": [
     "ai_assistant"
@@ -2925,6 +3041,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "duckduckgo",
     "ecosia",
@@ -2999,6 +3117,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "copilot",
     "duckduckgo",
@@ -3083,6 +3203,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "copilot",
     "duckduckgo",
@@ -3162,6 +3284,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "copilot",
     "duckduckgo",
@@ -3256,6 +3380,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [],
    "engine_groups": [
     "ai_assistant"
@@ -3347,6 +3473,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "copilot",
     "duckduckgo",
@@ -3429,6 +3557,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [],
    "engine_groups": [
     "ai_assistant"
@@ -3508,6 +3638,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [],
    "engine_groups": [
     "ai_assistant"
@@ -3589,6 +3721,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "copilot",
     "duckduckgo",
@@ -3669,6 +3803,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "duckduckgo",
     "ecosia",
@@ -3750,6 +3886,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "duckduckgo",
     "ecosia",
@@ -3828,6 +3966,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [],
    "engine_groups": [
     "ai_assistant"
@@ -3900,6 +4040,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [],
    "engine_groups": [
     "search_engine"
@@ -3998,6 +4140,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "duckduckgo",
     "ecosia",
@@ -4082,6 +4226,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "copilot",
     "duckduckgo",
@@ -4170,6 +4316,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "copilot",
     "duckduckgo",
@@ -4265,6 +4413,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "copilot",
     "duckduckgo",
@@ -4343,6 +4493,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "copilot",
     "duckduckgo",
@@ -4426,6 +4578,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "copilot",
     "duckduckgo",
@@ -4510,6 +4664,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "copilot",
     "duckduckgo",
@@ -4593,6 +4749,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "copilot",
     "duckduckgo",
@@ -4669,6 +4827,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "copilot",
     "duckduckgo",
@@ -4747,6 +4907,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "copilot",
     "duckduckgo",
@@ -4825,6 +4987,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "copilot",
     "duckduckgo",
@@ -4904,6 +5068,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "copilot",
     "duckduckgo",
@@ -4996,6 +5162,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "copilot",
     "duckduckgo",
@@ -5085,6 +5253,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "copilot",
     "duckduckgo",
@@ -5162,6 +5332,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "copilot",
     "duckduckgo",
@@ -5257,6 +5429,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "copilot",
     "duckduckgo",
@@ -5337,6 +5511,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "copilot",
     "duckduckgo",
@@ -5417,6 +5593,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "copilot",
     "duckduckgo",
@@ -5526,6 +5704,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "copilot",
     "duckduckgo",
@@ -5599,6 +5779,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "copilot",
     "duckduckgo",
@@ -5684,6 +5866,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "copilot",
     "duckduckgo",
@@ -5771,6 +5955,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "copilot",
     "duckduckgo",
@@ -5850,6 +6036,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "copilot",
     "duckduckgo",
@@ -5941,6 +6129,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "copilot",
     "duckduckgo",
@@ -6025,6 +6215,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "copilot",
     "duckduckgo",
@@ -6115,6 +6307,10 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": [
+    "GB"
+   ],
+   "countries_excluded": [],
    "engines_indirect": [
     "copilot",
     "duckduckgo",
@@ -6190,6 +6386,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "copilot",
     "duckduckgo",
@@ -6276,6 +6474,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "copilot",
     "duckduckgo",
@@ -6361,6 +6561,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [],
    "engine_groups": [
     "search_engine"
@@ -6427,6 +6629,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "copilot",
     "duckduckgo",
@@ -6500,6 +6704,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "copilot",
     "duckduckgo",
@@ -6573,6 +6779,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "copilot",
     "duckduckgo",
@@ -6647,6 +6855,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "copilot",
     "duckduckgo",
@@ -6720,6 +6930,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "copilot",
     "duckduckgo",
@@ -6809,6 +7021,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "copilot",
     "duckduckgo",
@@ -6883,6 +7097,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "copilot",
     "duckduckgo",
@@ -6956,6 +7172,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "copilot",
     "duckduckgo",
@@ -7029,6 +7247,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "copilot",
     "duckduckgo",
@@ -7102,6 +7322,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "copilot",
     "duckduckgo",
@@ -7175,6 +7397,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "copilot",
     "duckduckgo",
@@ -7248,6 +7472,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "copilot",
     "duckduckgo",
@@ -7340,6 +7566,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "copilot",
     "duckduckgo",
@@ -7413,6 +7641,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "copilot",
     "duckduckgo",
@@ -7486,6 +7716,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "copilot",
     "duckduckgo",
@@ -7567,6 +7799,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "copilot",
     "duckduckgo",
@@ -7640,6 +7874,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "copilot",
     "duckduckgo",
@@ -7726,6 +7962,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "copilot",
     "duckduckgo",
@@ -7798,6 +8036,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "copilot",
     "duckduckgo",
@@ -7873,6 +8113,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "copilot",
     "duckduckgo",

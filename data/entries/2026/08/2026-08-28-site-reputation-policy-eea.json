@@ -29,7 +29,9 @@
       "affiliate"
     ],
     "languages": "all",
-    "regions": "global"
+    "regions": [
+      "EEA"
+    ]
   },
   "impact": {
     "score": null,
@@ -65,6 +67,6 @@
   },
   "meta": {
     "created": "2026-10-08",
-    "updated": "2026-10-08"
+    "updated": "2026-12-15"
   }
 }

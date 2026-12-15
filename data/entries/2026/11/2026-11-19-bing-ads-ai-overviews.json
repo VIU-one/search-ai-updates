@@ -26,7 +26,10 @@
       "all"
     ],
     "languages": "all",
-    "regions": "global"
+    "regions": "global",
+    "regions_excluded": [
+      "CN"
+    ]
   },
   "impact": {
     "score": 1,
@@ -75,6 +78,6 @@
   },
   "meta": {
     "created": "2026-12-08",
-    "updated": "2026-12-08"
+    "updated": "2026-12-15"
   }
 }

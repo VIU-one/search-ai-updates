@@ -6,10 +6,118 @@
  "license": "CC-BY-4.0",
  "license_url": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "Source: searchVIU AI Updates – https://www.searchviu.com/en/ai-updates/ (CC BY 4.0)",
- "data_updated": "2026-12-14",
- "taxonomy_version": 2,
- "count": 202,
+ "data_updated": "2026-12-15",
+ "taxonomy_version": 3,
+ "count": 211,
  "entries": [
+  {
+   "id": "2026-12-14-gemini-agent",
+   "kind": "official_update",
+   "engines": [
+    "gemini"
+   ],
+   "confirmation": "official",
+   "name": "Gemini agent launches in the US, Canada, Australia and South Korea",
+   "summary": {
+    "en": "On December 14, 2026 Google launched a new Gemini agent in the Gemini app: one continuous conversation in which Gemini works on tasks in the background, researches products and prices across the web, signs in to sites through Google Password Manager and acts after the user confirms. It is free and rolling out in English in the U.S., Canada and Australia, in French in Canada and in Korean in South Korea; calling businesses and checking out with Google Pay are limited to a few of these countries, and Google plans more countries early in 2027.",
+    "de": "Am 14. Dezember 2026 startete Google in der Gemini-App einen neuen Gemini-Agenten: eine durchgehende Unterhaltung, in der Gemini Aufgaben im Hintergrund erledigt, Produkte und Preise im Web recherchiert, sich über den Google Passwortmanager auf Websites anmeldet und nach Bestätigung handelt. Er ist kostenlos und wird auf Englisch in den USA, Kanada und Australien, auf Französisch in Kanada und auf Koreanisch in Südkorea ausgerollt; Anrufe bei Unternehmen und der Kauf mit Google Pay sind auf einzelne dieser Länder beschränkt. Weitere Länder sollen Anfang 2027 folgen."
+   },
+   "update_types": [
+    "product_launch"
+   ],
+   "start": "2026-12-14",
+   "end": null,
+   "date_precision": "day",
+   "rollout_status": "rolling_out",
+   "scope": {
+    "surfaces": [
+     "ai_answers",
+     "ai_browser"
+    ],
+    "verticals": [
+     "ecommerce",
+     "local_business"
+    ],
+    "languages": [
+     "en",
+     "fr",
+     "ko"
+    ],
+    "regions": [
+     "US",
+     "CA",
+     "AU",
+     "KR"
+    ]
+   },
+   "impact": {
+    "score": null,
+    "confidence": "low",
+    "basis": "editorial",
+    "notes": {
+     "en": "Relevant for shops and local businesses: the agent compares prices on the web, can call businesses and buy for the user, so the choice of provider can happen inside Gemini. The blog post limits calling to the U.S., Canada, Australia and New Zealand, the release notes name only the U.S.; Google Pay checkout is U.S. only. Not available in Germany yet; no usage data.",
+     "de": "Relevant für Shops und lokale Unternehmen: Der Agent vergleicht Preise im Web, kann Unternehmen anrufen und für den Nutzer kaufen, die Auswahl des Anbieters kann also innerhalb von Gemini fallen. Laut Blogpost sind Anrufe in den USA, Kanada, Australien und Neuseeland möglich, die Release Notes nennen nur die USA; der Kauf mit Google Pay ist nur in den USA möglich. In Deutschland noch nicht verfügbar; Nutzungsdaten gibt es nicht."
+    }
+   },
+   "sources": [
+    {
+     "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/",
+     "publisher": "Google Blog",
+     "title": "Meet the new Gemini agent, built to stay steps ahead",
+     "type": "official",
+     "published": "2026-12-14",
+     "accessed": "2026-12-15",
+     "quote": "Starting today in the U.S., Canada, Australia, and South Korea"
+    },
+    {
+     "url": "https://gemini.google/release-notes/",
+     "publisher": "Gemini Apps release notes",
+     "title": "Gemini Apps release notes (2026.12.14)",
+     "type": "official",
+     "published": "2026-12-14",
+     "accessed": "2026-12-15",
+     "quote": "Rolling out free of charge in English in the U.S., Canada, and Australia, plus French in Canada and Korean in South Korea"
+    },
+    {
+     "url": "https://www.heise.de/news/Gemini-Agent-ist-Googles-Antwort-auf-dots-Muse-und-Claude-Duet-11539665.html",
+     "publisher": "heise online",
+     "title": "Gemini Agent ist Googles Antwort auf dots, Muse und Claude Duet",
+     "type": "news",
+     "published": "2026-12-15",
+     "accessed": "2026-12-15"
+    }
+   ],
+   "related": [
+    "2026-11-17-gemini-tasks-expansion",
+    "2026-10-15-google-universal-cart"
+   ],
+   "tags": [
+    "ai-agent",
+    "agentic-commerce"
+   ],
+   "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-12-15"
+   },
+   "countries": [
+    "AU",
+    "CA",
+    "KR",
+    "US"
+   ],
+   "countries_excluded": [],
+   "engines_indirect": [],
+   "engine_groups": [
+    "ai_assistant"
+   ],
+   "year": 2026,
+   "month": 12,
+   "duration_days": null,
+   "primary_source": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/",
+   "created": "2026-12-15",
+   "updated": "2026-12-15"
+  },
   {
    "id": "2026-12-08-cloudflare-page-insights-default",
    "kind": "announcement",
@@ -79,6 +187,8 @@
     "by": "searchviu",
     "date": "2026-12-14"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [],
    "engine_groups": [
     "ai_assistant"
@@ -160,6 +270,7 @@
     }
    ],
    "related": [
+    "2026-09-08-meta-muse-launch",
     "2026-04-08-meta-ai-muse-spark",
     "2025-03-20-meta-ai-europe"
    ],
@@ -174,6 +285,36 @@
     "by": "searchviu",
     "date": "2026-12-08"
    },
+   "countries": [
+    "AT",
+    "BE",
+    "BG",
+    "CY",
+    "CZ",
+    "DE",
+    "DK",
+    "EE",
+    "ES",
+    "FI",
+    "FR",
+    "GR",
+    "HR",
+    "HU",
+    "IE",
+    "IT",
+    "LT",
+    "LU",
+    "LV",
+    "MT",
+    "NL",
+    "PL",
+    "PT",
+    "RO",
+    "SE",
+    "SI",
+    "SK"
+   ],
+   "countries_excluded": [],
    "engines_indirect": [],
    "engine_groups": [
     "ai_assistant"
@@ -183,7 +324,7 @@
    "duration_days": null,
    "primary_source": "https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu/",
    "created": "2026-12-08",
-   "updated": "2026-12-08"
+   "updated": "2026-12-15"
   },
   {
    "id": "2026-12-07-brave-search-no-ai-sites",
@@ -244,6 +385,8 @@
     "by": "searchviu",
     "date": "2026-12-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "claude"
    ],
@@ -284,7 +427,8 @@
     "verticals": [
      "all"
     ],
-    "languages": "all"
+    "languages": "all",
+    "regions": "global"
    },
    "impact": {
     "score": 1,
@@ -315,6 +459,8 @@
     "by": "searchviu",
     "date": "2026-12-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -328,7 +474,7 @@
    "duration_days": null,
    "primary_source": "https://www.seroundtable.com/google-ai-mode-navigational-site-feature-42688.html",
    "created": "2026-12-08",
-   "updated": "2026-12-08"
+   "updated": "2026-12-15"
   },
   {
    "id": "2026-12-03-eea-features-ai-mode",
@@ -415,6 +561,39 @@
     "by": "searchviu",
     "date": "2026-12-08"
    },
+   "countries": [
+    "AT",
+    "BE",
+    "BG",
+    "CY",
+    "CZ",
+    "DE",
+    "DK",
+    "EE",
+    "ES",
+    "FI",
+    "FR",
+    "GR",
+    "HR",
+    "HU",
+    "IE",
+    "IS",
+    "IT",
+    "LI",
+    "LT",
+    "LU",
+    "LV",
+    "MT",
+    "NL",
+    "NO",
+    "PL",
+    "PT",
+    "RO",
+    "SE",
+    "SI",
+    "SK"
+   ],
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -429,6 +608,127 @@
    "primary_source": "https://developers.google.com/search/updates",
    "created": "2026-12-08",
    "updated": "2026-12-08"
+  },
+  {
+   "id": "2026-12-02-chatgpt-dots-eea-uk-ch",
+   "kind": "official_update",
+   "engines": [
+    "chatgpt"
+   ],
+   "confirmation": "official",
+   "name": "ChatGPT dots available in the EEA, UK and Switzerland",
+   "summary": {
+    "en": "On December 2, 2026 OpenAI made dots, its always-on agents in ChatGPT, available to Pro users aged 18 and older in the EEA, the UK and Switzerland, and to Plus users in supported regions. According to an update to OpenAI's launch post, dots were available globally on Plus, Pro and all Business plans by December 14, including in the EEA, the UK and Switzerland. Purchases through ChatGPT Wallet remain limited to the U.S.",
+    "de": "Am 2. Dezember 2026 machte OpenAI dots, seine dauerhaft arbeitenden Agenten in ChatGPT, für Pro-Nutzer ab 18 Jahren im EWR, im Vereinigten Königreich und in der Schweiz verfügbar, außerdem für Plus-Nutzer in unterstützten Regionen. Laut einem Nachtrag zum Startbeitrag von OpenAI waren dots bis zum 14. Dezember weltweit in Plus, Pro und allen Business-Tarifen verfügbar, auch im EWR, im Vereinigten Königreich und in der Schweiz. Käufe über ChatGPT Wallet bleiben auf die USA beschränkt."
+   },
+   "update_types": [
+    "market_launch",
+    "product_launch"
+   ],
+   "start": "2026-12-02",
+   "end": null,
+   "date_precision": "day",
+   "rollout_status": "completed",
+   "scope": {
+    "surfaces": [
+     "ai_answers",
+     "ai_browser"
+    ],
+    "verticals": [
+     "all"
+    ],
+    "languages": "all",
+    "regions": [
+     "EEA",
+     "GB",
+     "CH"
+    ]
+   },
+   "impact": {
+    "score": null,
+    "confidence": "low",
+    "basis": "editorial",
+    "notes": {
+     "en": "First availability of OpenAI's browsing agents in Germany and the rest of the EEA; no usage data.",
+     "de": "Erste Verfügbarkeit der surfenden Agenten von OpenAI in Deutschland und dem übrigen EWR; Nutzungsdaten gibt es nicht."
+    }
+   },
+   "sources": [
+    {
+     "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+     "publisher": "ChatGPT release notes",
+     "title": "Dots are now available on Plus in supported regions and on Pro in the EEA, UK, and Switzerland",
+     "type": "official",
+     "published": "2026-12-02",
+     "accessed": "2026-12-15",
+     "quote": "ChatGPT Pro users aged 18 and older can now also use dots in the European Economic Area (EEA), the UK, and Switzerland."
+    },
+    {
+     "url": "https://openai.com/index/introducing-dots",
+     "publisher": "OpenAI",
+     "title": "Introducing dots",
+     "type": "official",
+     "published": "2026-09-29",
+     "accessed": "2026-12-15"
+    }
+   ],
+   "related": [
+    "2026-09-29-chatgpt-dots-launch"
+   ],
+   "tags": [
+    "ai-agent",
+    "europe"
+   ],
+   "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-12-15"
+   },
+   "countries": [
+    "AT",
+    "BE",
+    "BG",
+    "CH",
+    "CY",
+    "CZ",
+    "DE",
+    "DK",
+    "EE",
+    "ES",
+    "FI",
+    "FR",
+    "GB",
+    "GR",
+    "HR",
+    "HU",
+    "IE",
+    "IS",
+    "IT",
+    "LI",
+    "LT",
+    "LU",
+    "LV",
+    "MT",
+    "NL",
+    "NO",
+    "PL",
+    "PT",
+    "RO",
+    "SE",
+    "SI",
+    "SK"
+   ],
+   "countries_excluded": [],
+   "engines_indirect": [],
+   "engine_groups": [
+    "ai_assistant"
+   ],
+   "year": 2026,
+   "month": 12,
+   "duration_days": null,
+   "primary_source": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+   "created": "2026-12-15",
+   "updated": "2026-12-15"
   },
   {
    "id": "2026-12-01-search-console-ai-clicks",
@@ -561,6 +861,8 @@
     "by": "searchviu",
     "date": "2026-12-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -647,6 +949,10 @@
     "by": "searchviu",
     "date": "2026-12-08"
    },
+   "countries": [
+    "GB"
+   ],
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -742,6 +1048,8 @@
     "by": "searchviu",
     "date": "2026-12-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -756,6 +1064,163 @@
    "primary_source": "https://blog.google/products-and-platforms/products/search/discovery-updates-insights/",
    "created": "2026-12-08",
    "updated": "2026-12-08"
+  },
+  {
+   "id": "2026-12-01-chatgpt-movies-showtimes",
+   "kind": "official_update",
+   "engines": [
+    "chatgpt"
+   ],
+   "confirmation": "official",
+   "name": "ChatGPT shows movies and showtimes with Fandango ticket links (US)",
+   "summary": {
+    "en": "On December 1, 2026 OpenAI started rolling out movie search in ChatGPT in the United States for Free, Go and Plus users and for logged-out visitors: it finds nearby movies, compares theaters and showtimes and links to tickets, which are bought on Fandango.",
+    "de": "Am 1. Dezember 2026 begann OpenAI, in den USA eine Kinosuche in ChatGPT für Free-, Go- und Plus-Nutzer sowie für nicht angemeldete Besucher auszurollen: Sie findet Filme in der Nähe, vergleicht Kinos und Vorstellungen und verlinkt auf Tickets, die bei Fandango gekauft werden."
+   },
+   "update_types": [
+    "product_launch"
+   ],
+   "start": "2026-12-01",
+   "end": null,
+   "date_precision": "day",
+   "rollout_status": "rolling_out",
+   "scope": {
+    "surfaces": [
+     "ai_answers"
+    ],
+    "verticals": [
+     "entertainment"
+    ],
+    "languages": "all",
+    "regions": [
+     "US"
+    ]
+   },
+   "impact": {
+    "score": null,
+    "confidence": "low",
+    "basis": "editorial",
+    "notes": {
+     "en": "A vertical search feature with a single named ticket partner (Fandango); relevant for cinema and ticketing sites in the U.S. only.",
+     "de": "Eine vertikale Suchfunktion mit einem einzigen genannten Ticketpartner (Fandango); relevant für Kino- und Ticketseiten, nur in den USA."
+    }
+   },
+   "sources": [
+    {
+     "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+     "publisher": "ChatGPT release notes",
+     "title": "Find movies and showtimes in ChatGPT",
+     "type": "official",
+     "published": "2026-12-01",
+     "accessed": "2026-12-15",
+     "quote": "Ticket purchases happen on Fandango; ChatGPT does not buy tickets or reserve seats."
+    }
+   ],
+   "related": [
+    "2026-11-30-chatgpt-live-events"
+   ],
+   "tags": [
+    "vertical-search",
+    "tickets",
+    "fandango"
+   ],
+   "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-12-15"
+   },
+   "countries": [
+    "US"
+   ],
+   "countries_excluded": [],
+   "engines_indirect": [],
+   "engine_groups": [
+    "ai_assistant"
+   ],
+   "year": 2026,
+   "month": 12,
+   "duration_days": null,
+   "primary_source": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+   "created": "2026-12-15",
+   "updated": "2026-12-15"
+  },
+  {
+   "id": "2026-11-30-chatgpt-live-events",
+   "kind": "official_update",
+   "engines": [
+    "chatgpt"
+   ],
+   "confirmation": "official",
+   "name": "ChatGPT finds live events with ticket links (US)",
+   "summary": {
+    "en": "On November 30, 2026 OpenAI started rolling out live event search in ChatGPT in the United States for free and paid users (not Business or Enterprise): it finds concerts, sports, comedy and theater events in a city or at a venue and links to ticket providers, where the tickets are bought. OpenAI named no ticketing partner.",
+    "de": "Am 30. November 2026 begann OpenAI, in den USA eine Suche nach Veranstaltungen in ChatGPT für kostenlose und zahlende Nutzer auszurollen (nicht für Business und Enterprise): Sie findet Konzerte, Sport-, Comedy- und Theaterveranstaltungen in einer Stadt oder an einem Veranstaltungsort und verlinkt auf Ticketanbieter, bei denen die Karten gekauft werden. Einen Ticketpartner nannte OpenAI nicht."
+   },
+   "update_types": [
+    "product_launch"
+   ],
+   "start": "2026-11-30",
+   "end": null,
+   "date_precision": "day",
+   "rollout_status": "rolling_out",
+   "scope": {
+    "surfaces": [
+     "ai_answers"
+    ],
+    "verticals": [
+     "entertainment"
+    ],
+    "languages": "all",
+    "regions": [
+     "US"
+    ]
+   },
+   "impact": {
+    "score": null,
+    "confidence": "low",
+    "basis": "editorial",
+    "notes": {
+     "en": "A vertical search feature inside ChatGPT that sends users to ticket providers; which providers are shown is not documented. U.S. only.",
+     "de": "Eine vertikale Suchfunktion in ChatGPT, die Nutzer zu Ticketanbietern schickt; welche Anbieter angezeigt werden, ist nicht dokumentiert. Nur USA."
+    }
+   },
+   "sources": [
+    {
+     "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+     "publisher": "ChatGPT release notes",
+     "title": "Find live events in ChatGPT",
+     "type": "official",
+     "published": "2026-11-30",
+     "accessed": "2026-12-15",
+     "quote": "follow a ticket-provider link to buy tickets on the provider's website"
+    }
+   ],
+   "related": [
+    "2026-12-01-chatgpt-movies-showtimes"
+   ],
+   "tags": [
+    "vertical-search",
+    "tickets"
+   ],
+   "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-12-15"
+   },
+   "countries": [
+    "US"
+   ],
+   "countries_excluded": [],
+   "engines_indirect": [],
+   "engine_groups": [
+    "ai_assistant"
+   ],
+   "year": 2026,
+   "month": 11,
+   "duration_days": null,
+   "primary_source": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+   "created": "2026-12-15",
+   "updated": "2026-12-15"
   },
   {
    "id": "2026-11-24-search-ranking-hub",
@@ -854,6 +1319,8 @@
     "by": "searchviu",
     "date": "2026-12-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -927,6 +1394,8 @@
     "by": "searchviu",
     "date": "2026-12-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [],
    "engine_groups": [
     "ai_assistant"
@@ -1007,6 +1476,8 @@
     "by": "searchviu",
     "date": "2026-12-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [],
    "engine_groups": [
     "ai_assistant"
@@ -1045,7 +1516,8 @@
     "verticals": [
      "all"
     ],
-    "languages": "all"
+    "languages": "all",
+    "regions": "global"
    },
    "impact": {
     "score": null,
@@ -1079,6 +1551,8 @@
     "by": "searchviu",
     "date": "2026-12-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -1092,7 +1566,7 @@
    "duration_days": null,
    "primary_source": "https://blog.google/products-and-platforms/products/search/google-search-personal-intelligence-apps/",
    "created": "2026-12-08",
-   "updated": "2026-12-08"
+   "updated": "2026-12-15"
   },
   {
    "id": "2026-11-19-bing-ads-ai-overviews",
@@ -1122,7 +1596,10 @@
      "all"
     ],
     "languages": "all",
-    "regions": "global"
+    "regions": "global",
+    "regions_excluded": [
+     "CN"
+    ]
    },
    "impact": {
     "score": 1,
@@ -1169,6 +1646,10 @@
     "by": "searchviu",
     "date": "2026-12-08"
    },
+   "countries": "global",
+   "countries_excluded": [
+    "CN"
+   ],
    "engines_indirect": [
     "copilot",
     "duckduckgo",
@@ -1185,7 +1666,7 @@
    "duration_days": null,
    "primary_source": "https://about.ads.microsoft.com/en/blog/post/november-2026/put-ai-to-work-engaging-customers-in-more-places-whats-new-in-microsoft-advertising-this-november",
    "created": "2026-12-08",
-   "updated": "2026-12-08"
+   "updated": "2026-12-15"
   },
   {
    "id": "2026-11-17-google-agent-documentation",
@@ -1252,6 +1733,8 @@
     "by": "searchviu",
     "date": "2026-12-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -1266,6 +1749,105 @@
    "primary_source": "https://www.seroundtable.com/google-agent-bot-42559.html",
    "created": "2026-12-08",
    "updated": "2026-12-08"
+  },
+  {
+   "id": "2026-11-17-gemini-tasks-expansion",
+   "kind": "official_update",
+   "engines": [
+    "gemini"
+   ],
+   "confirmation": "official",
+   "name": "Tasks in Gemini free in six countries, with purchases and business calls",
+   "summary": {
+    "en": "On November 17, 2026 Google made Tasks in Gemini free for users in the U.S., Japan, Korea, Canada, Australia and India, running on Gemini 4 Hydrogen. Gemini can carry out multi-step tasks such as booking appointments, managing bills or grocery shopping: it browses websites in an isolated virtual machine, looks up products in Google's Shopping Graph and asks for confirmation before buying through the Agent Payments Protocol with Google Pay. In the U.S. it can also call several businesses at once to compare offers.",
+    "de": "Am 17. November 2026 machte Google Tasks in Gemini für Nutzer in den USA, Japan, Korea, Kanada, Australien und Indien kostenlos, auf Basis von Gemini 4 Hydrogen. Gemini kann mehrstufige Aufgaben erledigen, etwa Termine buchen, Rechnungen verwalten oder Lebensmittel einkaufen: Es bedient Websites in einer isolierten virtuellen Maschine, sucht Produkte im Shopping Graph von Google und fragt vor einem Kauf über das Agent Payments Protocol mit Google Pay nach. In den USA kann es außerdem mehrere Unternehmen gleichzeitig anrufen, um Angebote zu vergleichen."
+   },
+   "update_types": [
+    "product_launch"
+   ],
+   "start": "2026-11-17",
+   "end": null,
+   "date_precision": "day",
+   "rollout_status": "unknown",
+   "scope": {
+    "surfaces": [
+     "ai_answers",
+     "ai_browser"
+    ],
+    "verticals": [
+     "ecommerce",
+     "local_business"
+    ],
+    "languages": "all",
+    "regions": [
+     "US",
+     "JP",
+     "KR",
+     "CA",
+     "AU",
+     "IN"
+    ]
+   },
+   "impact": {
+    "score": null,
+    "confidence": "low",
+    "basis": "editorial",
+    "notes": {
+     "en": "Agent tasks that end on merchant sites or in a purchase shift the choice of provider into Gemini; product data comes from the Shopping Graph (Merchant Center). Calls to businesses are U.S. only. Not available in the EU; no usage data.",
+     "de": "Agenten-Aufgaben, die auf Händlerseiten oder mit einem Kauf enden, verlagern die Auswahl des Anbieters in Gemini; die Produktdaten stammen aus dem Shopping Graph (Merchant Center). Anrufe bei Unternehmen gibt es nur in den USA. In der EU nicht verfügbar; Nutzungsdaten gibt es nicht."
+    }
+   },
+   "sources": [
+    {
+     "url": "https://blog.google/innovation-and-ai/products/gemini-app/tasks-in-gemini-free-new-features/",
+     "publisher": "Google Blog",
+     "title": "Put Gemini to work for you",
+     "type": "official",
+     "published": "2026-11-17",
+     "accessed": "2026-12-15",
+     "quote": "this update is rolling out free of charge for hundreds of millions of people across the U.S., Japan, Korea, Canada, Australia, and India"
+    },
+    {
+     "url": "https://gemini.google/release-notes/",
+     "publisher": "Gemini Apps release notes",
+     "title": "Gemini Apps release notes (2026.11.17)",
+     "type": "official",
+     "published": "2026-11-17",
+     "accessed": "2026-12-15"
+    }
+   ],
+   "related": [
+    "2026-12-14-gemini-agent",
+    "2026-11-12-gemini-4-hydrogen-search"
+   ],
+   "tags": [
+    "ai-agent",
+    "agentic-commerce"
+   ],
+   "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-12-15"
+   },
+   "countries": [
+    "AU",
+    "CA",
+    "IN",
+    "JP",
+    "KR",
+    "US"
+   ],
+   "countries_excluded": [],
+   "engines_indirect": [],
+   "engine_groups": [
+    "ai_assistant"
+   ],
+   "year": 2026,
+   "month": 11,
+   "duration_days": null,
+   "primary_source": "https://blog.google/innovation-and-ai/products/gemini-app/tasks-in-gemini-free-new-features/",
+   "created": "2026-12-15",
+   "updated": "2026-12-15"
   },
   {
    "id": "2026-11-15-chatgpt-web-results-test",
@@ -1295,7 +1877,8 @@
     "verticals": [
      "all"
     ],
-    "languages": "all"
+    "languages": "all",
+    "regions": "global"
    },
    "impact": {
     "score": 1,
@@ -1341,6 +1924,8 @@
     "by": "searchviu",
     "date": "2026-12-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [],
    "engine_groups": [
     "ai_assistant"
@@ -1350,7 +1935,7 @@
    "duration_days": null,
    "primary_source": "https://www.seo-suedwest.de/11034-chatgpt-testet-blue-links-ueber-den-antworten.html",
    "created": "2026-12-08",
-   "updated": "2026-12-08"
+   "updated": "2026-12-15"
   },
   {
    "id": "2026-11-12-gemini-4-hydrogen-search",
@@ -1469,6 +2054,8 @@
     "by": "searchviu",
     "date": "2026-12-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "startpage"
@@ -1570,6 +2157,39 @@
     "by": "searchviu",
     "date": "2026-12-08"
    },
+   "countries": [
+    "AT",
+    "BE",
+    "BG",
+    "CH",
+    "CY",
+    "CZ",
+    "DE",
+    "DK",
+    "EE",
+    "ES",
+    "FI",
+    "FR",
+    "GB",
+    "GR",
+    "HR",
+    "HU",
+    "IE",
+    "IT",
+    "LT",
+    "LU",
+    "LV",
+    "MT",
+    "NL",
+    "PL",
+    "PT",
+    "RO",
+    "SE",
+    "SI",
+    "SK",
+    "US"
+   ],
+   "countries_excluded": [],
    "engines_indirect": [],
    "engine_groups": [
     "search_engine"
@@ -1666,6 +2286,8 @@
     "by": "searchviu",
     "date": "2026-12-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [],
    "engine_groups": [
     "ai_assistant"
@@ -1751,6 +2373,8 @@
     "by": "searchviu",
     "date": "2026-12-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -1834,6 +2458,8 @@
     "by": "searchviu",
     "date": "2026-12-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [],
    "engine_groups": [
     "ai_assistant"
@@ -1933,6 +2559,13 @@
     "by": "searchviu",
     "date": "2026-12-08"
    },
+   "related": [
+    "2025-03-26-ai-overviews-germany-europe"
+   ],
+   "countries": [
+    "DE"
+   ],
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -1946,7 +2579,7 @@
    "duration_days": null,
    "primary_source": "https://www.sistrix.de/news/ai-overviews-jetzt-bei-ueber-50-der-keywords/",
    "created": "2026-12-08",
-   "updated": "2026-12-14"
+   "updated": "2026-12-15"
   },
   {
    "id": "2026-10-30-bing-ai-training-grounding-preferences",
@@ -2031,6 +2664,8 @@
     "by": "searchviu",
     "date": "2026-12-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "duckduckgo",
     "ecosia",
@@ -2139,6 +2774,8 @@
     "by": "searchviu",
     "date": "2026-12-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [],
    "engine_groups": [
     "ai_assistant"
@@ -2252,6 +2889,20 @@
     "by": "searchviu",
     "date": "2026-12-08"
    },
+   "countries": [
+    "AU",
+    "CA",
+    "IN",
+    "KE",
+    "MY",
+    "NG",
+    "NZ",
+    "PH",
+    "PK",
+    "SG",
+    "US"
+   ],
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -2338,6 +2989,8 @@
     "by": "searchviu",
     "date": "2026-12-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [],
    "engine_groups": [
     "ai_assistant"
@@ -2422,6 +3075,10 @@
     "by": "searchviu",
     "date": "2026-12-08"
    },
+   "countries": [
+    "US"
+   ],
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "startpage"
@@ -2548,6 +3205,8 @@
     "by": "searchviu",
     "date": "2026-12-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -2643,6 +3302,8 @@
     "by": "searchviu",
     "date": "2026-12-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "startpage"
@@ -2732,6 +3393,8 @@
     "by": "searchviu",
     "date": "2026-12-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [],
    "engine_groups": [
     "ai_assistant"
@@ -2839,6 +3502,8 @@
     "by": "searchviu",
     "date": "2026-12-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [],
    "engine_groups": [
     "ai_assistant"
@@ -2923,6 +3588,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [],
    "engine_groups": [
     "ai_assistant"
@@ -3016,6 +3683,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [],
    "engine_groups": [
     "ai_assistant"
@@ -3026,6 +3695,129 @@
    "primary_source": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
    "created": "2026-10-08",
    "updated": "2026-12-08"
+  },
+  {
+   "id": "2026-09-29-chatgpt-dots-launch",
+   "kind": "official_update",
+   "engines": [
+    "chatgpt"
+   ],
+   "confirmation": "official",
+   "name": "OpenAI launches dots, always-on agents in ChatGPT",
+   "summary": {
+    "en": "On September 29, 2026 OpenAI launched dots in ChatGPT: agents that keep working between conversations on their own cloud computer, with their own browser and the apps the user has connected, for Pro and Business Premium users. Pro access excluded the EEA, the UK and Switzerland at launch. Since November 13, U.S. Pro users can let a dot buy things through ChatGPT Wallet after biometric approval, and on December 2 dots came to Plus.",
+    "de": "Am 29. September 2026 startete OpenAI dots in ChatGPT: Agenten, die zwischen Unterhaltungen weiterarbeiten, mit eigenem Cloud-Rechner, eigenem Browser und den verbundenen Apps des Nutzers, für Pro- und Business-Premium-Nutzer. Der Pro-Zugang schloss zum Start den EWR, das Vereinigte Königreich und die Schweiz aus. Seit dem 13. November können Pro-Nutzer in den USA einen dot nach biometrischer Freigabe über ChatGPT Wallet einkaufen lassen; am 2. Dezember kamen dots zu Plus."
+   },
+   "update_types": [
+    "product_launch"
+   ],
+   "start": "2026-09-29",
+   "end": null,
+   "date_precision": "day",
+   "rollout_status": "completed",
+   "scope": {
+    "surfaces": [
+     "ai_answers",
+     "ai_browser"
+    ],
+    "verticals": [
+     "all"
+    ],
+    "languages": "all",
+    "regions": "global",
+    "regions_excluded": [
+     "EEA",
+     "GB",
+     "CH"
+    ]
+   },
+   "impact": {
+    "score": null,
+    "confidence": "low",
+    "basis": "editorial",
+    "notes": {
+     "en": "Agents that browse, compare and buy on the user's behalf change how sites are found and used; purchases via Wallet are U.S. only. No data on usage or on which sites dots visit.",
+     "de": "Agenten, die im Auftrag des Nutzers surfen, vergleichen und kaufen, verändern, wie Websites gefunden und genutzt werden; Käufe über Wallet gibt es nur in den USA. Daten zur Nutzung oder dazu, welche Websites dots besuchen, gibt es nicht."
+    }
+   },
+   "sources": [
+    {
+     "url": "https://openai.com/index/introducing-dots",
+     "publisher": "OpenAI",
+     "title": "Introducing dots",
+     "type": "official",
+     "published": "2026-09-29",
+     "accessed": "2026-12-15",
+     "quote": "can do nearly anything using their own cloud computer, their own browser, and the apps you've connected"
+    },
+    {
+     "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+     "publisher": "ChatGPT release notes",
+     "title": "ChatGPT release notes (Meet your dot; Introducing ChatGPT Wallet)",
+     "type": "official",
+     "published": "2026-09-29",
+     "accessed": "2026-12-15",
+     "quote": "Pro access excludes the European Economic Area, Switzerland, and the UK at launch."
+    }
+   ],
+   "related": [
+    "2026-12-02-chatgpt-dots-eea-uk-ch",
+    "2025-07-17-chatgpt-agent-launch"
+   ],
+   "tags": [
+    "ai-agent",
+    "agentic-commerce"
+   ],
+   "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-12-15"
+   },
+   "countries": "global",
+   "countries_excluded": [
+    "AT",
+    "BE",
+    "BG",
+    "CH",
+    "CY",
+    "CZ",
+    "DE",
+    "DK",
+    "EE",
+    "ES",
+    "FI",
+    "FR",
+    "GB",
+    "GR",
+    "HR",
+    "HU",
+    "IE",
+    "IS",
+    "IT",
+    "LI",
+    "LT",
+    "LU",
+    "LV",
+    "MT",
+    "NL",
+    "NO",
+    "PL",
+    "PT",
+    "RO",
+    "SE",
+    "SI",
+    "SK"
+   ],
+   "engines_indirect": [],
+   "engine_groups": [
+    "ai_assistant"
+   ],
+   "year": 2026,
+   "month": 9,
+   "duration_days": null,
+   "primary_source": "https://openai.com/index/introducing-dots",
+   "created": "2026-12-15",
+   "updated": "2026-12-15"
   },
   {
    "id": "2026-09-28-claude-sonnet-5-5",
@@ -3091,6 +3883,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [],
    "engine_groups": [
     "ai_assistant"
@@ -3166,6 +3960,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [],
    "engine_groups": [
     "ai_assistant"
@@ -3176,6 +3972,118 @@
    "primary_source": "https://www.anthropic.com/news/claude-opus-5-5",
    "created": "2026-10-08",
    "updated": "2026-10-08"
+  },
+  {
+   "id": "2026-09-08-meta-muse-launch",
+   "kind": "official_update",
+   "engines": [
+    "meta_ai"
+   ],
+   "confirmation": "official",
+   "name": "Meta launches its AI agent Muse (US, later Singapore, Australia and UK)",
+   "summary": {
+    "en": "On September 8, 2026 Meta launched Muse, a personal AI agent powered by Muse Spark, in the US on iOS, Android, muse.ai and in WhatsApp. Muse can search and compare, open its own browser, fill out forms and book travel, and checks out with Stripe's Link after the user approves. It followed in Singapore (October 27), Australia (November 17) and the UK (November 23), each with local connector partners such as Shopee and Agoda, Kogan and Ticketek, or Marks & Spencer and easyJet.",
+    "de": "Am 8. September 2026 startete Meta in den USA Muse, einen persönlichen KI-Agenten auf Basis von Muse Spark, auf iOS, Android, muse.ai und in WhatsApp. Muse kann suchen und vergleichen, einen eigenen Browser öffnen, Formulare ausfüllen und Reisen buchen und bezahlt nach Freigabe durch den Nutzer mit Link von Stripe. Es folgten Singapur (27. Oktober), Australien (17. November) und das Vereinigte Königreich (23. November), jeweils mit lokalen Partnern wie Shopee und Agoda, Kogan und Ticketek oder Marks & Spencer und easyJet."
+   },
+   "update_types": [
+    "product_launch"
+   ],
+   "start": "2026-09-08",
+   "end": null,
+   "date_precision": "day",
+   "rollout_status": "completed",
+   "scope": {
+    "surfaces": [
+     "ai_answers",
+     "ai_browser"
+    ],
+    "verticals": [
+     "ecommerce",
+     "travel"
+    ],
+    "languages": "all",
+    "regions": [
+     "US",
+     "SG",
+     "AU",
+     "GB"
+    ]
+   },
+   "impact": {
+    "score": null,
+    "confidence": "low",
+    "basis": "editorial",
+    "notes": {
+     "en": "Agentic assistant with reach through WhatsApp; in each market Meta names connector partners whose sites Muse can use directly, which favours them over other providers. No data on usage.",
+     "de": "Agentischer Assistent mit Reichweite über WhatsApp; in jedem Markt nennt Meta Partner, deren Websites Muse direkt nutzen kann, was sie gegenüber anderen Anbietern bevorzugt. Nutzungsdaten gibt es nicht."
+    }
+   },
+   "sources": [
+    {
+     "url": "https://about.fb.com/news/2026/09/introducing-muse-personal-ai-agent/",
+     "publisher": "Meta Newsroom",
+     "title": "Introducing Muse: The World's First Personal AI Agent Built for Everyone",
+     "type": "official",
+     "published": "2026-09-08",
+     "accessed": "2026-12-15",
+     "quote": "is rolling out in the US on iOS, Android, and muse.ai, and coming soon to AI glasses"
+    },
+    {
+     "url": "https://about.fb.com/news/2026/10/muse-is-now-available-in-singapore-the-worlds-first-personal-ai-agent-built-for-everyone/",
+     "publisher": "Meta Newsroom",
+     "title": "Muse Is Now Available in Singapore: The World's First Personal AI Agent Built for Everyone",
+     "type": "official",
+     "published": "2026-10-27",
+     "accessed": "2026-12-15"
+    },
+    {
+     "url": "https://about.fb.com/news/2026/11/muse-is-now-available-in-australia/",
+     "publisher": "Meta Newsroom",
+     "title": "Muse Is Now Available in Australia: The World's First Personal AI Agent Built for Everyone",
+     "type": "official",
+     "published": "2026-11-17",
+     "accessed": "2026-12-15"
+    },
+    {
+     "url": "https://about.fb.com/news/2026/11/introducing-muse-in-the-uk-a-personal-ai-agent-you-control/",
+     "publisher": "Meta Newsroom",
+     "title": "Introducing Muse in the UK: A Personal AI Agent You Control",
+     "type": "official",
+     "published": "2026-11-23",
+     "accessed": "2026-12-15"
+    }
+   ],
+   "related": [
+    "2026-12-07-meta-muse-eu-launch",
+    "2026-04-08-meta-ai-muse-spark"
+   ],
+   "tags": [
+    "muse",
+    "ai-agent",
+    "agentic-commerce"
+   ],
+   "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-12-15"
+   },
+   "countries": [
+    "AU",
+    "GB",
+    "SG",
+    "US"
+   ],
+   "countries_excluded": [],
+   "engines_indirect": [],
+   "engine_groups": [
+    "ai_assistant"
+   ],
+   "year": 2026,
+   "month": 9,
+   "duration_days": null,
+   "primary_source": "https://about.fb.com/news/2026/09/introducing-muse-personal-ai-agent/",
+   "created": "2026-12-15",
+   "updated": "2026-12-15"
   },
   {
    "id": "2026-09-03-ai-mode-missing-citations",
@@ -3240,6 +4148,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -3319,6 +4229,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [],
    "engine_groups": [
     "ai_assistant"
@@ -3410,6 +4322,18 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": [
+    "AT",
+    "DE",
+    "DK",
+    "ES",
+    "FR",
+    "IT",
+    "NL",
+    "NO",
+    "SE"
+   ],
+   "countries_excluded": [],
    "engines_indirect": [],
    "engine_groups": [
     "ai_assistant"
@@ -3498,6 +4422,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [],
    "engine_groups": [
     "ai_assistant"
@@ -3582,6 +4508,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -3666,6 +4594,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -3738,6 +4668,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [],
    "engine_groups": [
     "ai_assistant"
@@ -3810,6 +4742,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [],
    "engine_groups": [
     "ai_assistant"
@@ -3885,6 +4819,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [],
    "engine_groups": [
     "ai_assistant"
@@ -3895,6 +4831,118 @@
    "primary_source": "https://www.anthropic.com/news/claude-opus-5",
    "created": "2026-10-08",
    "updated": "2026-10-08"
+  },
+  {
+   "id": "2026-07-22-ai-overviews-ai-mode-france",
+   "kind": "official_update",
+   "engines": [
+    "google"
+   ],
+   "confirmation": "official",
+   "name": "AI Overviews and AI Mode launch in France",
+   "summary": {
+    "en": "On July 22, 2026 Google launched AI Overviews and AI Mode in Google Search in France, on mobile, desktop and in the Google app, more than two years after the first launch in the US. France had been left out of earlier expansions; according to Journal du Net, the launch is tied to Google's neighbouring-rights commitments to French press publishers, who can opt out. Google also introduced a Search Console control in France with which site owners decide whether their site appears in these features.",
+    "de": "Am 22. Juli 2026 startete Google AI Overviews und AI Mode in der Google Suche in Frankreich, auf Mobilgeräten, am Desktop und in der Google App, mehr als zwei Jahre nach dem ersten Start in den USA. Frankreich war bei früheren Erweiterungen ausgespart worden; laut Journal du Net ist der Start an Googles Zusagen zum Leistungsschutzrecht gegenüber französischen Presseverlagen gebunden, die sich abmelden können. Außerdem führte Google in Frankreich eine Einstellung in der Search Console ein, mit der Website-Betreiber entscheiden, ob ihre Website in diesen Funktionen erscheint."
+   },
+   "update_types": [
+    "market_launch",
+    "ai_search"
+   ],
+   "start": "2026-07-22",
+   "end": null,
+   "date_precision": "day",
+   "rollout_status": "completed",
+   "scope": {
+    "surfaces": [
+     "ai_overviews",
+     "ai_mode"
+    ],
+    "verticals": [
+     "all"
+    ],
+    "languages": "all",
+    "regions": [
+     "FR"
+    ]
+   },
+   "impact": {
+    "score": 3,
+    "confidence": "low",
+    "basis": "editorial",
+    "notes": {
+     "en": "Within about two weeks SE Ranking found AI Overviews for 52.63% of 100,000 French keywords (August 7–8, 2026), a higher share than it measured in the first month in Germany, Spain or the Netherlands. No click data from Google.",
+     "de": "Nach etwa zwei Wochen fand SE Ranking AI Overviews bei 52,63 % von 100.000 französischen Keywords (7.–8. August 2026), mehr als im ersten Monat in Deutschland, Spanien oder den Niederlanden. Klickdaten von Google gibt es nicht."
+    }
+   },
+   "sources": [
+    {
+     "url": "https://blog.google/intl/fr-fr/nouveautes-produits/explorez-obtenez-des-r%C3%A9ponses/recherche-ia-apercus-mode/",
+     "publisher": "Google France Blog",
+     "title": "Lancement des Aperçus IA et du Mode IA dans la Recherche Google en France",
+     "type": "official",
+     "published": "2026-07-22",
+     "accessed": "2026-12-15",
+     "quote": "Les Aperçus IA et le Mode IA, désormais disponibles en France"
+    },
+    {
+     "url": "https://ppc.land/google-ends-france-ai-overviews-blackout-as-68-users-flagged-the-gap",
+     "publisher": "PPC Land",
+     "title": "Google ends France AI Overviews blackout as 68 users flagged the gap",
+     "type": "news",
+     "published": "2026-07-22",
+     "accessed": "2026-12-15"
+    },
+    {
+     "url": "https://www.journaldunet.com/business/1552077-google-va-deployer-ses-fonctionnalites-d-intelligence-artificielle-ai-mode-et-ai-overviews-sur-son-moteur-de-recherche-en-france-durant-l-ete-2026/",
+     "publisher": "Journal du Net",
+     "title": "Google va déployer ses fonctionnalités d'intelligence artificielle AI Mode et AI Overviews sur son moteur de recherche en France durant l'été 2026",
+     "type": "news",
+     "published": "2026-06-30",
+     "accessed": "2026-12-15",
+     "quote": "En France, AI Overviews et AI Mode s'inscriront dans le cadre des droits voisins"
+    },
+    {
+     "url": "https://seranking.com/blog/ai-overviews-france-study/",
+     "publisher": "SE Ranking",
+     "title": "AI Overviews just launched in France, and they already appear on more than 52% of searches",
+     "type": "study",
+     "published": "2026-08-18",
+     "accessed": "2026-12-15",
+     "quote": "We analyzed 100,000 keywords across 20 niches in France and found AI Overviews on 52.63% of searches."
+    }
+   ],
+   "related": [
+    "2025-03-26-ai-overviews-germany-europe",
+    "2024-05-14-ai-overviews-launch-us",
+    "2025-10-07-ai-mode-expands-germany"
+   ],
+   "tags": [
+    "france",
+    "neighbouring-rights"
+   ],
+   "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-12-15"
+   },
+   "countries": [
+    "FR"
+   ],
+   "countries_excluded": [],
+   "engines_indirect": [
+    "ecosia",
+    "gemini",
+    "startpage"
+   ],
+   "engine_groups": [
+    "search_engine"
+   ],
+   "year": 2026,
+   "month": 7,
+   "duration_days": null,
+   "primary_source": "https://blog.google/intl/fr-fr/nouveautes-produits/explorez-obtenez-des-r%C3%A9ponses/recherche-ia-apercus-mode/",
+   "created": "2026-12-15",
+   "updated": "2026-12-15"
   },
   {
    "id": "2026-07-14-chatgpt-crawler-user-agent-docs",
@@ -3961,6 +5009,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [],
    "engine_groups": [
     "ai_assistant"
@@ -4033,6 +5083,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [],
    "engine_groups": [
     "ai_assistant"
@@ -4108,6 +5160,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [],
    "engine_groups": [
     "ai_assistant"
@@ -4183,6 +5237,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [],
    "engine_groups": [
     "ai_assistant"
@@ -4267,6 +5323,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [],
    "engine_groups": [
     "ai_assistant"
@@ -4345,6 +5403,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "copilot",
     "duckduckgo",
@@ -4427,6 +5487,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -4513,6 +5575,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -4602,6 +5666,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [],
    "engine_groups": [
     "ai_assistant"
@@ -4677,6 +5743,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [],
    "engine_groups": [
     "ai_assistant"
@@ -4756,6 +5824,10 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": [
+    "US"
+   ],
+   "countries_excluded": [],
    "engines_indirect": [
     "copilot",
     "duckduckgo",
@@ -4843,6 +5915,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "startpage"
@@ -4943,6 +6017,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -5021,6 +6097,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [],
    "engine_groups": [
     "ai_assistant"
@@ -5102,6 +6180,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "copilot",
     "duckduckgo",
@@ -5182,6 +6262,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [],
    "engine_groups": [
     "ai_assistant"
@@ -5249,6 +6331,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [],
    "engine_groups": [
     "ai_assistant"
@@ -5325,6 +6409,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [],
    "engine_groups": [
     "ai_assistant"
@@ -5400,6 +6486,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [],
    "engine_groups": [
     "ai_assistant"
@@ -5484,6 +6572,13 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": [
+    "AU",
+    "CA",
+    "GB",
+    "NZ"
+   ],
+   "countries_excluded": [],
    "engines_indirect": [],
    "engine_groups": [
     "ai_assistant"
@@ -5551,6 +6646,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [],
    "engine_groups": [
     "ai_assistant"
@@ -5620,6 +6717,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [],
    "engine_groups": [
     "ai_assistant"
@@ -5701,6 +6800,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [],
    "engine_groups": [
     "ai_assistant"
@@ -5772,6 +6873,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [],
    "engine_groups": [
     "ai_assistant"
@@ -5853,6 +6956,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "copilot",
     "duckduckgo",
@@ -5938,6 +7043,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [],
    "engine_groups": [
     "ai_assistant"
@@ -6018,6 +7125,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [],
    "engine_groups": [
     "ai_assistant"
@@ -6088,6 +7197,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [],
    "engine_groups": [
     "ai_assistant"
@@ -6163,6 +7274,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [],
    "engine_groups": [
     "ai_assistant"
@@ -6245,6 +7358,10 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": [
+    "US"
+   ],
+   "countries_excluded": [],
    "engines_indirect": [],
    "engine_groups": [
     "ai_assistant"
@@ -6320,6 +7437,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [],
    "engine_groups": [
     "ai_assistant"
@@ -6389,6 +7508,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [],
    "engine_groups": [
     "ai_assistant"
@@ -6468,6 +7589,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "copilot",
     "duckduckgo",
@@ -6552,6 +7675,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -6649,6 +7774,10 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": [
+    "US"
+   ],
+   "countries_excluded": [],
    "engines_indirect": [],
    "engine_groups": [
     "search_engine"
@@ -6719,6 +7848,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [],
    "engine_groups": [
     "ai_assistant"
@@ -6798,6 +7929,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [],
    "engine_groups": [
     "ai_assistant"
@@ -6877,6 +8010,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [],
    "engine_groups": [
     "ai_assistant"
@@ -6956,6 +8091,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [],
    "engine_groups": [
     "ai_assistant"
@@ -7036,6 +8173,10 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": [
+    "US"
+   ],
+   "countries_excluded": [],
    "engines_indirect": [],
    "engine_groups": [
     "ai_assistant"
@@ -7111,6 +8252,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [],
    "engine_groups": [
     "ai_assistant"
@@ -7188,6 +8331,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [],
    "engine_groups": [
     "ai_assistant"
@@ -7268,6 +8413,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [],
    "engine_groups": [
     "ai_assistant"
@@ -7354,6 +8501,10 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": [
+    "US"
+   ],
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -7437,6 +8588,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [],
    "engine_groups": [
     "ai_assistant"
@@ -7516,6 +8669,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [],
    "engine_groups": [
     "ai_assistant"
@@ -7596,6 +8751,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [],
    "engine_groups": [
     "ai_assistant"
@@ -7674,6 +8831,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "copilot",
     "duckduckgo",
@@ -7761,6 +8920,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -7845,6 +9006,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [],
    "engine_groups": [
     "ai_assistant"
@@ -7920,6 +9083,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [],
    "engine_groups": [
     "ai_assistant"
@@ -8010,6 +9175,10 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": [
+    "US"
+   ],
+   "countries_excluded": [],
    "engines_indirect": [],
    "engine_groups": [
     "ai_assistant"
@@ -8101,6 +9270,10 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": [
+    "US"
+   ],
+   "countries_excluded": [],
    "engines_indirect": [],
    "engine_groups": [
     "ai_assistant"
@@ -8179,6 +9352,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [],
    "engine_groups": [
     "ai_assistant"
@@ -8248,6 +9423,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [],
    "engine_groups": [
     "ai_assistant"
@@ -8325,6 +9502,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [],
    "engine_groups": [
     "ai_assistant"
@@ -8393,6 +9572,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [],
    "engine_groups": [
     "ai_assistant"
@@ -8472,6 +9653,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [],
    "engine_groups": [
     "ai_assistant"
@@ -8547,6 +9730,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [],
    "engine_groups": [
     "ai_assistant"
@@ -8628,6 +9813,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [],
    "engine_groups": [
     "ai_assistant"
@@ -8702,6 +9889,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "copilot",
     "duckduckgo",
@@ -8780,6 +9969,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [],
    "engine_groups": [
     "ai_assistant"
@@ -8865,6 +10056,10 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": [
+    "GB"
+   ],
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -8946,6 +10141,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [],
    "engine_groups": [
     "ai_assistant"
@@ -9014,6 +10211,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [],
    "engine_groups": [
     "ai_assistant"
@@ -9083,6 +10282,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [],
    "engine_groups": [
     "ai_assistant"
@@ -9150,6 +10351,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [],
    "engine_groups": [
     "ai_assistant"
@@ -9229,6 +10432,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [],
    "engine_groups": [
     "ai_assistant"
@@ -9303,6 +10508,10 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": [
+    "DE"
+   ],
+   "countries_excluded": [],
    "engines_indirect": [],
    "engine_groups": [
     "ai_assistant"
@@ -9388,6 +10597,10 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": [
+    "IN"
+   ],
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -9470,6 +10683,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -9551,6 +10766,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [],
    "engine_groups": [
     "ai_assistant"
@@ -9633,6 +10850,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [],
    "engine_groups": [
     "ai_assistant"
@@ -9706,6 +10925,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [],
    "engine_groups": [
     "ai_assistant"
@@ -9775,6 +10996,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [],
    "engine_groups": [
     "ai_assistant"
@@ -9856,6 +11079,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [],
    "engine_groups": [
     "ai_assistant"
@@ -9934,6 +11159,10 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": [
+    "US"
+   ],
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -10006,6 +11235,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [],
    "engine_groups": [
     "ai_assistant"
@@ -10086,6 +11317,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [],
    "engine_groups": [
     "ai_assistant"
@@ -10167,6 +11400,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [],
    "engine_groups": [
     "ai_assistant"
@@ -10251,6 +11486,10 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": [
+    "US"
+   ],
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -10337,6 +11576,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [],
    "engine_groups": [
     "ai_assistant"
@@ -10421,6 +11662,12 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": [
+    "BR",
+    "JP",
+    "US"
+   ],
+   "countries_excluded": [],
    "engines_indirect": [],
    "engine_groups": [
     "ai_assistant"
@@ -10497,6 +11744,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "duckduckgo",
     "ecosia",
@@ -10514,6 +11763,116 @@
    "primary_source": "https://blogs.bing.com/search/April-2025/Introducing-Copilot-Search-in-Bing",
    "created": "2026-10-08",
    "updated": "2026-10-08"
+  },
+  {
+   "id": "2025-03-26-ai-overviews-germany-europe",
+   "kind": "official_update",
+   "engines": [
+    "google"
+   ],
+   "confirmation": "official",
+   "name": "AI Overviews launch in Germany and eight more European countries",
+   "summary": {
+    "en": "On March 26, 2025 Google launched AI Overviews ('Übersicht mit KI') for signed-in users aged 18 and older in Germany, Austria, Switzerland, Belgium, Ireland, Italy, Poland, Portugal and Spain. In Germany and Austria they appear in German and English, in Switzerland also in French and Italian; in Belgium only in English at first.",
+    "de": "Am 26. März 2025 startete Google die Übersicht mit KI (AI Overviews) für angemeldete Nutzer ab 18 Jahren in Deutschland, Österreich, der Schweiz, Belgien, Irland, Italien, Polen, Portugal und Spanien. In Deutschland und Österreich erscheinen sie auf Deutsch und Englisch, in der Schweiz auch auf Französisch und Italienisch; in Belgien zunächst nur auf Englisch."
+   },
+   "update_types": [
+    "market_launch",
+    "ai_search"
+   ],
+   "start": "2025-03-26",
+   "end": null,
+   "date_precision": "day",
+   "rollout_status": "completed",
+   "scope": {
+    "surfaces": [
+     "ai_overviews"
+    ],
+    "verticals": [
+     "all"
+    ],
+    "languages": [
+     "de",
+     "en",
+     "fr",
+     "it",
+     "pl",
+     "pt",
+     "es"
+    ],
+    "regions": [
+     "DE",
+     "AT",
+     "CH",
+     "BE",
+     "IE",
+     "IT",
+     "PL",
+     "PT",
+     "ES"
+    ]
+   },
+   "impact": {
+    "score": 3,
+    "confidence": "low",
+    "basis": "editorial",
+    "notes": {
+     "en": "Start of AI Overviews in the DACH region. How often they appear grew over time: SISTRIX measured them for more than half of German keywords from November 2026 (see related entry).",
+     "de": "Start der AI Overviews im DACH-Raum. Wie oft sie erscheinen, wuchs mit der Zeit: SISTRIX maß sie ab November 2026 bei mehr als der Hälfte der deutschen Keywords (siehe verknüpfter Eintrag)."
+    }
+   },
+   "sources": [
+    {
+     "url": "https://blog.google/intl/de-de/produkte/suchen-entdecken/uebersicht-mit-ki-start/",
+     "publisher": "Google Blog Deutschland",
+     "title": "Übersicht mit KI startet in Deutschland und weiteren Ländern",
+     "type": "official",
+     "published": "2025-03-26",
+     "accessed": "2026-12-15",
+     "quote": "angemeldete Nutzer*innen ab 18 Jahren in diesen Ländern ab sofort Übersicht mit KI"
+    }
+   ],
+   "related": [
+    "2024-05-14-ai-overviews-launch-us",
+    "2024-10-28-ai-overviews-100-countries",
+    "2026-11-02-ai-overviews-majority-germany",
+    "2026-07-22-ai-overviews-ai-mode-france"
+   ],
+   "tags": [
+    "germany",
+    "europe"
+   ],
+   "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-12-15"
+   },
+   "countries": [
+    "AT",
+    "BE",
+    "CH",
+    "DE",
+    "ES",
+    "IE",
+    "IT",
+    "PL",
+    "PT"
+   ],
+   "countries_excluded": [],
+   "engines_indirect": [
+    "ecosia",
+    "gemini",
+    "startpage"
+   ],
+   "engine_groups": [
+    "search_engine"
+   ],
+   "year": 2025,
+   "month": 3,
+   "duration_days": null,
+   "primary_source": "https://blog.google/intl/de-de/produkte/suchen-entdecken/uebersicht-mit-ki-start/",
+   "created": "2026-12-15",
+   "updated": "2026-12-15"
   },
   {
    "id": "2025-03-20-meta-ai-europe",
@@ -10586,6 +11945,40 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": [
+    "AT",
+    "BE",
+    "BG",
+    "CH",
+    "CY",
+    "CZ",
+    "DE",
+    "DK",
+    "EE",
+    "ES",
+    "FI",
+    "FR",
+    "GR",
+    "HR",
+    "HU",
+    "IE",
+    "IS",
+    "IT",
+    "LT",
+    "LU",
+    "LV",
+    "MT",
+    "NL",
+    "NO",
+    "PL",
+    "PT",
+    "RO",
+    "RS",
+    "SE",
+    "SI",
+    "SK"
+   ],
+   "countries_excluded": [],
    "engines_indirect": [],
    "engine_groups": [
     "ai_assistant"
@@ -10669,6 +12062,10 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": [
+    "US"
+   ],
+   "countries_excluded": [],
    "engines_indirect": [],
    "engine_groups": [
     "ai_assistant"
@@ -10744,6 +12141,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [],
    "engine_groups": [
     "search_engine"
@@ -10817,6 +12216,10 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": [
+    "US"
+   ],
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -10888,6 +12291,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [],
    "engine_groups": [
     "ai_assistant"
@@ -10956,6 +12361,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [],
    "engine_groups": [
     "ai_assistant"
@@ -11025,6 +12432,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [],
    "engine_groups": [
     "ai_assistant"
@@ -11100,6 +12509,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [],
    "engine_groups": [
     "ai_assistant"
@@ -11175,6 +12586,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [],
    "engine_groups": [
     "ai_assistant"
@@ -11247,6 +12660,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [],
    "engine_groups": [
     "ai_assistant"
@@ -11323,6 +12738,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [],
    "engine_groups": [
     "ai_assistant"
@@ -11397,6 +12814,10 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": [
+    "IT"
+   ],
+   "countries_excluded": [],
    "engines_indirect": [],
    "engine_groups": [
     "ai_assistant"
@@ -11482,6 +12903,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [],
    "engine_groups": [
     "ai_assistant"
@@ -11553,6 +12976,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [],
    "engine_groups": [
     "ai_assistant"
@@ -11627,6 +13052,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [],
    "engine_groups": [
     "ai_assistant"
@@ -11700,6 +13127,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [],
    "engine_groups": [
     "ai_assistant"
@@ -11773,6 +13202,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [],
    "engine_groups": [
     "ai_assistant"
@@ -11847,6 +13278,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [],
    "engine_groups": [
     "ai_assistant"
@@ -11917,6 +13350,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [],
    "engine_groups": [
     "ai_assistant"
@@ -12004,6 +13439,10 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": [
+    "US"
+   ],
+   "countries_excluded": [],
    "engines_indirect": [],
    "engine_groups": [
     "ai_assistant"
@@ -12073,6 +13512,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [],
    "engine_groups": [
     "ai_assistant"
@@ -12141,6 +13582,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [],
    "engine_groups": [
     "ai_assistant"
@@ -12223,6 +13666,10 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": [
+    "US"
+   ],
+   "countries_excluded": [],
    "engines_indirect": [],
    "engine_groups": [
     "ai_assistant"
@@ -12298,6 +13745,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [],
    "engine_groups": [
     "ai_assistant"
@@ -12371,6 +13820,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -12443,6 +13894,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [],
    "engine_groups": [
     "ai_assistant"
@@ -12515,6 +13968,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [],
    "engine_groups": [
     "ai_assistant"
@@ -12595,6 +14050,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [],
    "engine_groups": [
     "ai_assistant"
@@ -12673,6 +14130,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [],
    "engine_groups": [
     "ai_assistant"
@@ -12753,6 +14212,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [],
    "engine_groups": [
     "ai_assistant"
@@ -12828,6 +14289,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "duckduckgo",
     "ecosia",
@@ -12911,6 +14374,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [],
    "engine_groups": [
     "ai_assistant"
@@ -12988,6 +14453,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [],
    "engine_groups": [
     "ai_assistant"
@@ -13056,6 +14523,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [],
    "engine_groups": [
     "ai_assistant"
@@ -13135,6 +14604,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [],
    "engine_groups": [
     "ai_assistant"
@@ -13208,6 +14679,10 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": [
+    "DE"
+   ],
+   "countries_excluded": [],
    "engines_indirect": [],
    "engine_groups": [
     "ai_assistant"
@@ -13288,6 +14763,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [],
    "engine_groups": [
     "ai_assistant"
@@ -13363,6 +14840,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [],
    "engine_groups": [
     "ai_assistant"
@@ -13440,6 +14919,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "copilot",
     "duckduckgo",
@@ -13517,6 +14998,36 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": [
+    "AT",
+    "BE",
+    "BG",
+    "CY",
+    "CZ",
+    "DE",
+    "DK",
+    "EE",
+    "ES",
+    "FI",
+    "FR",
+    "GR",
+    "HR",
+    "HU",
+    "IE",
+    "IT",
+    "LT",
+    "LU",
+    "LV",
+    "MT",
+    "NL",
+    "PL",
+    "PT",
+    "RO",
+    "SE",
+    "SI",
+    "SK"
+   ],
+   "countries_excluded": [],
    "engines_indirect": [],
    "engine_groups": [
     "ai_assistant"
@@ -13587,6 +15098,36 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": [
+    "AT",
+    "BE",
+    "BG",
+    "CY",
+    "CZ",
+    "DE",
+    "DK",
+    "EE",
+    "ES",
+    "FI",
+    "FR",
+    "GR",
+    "HR",
+    "HU",
+    "IE",
+    "IT",
+    "LT",
+    "LU",
+    "LV",
+    "MT",
+    "NL",
+    "PL",
+    "PT",
+    "RO",
+    "SE",
+    "SI",
+    "SK"
+   ],
+   "countries_excluded": [],
    "engines_indirect": [],
    "engine_groups": [
     "ai_assistant"
@@ -13664,6 +15205,10 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": [
+    "US"
+   ],
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -13745,6 +15290,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [],
    "engine_groups": [
     "ai_assistant"
@@ -13830,6 +15377,23 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": [
+    "AU",
+    "CA",
+    "GH",
+    "JM",
+    "MW",
+    "NG",
+    "NZ",
+    "PK",
+    "SG",
+    "UG",
+    "US",
+    "ZA",
+    "ZM",
+    "ZW"
+   ],
+   "countries_excluded": [],
    "engines_indirect": [],
    "engine_groups": [
     "ai_assistant"
@@ -13905,6 +15469,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "claude"
    ],
@@ -13994,6 +15560,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [],
    "engine_groups": [
     "ai_assistant"
@@ -14069,6 +15637,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [],
    "engine_groups": [
     "ai_assistant"
@@ -14137,6 +15707,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [],
    "engine_groups": [
     "ai_assistant"
@@ -14222,6 +15794,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [],
    "engine_groups": [
     "ai_assistant"
@@ -14295,6 +15869,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [],
    "engine_groups": [
     "ai_assistant"
@@ -14386,6 +15962,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "copilot",
     "duckduckgo",
@@ -14460,6 +16038,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [],
    "engine_groups": [
     "ai_assistant"
@@ -14535,6 +16115,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [],
    "engine_groups": [
     "ai_assistant"
@@ -14607,6 +16189,10 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": [
+    "US"
+   ],
+   "countries_excluded": [],
    "engines_indirect": [],
    "engine_groups": [
     "ai_assistant"
@@ -14687,6 +16273,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [],
    "engine_groups": [
     "ai_assistant"
@@ -14761,6 +16349,10 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": [
+    "US"
+   ],
+   "countries_excluded": [],
    "engines_indirect": [],
    "engine_groups": [
     "ai_assistant"
@@ -14833,6 +16425,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [],
    "engine_groups": [
     "ai_assistant"
@@ -14912,6 +16506,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [],
    "engine_groups": [
     "ai_assistant"
@@ -14988,6 +16584,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [],
    "engine_groups": [
     "ai_assistant"
@@ -15060,6 +16658,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [],
    "engine_groups": [
     "ai_assistant"
@@ -15155,6 +16755,16 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": [
+    "AT",
+    "BR",
+    "DE",
+    "ES",
+    "FR",
+    "IT",
+    "NL"
+   ],
+   "countries_excluded": [],
    "engines_indirect": [],
    "engine_groups": [
     "ai_assistant"
@@ -15226,6 +16836,11 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": [
+    "GB",
+    "US"
+   ],
+   "countries_excluded": [],
    "engines_indirect": [],
    "engine_groups": [
     "ai_assistant"
@@ -15306,6 +16921,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [],
    "engine_groups": [
     "ai_assistant"
@@ -15382,6 +16999,10 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": [
+    "US"
+   ],
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -15473,6 +17094,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [],
    "engine_groups": [
     "ai_assistant"
@@ -15546,6 +17169,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "duckduckgo",
     "ecosia",
@@ -15633,6 +17258,10 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": [
+    "IT"
+   ],
+   "countries_excluded": [],
    "engines_indirect": [],
    "engine_groups": [
     "ai_assistant"
@@ -15707,6 +17336,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "duckduckgo",
     "ecosia",
@@ -15798,6 +17429,11 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": [
+    "GB",
+    "US"
+   ],
+   "countries_excluded": [],
    "engines_indirect": [],
    "engine_groups": [
     "ai_assistant"
@@ -15876,6 +17512,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [],
    "engine_groups": [
     "ai_assistant"
@@ -15947,6 +17585,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [],
    "engine_groups": [
     "ai_assistant"
@@ -16019,6 +17659,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [],
    "engine_groups": [
     "search_engine"
@@ -16117,6 +17759,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "duckduckgo",
     "ecosia",
@@ -16200,6 +17844,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [],
    "engine_groups": [
     "ai_assistant"
@@ -16269,6 +17915,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [],
    "engine_groups": [
     "ai_assistant"

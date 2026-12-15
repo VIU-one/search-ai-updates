@@ -6,10 +6,118 @@
  "license": "CC-BY-4.0",
  "license_url": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "Source: searchVIU Google Algorithm Updates – https://www.searchviu.com/en/google-algorithm-updates/ (CC BY 4.0)",
- "data_updated": "2026-12-14",
- "taxonomy_version": 2,
- "count": 523,
+ "data_updated": "2026-12-15",
+ "taxonomy_version": 3,
+ "count": 529,
  "entries": [
+  {
+   "id": "2026-12-14-gemini-agent",
+   "kind": "official_update",
+   "engines": [
+    "gemini"
+   ],
+   "confirmation": "official",
+   "name": "Gemini agent launches in the US, Canada, Australia and South Korea",
+   "summary": {
+    "en": "On December 14, 2026 Google launched a new Gemini agent in the Gemini app: one continuous conversation in which Gemini works on tasks in the background, researches products and prices across the web, signs in to sites through Google Password Manager and acts after the user confirms. It is free and rolling out in English in the U.S., Canada and Australia, in French in Canada and in Korean in South Korea; calling businesses and checking out with Google Pay are limited to a few of these countries, and Google plans more countries early in 2027.",
+    "de": "Am 14. Dezember 2026 startete Google in der Gemini-App einen neuen Gemini-Agenten: eine durchgehende Unterhaltung, in der Gemini Aufgaben im Hintergrund erledigt, Produkte und Preise im Web recherchiert, sich über den Google Passwortmanager auf Websites anmeldet und nach Bestätigung handelt. Er ist kostenlos und wird auf Englisch in den USA, Kanada und Australien, auf Französisch in Kanada und auf Koreanisch in Südkorea ausgerollt; Anrufe bei Unternehmen und der Kauf mit Google Pay sind auf einzelne dieser Länder beschränkt. Weitere Länder sollen Anfang 2027 folgen."
+   },
+   "update_types": [
+    "product_launch"
+   ],
+   "start": "2026-12-14",
+   "end": null,
+   "date_precision": "day",
+   "rollout_status": "rolling_out",
+   "scope": {
+    "surfaces": [
+     "ai_answers",
+     "ai_browser"
+    ],
+    "verticals": [
+     "ecommerce",
+     "local_business"
+    ],
+    "languages": [
+     "en",
+     "fr",
+     "ko"
+    ],
+    "regions": [
+     "US",
+     "CA",
+     "AU",
+     "KR"
+    ]
+   },
+   "impact": {
+    "score": null,
+    "confidence": "low",
+    "basis": "editorial",
+    "notes": {
+     "en": "Relevant for shops and local businesses: the agent compares prices on the web, can call businesses and buy for the user, so the choice of provider can happen inside Gemini. The blog post limits calling to the U.S., Canada, Australia and New Zealand, the release notes name only the U.S.; Google Pay checkout is U.S. only. Not available in Germany yet; no usage data.",
+     "de": "Relevant für Shops und lokale Unternehmen: Der Agent vergleicht Preise im Web, kann Unternehmen anrufen und für den Nutzer kaufen, die Auswahl des Anbieters kann also innerhalb von Gemini fallen. Laut Blogpost sind Anrufe in den USA, Kanada, Australien und Neuseeland möglich, die Release Notes nennen nur die USA; der Kauf mit Google Pay ist nur in den USA möglich. In Deutschland noch nicht verfügbar; Nutzungsdaten gibt es nicht."
+    }
+   },
+   "sources": [
+    {
+     "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/",
+     "publisher": "Google Blog",
+     "title": "Meet the new Gemini agent, built to stay steps ahead",
+     "type": "official",
+     "published": "2026-12-14",
+     "accessed": "2026-12-15",
+     "quote": "Starting today in the U.S., Canada, Australia, and South Korea"
+    },
+    {
+     "url": "https://gemini.google/release-notes/",
+     "publisher": "Gemini Apps release notes",
+     "title": "Gemini Apps release notes (2026.12.14)",
+     "type": "official",
+     "published": "2026-12-14",
+     "accessed": "2026-12-15",
+     "quote": "Rolling out free of charge in English in the U.S., Canada, and Australia, plus French in Canada and Korean in South Korea"
+    },
+    {
+     "url": "https://www.heise.de/news/Gemini-Agent-ist-Googles-Antwort-auf-dots-Muse-und-Claude-Duet-11539665.html",
+     "publisher": "heise online",
+     "title": "Gemini Agent ist Googles Antwort auf dots, Muse und Claude Duet",
+     "type": "news",
+     "published": "2026-12-15",
+     "accessed": "2026-12-15"
+    }
+   ],
+   "related": [
+    "2026-11-17-gemini-tasks-expansion",
+    "2026-10-15-google-universal-cart"
+   ],
+   "tags": [
+    "ai-agent",
+    "agentic-commerce"
+   ],
+   "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-12-15"
+   },
+   "countries": [
+    "AU",
+    "CA",
+    "KR",
+    "US"
+   ],
+   "countries_excluded": [],
+   "engines_indirect": [],
+   "engine_groups": [
+    "ai_assistant"
+   ],
+   "year": 2026,
+   "month": 12,
+   "duration_days": null,
+   "primary_source": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/",
+   "created": "2026-12-15",
+   "updated": "2026-12-15"
+  },
   {
    "id": "2026-12-10-unconfirmed-volatility",
    "kind": "unconfirmed_update",
@@ -72,6 +180,8 @@
     "by": "searchviu",
     "date": "2026-12-14"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -155,6 +265,8 @@
     "by": "searchviu",
     "date": "2026-12-14"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -239,6 +351,8 @@
     "by": "searchviu",
     "date": "2026-12-14"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -374,6 +488,8 @@
     "by": "searchviu",
     "date": "2026-12-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -462,6 +578,8 @@
     "by": "searchviu",
     "date": "2026-12-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -504,7 +622,8 @@
     "verticals": [
      "all"
     ],
-    "languages": "all"
+    "languages": "all",
+    "regions": "global"
    },
    "impact": {
     "score": 1,
@@ -535,6 +654,8 @@
     "by": "searchviu",
     "date": "2026-12-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -548,7 +669,7 @@
    "duration_days": null,
    "primary_source": "https://www.seroundtable.com/google-ai-mode-navigational-site-feature-42688.html",
    "created": "2026-12-08",
-   "updated": "2026-12-08"
+   "updated": "2026-12-15"
   },
   {
    "id": "2026-12-03-eea-features-ai-mode",
@@ -635,6 +756,39 @@
     "by": "searchviu",
     "date": "2026-12-08"
    },
+   "countries": [
+    "AT",
+    "BE",
+    "BG",
+    "CY",
+    "CZ",
+    "DE",
+    "DK",
+    "EE",
+    "ES",
+    "FI",
+    "FR",
+    "GR",
+    "HR",
+    "HU",
+    "IE",
+    "IS",
+    "IT",
+    "LI",
+    "LT",
+    "LU",
+    "LV",
+    "MT",
+    "NL",
+    "NO",
+    "PL",
+    "PT",
+    "RO",
+    "SE",
+    "SI",
+    "SK"
+   ],
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -781,6 +935,8 @@
     "by": "searchviu",
     "date": "2026-12-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -867,6 +1023,10 @@
     "by": "searchviu",
     "date": "2026-12-08"
    },
+   "countries": [
+    "GB"
+   ],
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -962,6 +1122,8 @@
     "by": "searchviu",
     "date": "2026-12-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -1074,6 +1236,8 @@
     "by": "searchviu",
     "date": "2026-12-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -1098,8 +1262,8 @@
    "confirmation": "official",
    "name": "December 2026 core update",
    "summary": {
-    "en": "On November 24, 2026 Google preannounced a core update for the first time: the December 2026 core update is scheduled for release in December 2026 and focuses on how Google's systems understand and rank relevant content, including for longer and more complex questions, and on personalized results for people with personalization turned on. It will apply to all locations and languages. As of December 14, 2026 the rollout had not started; Google said it would announce the start on the day.",
-    "de": "Am 24. November 2026 kündigte Google erstmals ein Core Update vorab an: Das December 2026 Core Update soll im Dezember 2026 erscheinen und betrifft, wie Googles Systeme relevante Inhalte verstehen und ranken – auch bei längeren, komplexeren Fragen – sowie personalisierte Ergebnisse für Nutzer mit aktivierter Personalisierung. Es gilt für alle Länder und Sprachen. Bis zum 14. Dezember 2026 hatte der Rollout nicht begonnen; Google will den Start am jeweiligen Tag bekannt geben."
+    "en": "On November 24, 2026 Google preannounced a core update for the first time: the December 2026 core update is scheduled for release in December 2026 and focuses on how Google's systems understand and rank relevant content, including for longer and more complex questions, and on personalized results for people with personalization turned on. It will apply to all locations and languages. As of December 15, 2026 the rollout had not started; Google said it would announce the start on the day.",
+    "de": "Am 24. November 2026 kündigte Google erstmals ein Core Update vorab an: Das December 2026 Core Update soll im Dezember 2026 erscheinen und betrifft, wie Googles Systeme relevante Inhalte verstehen und ranken – auch bei längeren, komplexeren Fragen – sowie personalisierte Ergebnisse für Nutzer mit aktivierter Personalisierung. Es gilt für alle Länder und Sprachen. Bis zum 15. Dezember 2026 hatte der Rollout nicht begonnen; Google will den Start am jeweiligen Tag bekannt geben."
    },
    "update_types": [
     "core"
@@ -1187,6 +1351,8 @@
     "by": "searchviu",
     "date": "2026-12-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -1200,7 +1366,7 @@
    "duration_days": null,
    "primary_source": "https://status.search.google.com/incidents/AXrqxXXdtSjj3672ux7X",
    "created": "2026-12-08",
-   "updated": "2026-12-14"
+   "updated": "2026-12-15"
   },
   {
    "id": "2026-11-23-ai-mode-personal-intelligence-wallet",
@@ -1229,7 +1395,8 @@
     "verticals": [
      "all"
     ],
-    "languages": "all"
+    "languages": "all",
+    "regions": "global"
    },
    "impact": {
     "score": null,
@@ -1263,6 +1430,8 @@
     "by": "searchviu",
     "date": "2026-12-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -1276,7 +1445,7 @@
    "duration_days": null,
    "primary_source": "https://blog.google/products-and-platforms/products/search/google-search-personal-intelligence-apps/",
    "created": "2026-12-08",
-   "updated": "2026-12-08"
+   "updated": "2026-12-15"
   },
   {
    "id": "2026-11-17-google-agent-documentation",
@@ -1343,6 +1512,8 @@
     "by": "searchviu",
     "date": "2026-12-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -1357,6 +1528,214 @@
    "primary_source": "https://www.seroundtable.com/google-agent-bot-42559.html",
    "created": "2026-12-08",
    "updated": "2026-12-08"
+  },
+  {
+   "id": "2026-11-17-gemini-tasks-expansion",
+   "kind": "official_update",
+   "engines": [
+    "gemini"
+   ],
+   "confirmation": "official",
+   "name": "Tasks in Gemini free in six countries, with purchases and business calls",
+   "summary": {
+    "en": "On November 17, 2026 Google made Tasks in Gemini free for users in the U.S., Japan, Korea, Canada, Australia and India, running on Gemini 4 Hydrogen. Gemini can carry out multi-step tasks such as booking appointments, managing bills or grocery shopping: it browses websites in an isolated virtual machine, looks up products in Google's Shopping Graph and asks for confirmation before buying through the Agent Payments Protocol with Google Pay. In the U.S. it can also call several businesses at once to compare offers.",
+    "de": "Am 17. November 2026 machte Google Tasks in Gemini für Nutzer in den USA, Japan, Korea, Kanada, Australien und Indien kostenlos, auf Basis von Gemini 4 Hydrogen. Gemini kann mehrstufige Aufgaben erledigen, etwa Termine buchen, Rechnungen verwalten oder Lebensmittel einkaufen: Es bedient Websites in einer isolierten virtuellen Maschine, sucht Produkte im Shopping Graph von Google und fragt vor einem Kauf über das Agent Payments Protocol mit Google Pay nach. In den USA kann es außerdem mehrere Unternehmen gleichzeitig anrufen, um Angebote zu vergleichen."
+   },
+   "update_types": [
+    "product_launch"
+   ],
+   "start": "2026-11-17",
+   "end": null,
+   "date_precision": "day",
+   "rollout_status": "unknown",
+   "scope": {
+    "surfaces": [
+     "ai_answers",
+     "ai_browser"
+    ],
+    "verticals": [
+     "ecommerce",
+     "local_business"
+    ],
+    "languages": "all",
+    "regions": [
+     "US",
+     "JP",
+     "KR",
+     "CA",
+     "AU",
+     "IN"
+    ]
+   },
+   "impact": {
+    "score": null,
+    "confidence": "low",
+    "basis": "editorial",
+    "notes": {
+     "en": "Agent tasks that end on merchant sites or in a purchase shift the choice of provider into Gemini; product data comes from the Shopping Graph (Merchant Center). Calls to businesses are U.S. only. Not available in the EU; no usage data.",
+     "de": "Agenten-Aufgaben, die auf Händlerseiten oder mit einem Kauf enden, verlagern die Auswahl des Anbieters in Gemini; die Produktdaten stammen aus dem Shopping Graph (Merchant Center). Anrufe bei Unternehmen gibt es nur in den USA. In der EU nicht verfügbar; Nutzungsdaten gibt es nicht."
+    }
+   },
+   "sources": [
+    {
+     "url": "https://blog.google/innovation-and-ai/products/gemini-app/tasks-in-gemini-free-new-features/",
+     "publisher": "Google Blog",
+     "title": "Put Gemini to work for you",
+     "type": "official",
+     "published": "2026-11-17",
+     "accessed": "2026-12-15",
+     "quote": "this update is rolling out free of charge for hundreds of millions of people across the U.S., Japan, Korea, Canada, Australia, and India"
+    },
+    {
+     "url": "https://gemini.google/release-notes/",
+     "publisher": "Gemini Apps release notes",
+     "title": "Gemini Apps release notes (2026.11.17)",
+     "type": "official",
+     "published": "2026-11-17",
+     "accessed": "2026-12-15"
+    }
+   ],
+   "related": [
+    "2026-12-14-gemini-agent",
+    "2026-11-12-gemini-4-hydrogen-search"
+   ],
+   "tags": [
+    "ai-agent",
+    "agentic-commerce"
+   ],
+   "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-12-15"
+   },
+   "countries": [
+    "AU",
+    "CA",
+    "IN",
+    "JP",
+    "KR",
+    "US"
+   ],
+   "countries_excluded": [],
+   "engines_indirect": [],
+   "engine_groups": [
+    "ai_assistant"
+   ],
+   "year": 2026,
+   "month": 11,
+   "duration_days": null,
+   "primary_source": "https://blog.google/innovation-and-ai/products/gemini-app/tasks-in-gemini-free-new-features/",
+   "created": "2026-12-15",
+   "updated": "2026-12-15"
+  },
+  {
+   "id": "2026-11-16-ask-maps-europe",
+   "kind": "official_update",
+   "engines": [
+    "google"
+   ],
+   "confirmation": "official",
+   "name": "Ask Maps launches in more than 30 European countries",
+   "summary": {
+    "en": "On November 16, 2026 Google brought Ask Maps ('Frag Maps' in German) to more than 30 European countries, including Germany, Austria, Switzerland and France. It answers questions about places using information on more than 300 million places and reviews from over 500 million users, and can plan trips with tips, weather and parking information. Google did not list all countries or say whether reservations and food ordering, available in the U.S., work in Europe.",
+    "de": "Am 16. November 2026 brachte Google Ask Maps (auf Deutsch „Frag Maps“) in mehr als 30 europäische Länder, darunter Deutschland, Österreich, die Schweiz und Frankreich. Es beantwortet Fragen zu Orten auf Basis von Informationen zu mehr als 300 Millionen Orten und Rezensionen von über 500 Millionen Nutzern und kann Ausflüge mit Tipps, Wetter- und Parkinformationen planen. Google nannte weder alle Länder noch, ob Reservierungen und Essensbestellungen, die es in den USA gibt, auch in Europa funktionieren."
+   },
+   "update_types": [
+    "market_launch",
+    "product_launch",
+    "local"
+   ],
+   "start": "2026-11-16",
+   "end": null,
+   "date_precision": "day",
+   "rollout_status": "completed",
+   "scope": {
+    "surfaces": [
+     "local_maps"
+    ],
+    "verticals": [
+     "local_business"
+    ],
+    "languages": "all",
+    "regions": [
+     "DE",
+     "AT",
+     "CH",
+     "FR"
+    ]
+   },
+   "impact": {
+    "score": null,
+    "confidence": "low",
+    "basis": "editorial",
+    "notes": {
+     "en": "Relevant for local businesses in Germany: answers and recommendations in Maps draw on place data and reviews. Only the countries named by Google are listed; the full list of 30+ countries is not public.",
+     "de": "Relevant für lokale Unternehmen in Deutschland: Antworten und Empfehlungen in Maps beruhen auf Ortsdaten und Rezensionen. Aufgeführt sind nur die von Google genannten Länder; die vollständige Liste der über 30 Länder ist nicht öffentlich."
+    }
+   },
+   "sources": [
+    {
+     "url": "https://blog.google/products-and-platforms/products/maps/ask-maps-is-coming-to-europe/",
+     "publisher": "Google Blog",
+     "title": "Ask Maps is coming to Europe",
+     "type": "official",
+     "published": "2026-11-16",
+     "accessed": "2026-12-15",
+     "quote": "Now, Ask Maps is expanding to 30+ countries across Europe."
+    },
+    {
+     "url": "https://blog.google/intl/de-de/produkte/suchen-entdecken/ask-maps-kommt-nach-deutschland-osterreich-und-in-die-schweiz/",
+     "publisher": "Google Blog Deutschland",
+     "title": "Frag Maps kommt nach Deutschland, Österreich und in die Schweiz",
+     "type": "official",
+     "published": "2026-11-17",
+     "accessed": "2026-12-15",
+     "quote": "auf über 30 Länder in ganz Europa - darunter auch Deutschland, Österreich und die Schweiz"
+    },
+    {
+     "url": "https://blog.google/intl/fr-fr/nouveautes-produits/explorez-obtenez-des-reponses/demander-a-maps-arrive-en-europe/",
+     "publisher": "Google France Blog",
+     "title": "Demander à Maps arrive en Europe",
+     "type": "official",
+     "published": "2026-11-16",
+     "accessed": "2026-12-15",
+     "quote": "Demander à Maps est maintenant disponible dans plus de 30 pays à travers l'Europe, dont la France."
+    }
+   ],
+   "related": [
+    "2026-03-12-ask-maps-launch"
+   ],
+   "tags": [
+    "ask-maps",
+    "local",
+    "europe"
+   ],
+   "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-12-15"
+   },
+   "countries": [
+    "AT",
+    "CH",
+    "DE",
+    "FR"
+   ],
+   "countries_excluded": [],
+   "engines_indirect": [
+    "ecosia",
+    "gemini",
+    "startpage"
+   ],
+   "engine_groups": [
+    "search_engine"
+   ],
+   "year": 2026,
+   "month": 11,
+   "duration_days": null,
+   "primary_source": "https://blog.google/products-and-platforms/products/maps/ask-maps-is-coming-to-europe/",
+   "created": "2026-12-15",
+   "updated": "2026-12-15"
   },
   {
    "id": "2026-11-12-gemini-4-hydrogen-search",
@@ -1475,6 +1854,8 @@
     "by": "searchviu",
     "date": "2026-12-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "startpage"
@@ -1544,8 +1925,8 @@
      "health"
     ],
     "notes": {
-     "en": "SISTRIX and SEO Südwest report large visibility shifts for well-known German domains between November 9 and 29 (for example gutefrage.net −33%, idealo −15%, DeepL +52%), and SISTRIX saw losses for reference sites, publishers and apparel brands in the UK. Volatility trackers were muted and partly unreliable because of Google's anti-scraping measures, so the score rests mainly on visibility-index analyses. SISTRIX's December Top 100 for Germany shows that idealo.de and kleinanzeigen.de began losing visibility in late October, before the update started.",
-     "de": "SISTRIX und SEO Südwest berichten für bekannte deutsche Domains von großen Sichtbarkeitsverschiebungen zwischen dem 9. und 29. November (zum Beispiel gutefrage.net −33 %, idealo −15 %, DeepL +52 %); im Vereinigten Königreich sah SISTRIX Verluste bei Nachschlagewerken, Publishern und Modemarken. Volatilitäts-Tracker schlugen nur verhalten aus und waren wegen Googles Anti-Scraping-Maßnahmen teils unzuverlässig; der Score stützt sich daher vor allem auf Sichtbarkeitsanalysen. Die Top-100-Auswertung von SISTRIX für Deutschland im Dezember zeigt, dass idealo.de und kleinanzeigen.de schon Ende Oktober, vor dem Start des Updates, an Sichtbarkeit verloren."
+     "en": "SISTRIX and SEO Südwest report large visibility shifts for well-known German domains between November 9 and 29 (for example gutefrage.net −33%, idealo −15%, DeepL +52%), and SISTRIX saw losses for reference sites, publishers and apparel brands in the UK. Volatility trackers were muted and partly unreliable because of Google's anti-scraping measures, so the score rests mainly on visibility-index analyses. SISTRIX's December Top 100 for Germany shows that idealo.de and kleinanzeigen.de began losing visibility in late October, before the update started. An analysis of 352 sites shared by Lily Ray (Ahrefs organic traffic, compared with October 19 to November 8) found that self-promotional listicles fell to 54% of their pre-update traffic, while independent listicles stayed at 93% and review platforms rose to 114%.",
+     "de": "SISTRIX und SEO Südwest berichten für bekannte deutsche Domains von großen Sichtbarkeitsverschiebungen zwischen dem 9. und 29. November (zum Beispiel gutefrage.net −33 %, idealo −15 %, DeepL +52 %); im Vereinigten Königreich sah SISTRIX Verluste bei Nachschlagewerken, Publishern und Modemarken. Volatilitäts-Tracker schlugen nur verhalten aus und waren wegen Googles Anti-Scraping-Maßnahmen teils unzuverlässig; der Score stützt sich daher vor allem auf Sichtbarkeitsanalysen. Die Top-100-Auswertung von SISTRIX für Deutschland im Dezember zeigt, dass idealo.de und kleinanzeigen.de schon Ende Oktober, vor dem Start des Updates, an Sichtbarkeit verloren. Eine von Lily Ray geteilte Auswertung von 352 Websites (organischer Traffic laut Ahrefs, verglichen mit dem 19. Oktober bis 8. November) ergab, dass Listicles als Eigenwerbung auf 54 % ihres Traffics vor dem Update fielen, unabhängige Listicles bei 93 % lagen und Bewertungsplattformen auf 114 % stiegen."
     }
    },
    "sources": [
@@ -1637,6 +2018,15 @@
      "type": "tool",
      "published": "2026-12-07",
      "accessed": "2026-12-14"
+    },
+    {
+     "url": "https://www.seo-suedwest.de/11075-listicles-als-eigenwerbung-auswertung-zeigt-deutliche-verluste-durch-google-core-update-vom-november.html",
+     "publisher": "SEO Südwest",
+     "title": "Listicles als Eigenwerbung: Auswertung zeigt deutliche Verluste durch Google Core Update vom November",
+     "type": "news",
+     "published": "2026-12-15",
+     "accessed": "2026-12-15",
+     "quote": "Wie es aussieht, hat auch das Google Core Update vom November eigennützige Listicles abgewertet."
     }
    ],
    "status_incident": {
@@ -1656,6 +2046,8 @@
     "by": "searchviu",
     "date": "2026-12-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -1669,7 +2061,7 @@
    "duration_days": 15,
    "primary_source": "https://status.search.google.com/incidents/WLxcJyC6jMWMfryxsKMc",
    "created": "2026-12-08",
-   "updated": "2026-12-14"
+   "updated": "2026-12-15"
   },
   {
    "id": "2026-11-09-generative-ai-report-logging-error",
@@ -1745,6 +2137,8 @@
     "by": "searchviu",
     "date": "2026-12-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -1848,6 +2242,13 @@
     "by": "searchviu",
     "date": "2026-12-08"
    },
+   "related": [
+    "2025-03-26-ai-overviews-germany-europe"
+   ],
+   "countries": [
+    "DE"
+   ],
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -1861,7 +2262,7 @@
    "duration_days": null,
    "primary_source": "https://www.sistrix.de/news/ai-overviews-jetzt-bei-ueber-50-der-keywords/",
    "created": "2026-12-08",
-   "updated": "2026-12-14"
+   "updated": "2026-12-15"
   },
   {
    "id": "2026-10-31-search-console-click-spikes",
@@ -1945,6 +2346,8 @@
     "by": "searchviu",
     "date": "2026-12-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -2050,6 +2453,8 @@
     "by": "searchviu",
     "date": "2026-12-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [],
    "engine_groups": [
     "ai_assistant"
@@ -2163,6 +2568,20 @@
     "by": "searchviu",
     "date": "2026-12-08"
    },
+   "countries": [
+    "AU",
+    "CA",
+    "IN",
+    "KE",
+    "MY",
+    "NG",
+    "NZ",
+    "PH",
+    "PK",
+    "SG",
+    "US"
+   ],
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -2266,6 +2685,8 @@
     "by": "searchviu",
     "date": "2026-12-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -2354,6 +2775,10 @@
     "by": "searchviu",
     "date": "2026-12-08"
    },
+   "countries": [
+    "US"
+   ],
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "startpage"
@@ -2480,6 +2905,8 @@
     "by": "searchviu",
     "date": "2026-12-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -2575,6 +3002,8 @@
     "by": "searchviu",
     "date": "2026-12-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "startpage"
@@ -2664,6 +3093,8 @@
     "by": "searchviu",
     "date": "2026-12-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [],
    "engine_groups": [
     "ai_assistant"
@@ -2797,6 +3228,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -2872,6 +3305,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -2956,6 +3391,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -3040,6 +3477,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -3118,6 +3557,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -3230,6 +3671,8 @@
     "by": "searchviu",
     "date": "2026-12-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -3276,7 +3719,9 @@
      "affiliate"
     ],
     "languages": "all",
-    "regions": "global"
+    "regions": [
+     "EEA"
+    ]
    },
    "impact": {
     "score": null,
@@ -3310,6 +3755,39 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": [
+    "AT",
+    "BE",
+    "BG",
+    "CY",
+    "CZ",
+    "DE",
+    "DK",
+    "EE",
+    "ES",
+    "FI",
+    "FR",
+    "GR",
+    "HR",
+    "HU",
+    "IE",
+    "IS",
+    "IT",
+    "LI",
+    "LT",
+    "LU",
+    "LV",
+    "MT",
+    "NL",
+    "NO",
+    "PL",
+    "PT",
+    "RO",
+    "SE",
+    "SI",
+    "SK"
+   ],
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -3323,7 +3801,7 @@
    "duration_days": null,
    "primary_source": "https://developers.google.com/search/blog/2026/08/update-site-reputation-policy",
    "created": "2026-10-08",
-   "updated": "2026-10-08"
+   "updated": "2026-12-15"
   },
   {
    "id": "2026-08-19-no-rollout-before-announcement",
@@ -3386,6 +3864,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -3492,6 +3972,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -3577,6 +4059,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -3665,6 +4149,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -3749,6 +4235,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -3833,6 +4321,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -3928,6 +4418,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -3942,6 +4434,118 @@
    "primary_source": "https://www.seroundtable.com/google-search-ranking-volatility-august-1-41811.html",
    "created": "2026-10-08",
    "updated": "2026-10-08"
+  },
+  {
+   "id": "2026-07-22-ai-overviews-ai-mode-france",
+   "kind": "official_update",
+   "engines": [
+    "google"
+   ],
+   "confirmation": "official",
+   "name": "AI Overviews and AI Mode launch in France",
+   "summary": {
+    "en": "On July 22, 2026 Google launched AI Overviews and AI Mode in Google Search in France, on mobile, desktop and in the Google app, more than two years after the first launch in the US. France had been left out of earlier expansions; according to Journal du Net, the launch is tied to Google's neighbouring-rights commitments to French press publishers, who can opt out. Google also introduced a Search Console control in France with which site owners decide whether their site appears in these features.",
+    "de": "Am 22. Juli 2026 startete Google AI Overviews und AI Mode in der Google Suche in Frankreich, auf Mobilgeräten, am Desktop und in der Google App, mehr als zwei Jahre nach dem ersten Start in den USA. Frankreich war bei früheren Erweiterungen ausgespart worden; laut Journal du Net ist der Start an Googles Zusagen zum Leistungsschutzrecht gegenüber französischen Presseverlagen gebunden, die sich abmelden können. Außerdem führte Google in Frankreich eine Einstellung in der Search Console ein, mit der Website-Betreiber entscheiden, ob ihre Website in diesen Funktionen erscheint."
+   },
+   "update_types": [
+    "market_launch",
+    "ai_search"
+   ],
+   "start": "2026-07-22",
+   "end": null,
+   "date_precision": "day",
+   "rollout_status": "completed",
+   "scope": {
+    "surfaces": [
+     "ai_overviews",
+     "ai_mode"
+    ],
+    "verticals": [
+     "all"
+    ],
+    "languages": "all",
+    "regions": [
+     "FR"
+    ]
+   },
+   "impact": {
+    "score": 3,
+    "confidence": "low",
+    "basis": "editorial",
+    "notes": {
+     "en": "Within about two weeks SE Ranking found AI Overviews for 52.63% of 100,000 French keywords (August 7–8, 2026), a higher share than it measured in the first month in Germany, Spain or the Netherlands. No click data from Google.",
+     "de": "Nach etwa zwei Wochen fand SE Ranking AI Overviews bei 52,63 % von 100.000 französischen Keywords (7.–8. August 2026), mehr als im ersten Monat in Deutschland, Spanien oder den Niederlanden. Klickdaten von Google gibt es nicht."
+    }
+   },
+   "sources": [
+    {
+     "url": "https://blog.google/intl/fr-fr/nouveautes-produits/explorez-obtenez-des-r%C3%A9ponses/recherche-ia-apercus-mode/",
+     "publisher": "Google France Blog",
+     "title": "Lancement des Aperçus IA et du Mode IA dans la Recherche Google en France",
+     "type": "official",
+     "published": "2026-07-22",
+     "accessed": "2026-12-15",
+     "quote": "Les Aperçus IA et le Mode IA, désormais disponibles en France"
+    },
+    {
+     "url": "https://ppc.land/google-ends-france-ai-overviews-blackout-as-68-users-flagged-the-gap",
+     "publisher": "PPC Land",
+     "title": "Google ends France AI Overviews blackout as 68 users flagged the gap",
+     "type": "news",
+     "published": "2026-07-22",
+     "accessed": "2026-12-15"
+    },
+    {
+     "url": "https://www.journaldunet.com/business/1552077-google-va-deployer-ses-fonctionnalites-d-intelligence-artificielle-ai-mode-et-ai-overviews-sur-son-moteur-de-recherche-en-france-durant-l-ete-2026/",
+     "publisher": "Journal du Net",
+     "title": "Google va déployer ses fonctionnalités d'intelligence artificielle AI Mode et AI Overviews sur son moteur de recherche en France durant l'été 2026",
+     "type": "news",
+     "published": "2026-06-30",
+     "accessed": "2026-12-15",
+     "quote": "En France, AI Overviews et AI Mode s'inscriront dans le cadre des droits voisins"
+    },
+    {
+     "url": "https://seranking.com/blog/ai-overviews-france-study/",
+     "publisher": "SE Ranking",
+     "title": "AI Overviews just launched in France, and they already appear on more than 52% of searches",
+     "type": "study",
+     "published": "2026-08-18",
+     "accessed": "2026-12-15",
+     "quote": "We analyzed 100,000 keywords across 20 niches in France and found AI Overviews on 52.63% of searches."
+    }
+   ],
+   "related": [
+    "2025-03-26-ai-overviews-germany-europe",
+    "2024-05-14-ai-overviews-launch-us",
+    "2025-10-07-ai-mode-expands-germany"
+   ],
+   "tags": [
+    "france",
+    "neighbouring-rights"
+   ],
+   "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-12-15"
+   },
+   "countries": [
+    "FR"
+   ],
+   "countries_excluded": [],
+   "engines_indirect": [
+    "ecosia",
+    "gemini",
+    "startpage"
+   ],
+   "engine_groups": [
+    "search_engine"
+   ],
+   "year": 2026,
+   "month": 7,
+   "duration_days": null,
+   "primary_source": "https://blog.google/intl/fr-fr/nouveautes-produits/explorez-obtenez-des-r%C3%A9ponses/recherche-ia-apercus-mode/",
+   "created": "2026-12-15",
+   "updated": "2026-12-15"
   },
   {
    "id": "2026-07-11-unconfirmed-volatility",
@@ -4015,6 +4619,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -4124,6 +4730,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -4200,6 +4808,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -4279,6 +4889,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [],
    "engine_groups": [
     "ai_assistant"
@@ -4366,6 +4978,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -4445,6 +5059,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -4531,6 +5147,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -4645,6 +5263,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -4728,6 +5348,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -4803,6 +5425,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -4887,6 +5511,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "startpage"
@@ -4987,6 +5613,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -5078,6 +5706,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -5163,6 +5793,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -5238,6 +5870,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -5320,6 +5954,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -5395,6 +6031,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -5468,6 +6106,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -5582,6 +6222,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -5702,6 +6344,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -5716,6 +6360,112 @@
    "primary_source": "https://status.search.google.com/incidents/VbnSXAH4SmEcxPtx4YSD",
    "created": "2026-10-08",
    "updated": "2026-10-08"
+  },
+  {
+   "id": "2026-03-12-ask-maps-launch",
+   "kind": "official_update",
+   "engines": [
+    "google"
+   ],
+   "confirmation": "official",
+   "name": "Ask Maps: Gemini answers questions in Google Maps (US, India, later more countries)",
+   "summary": {
+    "en": "On March 12, 2026 Google launched Ask Maps, a Gemini-powered way to ask complex questions in Google Maps and get personalised recommendations drawn from community reviews, starting in the U.S. and India on Android and iOS; restaurant reservations can be booked from it. On August 6 Google added food ordering with partners such as Square and Toast, plus hotels and events, in the U.S., and expanded Ask Maps to Australia, Brazil, Canada, Indonesia, Japan, Mexico and more than 150 countries and territories in English.",
+    "de": "Am 12. März 2026 startete Google Ask Maps: In Google Maps lassen sich mit Gemini komplexe Fragen stellen, die Antworten sind persönliche Empfehlungen auf Basis von Rezensionen, zunächst in den USA und Indien auf Android und iOS; Restaurantreservierungen lassen sich direkt buchen. Am 6. August kamen in den USA Essensbestellungen mit Partnern wie Square und Toast sowie Hotels und Veranstaltungen hinzu, und Ask Maps wurde auf Australien, Brasilien, Kanada, Indonesien, Japan, Mexiko und mehr als 150 Länder und Gebiete auf Englisch ausgeweitet."
+   },
+   "update_types": [
+    "product_launch",
+    "local"
+   ],
+   "start": "2026-03-12",
+   "end": null,
+   "date_precision": "day",
+   "rollout_status": "completed",
+   "scope": {
+    "surfaces": [
+     "local_maps"
+    ],
+    "verticals": [
+     "local_business"
+    ],
+    "languages": "all",
+    "regions": [
+     "US",
+     "IN",
+     "AU",
+     "BR",
+     "CA",
+     "ID",
+     "JP",
+     "MX"
+    ]
+   },
+   "impact": {
+    "score": null,
+    "confidence": "low",
+    "basis": "editorial",
+    "notes": {
+     "en": "Relevant for local businesses: recommendations rest on place data and reviews, and bookings or orders can happen inside Maps. The regions list names the countries Google listed; the August expansion also covered more than 150 countries and territories in English without naming them.",
+     "de": "Relevant für lokale Unternehmen: Die Empfehlungen beruhen auf Ortsdaten und Rezensionen, Buchungen oder Bestellungen können direkt in Maps stattfinden. Die Länderliste nennt die Länder, die Google aufgeführt hat; die Erweiterung im August umfasste zusätzlich mehr als 150 nicht genannte Länder und Gebiete auf Englisch."
+    }
+   },
+   "sources": [
+    {
+     "url": "https://blog.google/products-and-platforms/products/maps/ask-maps-immersive-navigation/",
+     "publisher": "Google Blog",
+     "title": "How we're reimagining Maps with Gemini",
+     "type": "official",
+     "published": "2026-03-12",
+     "accessed": "2026-12-15",
+     "quote": "Ask Maps starts rolling out now in the U.S. and India on Android and iOS, with desktop coming soon."
+    },
+    {
+     "url": "https://blog.google/products-and-platforms/products/maps/order-food-in-ask-maps/",
+     "publisher": "Google Blog",
+     "title": "Ask Maps gets more helpful with food ordering and more",
+     "type": "official",
+     "published": "2026-08-06",
+     "accessed": "2026-12-15",
+     "quote": "rolling out now with partners like Square and Toast, with Uber Eats coming soon"
+    }
+   ],
+   "related": [
+    "2026-11-16-ask-maps-europe"
+   ],
+   "tags": [
+    "ask-maps",
+    "local"
+   ],
+   "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-12-15"
+   },
+   "countries": [
+    "AU",
+    "BR",
+    "CA",
+    "ID",
+    "IN",
+    "JP",
+    "MX",
+    "US"
+   ],
+   "countries_excluded": [],
+   "engines_indirect": [
+    "ecosia",
+    "gemini",
+    "startpage"
+   ],
+   "engine_groups": [
+    "search_engine"
+   ],
+   "year": 2026,
+   "month": 3,
+   "duration_days": null,
+   "primary_source": "https://blog.google/products-and-platforms/products/maps/ask-maps-immersive-navigation/",
+   "created": "2026-12-15",
+   "updated": "2026-12-15"
   },
   {
    "id": "2026-02-28-bulk-export-missing-days",
@@ -5775,6 +6525,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -5850,6 +6602,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [],
    "engine_groups": [
     "ai_assistant"
@@ -5944,6 +6698,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -6028,6 +6784,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [],
    "engine_groups": [
     "ai_assistant"
@@ -6149,6 +6907,10 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": [
+    "US"
+   ],
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -6244,6 +7006,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -6325,6 +7089,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -6413,6 +7179,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -6518,6 +7286,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -6601,6 +7371,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [],
    "engine_groups": [
     "ai_assistant"
@@ -6720,6 +7492,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -6800,6 +7574,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -6882,6 +7658,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -6965,6 +7743,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [],
    "engine_groups": [
     "ai_assistant"
@@ -7045,6 +7825,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [],
    "engine_groups": [
     "ai_assistant"
@@ -7131,6 +7913,10 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": [
+    "US"
+   ],
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -7218,6 +8004,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -7295,6 +8083,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -7389,6 +8179,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -7473,6 +8265,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -7585,6 +8379,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -7680,6 +8476,10 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": [
+    "US"
+   ],
+   "countries_excluded": [],
    "engines_indirect": [],
    "engine_groups": [
     "ai_assistant"
@@ -7767,6 +8567,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -7884,6 +8686,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -7969,6 +8773,11 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": [
+    "IN",
+    "US"
+   ],
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -8058,6 +8867,10 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": [
+    "GB"
+   ],
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -8149,6 +8962,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -8256,6 +9071,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -8331,6 +9148,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -8420,6 +9239,10 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": [
+    "IN"
+   ],
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -8510,6 +9333,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -8592,6 +9417,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -8666,6 +9493,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -8774,6 +9603,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -8871,6 +9702,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -8956,6 +9789,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [],
    "engine_groups": [
     "ai_assistant"
@@ -9034,6 +9869,10 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": [
+    "US"
+   ],
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -9118,6 +9957,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -9210,6 +10051,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -9295,6 +10138,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [],
    "engine_groups": [
     "ai_assistant"
@@ -9379,6 +10224,10 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": [
+    "US"
+   ],
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -9469,6 +10318,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -9483,6 +10334,116 @@
    "primary_source": "https://www.seroundtable.com/google-search-ranking-volatility-39217.html",
    "created": "2026-10-08",
    "updated": "2026-10-08"
+  },
+  {
+   "id": "2025-03-26-ai-overviews-germany-europe",
+   "kind": "official_update",
+   "engines": [
+    "google"
+   ],
+   "confirmation": "official",
+   "name": "AI Overviews launch in Germany and eight more European countries",
+   "summary": {
+    "en": "On March 26, 2025 Google launched AI Overviews ('Übersicht mit KI') for signed-in users aged 18 and older in Germany, Austria, Switzerland, Belgium, Ireland, Italy, Poland, Portugal and Spain. In Germany and Austria they appear in German and English, in Switzerland also in French and Italian; in Belgium only in English at first.",
+    "de": "Am 26. März 2025 startete Google die Übersicht mit KI (AI Overviews) für angemeldete Nutzer ab 18 Jahren in Deutschland, Österreich, der Schweiz, Belgien, Irland, Italien, Polen, Portugal und Spanien. In Deutschland und Österreich erscheinen sie auf Deutsch und Englisch, in der Schweiz auch auf Französisch und Italienisch; in Belgien zunächst nur auf Englisch."
+   },
+   "update_types": [
+    "market_launch",
+    "ai_search"
+   ],
+   "start": "2025-03-26",
+   "end": null,
+   "date_precision": "day",
+   "rollout_status": "completed",
+   "scope": {
+    "surfaces": [
+     "ai_overviews"
+    ],
+    "verticals": [
+     "all"
+    ],
+    "languages": [
+     "de",
+     "en",
+     "fr",
+     "it",
+     "pl",
+     "pt",
+     "es"
+    ],
+    "regions": [
+     "DE",
+     "AT",
+     "CH",
+     "BE",
+     "IE",
+     "IT",
+     "PL",
+     "PT",
+     "ES"
+    ]
+   },
+   "impact": {
+    "score": 3,
+    "confidence": "low",
+    "basis": "editorial",
+    "notes": {
+     "en": "Start of AI Overviews in the DACH region. How often they appear grew over time: SISTRIX measured them for more than half of German keywords from November 2026 (see related entry).",
+     "de": "Start der AI Overviews im DACH-Raum. Wie oft sie erscheinen, wuchs mit der Zeit: SISTRIX maß sie ab November 2026 bei mehr als der Hälfte der deutschen Keywords (siehe verknüpfter Eintrag)."
+    }
+   },
+   "sources": [
+    {
+     "url": "https://blog.google/intl/de-de/produkte/suchen-entdecken/uebersicht-mit-ki-start/",
+     "publisher": "Google Blog Deutschland",
+     "title": "Übersicht mit KI startet in Deutschland und weiteren Ländern",
+     "type": "official",
+     "published": "2025-03-26",
+     "accessed": "2026-12-15",
+     "quote": "angemeldete Nutzer*innen ab 18 Jahren in diesen Ländern ab sofort Übersicht mit KI"
+    }
+   ],
+   "related": [
+    "2024-05-14-ai-overviews-launch-us",
+    "2024-10-28-ai-overviews-100-countries",
+    "2026-11-02-ai-overviews-majority-germany",
+    "2026-07-22-ai-overviews-ai-mode-france"
+   ],
+   "tags": [
+    "germany",
+    "europe"
+   ],
+   "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-12-15"
+   },
+   "countries": [
+    "AT",
+    "BE",
+    "CH",
+    "DE",
+    "ES",
+    "IE",
+    "IT",
+    "PL",
+    "PT"
+   ],
+   "countries_excluded": [],
+   "engines_indirect": [
+    "ecosia",
+    "gemini",
+    "startpage"
+   ],
+   "engine_groups": [
+    "search_engine"
+   ],
+   "year": 2025,
+   "month": 3,
+   "duration_days": null,
+   "primary_source": "https://blog.google/intl/de-de/produkte/suchen-entdecken/uebersicht-mit-ki-start/",
+   "created": "2026-12-15",
+   "updated": "2026-12-15"
   },
   {
    "id": "2025-03-13-march-2025-core-update",
@@ -9577,6 +10538,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -9654,6 +10617,10 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": [
+    "US"
+   ],
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -9744,6 +10711,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -9823,6 +10792,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -9903,6 +10874,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [],
    "engine_groups": [
     "ai_assistant"
@@ -9971,6 +10944,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -10071,6 +11046,13 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": [
+    "DE",
+    "ES",
+    "FR",
+    "IT"
+   ],
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -10161,6 +11143,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -10246,6 +11230,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -10328,6 +11314,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -10448,6 +11436,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -10527,6 +11517,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -10628,6 +11620,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -10747,6 +11741,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -10824,6 +11820,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [],
    "engine_groups": [
     "ai_assistant"
@@ -10931,6 +11929,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -11010,6 +12010,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -11132,6 +12134,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -11214,6 +12218,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -11293,6 +12299,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -11370,6 +12378,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -11460,6 +12470,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -11564,6 +12576,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -11655,6 +12669,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -11774,6 +12790,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -11883,6 +12901,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -11959,6 +12979,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -12036,6 +13058,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -12110,6 +13134,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -12192,6 +13218,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [],
    "engine_groups": [
     "ai_assistant"
@@ -12278,6 +13306,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -12372,6 +13402,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -12449,6 +13481,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -12558,6 +13592,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -12648,6 +13684,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -12753,6 +13791,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -12841,6 +13881,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -12917,6 +13959,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -12998,6 +14042,10 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": [
+    "US"
+   ],
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -13100,6 +14148,10 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": [
+    "US"
+   ],
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -13195,6 +14247,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -13272,6 +14326,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -13347,6 +14403,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -13422,6 +14480,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -13504,6 +14564,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -13583,6 +14645,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -13700,6 +14764,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -13828,6 +14894,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -13906,6 +14974,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -13981,6 +15051,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -14063,6 +15135,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -14143,6 +15217,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -14232,6 +15308,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [],
    "engine_groups": [
     "ai_assistant"
@@ -14373,6 +15451,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -14448,6 +15528,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -14556,6 +15638,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -14646,6 +15730,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -14733,6 +15819,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -14821,6 +15909,10 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": [
+    "US"
+   ],
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -14923,6 +16015,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -15000,6 +16094,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [],
    "engine_groups": [
     "ai_assistant"
@@ -15081,6 +16177,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -15155,6 +16253,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -15229,6 +16329,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -15307,6 +16409,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -15434,6 +16538,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -15563,6 +16669,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -15658,6 +16766,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -15737,6 +16847,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -15831,6 +16943,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -15962,6 +17076,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -16067,6 +17183,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -16182,6 +17300,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -16292,6 +17412,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -16376,6 +17498,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [],
    "engine_groups": [
     "ai_assistant"
@@ -16452,6 +17576,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [],
    "engine_groups": [
     "ai_assistant"
@@ -16577,6 +17703,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -16664,6 +17792,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -16740,6 +17870,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -16859,6 +17991,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -16946,6 +18080,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -17045,6 +18181,16 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": [
+    "AT",
+    "BR",
+    "DE",
+    "ES",
+    "FR",
+    "IT",
+    "NL"
+   ],
+   "countries_excluded": [],
    "engines_indirect": [],
    "engine_groups": [
     "ai_assistant"
@@ -17114,6 +18260,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -17240,6 +18388,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -17322,6 +18472,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -17396,6 +18548,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -17504,6 +18658,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -17578,6 +18734,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -17658,6 +18816,10 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": [
+    "US"
+   ],
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -17749,6 +18911,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [],
    "engine_groups": [
     "ai_assistant"
@@ -17821,6 +18985,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -17896,6 +19062,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -17995,6 +19163,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -18085,6 +19255,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -18160,6 +19332,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -18234,6 +19408,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -18318,6 +19494,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -18444,6 +19622,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -18519,6 +19699,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -18593,6 +19775,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -18681,6 +19865,11 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": [
+    "GB",
+    "US"
+   ],
+   "countries_excluded": [],
    "engines_indirect": [],
    "engine_groups": [
     "ai_assistant"
@@ -18805,6 +19994,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -18886,6 +20077,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -19003,6 +20196,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -19076,6 +20271,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -19167,6 +20364,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -19241,6 +20440,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -19316,6 +20517,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -19417,6 +20620,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -19489,6 +20694,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -19568,6 +20775,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -19682,6 +20891,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -19756,6 +20967,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -19872,6 +21085,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -19947,6 +21162,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -20042,6 +21259,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -20116,6 +21335,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -20192,6 +21413,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -20286,6 +21509,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -20393,6 +21618,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -20475,6 +21702,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -20560,6 +21789,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -20635,6 +21866,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -20753,6 +21986,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -20873,6 +22108,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -20955,6 +22192,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -21081,6 +22320,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -21157,6 +22398,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -21230,6 +22473,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -21336,6 +22581,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -21412,6 +22659,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -21539,6 +22788,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -21614,6 +22865,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -21690,6 +22943,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -21764,6 +23019,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -21878,6 +23135,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -21953,6 +23212,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -22030,6 +23291,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -22104,6 +23367,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -22211,6 +23476,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -22296,6 +23563,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -22370,6 +23639,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -22453,6 +23724,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -22527,6 +23800,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -22601,6 +23876,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -22676,6 +23953,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -22751,6 +24030,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -22826,6 +24107,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -22900,6 +24183,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -23026,6 +24311,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -23124,6 +24411,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -23255,6 +24544,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -23331,6 +24622,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -23449,6 +24742,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -23524,6 +24819,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -23599,6 +24896,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -23673,6 +24972,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -23748,6 +25049,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -23840,6 +25143,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -23922,6 +25227,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -24018,6 +25325,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -24093,6 +25402,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -24197,6 +25508,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -24272,6 +25585,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -24381,6 +25696,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -24482,6 +25799,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -24594,6 +25913,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -24694,6 +26015,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -24790,6 +26113,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -24864,6 +26189,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -24948,6 +26275,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -25019,6 +26348,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -25094,6 +26425,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -25168,6 +26501,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -25285,6 +26620,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -25359,6 +26696,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -25434,6 +26773,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -25508,6 +26849,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -25583,6 +26926,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -25665,6 +27010,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -25739,6 +27086,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -25815,6 +27164,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -25915,6 +27266,10 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": [
+    "US"
+   ],
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -25989,6 +27344,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -26062,6 +27419,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -26135,6 +27494,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -26216,6 +27577,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -26298,6 +27661,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -26399,6 +27764,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -26491,6 +27858,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -26570,6 +27939,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -26646,6 +28017,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -26730,6 +28103,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -26822,6 +28197,8 @@
    "related": [
     "2020-09-01-indexing-bugs"
    ],
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -26898,6 +28275,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -26974,6 +28353,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -27077,6 +28458,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -27151,6 +28534,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -27225,6 +28610,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -27298,6 +28685,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -27395,6 +28784,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -27466,6 +28857,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -27541,6 +28934,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -27626,6 +29021,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -27705,6 +29102,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -27781,6 +29180,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -27898,6 +29299,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -27994,6 +29397,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -28069,6 +29474,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -28143,6 +29550,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -28218,6 +29627,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -28298,6 +29709,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -28366,6 +29779,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -28445,6 +29860,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -28541,6 +29958,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -28615,6 +30034,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -28689,6 +30110,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -28809,6 +30232,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -28882,6 +30307,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -28957,6 +30384,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -29040,6 +30469,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -29116,6 +30547,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -29190,6 +30623,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -29272,6 +30707,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -29347,6 +30784,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -29438,6 +30877,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -29533,6 +30974,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -29637,6 +31080,10 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": [
+    "US"
+   ],
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -29711,6 +31158,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -29785,6 +31234,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -29883,6 +31334,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -29966,6 +31419,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -30034,6 +31489,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -30108,6 +31565,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -30173,6 +31632,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -30263,6 +31724,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -30338,6 +31801,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -30429,6 +31894,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -30529,6 +31996,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -30599,6 +32068,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -30677,6 +32148,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -30752,6 +32225,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -30842,6 +32317,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -30933,6 +32410,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -31006,6 +32485,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -31086,6 +32567,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -31189,6 +32672,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -31290,6 +32775,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -31373,6 +32860,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -31446,6 +32935,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -31521,6 +33012,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -31595,6 +33088,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -31682,6 +33177,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -31776,6 +33273,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -31856,6 +33355,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -31942,6 +33443,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -32035,6 +33538,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -32118,6 +33623,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -32198,6 +33705,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -32271,6 +33780,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -32349,6 +33860,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -32424,6 +33937,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -32503,6 +34018,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -32591,6 +34108,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -32661,6 +34180,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -32746,6 +34267,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -32814,6 +34337,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -32916,6 +34441,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -32995,6 +34522,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -33088,6 +34617,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -33156,6 +34687,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -33235,6 +34768,10 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": [
+    "US"
+   ],
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -33312,6 +34849,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -33402,6 +34941,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -33491,6 +35032,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -33578,6 +35121,10 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": [
+    "GB"
+   ],
+   "countries_excluded": [],
    "engines_indirect": [
     "copilot",
     "duckduckgo",
@@ -33687,6 +35234,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -33768,6 +35317,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -33860,6 +35411,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -33929,6 +35482,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -34012,6 +35567,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -34093,6 +35650,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -34177,6 +35736,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -34265,6 +35826,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -34349,6 +35912,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -34433,6 +35998,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -34516,6 +36083,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -34627,6 +36196,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -34700,6 +36271,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -34790,6 +36363,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -34874,6 +36449,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -34970,6 +36547,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": null,
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -35058,6 +36637,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -35134,6 +36715,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -35220,6 +36803,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -35288,6 +36873,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -35367,6 +36954,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -35452,6 +37041,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -35538,6 +37129,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -35618,6 +37211,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": null,
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -35702,6 +37297,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -35781,6 +37378,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -35869,6 +37468,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -35954,6 +37555,12 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": [
+    "AU",
+    "CA",
+    "GB"
+   ],
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -36034,6 +37641,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -36118,6 +37727,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -36222,6 +37833,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -36309,6 +37922,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -36389,6 +38004,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -36462,6 +38079,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -36554,6 +38173,10 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": [
+    "US"
+   ],
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -36634,6 +38257,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -36717,6 +38342,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": null,
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -36805,6 +38432,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": null,
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -36893,6 +38522,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": null,
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -36981,6 +38612,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -37075,6 +38708,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -37163,6 +38798,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -37249,6 +38886,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": null,
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -37328,6 +38967,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": null,
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -37425,6 +39066,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -37513,6 +39156,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -37601,6 +39246,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -37693,6 +39340,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -37787,6 +39436,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -37876,6 +39527,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -37961,6 +39614,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": null,
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -38047,6 +39702,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": null,
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -38130,6 +39787,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": null,
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -38215,6 +39874,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": null,
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -38308,6 +39969,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": null,
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -38387,6 +40050,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -38482,6 +40147,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": null,
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -38577,6 +40244,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": null,
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -38669,6 +40338,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": null,
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -38768,6 +40439,10 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": [
+    "US"
+   ],
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -38862,6 +40537,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": null,
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -38955,6 +40632,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": null,
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -39031,6 +40710,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": null,
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -39124,6 +40805,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": null,
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -39204,6 +40887,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": null,
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -39297,6 +40982,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": null,
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -39381,6 +41068,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": null,
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -39474,6 +41163,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": null,
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -39553,6 +41244,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": null,
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -39646,6 +41339,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": null,
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -39739,6 +41434,11 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": [
+    "JP",
+    "KR"
+   ],
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -39831,6 +41531,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": null,
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -39924,6 +41626,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": null,
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -40014,6 +41718,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": null,
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -40094,6 +41800,10 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": [
+    "US"
+   ],
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -40179,6 +41889,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": null,
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -40271,6 +41983,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -40365,6 +42079,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": null,
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -40450,6 +42166,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": null,
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -40533,6 +42251,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": null,
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -40626,6 +42346,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": null,
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -40710,6 +42432,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": null,
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -40795,6 +42519,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": null,
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -40872,6 +42598,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": null,
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -40952,6 +42680,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -41037,6 +42767,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": null,
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -41126,6 +42858,10 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": [
+    "US"
+   ],
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -41211,6 +42947,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": null,
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -41299,6 +43037,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": null,
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -41378,6 +43118,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": null,
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -41453,6 +43195,10 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": [
+    "US"
+   ],
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -41548,6 +43294,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": null,
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -41633,6 +43381,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": null,
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -41700,6 +43450,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": null,
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -41773,6 +43525,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": null,
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -41854,6 +43608,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -41943,6 +43699,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": null,
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -42034,6 +43792,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": null,
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -42105,6 +43865,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": null,
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -42178,6 +43940,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": null,
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -42267,6 +44031,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": null,
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -42344,6 +44110,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -42426,6 +44194,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": "global",
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -42508,6 +44278,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": null,
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -42604,6 +44376,10 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": [
+    "US"
+   ],
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -42684,6 +44460,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": null,
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -42755,6 +44533,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": null,
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -42822,6 +44602,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": null,
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -42897,6 +44679,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": null,
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -42971,6 +44755,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": null,
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -43054,6 +44840,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": null,
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -43136,6 +44924,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": null,
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -43228,6 +45018,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": null,
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -43304,6 +45096,10 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": [
+    "US"
+   ],
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -43375,6 +45171,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": null,
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -43445,6 +45243,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": null,
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -43515,6 +45315,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": null,
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -43585,6 +45387,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": null,
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -43655,6 +45459,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": null,
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -43739,6 +45545,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": null,
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -43815,6 +45623,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": null,
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -43896,6 +45706,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": null,
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -43978,6 +45790,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": null,
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -44059,6 +45873,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": null,
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -44145,6 +45961,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": null,
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -44215,6 +46033,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": null,
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -44301,6 +46121,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": null,
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -44390,6 +46212,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": null,
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -44472,6 +46296,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": null,
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -44546,6 +46372,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": null,
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -44621,6 +46449,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": null,
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -44711,6 +46541,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": null,
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -44804,6 +46636,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": null,
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -44880,6 +46714,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": null,
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -44971,6 +46807,10 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": [
+    "US"
+   ],
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -45057,6 +46897,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": null,
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -45143,6 +46985,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": null,
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -45216,6 +47060,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": null,
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -45311,6 +47157,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": null,
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -45393,6 +47241,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": null,
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -45472,6 +47322,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": null,
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -45551,6 +47403,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": null,
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -45642,6 +47496,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": null,
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -45716,6 +47572,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": null,
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
@@ -45790,6 +47648,8 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "countries": null,
+   "countries_excluded": [],
    "engines_indirect": [
     "ecosia",
     "gemini",
