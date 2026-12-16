@@ -7,8 +7,8 @@
   "confirmation": "official",
   "name": "Favorites replace Preferred Sources and Follows; Search profiles go global",
   "summary": {
-    "en": "On December 1, 2026 Google merged Preferred Sources in Search and Follows in Discover into a single 'Favorites' feature that applies across Top Stories, AI features in Search and Discover. Search profiles began rolling out worldwide; according to Search Engine Roundtable, creators with more than 10,000 followers on TikTok, Instagram, YouTube or X can claim one. Existing Preferred Sources buttons on websites show the new branding without code changes.",
-    "de": "Am 1. Dezember 2026 fasste Google die bevorzugten Quellen der Suche und „Folgen“ in Discover zu einer gemeinsamen Funktion „Favoriten“ zusammen, die für Top Stories, KI-Funktionen der Suche und Discover gilt. Suchprofile werden seitdem weltweit ausgerollt; laut Search Engine Roundtable können Creator mit mehr als 10.000 Followern auf TikTok, Instagram, YouTube oder X eines beanspruchen. Bestehende Buttons für bevorzugte Quellen auf Websites zeigen das neue Branding ohne Code-Änderung."
+    "en": "On December 1, 2026 Google merged Preferred Sources in Search and Follows in Discover into a single 'Favorites' feature that applies across Top Stories, AI features in Search and Discover. Search profiles began rolling out worldwide; according to Search Engine Roundtable, creators with more than 10,000 followers on TikTok, Instagram, YouTube or X can claim one. Existing Preferred Sources buttons on websites show the new branding without code changes. On December 15, 2026 Google released Insights for Search profiles worldwide: profile owners see impressions and clicks across Search, News and Discover, the top searches and content that surface them, their followers and the audience by country.",
+    "de": "Am 1. Dezember 2026 fasste Google die bevorzugten Quellen der Suche und „Folgen“ in Discover zu einer gemeinsamen Funktion „Favoriten“ zusammen, die für Top Stories, KI-Funktionen der Suche und Discover gilt. Suchprofile werden seitdem weltweit ausgerollt; laut Search Engine Roundtable können Creator mit mehr als 10.000 Followern auf TikTok, Instagram, YouTube oder X eines beanspruchen. Bestehende Buttons für bevorzugte Quellen auf Websites zeigen das neue Branding ohne Code-Änderung. Am 15. Dezember 2026 veröffentlichte Google weltweit Insights für Suchprofile: Inhaber sehen Impressionen und Klicks in Suche, News und Discover, die wichtigsten Suchanfragen und Inhalte, über die sie gefunden werden, ihre Follower und das Publikum nach Ländern."
   },
   "update_types": [
     "serp_features",
@@ -66,6 +66,32 @@
       "type": "news",
       "published": "2026-12-01",
       "accessed": "2026-12-08"
+    },
+    {
+      "url": "https://x.com/rmstein/status/2132885088316821633",
+      "publisher": "Robby Stein (Google) on X",
+      "title": "Insights in Search profiles shipped globally",
+      "type": "operator_rep",
+      "published": "2026-12-15",
+      "accessed": "2026-12-16",
+      "quote": "Insights in Search profiles shipped globally today!"
+    },
+    {
+      "url": "https://support.google.com/websearch/answer/19005756",
+      "publisher": "Google Search Help",
+      "title": "Find content insights on your Search profile",
+      "type": "official",
+      "published": null,
+      "accessed": "2026-12-16",
+      "quote": "Your Search profile's Insights report gives you a quick overview of the queries that surface your content and where users discover your work."
+    },
+    {
+      "url": "https://www.seroundtable.com/insights-for-google-search-profiles-42772.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Insights For Google Search Profiles Now Live Globally",
+      "type": "news",
+      "published": "2026-12-15",
+      "accessed": "2026-12-16"
     }
   ],
   "tags": [
@@ -80,6 +106,6 @@
   },
   "meta": {
     "created": "2026-12-08",
-    "updated": "2026-12-08"
+    "updated": "2026-12-16"
   }
 }

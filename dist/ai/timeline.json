@@ -6,7 +6,7 @@
  "license": "CC-BY-4.0",
  "license_url": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "Source: searchVIU AI Updates – https://www.searchviu.com/en/ai-updates/ (CC BY 4.0)",
- "data_updated": "2026-12-15",
+ "data_updated": "2026-12-16",
  "taxonomy_version": 3,
  "count": 211,
  "entries": [
@@ -1511,7 +1511,7 @@
    ],
    "engines_indirect": [],
    "confirmation": "official",
-   "name": "Meta launches its AI agent Muse (US, later Singapore, Australia and UK)",
+   "name": "Meta launches its AI agent Muse (US, later Singapore, Australia, UK and India)",
    "types": [
     "product_launch"
    ],
@@ -1532,6 +1532,7 @@
    "countries": [
     "AU",
     "GB",
+    "IN",
     "SG",
     "US"
    ],

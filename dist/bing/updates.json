@@ -6,7 +6,7 @@
  "license": "CC-BY-4.0",
  "license_url": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "Source: searchVIU Bing Updates – https://www.searchviu.com/en/bing-updates/ (CC BY 4.0)",
- "data_updated": "2026-12-15",
+ "data_updated": "2026-12-16",
  "taxonomy_version": 3,
  "count": 96,
  "entries": [
@@ -250,8 +250,8 @@
    "confirmation": "official",
    "name": "Bing: separate AI training and AI grounding preferences replace NoArchive and NoCache",
    "summary": {
-    "en": "On October 30, 2026 Microsoft announced separate publisher preferences for AI training (robots.txt or page level) and AI grounding (page level via meta tag or X-Robots-Tag: Allow, DisallowExtended for Microsoft-operated experiences only, or Disallow). They replace NoArchive and NoCache: transition settings open in Bing Webmaster Tools on December 15, 2026, the new preferences apply from February 1, 2027, and sites using NoArchive or NoCache must switch by March 1, 2027. Eligibility for Bing search results is not affected.",
-    "de": "Am 30. Oktober 2026 kündigte Microsoft getrennte Publisher-Einstellungen für KI-Training (robots.txt oder Seitenebene) und KI-Grounding an (Seitenebene per Meta-Tag oder X-Robots-Tag: Allow, DisallowExtended nur für von Microsoft betriebene Dienste, oder Disallow). Sie ersetzen NoArchive und NoCache: Übergangseinstellungen öffnen am 15. Dezember 2026 in den Bing Webmaster Tools, die neuen Einstellungen gelten ab dem 1. Februar 2027, und Websites mit NoArchive oder NoCache müssen bis zum 1. März 2027 umstellen. Die Aufnahme in die Bing-Suchergebnisse bleibt unberührt."
+    "en": "On October 30, 2026 Microsoft announced separate publisher preferences for AI training (robots.txt or page level) and AI grounding (page level via meta tag or X-Robots-Tag: Allow, DisallowExtended for Microsoft-operated experiences only, or Disallow). They replace NoArchive and NoCache: the new preferences apply from February 1, 2027, and sites using NoArchive or NoCache must switch by March 1, 2027. On December 15, 2026 Bing Webmaster Tools added 'Temporary AI preferences' for sites where Bing had detected NoArchive or NoCache: owners set a temporary grounding preference per verified host, which can be changed once within 24 hours and is then locked; it applies until the pages are recrawled with a permanent preference, at the latest until September 30, 2027. There is no temporary setting for training, only robots.txt. Eligibility for Bing search results is not affected.",
+    "de": "Am 30. Oktober 2026 kündigte Microsoft getrennte Publisher-Einstellungen für KI-Training (robots.txt oder Seitenebene) und KI-Grounding an (Seitenebene per Meta-Tag oder X-Robots-Tag: Allow, DisallowExtended nur für von Microsoft betriebene Dienste, oder Disallow). Sie ersetzen NoArchive und NoCache: Die neuen Einstellungen gelten ab dem 1. Februar 2027, und Websites mit NoArchive oder NoCache müssen bis zum 1. März 2027 umstellen. Am 15. Dezember 2026 kamen in den Bing Webmaster Tools „Temporary AI preferences“ für Websites hinzu, bei denen Bing NoArchive oder NoCache erkannt hatte: Inhaber legen je verifiziertem Host eine vorläufige Grounding-Einstellung fest, die sich innerhalb von 24 Stunden einmal ändern lässt und dann gesperrt ist; sie gilt, bis die Seiten mit einer dauerhaften Einstellung neu gecrawlt sind, längstens bis zum 30. September 2027. Für Training gibt es keine vorläufige Einstellung, nur robots.txt. Die Aufnahme in die Bing-Suchergebnisse bleibt unberührt."
    },
    "update_types": [
     "crawler_bots"
@@ -259,7 +259,7 @@
    "start": "2026-10-30",
    "end": null,
    "date_precision": "day",
-   "rollout_status": "announced",
+   "rollout_status": "rolling_out",
    "scope": {
     "surfaces": [
      "web_search",
@@ -277,8 +277,8 @@
     "confidence": "medium",
     "basis": "editorial",
     "notes": {
-     "en": "Takes effect in 2027. Publishers who disallow grounding will no longer be used as sources in Copilot and other AI answers built on Bing, so the choice directly affects AI citations.",
-     "de": "Greift erst 2027. Publisher, die Grounding untersagen, werden in Copilot und anderen auf Bing basierenden KI-Antworten nicht mehr als Quelle genutzt – die Entscheidung wirkt sich direkt auf KI-Zitationen aus."
+     "en": "Takes effect in 2027; temporary grounding settings for sites with NoArchive or NoCache exist since December 15, 2026. Publishers who disallow grounding will no longer be used as sources in Copilot and other AI answers built on Bing, so the choice directly affects AI citations.",
+     "de": "Greift erst 2027; vorläufige Grounding-Einstellungen für Websites mit NoArchive oder NoCache gibt es seit dem 15. Dezember 2026. Publisher, die Grounding untersagen, werden in Copilot und anderen auf Bing basierenden KI-Antworten nicht mehr als Quelle genutzt – die Entscheidung wirkt sich direkt auf KI-Zitationen aus."
     }
    },
    "sources": [
@@ -307,6 +307,23 @@
      "published": null,
      "accessed": "2026-12-14",
      "quote": "December 15, 2026 – temporary grounding transition preferences open in Bing Webmaster Tools"
+    },
+    {
+     "url": "https://www.linkedin.com/posts/kmadhavan7_aipreferences-transparentpreferences-microsoft-share-7538646824765665280-fx-H/",
+     "publisher": "Krishna Madhavan (Microsoft) on LinkedIn",
+     "title": "Temporary AI preferences in Bing Webmaster Tools",
+     "type": "operator_rep",
+     "published": "2026-12-15",
+     "accessed": "2026-12-16",
+     "quote": "Today, we’re introducing Temporary AI preferences in Bing Webmaster Tools."
+    },
+    {
+     "url": "https://www.seroundtable.com/bing-webmaster-tools-temporary-ai-preferences-42774.html",
+     "publisher": "Search Engine Roundtable",
+     "title": "Bing Webmaster Tools Rolls Out Temporary AI Preferences",
+     "type": "news",
+     "published": "2026-12-15",
+     "accessed": "2026-12-16"
     }
    ],
    "related": [
@@ -341,7 +358,7 @@
    "duration_days": null,
    "primary_source": "https://blogs.bing.com/search/2026/10/your-content-your-choice-clearer-preferences-for-training-and-grounding/",
    "created": "2026-12-08",
-   "updated": "2026-12-14"
+   "updated": "2026-12-16"
   },
   {
    "id": "2026-10-13-bing-webmaster-tools-topics-portfolio",

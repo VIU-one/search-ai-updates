@@ -6,7 +6,7 @@
  "license": "CC-BY-4.0",
  "license_url": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "Source: searchVIU Search & AI Updates – https://www.searchviu.com/en/search-ai-updates/ (CC BY 4.0)",
- "data_updated": "2026-12-15",
+ "data_updated": "2026-12-16",
  "taxonomy_version": 3,
  "count": 750,
  "entries": [
@@ -1454,8 +1454,8 @@
    "confirmation": "official",
    "name": "Favorites replace Preferred Sources and Follows; Search profiles go global",
    "summary": {
-    "en": "On December 1, 2026 Google merged Preferred Sources in Search and Follows in Discover into a single 'Favorites' feature that applies across Top Stories, AI features in Search and Discover. Search profiles began rolling out worldwide; according to Search Engine Roundtable, creators with more than 10,000 followers on TikTok, Instagram, YouTube or X can claim one. Existing Preferred Sources buttons on websites show the new branding without code changes.",
-    "de": "Am 1. Dezember 2026 fasste Google die bevorzugten Quellen der Suche und „Folgen“ in Discover zu einer gemeinsamen Funktion „Favoriten“ zusammen, die für Top Stories, KI-Funktionen der Suche und Discover gilt. Suchprofile werden seitdem weltweit ausgerollt; laut Search Engine Roundtable können Creator mit mehr als 10.000 Followern auf TikTok, Instagram, YouTube oder X eines beanspruchen. Bestehende Buttons für bevorzugte Quellen auf Websites zeigen das neue Branding ohne Code-Änderung."
+    "en": "On December 1, 2026 Google merged Preferred Sources in Search and Follows in Discover into a single 'Favorites' feature that applies across Top Stories, AI features in Search and Discover. Search profiles began rolling out worldwide; according to Search Engine Roundtable, creators with more than 10,000 followers on TikTok, Instagram, YouTube or X can claim one. Existing Preferred Sources buttons on websites show the new branding without code changes. On December 15, 2026 Google released Insights for Search profiles worldwide: profile owners see impressions and clicks across Search, News and Discover, the top searches and content that surface them, their followers and the audience by country.",
+    "de": "Am 1. Dezember 2026 fasste Google die bevorzugten Quellen der Suche und „Folgen“ in Discover zu einer gemeinsamen Funktion „Favoriten“ zusammen, die für Top Stories, KI-Funktionen der Suche und Discover gilt. Suchprofile werden seitdem weltweit ausgerollt; laut Search Engine Roundtable können Creator mit mehr als 10.000 Followern auf TikTok, Instagram, YouTube oder X eines beanspruchen. Bestehende Buttons für bevorzugte Quellen auf Websites zeigen das neue Branding ohne Code-Änderung. Am 15. Dezember 2026 veröffentlichte Google weltweit Insights für Suchprofile: Inhaber sehen Impressionen und Klicks in Suche, News und Discover, die wichtigsten Suchanfragen und Inhalte, über die sie gefunden werden, ihre Follower und das Publikum nach Ländern."
    },
    "update_types": [
     "serp_features",
@@ -1513,6 +1513,32 @@
      "type": "news",
      "published": "2026-12-01",
      "accessed": "2026-12-08"
+    },
+    {
+     "url": "https://x.com/rmstein/status/2132885088316821633",
+     "publisher": "Robby Stein (Google) on X",
+     "title": "Insights in Search profiles shipped globally",
+     "type": "operator_rep",
+     "published": "2026-12-15",
+     "accessed": "2026-12-16",
+     "quote": "Insights in Search profiles shipped globally today!"
+    },
+    {
+     "url": "https://support.google.com/websearch/answer/19005756",
+     "publisher": "Google Search Help",
+     "title": "Find content insights on your Search profile",
+     "type": "official",
+     "published": null,
+     "accessed": "2026-12-16",
+     "quote": "Your Search profile's Insights report gives you a quick overview of the queries that surface your content and where users discover your work."
+    },
+    {
+     "url": "https://www.seroundtable.com/insights-for-google-search-profiles-42772.html",
+     "publisher": "Search Engine Roundtable",
+     "title": "Insights For Google Search Profiles Now Live Globally",
+     "type": "news",
+     "published": "2026-12-15",
+     "accessed": "2026-12-16"
     }
    ],
    "tags": [
@@ -1540,7 +1566,7 @@
    "duration_days": null,
    "primary_source": "https://blog.google/products-and-platforms/products/search/discovery-updates-insights/",
    "created": "2026-12-08",
-   "updated": "2026-12-08"
+   "updated": "2026-12-16"
   },
   {
    "id": "2026-12-01-chatgpt-movies-showtimes",
@@ -1822,8 +1848,8 @@
    "confirmation": "official",
    "name": "December 2026 core update",
    "summary": {
-    "en": "On November 24, 2026 Google preannounced a core update for the first time: the December 2026 core update is scheduled for release in December 2026 and focuses on how Google's systems understand and rank relevant content, including for longer and more complex questions, and on personalized results for people with personalization turned on. It will apply to all locations and languages. As of December 15, 2026 the rollout had not started; Google said it would announce the start on the day.",
-    "de": "Am 24. November 2026 kündigte Google erstmals ein Core Update vorab an: Das December 2026 Core Update soll im Dezember 2026 erscheinen und betrifft, wie Googles Systeme relevante Inhalte verstehen und ranken – auch bei längeren, komplexeren Fragen – sowie personalisierte Ergebnisse für Nutzer mit aktivierter Personalisierung. Es gilt für alle Länder und Sprachen. Bis zum 15. Dezember 2026 hatte der Rollout nicht begonnen; Google will den Start am jeweiligen Tag bekannt geben."
+    "en": "On November 24, 2026 Google preannounced a core update for the first time: the December 2026 core update is scheduled for release in December 2026 and focuses on how Google's systems understand and rank relevant content, including for longer and more complex questions, and on personalized results for people with personalization turned on. It will apply to all locations and languages. As of December 16, 2026 the rollout had not started; Google said it would announce the start on the day.",
+    "de": "Am 24. November 2026 kündigte Google erstmals ein Core Update vorab an: Das December 2026 Core Update soll im Dezember 2026 erscheinen und betrifft, wie Googles Systeme relevante Inhalte verstehen und ranken – auch bei längeren, komplexeren Fragen – sowie personalisierte Ergebnisse für Nutzer mit aktivierter Personalisierung. Es gilt für alle Länder und Sprachen. Bis zum 16. Dezember 2026 hatte der Rollout nicht begonnen; Google will den Start am jeweiligen Tag bekannt geben."
    },
    "update_types": [
     "core"
@@ -1926,7 +1952,7 @@
    "duration_days": null,
    "primary_source": "https://status.search.google.com/incidents/AXrqxXXdtSjj3672ux7X",
    "created": "2026-12-08",
-   "updated": "2026-12-15"
+   "updated": "2026-12-16"
   },
   {
    "id": "2026-11-23-chatgpt-shopping-partnership-wording",
@@ -3070,7 +3096,8 @@
     "2026-10-16-unconfirmed-volatility",
     "2026-09-01-google-anti-scraping-rank-trackers",
     "2026-11-12-gemini-4-hydrogen-search",
-    "2026-11-09-generative-ai-report-logging-error"
+    "2026-11-09-generative-ai-report-logging-error",
+    "2026-01-20-self-promotional-listicles"
    ],
    "review": {
     "status": "verified",
@@ -3092,7 +3119,7 @@
    "duration_days": 15,
    "primary_source": "https://status.search.google.com/incidents/WLxcJyC6jMWMfryxsKMc",
    "created": "2026-12-08",
-   "updated": "2026-12-15"
+   "updated": "2026-12-16"
   },
   {
    "id": "2026-11-10-chatgpt-businesses-business-hub",
@@ -3103,8 +3130,8 @@
    "confirmation": "official",
    "name": "Businesses in ChatGPT (Business Hub)",
    "summary": {
-    "en": "On November 10, 2026 OpenAI launched 'Businesses in ChatGPT' in beta: businesses can claim their profile through Business Hub wherever ChatGPT is available and see aggregated insights such as mentions, website clicks and discovery topics above certain thresholds. Eligible ecommerce and online service businesses in the US could also publish a Business Agent, which can serve as the destination of ChatGPT ads; from November 19 eligible businesses outside the US could claim and publish agents as well.",
-    "de": "Am 10. November 2026 startete OpenAI „Businesses in ChatGPT“ als Beta: Unternehmen können ihr Profil über den Business Hub überall dort beanspruchen, wo ChatGPT verfügbar ist, und sehen oberhalb bestimmter Schwellen aggregierte Daten wie Erwähnungen, Website-Klicks und Themen, über die sie gefunden werden. Berechtigte E-Commerce- und Online-Dienstleister in den USA konnten zudem einen Business Agent veröffentlichen, der als Ziel von ChatGPT-Anzeigen dienen kann; seit dem 19. November können auch berechtigte Unternehmen außerhalb der USA Agenten beanspruchen und veröffentlichen."
+    "en": "On November 10, 2026 OpenAI launched 'Businesses in ChatGPT' in beta: businesses can claim their profile through Business Hub wherever ChatGPT is available and see aggregated insights such as mentions, website clicks and discovery topics above certain thresholds. Eligible ecommerce and online service businesses in the US could also publish a Business Agent, which can serve as the destination of ChatGPT ads; from November 19 eligible businesses outside the US could claim and publish agents as well. On December 15, 2026 OpenAI updated its setup guide: with 'Publish automatically' an eligible agent goes live three days after it is ready, even before Persona identity verification, which then has to follow within 30 days; local businesses missing from ChatGPT can in some cases create their own listing, and websites can be verified via DNS record, meta tag, HTML file or Cloudflare.",
+    "de": "Am 10. November 2026 startete OpenAI „Businesses in ChatGPT“ als Beta: Unternehmen können ihr Profil über den Business Hub überall dort beanspruchen, wo ChatGPT verfügbar ist, und sehen oberhalb bestimmter Schwellen aggregierte Daten wie Erwähnungen, Website-Klicks und Themen, über die sie gefunden werden. Berechtigte E-Commerce- und Online-Dienstleister in den USA konnten zudem einen Business Agent veröffentlichen, der als Ziel von ChatGPT-Anzeigen dienen kann; seit dem 19. November können auch berechtigte Unternehmen außerhalb der USA Agenten beanspruchen und veröffentlichen. Am 15. Dezember 2026 aktualisierte OpenAI die Einrichtungsanleitung: Mit „Publish automatically“ geht ein berechtigter Agent drei Tage nach Fertigstellung live, auch vor der Identitätsprüfung durch Persona, die dann innerhalb von 30 Tagen folgen muss; lokale Unternehmen, die in ChatGPT fehlen, können teils selbst einen Eintrag anlegen, und Websites lassen sich per DNS-Eintrag, Meta-Tag, HTML-Datei oder Cloudflare verifizieren."
    },
    "update_types": [
     "product_launch",
@@ -3167,6 +3194,23 @@
      "type": "news",
      "published": "2026-11-25",
      "accessed": "2026-12-08"
+    },
+    {
+     "url": "https://help.openai.com/en/articles/20001635-setting-up-your-business-on-chatgpt",
+     "publisher": "OpenAI Help Center",
+     "title": "Setting up your business on ChatGPT",
+     "type": "official",
+     "published": "2026-12-15",
+     "accessed": "2026-12-16",
+     "quote": "If Publish automatically is on, an eligible agent is scheduled to go live three days after it’s ready."
+    },
+    {
+     "url": "https://www.searchenginejournal.com/chatgpt-business-hub-agents-publish-automatically/601707/",
+     "publisher": "Search Engine Journal",
+     "title": "ChatGPT Business Hub Guide Says Agents Can Publish Automatically",
+     "type": "news",
+     "published": "2026-12-15",
+     "accessed": "2026-12-16"
     }
    ],
    "tags": [
@@ -3190,7 +3234,7 @@
    "duration_days": null,
    "primary_source": "https://openai.com/index/introducing-businesses-chatgpt",
    "created": "2026-12-08",
-   "updated": "2026-12-08"
+   "updated": "2026-12-16"
   },
   {
    "id": "2026-11-09-generative-ai-report-logging-error",
@@ -3583,8 +3627,8 @@
    "confirmation": "official",
    "name": "Bing: separate AI training and AI grounding preferences replace NoArchive and NoCache",
    "summary": {
-    "en": "On October 30, 2026 Microsoft announced separate publisher preferences for AI training (robots.txt or page level) and AI grounding (page level via meta tag or X-Robots-Tag: Allow, DisallowExtended for Microsoft-operated experiences only, or Disallow). They replace NoArchive and NoCache: transition settings open in Bing Webmaster Tools on December 15, 2026, the new preferences apply from February 1, 2027, and sites using NoArchive or NoCache must switch by March 1, 2027. Eligibility for Bing search results is not affected.",
-    "de": "Am 30. Oktober 2026 kündigte Microsoft getrennte Publisher-Einstellungen für KI-Training (robots.txt oder Seitenebene) und KI-Grounding an (Seitenebene per Meta-Tag oder X-Robots-Tag: Allow, DisallowExtended nur für von Microsoft betriebene Dienste, oder Disallow). Sie ersetzen NoArchive und NoCache: Übergangseinstellungen öffnen am 15. Dezember 2026 in den Bing Webmaster Tools, die neuen Einstellungen gelten ab dem 1. Februar 2027, und Websites mit NoArchive oder NoCache müssen bis zum 1. März 2027 umstellen. Die Aufnahme in die Bing-Suchergebnisse bleibt unberührt."
+    "en": "On October 30, 2026 Microsoft announced separate publisher preferences for AI training (robots.txt or page level) and AI grounding (page level via meta tag or X-Robots-Tag: Allow, DisallowExtended for Microsoft-operated experiences only, or Disallow). They replace NoArchive and NoCache: the new preferences apply from February 1, 2027, and sites using NoArchive or NoCache must switch by March 1, 2027. On December 15, 2026 Bing Webmaster Tools added 'Temporary AI preferences' for sites where Bing had detected NoArchive or NoCache: owners set a temporary grounding preference per verified host, which can be changed once within 24 hours and is then locked; it applies until the pages are recrawled with a permanent preference, at the latest until September 30, 2027. There is no temporary setting for training, only robots.txt. Eligibility for Bing search results is not affected.",
+    "de": "Am 30. Oktober 2026 kündigte Microsoft getrennte Publisher-Einstellungen für KI-Training (robots.txt oder Seitenebene) und KI-Grounding an (Seitenebene per Meta-Tag oder X-Robots-Tag: Allow, DisallowExtended nur für von Microsoft betriebene Dienste, oder Disallow). Sie ersetzen NoArchive und NoCache: Die neuen Einstellungen gelten ab dem 1. Februar 2027, und Websites mit NoArchive oder NoCache müssen bis zum 1. März 2027 umstellen. Am 15. Dezember 2026 kamen in den Bing Webmaster Tools „Temporary AI preferences“ für Websites hinzu, bei denen Bing NoArchive oder NoCache erkannt hatte: Inhaber legen je verifiziertem Host eine vorläufige Grounding-Einstellung fest, die sich innerhalb von 24 Stunden einmal ändern lässt und dann gesperrt ist; sie gilt, bis die Seiten mit einer dauerhaften Einstellung neu gecrawlt sind, längstens bis zum 30. September 2027. Für Training gibt es keine vorläufige Einstellung, nur robots.txt. Die Aufnahme in die Bing-Suchergebnisse bleibt unberührt."
    },
    "update_types": [
     "crawler_bots"
@@ -3592,7 +3636,7 @@
    "start": "2026-10-30",
    "end": null,
    "date_precision": "day",
-   "rollout_status": "announced",
+   "rollout_status": "rolling_out",
    "scope": {
     "surfaces": [
      "web_search",
@@ -3610,8 +3654,8 @@
     "confidence": "medium",
     "basis": "editorial",
     "notes": {
-     "en": "Takes effect in 2027. Publishers who disallow grounding will no longer be used as sources in Copilot and other AI answers built on Bing, so the choice directly affects AI citations.",
-     "de": "Greift erst 2027. Publisher, die Grounding untersagen, werden in Copilot und anderen auf Bing basierenden KI-Antworten nicht mehr als Quelle genutzt – die Entscheidung wirkt sich direkt auf KI-Zitationen aus."
+     "en": "Takes effect in 2027; temporary grounding settings for sites with NoArchive or NoCache exist since December 15, 2026. Publishers who disallow grounding will no longer be used as sources in Copilot and other AI answers built on Bing, so the choice directly affects AI citations.",
+     "de": "Greift erst 2027; vorläufige Grounding-Einstellungen für Websites mit NoArchive oder NoCache gibt es seit dem 15. Dezember 2026. Publisher, die Grounding untersagen, werden in Copilot und anderen auf Bing basierenden KI-Antworten nicht mehr als Quelle genutzt – die Entscheidung wirkt sich direkt auf KI-Zitationen aus."
     }
    },
    "sources": [
@@ -3640,6 +3684,23 @@
      "published": null,
      "accessed": "2026-12-14",
      "quote": "December 15, 2026 – temporary grounding transition preferences open in Bing Webmaster Tools"
+    },
+    {
+     "url": "https://www.linkedin.com/posts/kmadhavan7_aipreferences-transparentpreferences-microsoft-share-7538646824765665280-fx-H/",
+     "publisher": "Krishna Madhavan (Microsoft) on LinkedIn",
+     "title": "Temporary AI preferences in Bing Webmaster Tools",
+     "type": "operator_rep",
+     "published": "2026-12-15",
+     "accessed": "2026-12-16",
+     "quote": "Today, we’re introducing Temporary AI preferences in Bing Webmaster Tools."
+    },
+    {
+     "url": "https://www.seroundtable.com/bing-webmaster-tools-temporary-ai-preferences-42774.html",
+     "publisher": "Search Engine Roundtable",
+     "title": "Bing Webmaster Tools Rolls Out Temporary AI Preferences",
+     "type": "news",
+     "published": "2026-12-15",
+     "accessed": "2026-12-16"
     }
    ],
    "related": [
@@ -3674,7 +3735,7 @@
    "duration_days": null,
    "primary_source": "https://blogs.bing.com/search/2026/10/your-content-your-choice-clearer-preferences-for-training-and-grounding/",
    "created": "2026-12-08",
-   "updated": "2026-12-14"
+   "updated": "2026-12-16"
   },
   {
    "id": "2026-10-30-ai-training-preference-signal",
@@ -5461,10 +5522,10 @@
     "meta_ai"
    ],
    "confirmation": "official",
-   "name": "Meta launches its AI agent Muse (US, later Singapore, Australia and UK)",
+   "name": "Meta launches its AI agent Muse (US, later Singapore, Australia, UK and India)",
    "summary": {
-    "en": "On September 8, 2026 Meta launched Muse, a personal AI agent powered by Muse Spark, in the US on iOS, Android, muse.ai and in WhatsApp. Muse can search and compare, open its own browser, fill out forms and book travel, and checks out with Stripe's Link after the user approves. It followed in Singapore (October 27), Australia (November 17) and the UK (November 23), each with local connector partners such as Shopee and Agoda, Kogan and Ticketek, or Marks & Spencer and easyJet.",
-    "de": "Am 8. September 2026 startete Meta in den USA Muse, einen persönlichen KI-Agenten auf Basis von Muse Spark, auf iOS, Android, muse.ai und in WhatsApp. Muse kann suchen und vergleichen, einen eigenen Browser öffnen, Formulare ausfüllen und Reisen buchen und bezahlt nach Freigabe durch den Nutzer mit Link von Stripe. Es folgten Singapur (27. Oktober), Australien (17. November) und das Vereinigte Königreich (23. November), jeweils mit lokalen Partnern wie Shopee und Agoda, Kogan und Ticketek oder Marks & Spencer und easyJet."
+    "en": "On September 8, 2026 Meta launched Muse, a personal AI agent powered by Muse Spark, in the US on iOS, Android, muse.ai and in WhatsApp. Muse can search and compare, open its own browser, fill out forms and book travel, and checks out with Stripe's Link after the user approves. It followed in Singapore (October 27), Australia (November 17), the UK (November 23) and India (December 15, first on iOS and WhatsApp, Android to follow), each with local connector partners such as Shopee and Agoda, Kogan and Ticketek, Marks & Spencer and easyJet, or Zomato and MakeMyTrip.",
+    "de": "Am 8. September 2026 startete Meta in den USA Muse, einen persönlichen KI-Agenten auf Basis von Muse Spark, auf iOS, Android, muse.ai und in WhatsApp. Muse kann suchen und vergleichen, einen eigenen Browser öffnen, Formulare ausfüllen und Reisen buchen und bezahlt nach Freigabe durch den Nutzer mit Link von Stripe. Es folgten Singapur (27. Oktober), Australien (17. November), das Vereinigte Königreich (23. November) und Indien (15. Dezember, zunächst auf iOS und in WhatsApp, Android folgt), jeweils mit lokalen Partnern wie Shopee und Agoda, Kogan und Ticketek, Marks & Spencer und easyJet oder Zomato und MakeMyTrip."
    },
    "update_types": [
     "product_launch"
@@ -5487,7 +5548,8 @@
      "US",
      "SG",
      "AU",
-     "GB"
+     "GB",
+     "IN"
     ]
    },
    "impact": {
@@ -5532,6 +5594,31 @@
      "type": "official",
      "published": "2026-11-23",
      "accessed": "2026-12-15"
+    },
+    {
+     "url": "https://about.fb.com/news/2026/12/muse-is-now-available-in-india-the-worlds-first-personal-ai-agent-built-for-everyone/",
+     "publisher": "Meta Newsroom",
+     "title": "Muse Is Now Available in India: The World's First Personal AI Agent Built for Everyone",
+     "type": "official",
+     "published": "2026-12-15",
+     "accessed": "2026-12-16"
+    },
+    {
+     "url": "https://about.fb.com/news/2026/12/muse-is-now-in-india-and-connects-people-with-the-brands-they-love-and-use-daily/",
+     "publisher": "Meta Newsroom",
+     "title": "Muse is Now in India and Connects People with the Brands they Love and Use Daily",
+     "type": "official",
+     "published": "2026-12-15",
+     "accessed": "2026-12-16",
+     "quote": "Starting today, people in India can ask Muse, Meta's personal AI agent, to help with those everyday tasks."
+    },
+    {
+     "url": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/",
+     "publisher": "TechCrunch",
+     "title": "Meta brings Muse to India after forcing Instinct off WhatsApp",
+     "type": "news",
+     "published": "2026-12-15",
+     "accessed": "2026-12-16"
     }
    ],
    "related": [
@@ -5551,6 +5638,7 @@
    "countries": [
     "AU",
     "GB",
+    "IN",
     "SG",
     "US"
    ],
@@ -5564,7 +5652,7 @@
    "duration_days": null,
    "primary_source": "https://about.fb.com/news/2026/09/introducing-muse-personal-ai-agent/",
    "created": "2026-12-15",
-   "updated": "2026-12-15"
+   "updated": "2026-12-16"
   },
   {
    "id": "2026-09-03-unconfirmed-update-reverted",
@@ -12452,14 +12540,15 @@
     "google"
    ],
    "confirmation": "unconfirmed",
-   "name": "Sites with self-promotional listicles lose visibility (2026)",
+   "name": "Sites with self-promotional listicles lose visibility and AI Overview citations (2026)",
    "summary": {
-    "en": "From mid-January 2026 several B2B and SaaS brands lost roughly 30–50% of their Google visibility; many had published hundreds of 'best of' listicles ranking their own product first. Further hits were reported in February and March 2026. Google did not confirm a targeted change and some agencies saw no general crackdown.",
-    "de": "Ab Mitte Januar 2026 verloren mehrere B2B- und SaaS-Marken rund 30–50 % ihrer Google-Sichtbarkeit; viele hatten Hunderte „Best of“-Listicles veröffentlicht, in denen das eigene Produkt auf Platz 1 stand. Weitere Verluste wurden im Februar und März 2026 gemeldet. Google bestätigte keine gezielte Änderung, und manche Agenturen sahen kein generelles Vorgehen."
+    "en": "From mid-January 2026 several B2B and SaaS brands lost roughly 30–50% of their Google visibility; many had published hundreds of 'best of' listicles ranking their own product first. Further hits were reported in February and March 2026. Google did not confirm a targeted change and some agencies saw no general crackdown. In December 2026 Lily Ray compared Google's AI Overviews for 64 US 'best software' queries using DataForSEO: self-promotional listicles made up 37% of the cited URLs in June and 2% in December, while vendors' product pages and homepages rose from 12% to 45%. Google's Rajan Patel replied that Google had made many changes over the year to improve this.",
+    "de": "Ab Mitte Januar 2026 verloren mehrere B2B- und SaaS-Marken rund 30–50 % ihrer Google-Sichtbarkeit; viele hatten Hunderte „Best of“-Listicles veröffentlicht, in denen das eigene Produkt auf Platz 1 stand. Weitere Verluste wurden im Februar und März 2026 gemeldet. Google bestätigte keine gezielte Änderung, und manche Agenturen sahen kein generelles Vorgehen. Im Dezember 2026 verglich Lily Ray mit DataForSEO die AI Overviews für 64 US-Suchanfragen nach „bester Software“: Selbstempfehlende Listicles machten im Juni 37 % der zitierten URLs aus, im Dezember 2 %; Produkt- und Startseiten der Anbieter stiegen von 12 % auf 45 %. Rajan Patel von Google antwortete, Google habe im Laufe des Jahres vieles geändert, um das zu verbessern."
    },
    "update_types": [
     "content_quality",
-    "reviews"
+    "reviews",
+    "citation_behavior"
    ],
    "start": "2026-01-20",
    "end": null,
@@ -12480,8 +12569,8 @@
     "confidence": "medium",
     "basis": "editorial",
     "notes": {
-     "en": "Clear losses for a group of SaaS sites in SISTRIX data, but the listicle link is a correlation found by SEOs, not a Google statement.",
-     "de": "Deutliche Verluste einer Gruppe von SaaS-Websites in SISTRIX-Daten; der Zusammenhang mit Listicles ist eine von SEOs gefundene Korrelation, keine Aussage von Google."
+     "en": "Clear losses for a group of SaaS sites in SISTRIX data, but the listicle link is a correlation found by SEOs, not a Google statement. In AI Overviews for US software queries their share of citations fell from 37% to 2% between June and December 2026 (Lily Ray, DataForSEO).",
+     "de": "Deutliche Verluste einer Gruppe von SaaS-Websites in SISTRIX-Daten; der Zusammenhang mit Listicles ist eine von SEOs gefundene Korrelation, keine Aussage von Google. In den AI Overviews für US-Softwareanfragen sank ihr Anteil an den Zitationen zwischen Juni und Dezember 2026 von 37 % auf 2 % (Lily Ray, DataForSEO)."
     },
     "affected_verticals": [
      "software_saas"
@@ -12503,11 +12592,38 @@
      "type": "news",
      "published": "2026-03-13",
      "accessed": "2026-10-08"
+    },
+    {
+     "url": "https://x.com/lilyraynyc/status/2133040923982332194",
+     "publisher": "Lily Ray on X",
+     "title": "AI Overview citations for B2B queries, June vs. December 2026",
+     "type": "study",
+     "published": "2026-12-16",
+     "accessed": "2026-12-16",
+     "quote": "The composition of Google's AI Overview citations for B2B queries is changing."
+    },
+    {
+     "url": "https://x.com/rajanpatel/status/2133076534881812786",
+     "publisher": "Rajan Patel (Google) on X",
+     "title": "Reply to Lily Ray",
+     "type": "operator_rep",
+     "published": "2026-12-16",
+     "accessed": "2026-12-16",
+     "quote": "Yes, lots of changes over the course of the year to improve here."
+    },
+    {
+     "url": "https://www.seroundtable.com/google-confirms-improving-quality-of-ai-overviews-42776.html",
+     "publisher": "Search Engine Roundtable",
+     "title": "Google's Rajan Patel Confirms Improving Quality Of AI Overviews",
+     "type": "news",
+     "published": "2026-12-16",
+     "accessed": "2026-12-16"
     }
    ],
    "related": [
     "2026-01-06-unconfirmed-volatility",
-    "2026-02-02-unconfirmed-volatility"
+    "2026-02-02-unconfirmed-volatility",
+    "2026-11-10-november-2026-core-update"
    ],
    "tags": [
     "listicles",
@@ -12533,7 +12649,7 @@
    "duration_days": null,
    "primary_source": "https://www.searchenginejournal.com/is-google-finally-cracking-down-on-self-promotional-listicles",
    "created": "2026-10-08",
-   "updated": "2026-10-08"
+   "updated": "2026-12-16"
   },
   {
    "id": "2026-01-16-chatgpt-ads-announcement",

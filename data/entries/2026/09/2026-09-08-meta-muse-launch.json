@@ -5,10 +5,10 @@
     "meta_ai"
   ],
   "confirmation": "official",
-  "name": "Meta launches its AI agent Muse (US, later Singapore, Australia and UK)",
+  "name": "Meta launches its AI agent Muse (US, later Singapore, Australia, UK and India)",
   "summary": {
-    "en": "On September 8, 2026 Meta launched Muse, a personal AI agent powered by Muse Spark, in the US on iOS, Android, muse.ai and in WhatsApp. Muse can search and compare, open its own browser, fill out forms and book travel, and checks out with Stripe's Link after the user approves. It followed in Singapore (October 27), Australia (November 17) and the UK (November 23), each with local connector partners such as Shopee and Agoda, Kogan and Ticketek, or Marks & Spencer and easyJet.",
-    "de": "Am 8. September 2026 startete Meta in den USA Muse, einen persönlichen KI-Agenten auf Basis von Muse Spark, auf iOS, Android, muse.ai und in WhatsApp. Muse kann suchen und vergleichen, einen eigenen Browser öffnen, Formulare ausfüllen und Reisen buchen und bezahlt nach Freigabe durch den Nutzer mit Link von Stripe. Es folgten Singapur (27. Oktober), Australien (17. November) und das Vereinigte Königreich (23. November), jeweils mit lokalen Partnern wie Shopee und Agoda, Kogan und Ticketek oder Marks & Spencer und easyJet."
+    "en": "On September 8, 2026 Meta launched Muse, a personal AI agent powered by Muse Spark, in the US on iOS, Android, muse.ai and in WhatsApp. Muse can search and compare, open its own browser, fill out forms and book travel, and checks out with Stripe's Link after the user approves. It followed in Singapore (October 27), Australia (November 17), the UK (November 23) and India (December 15, first on iOS and WhatsApp, Android to follow), each with local connector partners such as Shopee and Agoda, Kogan and Ticketek, Marks & Spencer and easyJet, or Zomato and MakeMyTrip.",
+    "de": "Am 8. September 2026 startete Meta in den USA Muse, einen persönlichen KI-Agenten auf Basis von Muse Spark, auf iOS, Android, muse.ai und in WhatsApp. Muse kann suchen und vergleichen, einen eigenen Browser öffnen, Formulare ausfüllen und Reisen buchen und bezahlt nach Freigabe durch den Nutzer mit Link von Stripe. Es folgten Singapur (27. Oktober), Australien (17. November), das Vereinigte Königreich (23. November) und Indien (15. Dezember, zunächst auf iOS und in WhatsApp, Android folgt), jeweils mit lokalen Partnern wie Shopee und Agoda, Kogan und Ticketek, Marks & Spencer und easyJet oder Zomato und MakeMyTrip."
   },
   "update_types": [
     "product_launch"
@@ -31,7 +31,8 @@
       "US",
       "SG",
       "AU",
-      "GB"
+      "GB",
+      "IN"
     ]
   },
   "impact": {
@@ -76,6 +77,31 @@
       "type": "official",
       "published": "2026-11-23",
       "accessed": "2026-12-15"
+    },
+    {
+      "url": "https://about.fb.com/news/2026/12/muse-is-now-available-in-india-the-worlds-first-personal-ai-agent-built-for-everyone/",
+      "publisher": "Meta Newsroom",
+      "title": "Muse Is Now Available in India: The World's First Personal AI Agent Built for Everyone",
+      "type": "official",
+      "published": "2026-12-15",
+      "accessed": "2026-12-16"
+    },
+    {
+      "url": "https://about.fb.com/news/2026/12/muse-is-now-in-india-and-connects-people-with-the-brands-they-love-and-use-daily/",
+      "publisher": "Meta Newsroom",
+      "title": "Muse is Now in India and Connects People with the Brands they Love and Use Daily",
+      "type": "official",
+      "published": "2026-12-15",
+      "accessed": "2026-12-16",
+      "quote": "Starting today, people in India can ask Muse, Meta's personal AI agent, to help with those everyday tasks."
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/",
+      "publisher": "TechCrunch",
+      "title": "Meta brings Muse to India after forcing Instinct off WhatsApp",
+      "type": "news",
+      "published": "2026-12-15",
+      "accessed": "2026-12-16"
     }
   ],
   "related": [
@@ -94,6 +120,6 @@
   },
   "meta": {
     "created": "2026-12-15",
-    "updated": "2026-12-15"
+    "updated": "2026-12-16"
   }
 }

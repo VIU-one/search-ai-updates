@@ -6,7 +6,7 @@
  "license": "CC-BY-4.0",
  "license_url": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "Source: searchVIU Google Algorithm Updates – https://www.searchviu.com/en/google-algorithm-updates/ (CC BY 4.0)",
- "data_updated": "2026-12-15",
+ "data_updated": "2026-12-16",
  "taxonomy_version": 3,
  "count": 529,
  "entries": [
@@ -2565,10 +2565,11 @@
     "startpage"
    ],
    "confirmation": "unconfirmed",
-   "name": "Sites with self-promotional listicles lose visibility (2026)",
+   "name": "Sites with self-promotional listicles lose visibility and AI Overview citations (2026)",
    "types": [
     "content_quality",
-    "reviews"
+    "reviews",
+    "citation_behavior"
    ],
    "start": "2026-01-20",
    "end": null,

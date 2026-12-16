@@ -7,8 +7,8 @@
   "confirmation": "official",
   "name": "December 2026 core update",
   "summary": {
-    "en": "On November 24, 2026 Google preannounced a core update for the first time: the December 2026 core update is scheduled for release in December 2026 and focuses on how Google's systems understand and rank relevant content, including for longer and more complex questions, and on personalized results for people with personalization turned on. It will apply to all locations and languages. As of December 15, 2026 the rollout had not started; Google said it would announce the start on the day.",
-    "de": "Am 24. November 2026 kündigte Google erstmals ein Core Update vorab an: Das December 2026 Core Update soll im Dezember 2026 erscheinen und betrifft, wie Googles Systeme relevante Inhalte verstehen und ranken – auch bei längeren, komplexeren Fragen – sowie personalisierte Ergebnisse für Nutzer mit aktivierter Personalisierung. Es gilt für alle Länder und Sprachen. Bis zum 15. Dezember 2026 hatte der Rollout nicht begonnen; Google will den Start am jeweiligen Tag bekannt geben."
+    "en": "On November 24, 2026 Google preannounced a core update for the first time: the December 2026 core update is scheduled for release in December 2026 and focuses on how Google's systems understand and rank relevant content, including for longer and more complex questions, and on personalized results for people with personalization turned on. It will apply to all locations and languages. As of December 16, 2026 the rollout had not started; Google said it would announce the start on the day.",
+    "de": "Am 24. November 2026 kündigte Google erstmals ein Core Update vorab an: Das December 2026 Core Update soll im Dezember 2026 erscheinen und betrifft, wie Googles Systeme relevante Inhalte verstehen und ranken – auch bei längeren, komplexeren Fragen – sowie personalisierte Ergebnisse für Nutzer mit aktivierter Personalisierung. Es gilt für alle Länder und Sprachen. Bis zum 16. Dezember 2026 hatte der Rollout nicht begonnen; Google will den Start am jeweiligen Tag bekannt geben."
   },
   "update_types": [
     "core"
@@ -98,6 +98,6 @@
   },
   "meta": {
     "created": "2026-12-08",
-    "updated": "2026-12-15"
+    "updated": "2026-12-16"
   }
 }

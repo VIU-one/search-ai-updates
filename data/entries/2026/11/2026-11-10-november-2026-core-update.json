@@ -166,7 +166,8 @@
     "2026-10-16-unconfirmed-volatility",
     "2026-09-01-google-anti-scraping-rank-trackers",
     "2026-11-12-gemini-4-hydrogen-search",
-    "2026-11-09-generative-ai-report-logging-error"
+    "2026-11-09-generative-ai-report-logging-error",
+    "2026-01-20-self-promotional-listicles"
   ],
   "review": {
     "status": "verified",
@@ -175,6 +176,6 @@
   },
   "meta": {
     "created": "2026-12-08",
-    "updated": "2026-12-15"
+    "updated": "2026-12-16"
   }
 }

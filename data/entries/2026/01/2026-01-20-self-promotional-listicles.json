@@ -5,14 +5,15 @@
     "google"
   ],
   "confirmation": "unconfirmed",
-  "name": "Sites with self-promotional listicles lose visibility (2026)",
+  "name": "Sites with self-promotional listicles lose visibility and AI Overview citations (2026)",
   "summary": {
-    "en": "From mid-January 2026 several B2B and SaaS brands lost roughly 30–50% of their Google visibility; many had published hundreds of 'best of' listicles ranking their own product first. Further hits were reported in February and March 2026. Google did not confirm a targeted change and some agencies saw no general crackdown.",
-    "de": "Ab Mitte Januar 2026 verloren mehrere B2B- und SaaS-Marken rund 30–50 % ihrer Google-Sichtbarkeit; viele hatten Hunderte „Best of“-Listicles veröffentlicht, in denen das eigene Produkt auf Platz 1 stand. Weitere Verluste wurden im Februar und März 2026 gemeldet. Google bestätigte keine gezielte Änderung, und manche Agenturen sahen kein generelles Vorgehen."
+    "en": "From mid-January 2026 several B2B and SaaS brands lost roughly 30–50% of their Google visibility; many had published hundreds of 'best of' listicles ranking their own product first. Further hits were reported in February and March 2026. Google did not confirm a targeted change and some agencies saw no general crackdown. In December 2026 Lily Ray compared Google's AI Overviews for 64 US 'best software' queries using DataForSEO: self-promotional listicles made up 37% of the cited URLs in June and 2% in December, while vendors' product pages and homepages rose from 12% to 45%. Google's Rajan Patel replied that Google had made many changes over the year to improve this.",
+    "de": "Ab Mitte Januar 2026 verloren mehrere B2B- und SaaS-Marken rund 30–50 % ihrer Google-Sichtbarkeit; viele hatten Hunderte „Best of“-Listicles veröffentlicht, in denen das eigene Produkt auf Platz 1 stand. Weitere Verluste wurden im Februar und März 2026 gemeldet. Google bestätigte keine gezielte Änderung, und manche Agenturen sahen kein generelles Vorgehen. Im Dezember 2026 verglich Lily Ray mit DataForSEO die AI Overviews für 64 US-Suchanfragen nach „bester Software“: Selbstempfehlende Listicles machten im Juni 37 % der zitierten URLs aus, im Dezember 2 %; Produkt- und Startseiten der Anbieter stiegen von 12 % auf 45 %. Rajan Patel von Google antwortete, Google habe im Laufe des Jahres vieles geändert, um das zu verbessern."
   },
   "update_types": [
     "content_quality",
-    "reviews"
+    "reviews",
+    "citation_behavior"
   ],
   "start": "2026-01-20",
   "end": null,
@@ -33,8 +34,8 @@
     "confidence": "medium",
     "basis": "editorial",
     "notes": {
-      "en": "Clear losses for a group of SaaS sites in SISTRIX data, but the listicle link is a correlation found by SEOs, not a Google statement.",
-      "de": "Deutliche Verluste einer Gruppe von SaaS-Websites in SISTRIX-Daten; der Zusammenhang mit Listicles ist eine von SEOs gefundene Korrelation, keine Aussage von Google."
+      "en": "Clear losses for a group of SaaS sites in SISTRIX data, but the listicle link is a correlation found by SEOs, not a Google statement. In AI Overviews for US software queries their share of citations fell from 37% to 2% between June and December 2026 (Lily Ray, DataForSEO).",
+      "de": "Deutliche Verluste einer Gruppe von SaaS-Websites in SISTRIX-Daten; der Zusammenhang mit Listicles ist eine von SEOs gefundene Korrelation, keine Aussage von Google. In den AI Overviews für US-Softwareanfragen sank ihr Anteil an den Zitationen zwischen Juni und Dezember 2026 von 37 % auf 2 % (Lily Ray, DataForSEO)."
     },
     "affected_verticals": [
       "software_saas"
@@ -56,11 +57,38 @@
       "type": "news",
       "published": "2026-03-13",
       "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://x.com/lilyraynyc/status/2133040923982332194",
+      "publisher": "Lily Ray on X",
+      "title": "AI Overview citations for B2B queries, June vs. December 2026",
+      "type": "study",
+      "published": "2026-12-16",
+      "accessed": "2026-12-16",
+      "quote": "The composition of Google's AI Overview citations for B2B queries is changing."
+    },
+    {
+      "url": "https://x.com/rajanpatel/status/2133076534881812786",
+      "publisher": "Rajan Patel (Google) on X",
+      "title": "Reply to Lily Ray",
+      "type": "operator_rep",
+      "published": "2026-12-16",
+      "accessed": "2026-12-16",
+      "quote": "Yes, lots of changes over the course of the year to improve here."
+    },
+    {
+      "url": "https://www.seroundtable.com/google-confirms-improving-quality-of-ai-overviews-42776.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Google's Rajan Patel Confirms Improving Quality Of AI Overviews",
+      "type": "news",
+      "published": "2026-12-16",
+      "accessed": "2026-12-16"
     }
   ],
   "related": [
     "2026-01-06-unconfirmed-volatility",
-    "2026-02-02-unconfirmed-volatility"
+    "2026-02-02-unconfirmed-volatility",
+    "2026-11-10-november-2026-core-update"
   ],
   "tags": [
     "listicles",
@@ -73,6 +101,6 @@
   },
   "meta": {
     "created": "2026-10-08",
-    "updated": "2026-10-08"
+    "updated": "2026-12-16"
   }
 }

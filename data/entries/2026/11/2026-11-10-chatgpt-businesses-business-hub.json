@@ -7,8 +7,8 @@
   "confirmation": "official",
   "name": "Businesses in ChatGPT (Business Hub)",
   "summary": {
-    "en": "On November 10, 2026 OpenAI launched 'Businesses in ChatGPT' in beta: businesses can claim their profile through Business Hub wherever ChatGPT is available and see aggregated insights such as mentions, website clicks and discovery topics above certain thresholds. Eligible ecommerce and online service businesses in the US could also publish a Business Agent, which can serve as the destination of ChatGPT ads; from November 19 eligible businesses outside the US could claim and publish agents as well.",
-    "de": "Am 10. November 2026 startete OpenAI „Businesses in ChatGPT“ als Beta: Unternehmen können ihr Profil über den Business Hub überall dort beanspruchen, wo ChatGPT verfügbar ist, und sehen oberhalb bestimmter Schwellen aggregierte Daten wie Erwähnungen, Website-Klicks und Themen, über die sie gefunden werden. Berechtigte E-Commerce- und Online-Dienstleister in den USA konnten zudem einen Business Agent veröffentlichen, der als Ziel von ChatGPT-Anzeigen dienen kann; seit dem 19. November können auch berechtigte Unternehmen außerhalb der USA Agenten beanspruchen und veröffentlichen."
+    "en": "On November 10, 2026 OpenAI launched 'Businesses in ChatGPT' in beta: businesses can claim their profile through Business Hub wherever ChatGPT is available and see aggregated insights such as mentions, website clicks and discovery topics above certain thresholds. Eligible ecommerce and online service businesses in the US could also publish a Business Agent, which can serve as the destination of ChatGPT ads; from November 19 eligible businesses outside the US could claim and publish agents as well. On December 15, 2026 OpenAI updated its setup guide: with 'Publish automatically' an eligible agent goes live three days after it is ready, even before Persona identity verification, which then has to follow within 30 days; local businesses missing from ChatGPT can in some cases create their own listing, and websites can be verified via DNS record, meta tag, HTML file or Cloudflare.",
+    "de": "Am 10. November 2026 startete OpenAI „Businesses in ChatGPT“ als Beta: Unternehmen können ihr Profil über den Business Hub überall dort beanspruchen, wo ChatGPT verfügbar ist, und sehen oberhalb bestimmter Schwellen aggregierte Daten wie Erwähnungen, Website-Klicks und Themen, über die sie gefunden werden. Berechtigte E-Commerce- und Online-Dienstleister in den USA konnten zudem einen Business Agent veröffentlichen, der als Ziel von ChatGPT-Anzeigen dienen kann; seit dem 19. November können auch berechtigte Unternehmen außerhalb der USA Agenten beanspruchen und veröffentlichen. Am 15. Dezember 2026 aktualisierte OpenAI die Einrichtungsanleitung: Mit „Publish automatically“ geht ein berechtigter Agent drei Tage nach Fertigstellung live, auch vor der Identitätsprüfung durch Persona, die dann innerhalb von 30 Tagen folgen muss; lokale Unternehmen, die in ChatGPT fehlen, können teils selbst einen Eintrag anlegen, und Websites lassen sich per DNS-Eintrag, Meta-Tag, HTML-Datei oder Cloudflare verifizieren."
   },
   "update_types": [
     "product_launch",
@@ -71,6 +71,23 @@
       "type": "news",
       "published": "2026-11-25",
       "accessed": "2026-12-08"
+    },
+    {
+      "url": "https://help.openai.com/en/articles/20001635-setting-up-your-business-on-chatgpt",
+      "publisher": "OpenAI Help Center",
+      "title": "Setting up your business on ChatGPT",
+      "type": "official",
+      "published": "2026-12-15",
+      "accessed": "2026-12-16",
+      "quote": "If Publish automatically is on, an eligible agent is scheduled to go live three days after it’s ready."
+    },
+    {
+      "url": "https://www.searchenginejournal.com/chatgpt-business-hub-agents-publish-automatically/601707/",
+      "publisher": "Search Engine Journal",
+      "title": "ChatGPT Business Hub Guide Says Agents Can Publish Automatically",
+      "type": "news",
+      "published": "2026-12-15",
+      "accessed": "2026-12-16"
     }
   ],
   "tags": [
@@ -85,6 +102,6 @@
   },
   "meta": {
     "created": "2026-12-08",
-    "updated": "2026-12-08"
+    "updated": "2026-12-16"
   }
 }

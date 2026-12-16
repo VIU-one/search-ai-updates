@@ -6,7 +6,7 @@
  "license": "CC-BY-4.0",
  "license_url": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "Source: searchVIU Google Algorithm Updates – https://www.searchviu.com/en/google-algorithm-updates/ (CC BY 4.0)",
- "data_updated": "2026-12-15",
+ "data_updated": "2026-12-16",
  "taxonomy_version": 3,
  "count": 529,
  "entries": [
@@ -1051,8 +1051,8 @@
    "confirmation": "official",
    "name": "Favorites replace Preferred Sources and Follows; Search profiles go global",
    "summary": {
-    "en": "On December 1, 2026 Google merged Preferred Sources in Search and Follows in Discover into a single 'Favorites' feature that applies across Top Stories, AI features in Search and Discover. Search profiles began rolling out worldwide; according to Search Engine Roundtable, creators with more than 10,000 followers on TikTok, Instagram, YouTube or X can claim one. Existing Preferred Sources buttons on websites show the new branding without code changes.",
-    "de": "Am 1. Dezember 2026 fasste Google die bevorzugten Quellen der Suche und „Folgen“ in Discover zu einer gemeinsamen Funktion „Favoriten“ zusammen, die für Top Stories, KI-Funktionen der Suche und Discover gilt. Suchprofile werden seitdem weltweit ausgerollt; laut Search Engine Roundtable können Creator mit mehr als 10.000 Followern auf TikTok, Instagram, YouTube oder X eines beanspruchen. Bestehende Buttons für bevorzugte Quellen auf Websites zeigen das neue Branding ohne Code-Änderung."
+    "en": "On December 1, 2026 Google merged Preferred Sources in Search and Follows in Discover into a single 'Favorites' feature that applies across Top Stories, AI features in Search and Discover. Search profiles began rolling out worldwide; according to Search Engine Roundtable, creators with more than 10,000 followers on TikTok, Instagram, YouTube or X can claim one. Existing Preferred Sources buttons on websites show the new branding without code changes. On December 15, 2026 Google released Insights for Search profiles worldwide: profile owners see impressions and clicks across Search, News and Discover, the top searches and content that surface them, their followers and the audience by country.",
+    "de": "Am 1. Dezember 2026 fasste Google die bevorzugten Quellen der Suche und „Folgen“ in Discover zu einer gemeinsamen Funktion „Favoriten“ zusammen, die für Top Stories, KI-Funktionen der Suche und Discover gilt. Suchprofile werden seitdem weltweit ausgerollt; laut Search Engine Roundtable können Creator mit mehr als 10.000 Followern auf TikTok, Instagram, YouTube oder X eines beanspruchen. Bestehende Buttons für bevorzugte Quellen auf Websites zeigen das neue Branding ohne Code-Änderung. Am 15. Dezember 2026 veröffentlichte Google weltweit Insights für Suchprofile: Inhaber sehen Impressionen und Klicks in Suche, News und Discover, die wichtigsten Suchanfragen und Inhalte, über die sie gefunden werden, ihre Follower und das Publikum nach Ländern."
    },
    "update_types": [
     "serp_features",
@@ -1110,6 +1110,32 @@
      "type": "news",
      "published": "2026-12-01",
      "accessed": "2026-12-08"
+    },
+    {
+     "url": "https://x.com/rmstein/status/2132885088316821633",
+     "publisher": "Robby Stein (Google) on X",
+     "title": "Insights in Search profiles shipped globally",
+     "type": "operator_rep",
+     "published": "2026-12-15",
+     "accessed": "2026-12-16",
+     "quote": "Insights in Search profiles shipped globally today!"
+    },
+    {
+     "url": "https://support.google.com/websearch/answer/19005756",
+     "publisher": "Google Search Help",
+     "title": "Find content insights on your Search profile",
+     "type": "official",
+     "published": null,
+     "accessed": "2026-12-16",
+     "quote": "Your Search profile's Insights report gives you a quick overview of the queries that surface your content and where users discover your work."
+    },
+    {
+     "url": "https://www.seroundtable.com/insights-for-google-search-profiles-42772.html",
+     "publisher": "Search Engine Roundtable",
+     "title": "Insights For Google Search Profiles Now Live Globally",
+     "type": "news",
+     "published": "2026-12-15",
+     "accessed": "2026-12-16"
     }
    ],
    "tags": [
@@ -1137,7 +1163,7 @@
    "duration_days": null,
    "primary_source": "https://blog.google/products-and-platforms/products/search/discovery-updates-insights/",
    "created": "2026-12-08",
-   "updated": "2026-12-08"
+   "updated": "2026-12-16"
   },
   {
    "id": "2026-11-24-search-ranking-hub",
@@ -1262,8 +1288,8 @@
    "confirmation": "official",
    "name": "December 2026 core update",
    "summary": {
-    "en": "On November 24, 2026 Google preannounced a core update for the first time: the December 2026 core update is scheduled for release in December 2026 and focuses on how Google's systems understand and rank relevant content, including for longer and more complex questions, and on personalized results for people with personalization turned on. It will apply to all locations and languages. As of December 15, 2026 the rollout had not started; Google said it would announce the start on the day.",
-    "de": "Am 24. November 2026 kündigte Google erstmals ein Core Update vorab an: Das December 2026 Core Update soll im Dezember 2026 erscheinen und betrifft, wie Googles Systeme relevante Inhalte verstehen und ranken – auch bei längeren, komplexeren Fragen – sowie personalisierte Ergebnisse für Nutzer mit aktivierter Personalisierung. Es gilt für alle Länder und Sprachen. Bis zum 15. Dezember 2026 hatte der Rollout nicht begonnen; Google will den Start am jeweiligen Tag bekannt geben."
+    "en": "On November 24, 2026 Google preannounced a core update for the first time: the December 2026 core update is scheduled for release in December 2026 and focuses on how Google's systems understand and rank relevant content, including for longer and more complex questions, and on personalized results for people with personalization turned on. It will apply to all locations and languages. As of December 16, 2026 the rollout had not started; Google said it would announce the start on the day.",
+    "de": "Am 24. November 2026 kündigte Google erstmals ein Core Update vorab an: Das December 2026 Core Update soll im Dezember 2026 erscheinen und betrifft, wie Googles Systeme relevante Inhalte verstehen und ranken – auch bei längeren, komplexeren Fragen – sowie personalisierte Ergebnisse für Nutzer mit aktivierter Personalisierung. Es gilt für alle Länder und Sprachen. Bis zum 16. Dezember 2026 hatte der Rollout nicht begonnen; Google will den Start am jeweiligen Tag bekannt geben."
    },
    "update_types": [
     "core"
@@ -1366,7 +1392,7 @@
    "duration_days": null,
    "primary_source": "https://status.search.google.com/incidents/AXrqxXXdtSjj3672ux7X",
    "created": "2026-12-08",
-   "updated": "2026-12-15"
+   "updated": "2026-12-16"
   },
   {
    "id": "2026-11-23-ai-mode-personal-intelligence-wallet",
@@ -2039,7 +2065,8 @@
     "2026-10-16-unconfirmed-volatility",
     "2026-09-01-google-anti-scraping-rank-trackers",
     "2026-11-12-gemini-4-hydrogen-search",
-    "2026-11-09-generative-ai-report-logging-error"
+    "2026-11-09-generative-ai-report-logging-error",
+    "2026-01-20-self-promotional-listicles"
    ],
    "review": {
     "status": "verified",
@@ -2061,7 +2088,7 @@
    "duration_days": 15,
    "primary_source": "https://status.search.google.com/incidents/WLxcJyC6jMWMfryxsKMc",
    "created": "2026-12-08",
-   "updated": "2026-12-15"
+   "updated": "2026-12-16"
   },
   {
    "id": "2026-11-09-generative-ai-report-logging-error",
@@ -7113,14 +7140,15 @@
     "google"
    ],
    "confirmation": "unconfirmed",
-   "name": "Sites with self-promotional listicles lose visibility (2026)",
+   "name": "Sites with self-promotional listicles lose visibility and AI Overview citations (2026)",
    "summary": {
-    "en": "From mid-January 2026 several B2B and SaaS brands lost roughly 30–50% of their Google visibility; many had published hundreds of 'best of' listicles ranking their own product first. Further hits were reported in February and March 2026. Google did not confirm a targeted change and some agencies saw no general crackdown.",
-    "de": "Ab Mitte Januar 2026 verloren mehrere B2B- und SaaS-Marken rund 30–50 % ihrer Google-Sichtbarkeit; viele hatten Hunderte „Best of“-Listicles veröffentlicht, in denen das eigene Produkt auf Platz 1 stand. Weitere Verluste wurden im Februar und März 2026 gemeldet. Google bestätigte keine gezielte Änderung, und manche Agenturen sahen kein generelles Vorgehen."
+    "en": "From mid-January 2026 several B2B and SaaS brands lost roughly 30–50% of their Google visibility; many had published hundreds of 'best of' listicles ranking their own product first. Further hits were reported in February and March 2026. Google did not confirm a targeted change and some agencies saw no general crackdown. In December 2026 Lily Ray compared Google's AI Overviews for 64 US 'best software' queries using DataForSEO: self-promotional listicles made up 37% of the cited URLs in June and 2% in December, while vendors' product pages and homepages rose from 12% to 45%. Google's Rajan Patel replied that Google had made many changes over the year to improve this.",
+    "de": "Ab Mitte Januar 2026 verloren mehrere B2B- und SaaS-Marken rund 30–50 % ihrer Google-Sichtbarkeit; viele hatten Hunderte „Best of“-Listicles veröffentlicht, in denen das eigene Produkt auf Platz 1 stand. Weitere Verluste wurden im Februar und März 2026 gemeldet. Google bestätigte keine gezielte Änderung, und manche Agenturen sahen kein generelles Vorgehen. Im Dezember 2026 verglich Lily Ray mit DataForSEO die AI Overviews für 64 US-Suchanfragen nach „bester Software“: Selbstempfehlende Listicles machten im Juni 37 % der zitierten URLs aus, im Dezember 2 %; Produkt- und Startseiten der Anbieter stiegen von 12 % auf 45 %. Rajan Patel von Google antwortete, Google habe im Laufe des Jahres vieles geändert, um das zu verbessern."
    },
    "update_types": [
     "content_quality",
-    "reviews"
+    "reviews",
+    "citation_behavior"
    ],
    "start": "2026-01-20",
    "end": null,
@@ -7141,8 +7169,8 @@
     "confidence": "medium",
     "basis": "editorial",
     "notes": {
-     "en": "Clear losses for a group of SaaS sites in SISTRIX data, but the listicle link is a correlation found by SEOs, not a Google statement.",
-     "de": "Deutliche Verluste einer Gruppe von SaaS-Websites in SISTRIX-Daten; der Zusammenhang mit Listicles ist eine von SEOs gefundene Korrelation, keine Aussage von Google."
+     "en": "Clear losses for a group of SaaS sites in SISTRIX data, but the listicle link is a correlation found by SEOs, not a Google statement. In AI Overviews for US software queries their share of citations fell from 37% to 2% between June and December 2026 (Lily Ray, DataForSEO).",
+     "de": "Deutliche Verluste einer Gruppe von SaaS-Websites in SISTRIX-Daten; der Zusammenhang mit Listicles ist eine von SEOs gefundene Korrelation, keine Aussage von Google. In den AI Overviews für US-Softwareanfragen sank ihr Anteil an den Zitationen zwischen Juni und Dezember 2026 von 37 % auf 2 % (Lily Ray, DataForSEO)."
     },
     "affected_verticals": [
      "software_saas"
@@ -7164,11 +7192,38 @@
      "type": "news",
      "published": "2026-03-13",
      "accessed": "2026-10-08"
+    },
+    {
+     "url": "https://x.com/lilyraynyc/status/2133040923982332194",
+     "publisher": "Lily Ray on X",
+     "title": "AI Overview citations for B2B queries, June vs. December 2026",
+     "type": "study",
+     "published": "2026-12-16",
+     "accessed": "2026-12-16",
+     "quote": "The composition of Google's AI Overview citations for B2B queries is changing."
+    },
+    {
+     "url": "https://x.com/rajanpatel/status/2133076534881812786",
+     "publisher": "Rajan Patel (Google) on X",
+     "title": "Reply to Lily Ray",
+     "type": "operator_rep",
+     "published": "2026-12-16",
+     "accessed": "2026-12-16",
+     "quote": "Yes, lots of changes over the course of the year to improve here."
+    },
+    {
+     "url": "https://www.seroundtable.com/google-confirms-improving-quality-of-ai-overviews-42776.html",
+     "publisher": "Search Engine Roundtable",
+     "title": "Google's Rajan Patel Confirms Improving Quality Of AI Overviews",
+     "type": "news",
+     "published": "2026-12-16",
+     "accessed": "2026-12-16"
     }
    ],
    "related": [
     "2026-01-06-unconfirmed-volatility",
-    "2026-02-02-unconfirmed-volatility"
+    "2026-02-02-unconfirmed-volatility",
+    "2026-11-10-november-2026-core-update"
    ],
    "tags": [
     "listicles",
@@ -7194,7 +7249,7 @@
    "duration_days": null,
    "primary_source": "https://www.searchenginejournal.com/is-google-finally-cracking-down-on-self-promotional-listicles",
    "created": "2026-10-08",
-   "updated": "2026-10-08"
+   "updated": "2026-12-16"
   },
   {
    "id": "2026-01-06-unconfirmed-volatility",
