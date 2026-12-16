@@ -6410,7 +6410,7 @@
    "start": "2026-08-18",
    "end": null,
    "date_precision": "day",
-   "rollout_status": "rolling_out",
+   "rollout_status": "completed",
    "scope": {
     "surfaces": [
      "ai_answers"
@@ -6480,7 +6480,7 @@
    "duration_days": null,
    "primary_source": "https://support.microsoft.com/en-us/microsoft-365-copilot/learning/changes-microsoft-copilot-app",
    "created": "2026-10-08",
-   "updated": "2026-10-08"
+   "updated": "2026-12-16"
   },
   {
    "id": "2026-08-18-august-2026-spam-update",
@@ -7978,7 +7978,7 @@
    "start": "2026-06-16",
    "end": null,
    "date_precision": "day",
-   "rollout_status": "rolling_out",
+   "rollout_status": "completed",
    "scope": {
     "surfaces": [
      "webmaster_tools"
@@ -8047,7 +8047,7 @@
    "duration_days": null,
    "primary_source": "https://blogs.bing.com/search/June-2026/New-AI-Visibility-Insights-in-Bing-Webmaster-Tools-Intents-Topics-Citation-Share-Compare",
    "created": "2026-10-08",
-   "updated": "2026-12-08"
+   "updated": "2026-12-16"
   },
   {
    "id": "2026-06-10-gemini-outage",
@@ -9104,7 +9104,7 @@
    "start": "2026-05-21",
    "end": null,
    "date_precision": "day",
-   "rollout_status": "rolling_out",
+   "rollout_status": "completed",
    "scope": {
     "surfaces": [
      "images"
@@ -9172,7 +9172,7 @@
    "duration_days": null,
    "primary_source": "https://blogs.bing.com/search/2026/5/A-Smarter-Way-to-Explore-Images-Has-Come-to-Bing/",
    "created": "2026-10-08",
-   "updated": "2026-10-08"
+   "updated": "2026-12-16"
   },
   {
    "id": "2026-05-19-gemini-3-5-flash-default",
@@ -11162,7 +11162,7 @@
    "start": "2026-02-27",
    "end": null,
    "date_precision": "day",
-   "rollout_status": "rolling_out",
+   "rollout_status": "completed",
    "scope": {
     "surfaces": [
      "ai_answers"
@@ -11215,7 +11215,7 @@
    "duration_days": null,
    "primary_source": "https://blog.google/innovation-and-ai/products/gemini-app/gemini-drop-february-2026/",
    "created": "2026-10-08",
-   "updated": "2026-10-08"
+   "updated": "2026-12-16"
   },
   {
    "id": "2026-02-26-bing-webmaster-guidelines-grounding",
@@ -15724,7 +15724,7 @@
    "start": "2025-08-07",
    "end": null,
    "date_precision": "day",
-   "rollout_status": "rolling_out",
+   "rollout_status": "completed",
    "scope": {
     "surfaces": [
      "web_search"
@@ -15776,7 +15776,8 @@
     }
    ],
    "related": [
-    "2024-11-12-ecosia-qwant-eusp-joint-venture"
+    "2024-11-12-ecosia-qwant-eusp-joint-venture",
+    "2026-07-30-ecosia-eusp-index-germany"
    ],
    "tags": [
     "eusp",
@@ -15801,7 +15802,7 @@
    "duration_days": null,
    "primary_source": "https://blog.ecosia.org/launching-our-european-search-index/",
    "created": "2026-10-08",
-   "updated": "2026-10-08"
+   "updated": "2026-12-16"
   },
   {
    "id": "2025-08-07-copilot-gpt-5",
@@ -19270,7 +19271,7 @@
    "start": "2025-03-20",
    "end": null,
    "date_precision": "day",
-   "rollout_status": "rolling_out",
+   "rollout_status": "completed",
    "scope": {
     "surfaces": [
      "ai_answers"
@@ -19366,7 +19367,7 @@
    "duration_days": null,
    "primary_source": "https://techcrunch.com/2025/03/20/meta-ai-is-finally-coming-to-the-eu-but-with-limitations/",
    "created": "2026-10-08",
-   "updated": "2026-10-08"
+   "updated": "2026-12-16"
   },
   {
    "id": "2025-03-20-claude-web-search",
@@ -24361,7 +24362,7 @@
    "start": "2024-07-24",
    "end": null,
    "date_precision": "day",
-   "rollout_status": "rolling_out",
+   "rollout_status": "completed",
    "scope": {
     "surfaces": [
      "web_search",
@@ -24422,7 +24423,7 @@
    "duration_days": null,
    "primary_source": "https://blogs.bing.com/search/july-2024/generativesearch",
    "created": "2026-10-08",
-   "updated": "2026-10-08"
+   "updated": "2026-12-16"
   },
   {
    "id": "2024-07-18-chatgpt-gpt-4o-mini-replaces-gpt-3-5",
@@ -29835,7 +29836,9 @@
     }
    ],
    "related": [
-    "2016-11-04-mobile-first-indexing-experiments"
+    "2016-11-04-mobile-first-indexing-experiments",
+    "2018-03-26-mobile-first-indexing-rollout",
+    "2020-03-05-mobile-first-indexing-whole-web"
    ],
    "tags": [
     "mobile-first-indexing"
@@ -29860,7 +29863,7 @@
    "duration_days": null,
    "primary_source": "https://developers.google.com/search/blog/2023/10/mobile-first-is-here",
    "created": "2026-10-08",
-   "updated": "2026-10-08"
+   "updated": "2026-12-16"
   },
   {
    "id": "2023-10-26-serving-issue",
@@ -41195,7 +41198,7 @@
    "start": "2021-05-18",
    "end": null,
    "date_precision": "day",
-   "rollout_status": "announced",
+   "rollout_status": "completed",
    "scope": {
     "surfaces": [
      "web_search"
@@ -41258,7 +41261,7 @@
    "duration_days": null,
    "primary_source": "https://blog.google/products/search/introducing-mum/",
    "created": "2026-10-08",
-   "updated": "2026-10-09"
+   "updated": "2026-12-16"
   },
   {
    "id": "2021-05-13-unconfirmed-update",
@@ -44525,7 +44528,7 @@
    "start": "2020-05-28",
    "end": null,
    "date_precision": "day",
-   "rollout_status": "announced",
+   "rollout_status": "completed",
    "scope": {
     "surfaces": [
      "web_search"
@@ -44583,7 +44586,7 @@
    "duration_days": null,
    "primary_source": "https://developers.google.com/search/blog/2020/05/evaluating-page-experience",
    "created": "2026-10-08",
-   "updated": "2026-10-08"
+   "updated": "2026-12-16"
   },
   {
    "id": "2020-05-12-discover-data-drop",
@@ -45371,17 +45374,17 @@
    "confirmation": "official",
    "name": "Mobile-first indexing for the whole web announced",
    "summary": {
-    "en": "Google announced plans to switch all remaining sites to mobile-first indexing, at the time targeting September 2020; the timeline was later extended.",
-    "de": "Google kündigte an, alle verbleibenden Websites auf Mobile-First-Indexierung umzustellen, damals mit Ziel September 2020; der Zeitplan wurde später verlängert."
+    "en": "Google announced plans to switch all remaining sites to mobile-first indexing, at the time targeting September 2020; the timeline was later extended. Google declared the move complete on October 31, 2023.",
+    "de": "Google kündigte an, alle verbleibenden Websites auf Mobile-First-Indexierung umzustellen, damals mit Ziel September 2020; der Zeitplan wurde später verlängert. Am 31. Oktober 2023 erklärte Google die Umstellung für abgeschlossen."
    },
    "update_types": [
     "mobile",
     "indexing"
    ],
    "start": "2020-03-05",
-   "end": null,
+   "end": "2023-10-31",
    "date_precision": "day",
-   "rollout_status": "announced",
+   "rollout_status": "completed",
    "scope": {
     "surfaces": [
      "web_search"
@@ -45408,7 +45411,8 @@
     }
    ],
    "related": [
-    "2019-05-28-mobile-first-indexing-default-new-sites"
+    "2019-05-28-mobile-first-indexing-default-new-sites",
+    "2023-10-31-mobile-first-indexing-complete"
    ],
    "review": {
     "status": "verified",
@@ -45427,10 +45431,10 @@
    ],
    "year": 2020,
    "month": 3,
-   "duration_days": null,
+   "duration_days": 1336,
    "primary_source": "https://developers.google.com/search/blog/2020/03/announcing-mobile-first-indexing-for",
    "created": "2026-10-08",
-   "updated": "2026-10-08"
+   "updated": "2026-12-16"
   },
   {
    "id": "2020-02-19-bing-webmaster-tools-new-portal",
@@ -47460,9 +47464,9 @@
     "webspam_links"
    ],
    "start": "2019-09-10",
-   "end": null,
+   "end": "2020-03-01",
    "date_precision": "day",
-   "rollout_status": "announced",
+   "rollout_status": "completed",
    "scope": {
     "surfaces": [
      "web_search"
@@ -47509,10 +47513,10 @@
    ],
    "year": 2019,
    "month": 9,
-   "duration_days": null,
+   "duration_days": 174,
    "primary_source": "https://developers.google.com/search/blog/2019/09/evolving-nofollow-new-ways-to-identify",
    "created": "2026-10-08",
-   "updated": "2026-10-08"
+   "updated": "2026-12-16"
   },
   {
    "id": "2019-08-13-rich-result-new-issue-types",
@@ -47609,7 +47613,7 @@
    "start": "2019-08-01",
    "end": null,
    "date_precision": "day",
-   "rollout_status": "announced",
+   "rollout_status": "completed",
    "scope": {
     "surfaces": [
      "web_search"
@@ -47655,7 +47659,7 @@
    "duration_days": null,
    "primary_source": "https://developers.google.com/search/blog/2019/08/core-updates",
    "created": "2026-10-08",
-   "updated": "2026-10-08"
+   "updated": "2026-12-16"
   },
   {
    "id": "2019-07-11-maverick-update",
@@ -48040,7 +48044,7 @@
    "start": "2019-05-28",
    "end": null,
    "date_precision": "day",
-   "rollout_status": "announced",
+   "rollout_status": "completed",
    "scope": {
     "surfaces": [
      "web_search"
@@ -48091,7 +48095,7 @@
    "duration_days": null,
    "primary_source": "https://developers.google.com/search/blog/2019/05/mobile-first-indexing-by-default-for",
    "created": "2026-10-08",
-   "updated": "2026-10-08"
+   "updated": "2026-12-16"
   },
   {
    "id": "2019-05-22-indexing-bug",
@@ -50567,17 +50571,17 @@
    "confirmation": "official",
    "name": "Mobile-first indexing rollout begins",
    "summary": {
-    "en": "After about 18 months of testing Google started migrating sites that follow its best practices to mobile-first indexing, meaning the mobile version of a page is used for indexing and ranking. Site owners were notified in Search Console when their site was moved.",
-    "de": "Nach rund 18 Monaten Tests begann Google, Websites, die den Best Practices folgen, auf Mobile-First-Indexierung umzustellen; damit wird die mobile Version einer Seite für Indexierung und Ranking genutzt. Website-Betreiber wurden in der Search Console über die Umstellung informiert."
+    "en": "After about 18 months of testing Google started migrating sites that follow its best practices to mobile-first indexing, meaning the mobile version of a page is used for indexing and ranking. Site owners were notified in Search Console when their site was moved. Google declared the move complete on October 31, 2023.",
+    "de": "Nach rund 18 Monaten Tests begann Google, Websites, die den Best Practices folgen, auf Mobile-First-Indexierung umzustellen; damit wird die mobile Version einer Seite für Indexierung und Ranking genutzt. Website-Betreiber wurden in der Search Console über die Umstellung informiert. Am 31. Oktober 2023 erklärte Google die Umstellung für abgeschlossen."
    },
    "update_types": [
     "mobile",
     "indexing"
    ],
    "start": "2018-03-26",
-   "end": null,
+   "end": "2023-10-31",
    "date_precision": "day",
-   "rollout_status": "announced",
+   "rollout_status": "completed",
    "scope": {
     "surfaces": [
      "web_search"
@@ -50606,7 +50610,8 @@
    ],
    "related": [
     "2016-11-04-mobile-first-indexing-experiments",
-    "2019-05-28-mobile-first-indexing-default-new-sites"
+    "2019-05-28-mobile-first-indexing-default-new-sites",
+    "2023-10-31-mobile-first-indexing-complete"
    ],
    "review": {
     "status": "verified",
@@ -50625,10 +50630,10 @@
    ],
    "year": 2018,
    "month": 3,
-   "duration_days": null,
+   "duration_days": 2046,
    "primary_source": "https://developers.google.com/search/blog/2018/03/rolling-out-mobile-first-indexing",
    "created": "2026-10-08",
-   "updated": "2026-10-08"
+   "updated": "2026-12-16"
   },
   {
    "id": "2018-03-07-bing-json-ld-support",
@@ -50821,7 +50826,7 @@
    "start": "2018-01-08",
    "end": null,
    "date_precision": "day",
-   "rollout_status": "rolling_out",
+   "rollout_status": "completed",
    "scope": {
     "surfaces": [
      "search_console"
@@ -50871,7 +50876,7 @@
    "duration_days": null,
    "primary_source": "https://developers.google.com/search/blog/2018/01/introducing-new-search-console",
    "created": "2026-10-08",
-   "updated": "2026-10-08"
+   "updated": "2026-12-16"
   },
   {
    "id": "2017-12-12-maccabees",
@@ -51966,7 +51971,7 @@
    "start": "2016-11-04",
    "end": null,
    "date_precision": "day",
-   "rollout_status": "announced",
+   "rollout_status": "completed",
    "scope": {
     "surfaces": [
      "web_search"
@@ -51994,7 +51999,8 @@
     }
    ],
    "related": [
-    "2018-03-26-mobile-first-indexing-rollout"
+    "2018-03-26-mobile-first-indexing-rollout",
+    "2023-10-31-mobile-first-indexing-complete"
    ],
    "review": {
     "status": "verified",
@@ -52016,7 +52022,7 @@
    "duration_days": null,
    "primary_source": "https://developers.google.com/search/blog/2016/11/mobile-first-indexing",
    "created": "2026-10-08",
-   "updated": "2026-10-08"
+   "updated": "2026-12-16"
   },
   {
    "id": "2016-09-23-penguin-4-0",
@@ -53269,7 +53275,7 @@
    "start": "2015-10-06",
    "end": null,
    "date_precision": "day",
-   "rollout_status": "rolling_out",
+   "rollout_status": "completed",
    "scope": {
     "surfaces": [
      "web_search"
@@ -53337,7 +53343,7 @@
    "duration_days": null,
    "primary_source": "https://developers.google.com/search/blog/2015/10/an-update-on-how-we-tackle-hacked-spam",
    "created": "2026-10-08",
-   "updated": "2026-10-08"
+   "updated": "2026-12-16"
   },
   {
    "id": "2015-10-03-bing-ranking-update",

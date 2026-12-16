@@ -7,17 +7,17 @@
   "confirmation": "official",
   "name": "Mobile-first indexing rollout begins",
   "summary": {
-    "en": "After about 18 months of testing Google started migrating sites that follow its best practices to mobile-first indexing, meaning the mobile version of a page is used for indexing and ranking. Site owners were notified in Search Console when their site was moved.",
-    "de": "Nach rund 18 Monaten Tests begann Google, Websites, die den Best Practices folgen, auf Mobile-First-Indexierung umzustellen; damit wird die mobile Version einer Seite für Indexierung und Ranking genutzt. Website-Betreiber wurden in der Search Console über die Umstellung informiert."
+    "en": "After about 18 months of testing Google started migrating sites that follow its best practices to mobile-first indexing, meaning the mobile version of a page is used for indexing and ranking. Site owners were notified in Search Console when their site was moved. Google declared the move complete on October 31, 2023.",
+    "de": "Nach rund 18 Monaten Tests begann Google, Websites, die den Best Practices folgen, auf Mobile-First-Indexierung umzustellen; damit wird die mobile Version einer Seite für Indexierung und Ranking genutzt. Website-Betreiber wurden in der Search Console über die Umstellung informiert. Am 31. Oktober 2023 erklärte Google die Umstellung für abgeschlossen."
   },
   "update_types": [
     "mobile",
     "indexing"
   ],
   "start": "2018-03-26",
-  "end": null,
+  "end": "2023-10-31",
   "date_precision": "day",
-  "rollout_status": "announced",
+  "rollout_status": "completed",
   "scope": {
     "surfaces": [
       "web_search"
@@ -46,7 +46,8 @@
   ],
   "related": [
     "2016-11-04-mobile-first-indexing-experiments",
-    "2019-05-28-mobile-first-indexing-default-new-sites"
+    "2019-05-28-mobile-first-indexing-default-new-sites",
+    "2023-10-31-mobile-first-indexing-complete"
   ],
   "review": {
     "status": "verified",
@@ -55,6 +56,6 @@
   },
   "meta": {
     "created": "2026-10-08",
-    "updated": "2026-10-08"
+    "updated": "2026-12-16"
   }
 }

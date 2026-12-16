@@ -4450,7 +4450,7 @@
    "start": "2026-08-18",
    "end": null,
    "date_precision": "day",
-   "rollout_status": "rolling_out",
+   "rollout_status": "completed",
    "scope": {
     "surfaces": [
      "ai_answers"
@@ -4520,7 +4520,7 @@
    "duration_days": null,
    "primary_source": "https://support.microsoft.com/en-us/microsoft-365-copilot/learning/changes-microsoft-copilot-app",
    "created": "2026-10-08",
-   "updated": "2026-10-08"
+   "updated": "2026-12-16"
   },
   {
    "id": "2026-08-14-gemini-3-7-flash-ai-mode",
@@ -5863,7 +5863,7 @@
    "start": "2026-05-21",
    "end": null,
    "date_precision": "day",
-   "rollout_status": "rolling_out",
+   "rollout_status": "completed",
    "scope": {
     "surfaces": [
      "images"
@@ -5931,7 +5931,7 @@
    "duration_days": null,
    "primary_source": "https://blogs.bing.com/search/2026/5/A-Smarter-Way-to-Explore-Images-Has-Come-to-Bing/",
    "created": "2026-10-08",
-   "updated": "2026-10-08"
+   "updated": "2026-12-16"
   },
   {
    "id": "2026-05-19-gemini-3-5-flash-default",
@@ -6918,7 +6918,7 @@
    "start": "2026-02-27",
    "end": null,
    "date_precision": "day",
-   "rollout_status": "rolling_out",
+   "rollout_status": "completed",
    "scope": {
     "surfaces": [
      "ai_answers"
@@ -6971,7 +6971,7 @@
    "duration_days": null,
    "primary_source": "https://blog.google/innovation-and-ai/products/gemini-app/gemini-drop-february-2026/",
    "created": "2026-10-08",
-   "updated": "2026-10-08"
+   "updated": "2026-12-16"
   },
   {
    "id": "2026-02-26-bing-webmaster-guidelines-grounding",
@@ -11979,7 +11979,7 @@
    "start": "2025-03-20",
    "end": null,
    "date_precision": "day",
-   "rollout_status": "rolling_out",
+   "rollout_status": "completed",
    "scope": {
     "surfaces": [
      "ai_answers"
@@ -12075,7 +12075,7 @@
    "duration_days": null,
    "primary_source": "https://techcrunch.com/2025/03/20/meta-ai-is-finally-coming-to-the-eu-but-with-limitations/",
    "created": "2026-10-08",
-   "updated": "2026-10-08"
+   "updated": "2026-12-16"
   },
   {
    "id": "2025-03-20-claude-web-search",
@@ -14333,7 +14333,7 @@
    "start": "2024-07-24",
    "end": null,
    "date_precision": "day",
-   "rollout_status": "rolling_out",
+   "rollout_status": "completed",
    "scope": {
     "surfaces": [
      "web_search",
@@ -14394,7 +14394,7 @@
    "duration_days": null,
    "primary_source": "https://blogs.bing.com/search/july-2024/generativesearch",
    "created": "2026-10-08",
-   "updated": "2026-10-08"
+   "updated": "2026-12-16"
   },
   {
    "id": "2024-07-18-chatgpt-gpt-4o-mini-replaces-gpt-3-5",

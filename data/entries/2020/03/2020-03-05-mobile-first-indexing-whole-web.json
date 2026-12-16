@@ -7,17 +7,17 @@
   "confirmation": "official",
   "name": "Mobile-first indexing for the whole web announced",
   "summary": {
-    "en": "Google announced plans to switch all remaining sites to mobile-first indexing, at the time targeting September 2020; the timeline was later extended.",
-    "de": "Google kündigte an, alle verbleibenden Websites auf Mobile-First-Indexierung umzustellen, damals mit Ziel September 2020; der Zeitplan wurde später verlängert."
+    "en": "Google announced plans to switch all remaining sites to mobile-first indexing, at the time targeting September 2020; the timeline was later extended. Google declared the move complete on October 31, 2023.",
+    "de": "Google kündigte an, alle verbleibenden Websites auf Mobile-First-Indexierung umzustellen, damals mit Ziel September 2020; der Zeitplan wurde später verlängert. Am 31. Oktober 2023 erklärte Google die Umstellung für abgeschlossen."
   },
   "update_types": [
     "mobile",
     "indexing"
   ],
   "start": "2020-03-05",
-  "end": null,
+  "end": "2023-10-31",
   "date_precision": "day",
-  "rollout_status": "announced",
+  "rollout_status": "completed",
   "scope": {
     "surfaces": [
       "web_search"
@@ -44,7 +44,8 @@
     }
   ],
   "related": [
-    "2019-05-28-mobile-first-indexing-default-new-sites"
+    "2019-05-28-mobile-first-indexing-default-new-sites",
+    "2023-10-31-mobile-first-indexing-complete"
   ],
   "review": {
     "status": "verified",
@@ -53,6 +54,6 @@
   },
   "meta": {
     "created": "2026-10-08",
-    "updated": "2026-10-08"
+    "updated": "2026-12-16"
   }
 }

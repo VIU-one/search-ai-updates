@@ -545,7 +545,7 @@
    "start": "2026-08-18",
    "end": null,
    "date_precision": "day",
-   "rollout_status": "rolling_out",
+   "rollout_status": "completed",
    "scope": {
     "surfaces": [
      "ai_answers"
@@ -615,7 +615,7 @@
    "duration_days": null,
    "primary_source": "https://support.microsoft.com/en-us/microsoft-365-copilot/learning/changes-microsoft-copilot-app",
    "created": "2026-10-08",
-   "updated": "2026-10-08"
+   "updated": "2026-12-16"
   },
   {
    "id": "2026-07-30-ecosia-eusp-index-germany",
@@ -719,7 +719,7 @@
    "start": "2026-06-16",
    "end": null,
    "date_precision": "day",
-   "rollout_status": "rolling_out",
+   "rollout_status": "completed",
    "scope": {
     "surfaces": [
      "webmaster_tools"
@@ -788,7 +788,7 @@
    "duration_days": null,
    "primary_source": "https://blogs.bing.com/search/June-2026/New-AI-Visibility-Insights-in-Bing-Webmaster-Tools-Intents-Topics-Citation-Share-Compare",
    "created": "2026-10-08",
-   "updated": "2026-12-08"
+   "updated": "2026-12-16"
   },
   {
    "id": "2026-06-05-bing-ai-search-choice-toggle",
@@ -978,7 +978,7 @@
    "start": "2026-05-21",
    "end": null,
    "date_precision": "day",
-   "rollout_status": "rolling_out",
+   "rollout_status": "completed",
    "scope": {
     "surfaces": [
      "images"
@@ -1046,7 +1046,7 @@
    "duration_days": null,
    "primary_source": "https://blogs.bing.com/search/2026/5/A-Smarter-Way-to-Explore-Images-Has-Come-to-Bing/",
    "created": "2026-10-08",
-   "updated": "2026-10-08"
+   "updated": "2026-12-16"
   },
   {
    "id": "2026-05-06-bing-search-vs-grounding-index",
@@ -1947,7 +1947,7 @@
    "start": "2025-08-07",
    "end": null,
    "date_precision": "day",
-   "rollout_status": "rolling_out",
+   "rollout_status": "completed",
    "scope": {
     "surfaces": [
      "web_search"
@@ -1999,7 +1999,8 @@
     }
    ],
    "related": [
-    "2024-11-12-ecosia-qwant-eusp-joint-venture"
+    "2024-11-12-ecosia-qwant-eusp-joint-venture",
+    "2026-07-30-ecosia-eusp-index-germany"
    ],
    "tags": [
     "eusp",
@@ -2024,7 +2025,7 @@
    "duration_days": null,
    "primary_source": "https://blog.ecosia.org/launching-our-european-search-index/",
    "created": "2026-10-08",
-   "updated": "2026-10-08"
+   "updated": "2026-12-16"
   },
   {
    "id": "2025-08-07-copilot-gpt-5",
@@ -3015,7 +3016,7 @@
    "start": "2024-07-24",
    "end": null,
    "date_precision": "day",
-   "rollout_status": "rolling_out",
+   "rollout_status": "completed",
    "scope": {
     "surfaces": [
      "web_search",
@@ -3076,7 +3077,7 @@
    "duration_days": null,
    "primary_source": "https://blogs.bing.com/search/july-2024/generativesearch",
    "created": "2026-10-08",
-   "updated": "2026-10-08"
+   "updated": "2026-12-16"
   },
   {
    "id": "2024-05-29-bing-ranking-volatility-denied",

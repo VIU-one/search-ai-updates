@@ -16,7 +16,7 @@
   "start": "2026-08-18",
   "end": null,
   "date_precision": "day",
-  "rollout_status": "rolling_out",
+  "rollout_status": "completed",
   "scope": {
     "surfaces": [
       "ai_answers"
@@ -77,6 +77,6 @@
   },
   "meta": {
     "created": "2026-10-08",
-    "updated": "2026-10-08"
+    "updated": "2026-12-16"
   }
 }

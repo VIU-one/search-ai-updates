@@ -391,6 +391,12 @@ def main():
     missing = [en["id"] for en in published if en["scope"].get("regions") is None]
     if missing:
         print(f"  note: {len(missing)} older entries without scope.regions (backfill pending)")
+    today = dt.date.today()
+    for en in published:
+        start = en.get("start") or ""
+        if en.get("rollout_status") == "rolling_out" and len(start) == 10 \
+                and (today - dt.date.fromisoformat(start)).days > 90:
+            print(f"  note: {en['id']} is rolling_out for more than 90 days (EDITORIAL §3)")
 
 
 if __name__ == "__main__":

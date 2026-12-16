@@ -18,7 +18,7 @@
   "start": "2026-05-21",
   "end": null,
   "date_precision": "day",
-  "rollout_status": "rolling_out",
+  "rollout_status": "completed",
   "scope": {
     "surfaces": [
       "images"
@@ -68,6 +68,6 @@
   },
   "meta": {
     "created": "2026-10-08",
-    "updated": "2026-10-08"
+    "updated": "2026-12-16"
   }
 }

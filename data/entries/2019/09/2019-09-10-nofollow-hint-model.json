@@ -14,9 +14,9 @@
     "webspam_links"
   ],
   "start": "2019-09-10",
-  "end": null,
+  "end": "2020-03-01",
   "date_precision": "day",
-  "rollout_status": "announced",
+  "rollout_status": "completed",
   "scope": {
     "surfaces": [
       "web_search"
@@ -53,6 +53,6 @@
   },
   "meta": {
     "created": "2026-10-08",
-    "updated": "2026-10-08"
+    "updated": "2026-12-16"
   }
 }

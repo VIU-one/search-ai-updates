@@ -66,6 +66,11 @@ The feeds add `countries` (`"global"` or the expanded list of country codes) and
 
 `confirmation`: `official` · `confirmed_later` (community saw it first, Google confirmed later) · `unconfirmed` · `denied`.
 
+`rollout_status`: `announced` (not started yet) · `rolling_out` (started, not finished) · `completed` · `unknown`.
+
+- An `announcement` stays `announced` only while the announced change has not started. Once it has (or if it applies right away, like new documentation), it is `completed`; if the change has its own entry, link both via `related`.
+- A rollout without a documented end becomes `completed` 90 days after `start`, unless a source says it is still rolling out. `end` then stays empty. Later expansions to more countries extend the entry (see §2) without reopening it. The build lists entries that are `rolling_out` for more than 90 days.
+
 `update_types`, `scope.surfaces`, `scope.verticals`: pick from the taxonomy. `verticals: ["all"]` means the update is broad. List specific verticals only when Google says it targets them (e.g. product reviews) or several sources report them.
 
 **Need a new category?** Add the key to `schema/taxonomy.json` in the same PR, with `en`/`de` labels, and explain why. Never rename or remove existing keys.
