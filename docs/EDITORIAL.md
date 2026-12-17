@@ -5,7 +5,7 @@ The schema is in [`schema/entry.schema.json`](../schema/entry.schema.json), the 
 
 ## 1. One entry per event
 
-- One file per entry: `data/entries/YYYY/MM/<id>.json`, where `id` = `<start date>-<slug>`, e.g. `2024-03-05-march-2024-core-update`.
+- One file per entry: `data/entries/YYYY/MM/<id>.json`, where `id` = `<start date>-<slug>`, e.g. `2024-03-05-march-2024-core-update`. Exception: an update that Google preannounces keeps the date of the preannouncement in its id (and folder), while `start` is the day it was released. Ids never change once published.
 - Slugs are lowercase, use hyphens, and are short (max ~6 words): `2024-01-31-indexing-issue`, not a full sentence.
 - An update and the volatility around it are **one** entry. A *separate* entry is only justified for a distinct event (e.g. a second spike two weeks after a core update finished, or a Google-confirmed bug during a rollout). Link the two via `related`.
 - Never delete entries. If an observation turns out to be wrong, set `confirmation: "denied"` (Google denied it) or lower the impact, and explain why in `impact.notes`.
@@ -104,6 +104,7 @@ For AI engines, read "trackers" as AI visibility tools and referral traffic stud
 - `affected_verticals`: where the strongest movement was reported.
 - `tracker_readings` (optional): individual public readings as facts with a link, e.g. `{"tracker": "Semrush Sensor", "date": "2024-03-08", "value": 9.4, "scale": "0-10", "source_url": "…"}`. Only cite single readings mentioned in articles or on public pages. **Never bulk-copy a tracker's data series.**
 - Unknown? Use `score: null`. That is better than guessing.
+- `see_entry`: if the effect of this event is measured and rated on another entry, keep `score: null` and put that entry's id here; it must also be in `related`. Examples: a structural change announced together with a core update, or studies that measure the effect of a launch. Readers then see where the effect is rated, and it is not counted twice. The other entry must have its own rating, not another `see_entry`.
 
 ## 5. Sources and copyright (important)
 

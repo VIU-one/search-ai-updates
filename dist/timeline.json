@@ -6,10 +6,84 @@
  "license": "CC-BY-4.0",
  "license_url": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "Source: searchVIU Search & AI Updates – https://www.searchviu.com/en/search-ai-updates/ (CC BY 4.0)",
- "data_updated": "2026-12-16",
+ "data_updated": "2026-12-17",
  "taxonomy_version": 3,
- "count": 750,
+ "count": 752,
  "entries": [
+  {
+   "id": "2026-12-16-january-2027-core-update",
+   "kind": "official_update",
+   "engines": [
+    "google"
+   ],
+   "engines_indirect": [
+    "ecosia",
+    "gemini",
+    "startpage"
+   ],
+   "confirmation": "official",
+   "name": "January 2027 core update",
+   "types": [
+    "core"
+   ],
+   "start": "2026-12-16",
+   "end": null,
+   "start_time": "2026-12-16T18:00:00Z",
+   "end_time": null,
+   "impact": null,
+   "impact_basis": "editorial",
+   "impact_see_entry": null,
+   "verticals": [
+    "all"
+   ],
+   "surfaces": [
+    "web_search"
+   ],
+   "countries": "global",
+   "countries_excluded": [],
+   "review": "verified",
+   "url": "https://status.search.google.com/incidents/fU879N8NogSGvAqh2dqp"
+  },
+  {
+   "id": "2026-12-16-google-sign-in-after-30-results",
+   "kind": "observation",
+   "engines": [
+    "google"
+   ],
+   "engines_indirect": [
+    "ecosia",
+    "gemini",
+    "startpage"
+   ],
+   "confirmation": "unconfirmed",
+   "name": "Google requires sign-in for results beyond position 30",
+   "types": [
+    "serving",
+    "other"
+   ],
+   "start": "2026-12-16",
+   "end": null,
+   "start_time": null,
+   "end_time": null,
+   "impact": 1,
+   "impact_basis": "reporting_only",
+   "impact_see_entry": null,
+   "verticals": [
+    "all"
+   ],
+   "surfaces": [
+    "web_search"
+   ],
+   "countries": [
+    "CA",
+    "DE",
+    "GB",
+    "US"
+   ],
+   "countries_excluded": [],
+   "review": "verified",
+   "url": "https://www.seroundtable.com/google-search-login-30-results-42783.html"
+  },
   {
    "id": "2026-12-14-gemini-agent",
    "kind": "official_update",
@@ -28,6 +102,7 @@
    "end_time": null,
    "impact": null,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "ecommerce",
     "local_business"
@@ -68,6 +143,7 @@
    "end_time": null,
    "impact": 2,
    "impact_basis": "ranking_volatility",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -101,6 +177,7 @@
    "end_time": null,
    "impact": 0,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -135,6 +212,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -169,6 +247,7 @@
    "end_time": "2026-12-09T12:45:00Z",
    "impact": 1,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -199,6 +278,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -230,6 +310,7 @@
    "end_time": null,
    "impact": null,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -291,6 +372,7 @@
    "end_time": null,
    "impact": 0,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -325,6 +407,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "reporting_only",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -359,6 +442,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -393,6 +477,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -455,6 +540,7 @@
    "end_time": null,
    "impact": null,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -501,6 +587,40 @@
    "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
   },
   {
+   "id": "2026-11-24-december-2026-core-update",
+   "kind": "official_update",
+   "engines": [
+    "google"
+   ],
+   "engines_indirect": [
+    "ecosia",
+    "gemini",
+    "startpage"
+   ],
+   "confirmation": "official",
+   "name": "December 2026 core update",
+   "types": [
+    "core"
+   ],
+   "start": "2026-12-02",
+   "end": null,
+   "start_time": null,
+   "end_time": null,
+   "impact": null,
+   "impact_basis": "editorial",
+   "impact_see_entry": null,
+   "verticals": [
+    "all"
+   ],
+   "surfaces": [
+    "web_search"
+   ],
+   "countries": "global",
+   "countries_excluded": [],
+   "review": "verified",
+   "url": "https://status.search.google.com/incidents/AXrqxXXdtSjj3672ux7X"
+  },
+  {
    "id": "2026-12-01-search-console-ai-clicks",
    "kind": "announcement",
    "engines": [
@@ -523,6 +643,7 @@
    "end_time": null,
    "impact": null,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -560,6 +681,7 @@
    "end_time": null,
    "impact": 0,
    "impact_basis": "reporting_only",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -599,6 +721,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -632,6 +755,7 @@
    "end_time": null,
    "impact": null,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "entertainment"
    ],
@@ -663,6 +787,7 @@
    "end_time": null,
    "impact": null,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "entertainment"
    ],
@@ -699,6 +824,7 @@
    "end_time": null,
    "impact": 0,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -711,39 +837,6 @@
    "countries_excluded": [],
    "review": "verified",
    "url": "https://developers.google.com/search/updates"
-  },
-  {
-   "id": "2026-11-24-december-2026-core-update",
-   "kind": "official_update",
-   "engines": [
-    "google"
-   ],
-   "engines_indirect": [
-    "ecosia",
-    "gemini",
-    "startpage"
-   ],
-   "confirmation": "official",
-   "name": "December 2026 core update",
-   "types": [
-    "core"
-   ],
-   "start": "2026-11-24",
-   "end": null,
-   "start_time": "2026-11-24T15:02:00Z",
-   "end_time": null,
-   "impact": null,
-   "impact_basis": "editorial",
-   "verticals": [
-    "all"
-   ],
-   "surfaces": [
-    "web_search"
-   ],
-   "countries": "global",
-   "countries_excluded": [],
-   "review": "verified",
-   "url": "https://status.search.google.com/incidents/AXrqxXXdtSjj3672ux7X"
   },
   {
    "id": "2026-11-23-chatgpt-shopping-partnership-wording",
@@ -764,6 +857,7 @@
    "end_time": null,
    "impact": 0,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "ecommerce"
    ],
@@ -794,6 +888,7 @@
    "end_time": null,
    "impact": null,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -828,6 +923,7 @@
    "end_time": null,
    "impact": null,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -865,6 +961,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -901,6 +998,7 @@
    "end_time": null,
    "impact": 0,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -930,6 +1028,7 @@
    "end_time": null,
    "impact": null,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "ecommerce",
     "local_business"
@@ -974,6 +1073,7 @@
    "end_time": null,
    "impact": null,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "local_business"
    ],
@@ -1009,6 +1109,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -1045,6 +1146,7 @@
    "end_time": null,
    "impact": 2,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -1078,6 +1180,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -1143,6 +1246,7 @@
    "end_time": "2026-11-24T14:03:00Z",
    "impact": 3,
    "impact_basis": "ranking_volatility",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -1173,6 +1277,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -1208,6 +1313,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "reporting_only",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -1239,6 +1345,7 @@
    "end_time": null,
    "impact": null,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -1272,6 +1379,7 @@
    "end_time": null,
    "impact": 3,
    "impact_basis": "ai_visibility",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -1307,6 +1415,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "reporting_only",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -1343,6 +1452,7 @@
    "end_time": null,
    "impact": null,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -1376,6 +1486,7 @@
    "end_time": null,
    "impact": 0,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -1410,17 +1521,21 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
    "surfaces": [
-    "ai_mode"
+    "ai_mode",
+    "ai_overviews"
    ],
    "countries": [
     "AU",
+    "BR",
     "CA",
     "IN",
     "KE",
+    "MX",
     "MY",
     "NG",
     "NZ",
@@ -1452,6 +1567,7 @@
    "end_time": null,
    "impact": null,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -1486,6 +1602,7 @@
    "end_time": null,
    "impact": 2,
    "impact_basis": "ranking_volatility",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -1519,6 +1636,7 @@
    "end_time": null,
    "impact": null,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "ecommerce"
    ],
@@ -1556,6 +1674,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "ai_visibility",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -1591,6 +1710,7 @@
    "end_time": null,
    "impact": null,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -1629,6 +1749,7 @@
    "end_time": null,
    "impact": 0,
    "impact_basis": "reporting_only",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -1658,6 +1779,7 @@
    "end_time": null,
    "impact": null,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -1687,6 +1809,7 @@
    "end_time": null,
    "impact": 2,
    "impact_basis": "referral_traffic",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -1716,6 +1839,7 @@
    "end_time": null,
    "impact": null,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -1746,6 +1870,7 @@
    "end_time": null,
    "impact": 2,
    "impact_basis": "ai_visibility",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -1776,6 +1901,7 @@
    "end_time": null,
    "impact": null,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -1839,6 +1965,7 @@
    "end_time": null,
    "impact": null,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -1872,6 +1999,7 @@
    "end_time": "2026-10-08T08:00:00Z",
    "impact": 3,
    "impact_basis": "ranking_volatility",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -1906,6 +2034,7 @@
    "end_time": null,
    "impact": 0,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -1936,6 +2065,7 @@
    "end_time": null,
    "impact": null,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -1969,6 +2099,7 @@
    "end_time": null,
    "impact": 0,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -1998,6 +2129,7 @@
    "end_time": null,
    "impact": null,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "ecommerce",
     "travel"
@@ -2039,6 +2171,7 @@
    "end_time": null,
    "impact": 2,
    "impact_basis": "ranking_volatility",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -2074,6 +2207,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -2108,6 +2242,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -2137,6 +2272,7 @@
    "end_time": null,
    "impact": null,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -2173,6 +2309,7 @@
    "end_time": null,
    "impact": 0,
    "impact_basis": "reporting_only",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -2208,6 +2345,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "large_brands",
     "news_publishing",
@@ -2271,6 +2409,7 @@
    "end_time": null,
    "impact": 2,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -2314,6 +2453,7 @@
    "end_time": null,
    "impact": 0,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -2343,6 +2483,7 @@
    "end_time": null,
    "impact": null,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -2376,6 +2517,7 @@
    "end_time": "2026-08-21T08:49:00Z",
    "impact": 2,
    "impact_basis": "ranking_volatility",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -2410,6 +2552,7 @@
    "end_time": null,
    "impact": 0,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -2444,6 +2587,7 @@
    "end_time": null,
    "impact": null,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -2478,6 +2622,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "reporting_only",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -2513,6 +2658,7 @@
    "end_time": null,
    "impact": 2,
    "impact_basis": "reporting_only",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -2543,6 +2689,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -2572,6 +2719,7 @@
    "end_time": null,
    "impact": 2,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -2606,6 +2754,7 @@
    "end_time": null,
    "impact": 2,
    "impact_basis": "ranking_volatility",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -2636,6 +2785,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -2667,6 +2817,7 @@
    "end_time": null,
    "impact": null,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -2701,6 +2852,7 @@
    "end_time": null,
    "impact": 3,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -2733,6 +2885,7 @@
    "end_time": null,
    "impact": 0,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -2766,6 +2919,7 @@
    "end_time": null,
    "impact": 2,
    "impact_basis": "ranking_volatility",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -2795,6 +2949,7 @@
    "end_time": null,
    "impact": 0,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -2824,6 +2979,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -2857,6 +3013,7 @@
    "end_time": "2026-06-26T17:00:00Z",
    "impact": 2,
    "impact_basis": "ranking_volatility",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -2890,6 +3047,7 @@
    "end_time": null,
    "impact": 2,
    "impact_basis": "reporting_only",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -2928,6 +3086,7 @@
    "end_time": null,
    "impact": 0,
    "impact_basis": "reporting_only",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -2957,6 +3116,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "availability",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -2986,6 +3146,7 @@
    "end_time": null,
    "impact": null,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -3019,6 +3180,7 @@
    "end_time": null,
    "impact": 2,
    "impact_basis": "ranking_volatility",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -3056,6 +3218,7 @@
    "end_time": null,
    "impact": 0,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -3091,6 +3254,7 @@
    "end_time": null,
    "impact": 0,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -3128,6 +3292,7 @@
    "end_time": null,
    "impact": 0,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -3167,6 +3332,7 @@
    "end_time": null,
    "impact": 0,
    "impact_basis": "reporting_only",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -3196,6 +3362,7 @@
    "end_time": null,
    "impact": 0,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -3225,6 +3392,7 @@
    "end_time": null,
    "impact": null,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -3258,6 +3426,7 @@
    "end_time": "2026-06-02T12:40:00Z",
    "impact": 3,
    "impact_basis": "ranking_volatility",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -3291,6 +3460,7 @@
    "end_time": null,
    "impact": 0,
    "impact_basis": "reporting_only",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -3324,6 +3494,7 @@
    "end_time": null,
    "impact": 2,
    "impact_basis": "reporting_only",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -3363,6 +3534,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -3398,6 +3570,7 @@
    "end_time": null,
    "impact": null,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -3433,6 +3606,7 @@
    "end_time": null,
    "impact": 0,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -3468,6 +3642,7 @@
    "end_time": null,
    "impact": 2,
    "impact_basis": "ranking_volatility",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -3502,6 +3677,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -3536,6 +3712,7 @@
    "end_time": null,
    "impact": 2,
    "impact_basis": "reporting_only",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -3566,6 +3743,7 @@
    "end_time": null,
    "impact": 3,
    "impact_basis": "referral_traffic",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -3604,6 +3782,7 @@
    "end_time": null,
    "impact": 0,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -3634,6 +3813,7 @@
    "end_time": null,
    "impact": 2,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -3663,6 +3843,7 @@
    "end_time": null,
    "impact": null,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -3696,6 +3877,7 @@
    "end_time": null,
    "impact": 2,
    "impact_basis": "ranking_volatility",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -3725,6 +3907,7 @@
    "end_time": null,
    "impact": 0,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -3758,6 +3941,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "reporting_only",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -3788,6 +3972,7 @@
    "end_time": null,
    "impact": null,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -3818,6 +4003,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -3857,6 +4043,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -3886,6 +4073,7 @@
    "end_time": null,
    "impact": null,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -3919,6 +4107,7 @@
    "end_time": "2026-04-08T13:00:00Z",
    "impact": 3,
    "impact_basis": "ranking_volatility",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -3952,6 +4141,7 @@
    "end_time": "2026-03-25T14:30:00Z",
    "impact": 2,
    "impact_basis": "ranking_volatility",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -3982,6 +4172,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "ecommerce"
    ],
@@ -4020,6 +4211,7 @@
    "end_time": null,
    "impact": 0,
    "impact_basis": "reporting_only",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -4054,6 +4246,7 @@
    "end_time": null,
    "impact": null,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "local_business"
    ],
@@ -4093,6 +4286,7 @@
    "end_time": null,
    "impact": 2,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -4127,6 +4321,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "reporting_only",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -4156,6 +4351,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -4193,6 +4389,7 @@
    "end_time": null,
    "impact": 0,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -4227,6 +4424,7 @@
    "end_time": "2026-02-25T04:10:00Z",
    "impact": 0,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -4256,6 +4454,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -4285,6 +4484,7 @@
    "end_time": null,
    "impact": null,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -4314,6 +4514,7 @@
    "end_time": null,
    "impact": 0,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -4343,6 +4544,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -4380,6 +4582,7 @@
    "end_time": null,
    "impact": 0,
    "impact_basis": "reporting_only",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -4409,6 +4612,7 @@
    "end_time": null,
    "impact": 2,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -4445,6 +4649,7 @@
    "end_time": "2026-02-27T10:00:00Z",
    "impact": 2,
    "impact_basis": "ranking_volatility",
+   "impact_see_entry": null,
    "verticals": [
     "news_publishing"
    ],
@@ -4476,6 +4681,7 @@
    "end_time": null,
    "impact": null,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -4505,6 +4711,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -4539,6 +4746,7 @@
    "end_time": null,
    "impact": 3,
    "impact_basis": "ranking_volatility",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -4576,6 +4784,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -4611,6 +4820,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "education",
     "ai_generated_content"
@@ -4644,6 +4854,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -4682,6 +4893,7 @@
    "end_time": null,
    "impact": 2,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "software_saas"
    ],
@@ -4711,6 +4923,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -4744,6 +4957,7 @@
    "end_time": null,
    "impact": 3,
    "impact_basis": "ranking_volatility",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -4773,6 +4987,7 @@
    "end_time": null,
    "impact": null,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -4806,6 +5021,7 @@
    "end_time": "2025-12-29T19:00:00Z",
    "impact": 3,
    "impact_basis": "ranking_volatility",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -4835,6 +5051,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -4868,6 +5085,7 @@
    "end_time": null,
    "impact": 0,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -4901,6 +5119,7 @@
    "end_time": null,
    "impact": 2,
    "impact_basis": "ranking_volatility",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -4930,6 +5149,7 @@
    "end_time": null,
    "impact": 2,
    "impact_basis": "referral_traffic",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -4959,6 +5179,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "ecommerce"
    ],
@@ -4991,6 +5212,7 @@
    "end_time": null,
    "impact": null,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -5020,6 +5242,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "ecommerce",
     "product_reviews"
@@ -5051,6 +5274,7 @@
    "end_time": null,
    "impact": 2,
    "impact_basis": "referral_traffic",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -5085,6 +5309,7 @@
    "end_time": null,
    "impact": null,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -5117,6 +5342,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -5150,6 +5376,7 @@
    "end_time": null,
    "impact": 2,
    "impact_basis": "ranking_volatility",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -5184,6 +5411,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -5214,6 +5442,7 @@
    "end_time": null,
    "impact": 2,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "education"
    ],
@@ -5243,6 +5472,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -5281,6 +5511,7 @@
    "end_time": null,
    "impact": 0,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -5315,6 +5546,7 @@
    "end_time": null,
    "impact": 2,
    "impact_basis": "ranking_volatility",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -5348,6 +5580,7 @@
    "end_time": null,
    "impact": 2,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -5381,6 +5614,7 @@
    "end_time": "2025-10-06T20:40:00Z",
    "impact": 1,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -5418,6 +5652,7 @@
    "end_time": null,
    "impact": 0,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "local_business"
    ],
@@ -5448,6 +5683,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -5477,6 +5713,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -5506,6 +5743,7 @@
    "end_time": null,
    "impact": 2,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "ecommerce"
    ],
@@ -5538,6 +5776,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -5570,6 +5809,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -5605,6 +5845,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -5642,6 +5883,7 @@
    "end_time": null,
    "impact": 0,
    "impact_basis": "reporting_only",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -5675,6 +5917,7 @@
    "end_time": "2025-09-22T07:00:00Z",
    "impact": 2,
    "impact_basis": "ranking_volatility",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -5704,6 +5947,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -5733,6 +5977,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -5767,6 +6012,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "news_publishing"
    ],
@@ -5807,6 +6053,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -5837,6 +6084,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -5868,6 +6116,7 @@
    "end_time": null,
    "impact": null,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -5897,6 +6146,7 @@
    "end_time": null,
    "impact": 3,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -5933,6 +6183,7 @@
    "end_time": null,
    "impact": 0,
    "impact_basis": "reporting_only",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -5962,6 +6213,7 @@
    "end_time": null,
    "impact": null,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -5991,6 +6243,7 @@
    "end_time": null,
    "impact": 2,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -6029,6 +6282,7 @@
    "end_time": null,
    "impact": 0,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -6058,6 +6312,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -6092,6 +6347,7 @@
    "end_time": null,
    "impact": 2,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -6123,6 +6379,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -6153,6 +6410,7 @@
    "end_time": null,
    "impact": 2,
    "impact_basis": "referral_traffic",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -6186,6 +6444,7 @@
    "end_time": null,
    "impact": 3,
    "impact_basis": "ranking_volatility",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -6215,6 +6474,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -6246,6 +6506,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "ai_generated_content"
    ],
@@ -6275,6 +6536,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -6304,6 +6566,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -6337,6 +6600,7 @@
    "end_time": "2025-07-17T08:00:00Z",
    "impact": 4,
    "impact_basis": "ranking_volatility",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -6366,6 +6630,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -6401,6 +6666,7 @@
    "end_time": null,
    "impact": 0,
    "impact_basis": "reporting_only",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -6435,6 +6701,7 @@
    "end_time": null,
    "impact": 2,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -6470,6 +6737,7 @@
    "end_time": null,
    "impact": 2,
    "impact_basis": "ranking_volatility",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -6504,6 +6772,7 @@
    "end_time": null,
    "impact": 0,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -6535,6 +6804,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -6570,6 +6840,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -6604,6 +6875,7 @@
    "end_time": "2025-06-12T20:30:00Z",
    "impact": 1,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -6639,6 +6911,7 @@
    "end_time": "2025-06-13T05:15:00Z",
    "impact": 1,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -6669,6 +6942,7 @@
    "end_time": "2025-06-10T22:00:00Z",
    "impact": 3,
    "impact_basis": "availability",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -6699,6 +6973,7 @@
    "end_time": null,
    "impact": 2,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -6728,6 +7003,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -6757,6 +7033,7 @@
    "end_time": null,
    "impact": null,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -6790,6 +7067,7 @@
    "end_time": null,
    "impact": 2,
    "impact_basis": "referral_traffic",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -6827,6 +7105,7 @@
    "end_time": null,
    "impact": 3,
    "impact_basis": "reporting_only",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -6861,6 +7140,7 @@
    "end_time": null,
    "impact": 2,
    "impact_basis": "ranking_volatility",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -6890,6 +7170,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -6920,6 +7201,7 @@
    "end_time": null,
    "impact": 2,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "ecommerce"
    ],
@@ -6951,6 +7233,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -6984,6 +7267,7 @@
    "end_time": null,
    "impact": null,
    "impact_basis": "editorial",
+   "impact_see_entry": "2024-05-14-ai-overviews-launch-us",
    "verticals": [
     "all"
    ],
@@ -7017,6 +7301,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -7048,6 +7333,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -7085,6 +7371,7 @@
    "end_time": null,
    "impact": 2,
    "impact_basis": "ranking_volatility",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -7123,6 +7410,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -7158,6 +7446,7 @@
    "end_time": null,
    "impact": 3,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -7197,6 +7486,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -7260,6 +7550,7 @@
    "end_time": null,
    "impact": 2,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -7298,6 +7589,7 @@
    "end_time": null,
    "impact": 0,
    "impact_basis": "availability",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -7331,6 +7623,7 @@
    "end_time": "2025-03-27T12:35:00Z",
    "impact": 3,
    "impact_basis": "ranking_volatility",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -7361,6 +7654,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -7395,6 +7689,7 @@
    "end_time": null,
    "impact": 0,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -7427,6 +7722,7 @@
    "end_time": null,
    "impact": 0,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -7460,6 +7756,7 @@
    "end_time": null,
    "impact": 2,
    "impact_basis": "ranking_volatility",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -7489,6 +7786,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -7519,6 +7817,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -7548,6 +7847,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -7577,6 +7877,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -7606,6 +7907,7 @@
    "end_time": null,
    "impact": 2,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -7640,6 +7942,7 @@
    "end_time": null,
    "impact": 2,
    "impact_basis": "ranking_volatility",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -7669,6 +7972,7 @@
    "end_time": null,
    "impact": null,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -7698,6 +8002,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -7733,6 +8038,7 @@
    "end_time": null,
    "impact": 0,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -7767,6 +8073,7 @@
    "end_time": null,
    "impact": 2,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "news_publishing",
     "affiliate"
@@ -7806,6 +8113,7 @@
    "end_time": null,
    "impact": 2,
    "impact_basis": "ranking_volatility",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -7836,6 +8144,7 @@
    "end_time": null,
    "impact": 2,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -7865,6 +8174,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "news_publishing"
    ],
@@ -7899,6 +8209,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -7932,6 +8243,7 @@
    "end_time": null,
    "impact": 2,
    "impact_basis": "ranking_volatility",
+   "impact_see_entry": null,
    "verticals": [
     "local_business"
    ],
@@ -7961,6 +8273,7 @@
    "end_time": "2024-12-27T04:16:00Z",
    "impact": 2,
    "impact_basis": "availability",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -7994,6 +8307,7 @@
    "end_time": "2024-12-26T19:00:00Z",
    "impact": 3,
    "impact_basis": "ranking_volatility",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -8031,6 +8345,7 @@
    "end_time": null,
    "impact": null,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -8061,6 +8376,7 @@
    "end_time": null,
    "impact": 3,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -8095,6 +8411,7 @@
    "end_time": null,
    "impact": null,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -8128,6 +8445,7 @@
    "end_time": "2024-12-13T13:53:00Z",
    "impact": 0,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -8161,6 +8479,7 @@
    "end_time": "2024-12-18T19:00:00Z",
    "impact": 3,
    "impact_basis": "ranking_volatility",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -8192,6 +8511,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -8222,6 +8542,7 @@
    "end_time": "2024-12-12T03:38:00Z",
    "impact": 2,
    "impact_basis": "availability",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -8255,6 +8576,7 @@
    "end_time": "2024-12-10T00:30:00Z",
    "impact": 1,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -8284,6 +8606,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -8319,6 +8642,7 @@
    "end_time": null,
    "impact": null,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "large_brands",
     "news_publishing",
@@ -8350,6 +8674,7 @@
    "end_time": null,
    "impact": 2,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "ecommerce"
    ],
@@ -8384,6 +8709,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -8414,6 +8740,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -8443,6 +8770,7 @@
    "end_time": null,
    "impact": 0,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -8476,6 +8804,7 @@
    "end_time": null,
    "impact": null,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -8512,6 +8841,7 @@
    "end_time": "2024-12-05T08:00:00Z",
    "impact": 3,
    "impact_basis": "ranking_volatility",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -8545,6 +8875,7 @@
    "end_time": null,
    "impact": 2,
    "impact_basis": "ranking_volatility",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -8576,6 +8907,7 @@
    "end_time": null,
    "impact": 3,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -8611,6 +8943,7 @@
    "end_time": null,
    "impact": 2,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "affiliate",
     "news_publishing"
@@ -8646,6 +8979,7 @@
    "end_time": null,
    "impact": 3,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -8676,6 +9010,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -8712,6 +9047,7 @@
    "end_time": null,
    "impact": 0,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -8745,6 +9081,7 @@
    "end_time": null,
    "impact": 2,
    "impact_basis": "ranking_volatility",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -8774,6 +9111,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -8807,6 +9145,7 @@
    "end_time": "2024-09-15T08:09:00Z",
    "impact": 1,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -8840,6 +9179,7 @@
    "end_time": null,
    "impact": 3,
    "impact_basis": "ranking_volatility",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -8873,6 +9213,7 @@
    "end_time": "2024-08-20T11:30:00Z",
    "impact": 3,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -8906,6 +9247,7 @@
    "end_time": "2024-09-03T19:00:00Z",
    "impact": 4,
    "impact_basis": "ranking_volatility",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -8939,6 +9281,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "reporting_only",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -8974,6 +9317,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "local_business"
    ],
@@ -9009,6 +9353,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -9040,6 +9385,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "news_publishing"
    ],
@@ -9070,6 +9416,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -9100,6 +9447,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -9138,6 +9486,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -9168,6 +9517,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -9201,6 +9551,7 @@
    "end_time": null,
    "impact": 2,
    "impact_basis": "ranking_volatility",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -9234,6 +9585,7 @@
    "end_time": "2024-07-08T23:21:00Z",
    "impact": 1,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -9264,6 +9616,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -9297,6 +9650,7 @@
    "end_time": null,
    "impact": 2,
    "impact_basis": "ranking_volatility",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -9330,6 +9684,7 @@
    "end_time": "2024-06-27T16:11:00Z",
    "impact": 2,
    "impact_basis": "ranking_volatility",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -9363,6 +9718,7 @@
    "end_time": "2024-06-21T04:03:00Z",
    "impact": 1,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -9392,6 +9748,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -9421,6 +9778,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "news_publishing"
    ],
@@ -9450,6 +9808,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -9481,6 +9840,7 @@
    "end_time": null,
    "impact": 2,
    "impact_basis": "availability",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -9514,6 +9874,7 @@
    "end_time": "2024-05-31T15:27:00Z",
    "impact": 1,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -9546,6 +9907,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -9582,6 +9944,7 @@
    "end_time": null,
    "impact": 2,
    "impact_basis": "ranking_volatility",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -9615,6 +9978,7 @@
    "end_time": null,
    "impact": 0,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -9651,6 +10015,7 @@
    "end_time": null,
    "impact": 2,
    "impact_basis": "availability",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -9685,6 +10050,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "reporting_only",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -9715,6 +10081,7 @@
    "end_time": null,
    "impact": 0,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -9772,6 +10139,7 @@
    "end_time": null,
    "impact": 0,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -9834,6 +10202,7 @@
    "end_time": null,
    "impact": 5,
    "impact_basis": "referral_traffic",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -9867,6 +10236,7 @@
    "end_time": null,
    "impact": 2,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -9901,6 +10271,7 @@
    "end_time": null,
    "impact": 2,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "news_publishing",
     "affiliate"
@@ -9937,6 +10308,7 @@
    "end_time": null,
    "impact": 2,
    "impact_basis": "ranking_volatility",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -9967,6 +10339,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -10014,6 +10387,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -10048,6 +10422,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "reporting_only",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -10086,6 +10461,7 @@
    "end_time": null,
    "impact": 0,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -10121,6 +10497,7 @@
    "end_time": null,
    "impact": null,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -10151,6 +10528,7 @@
    "end_time": null,
    "impact": null,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -10184,6 +10562,7 @@
    "end_time": null,
    "impact": 0,
    "impact_basis": "reporting_only",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -10217,6 +10596,7 @@
    "end_time": null,
    "impact": 0,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -10251,6 +10631,7 @@
    "end_time": null,
    "impact": null,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -10284,6 +10665,7 @@
    "end_time": "2024-03-20T14:09:00Z",
    "impact": 2,
    "impact_basis": "ranking_volatility",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -10318,6 +10700,7 @@
    "end_time": "2024-04-19T17:00:00Z",
    "impact": 5,
    "impact_basis": "ranking_volatility",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -10352,6 +10735,7 @@
    "end_time": null,
    "impact": null,
    "impact_basis": "editorial",
+   "impact_see_entry": "2024-03-05-march-2024-core-update",
    "verticals": [
     "all"
    ],
@@ -10385,6 +10769,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "reporting_only",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -10415,6 +10800,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -10444,6 +10830,7 @@
    "end_time": null,
    "impact": 0,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -10477,6 +10864,7 @@
    "end_time": null,
    "impact": 3,
    "impact_basis": "ranking_volatility",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -10510,6 +10898,7 @@
    "end_time": null,
    "impact": 2,
    "impact_basis": "ranking_volatility",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -10540,6 +10929,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -10573,6 +10963,7 @@
    "end_time": "2024-02-08T11:36:00Z",
    "impact": 1,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -10607,6 +10998,7 @@
    "end_time": null,
    "impact": 2,
    "impact_basis": "reporting_only",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -10641,6 +11033,7 @@
    "end_time": "2024-01-09T15:37:00Z",
    "impact": 0,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -10674,6 +11067,7 @@
    "end_time": null,
    "impact": 2,
    "impact_basis": "ranking_volatility",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -10707,6 +11101,7 @@
    "end_time": null,
    "impact": 2,
    "impact_basis": "ranking_volatility",
+   "impact_see_entry": null,
    "verticals": [
     "local_business"
    ],
@@ -10740,6 +11135,7 @@
    "end_time": null,
    "impact": 4,
    "impact_basis": "ranking_volatility",
+   "impact_see_entry": null,
    "verticals": [
     "forums_ugc"
    ],
@@ -10775,6 +11171,7 @@
    "end_time": "2023-12-21T22:30:00Z",
    "impact": 1,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -10804,6 +11201,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -10842,6 +11240,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -10876,6 +11275,7 @@
    "end_time": null,
    "impact": 2,
    "impact_basis": "reporting_only",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -10911,6 +11311,7 @@
    "end_time": null,
    "impact": 0,
    "impact_basis": "reporting_only",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -10940,6 +11341,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -10973,6 +11375,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "reporting_only",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -11006,6 +11409,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "education"
    ],
@@ -11036,6 +11440,7 @@
    "end_time": null,
    "impact": 0,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -11069,6 +11474,7 @@
    "end_time": "2023-12-07T17:00:00Z",
    "impact": 2,
    "impact_basis": "ranking_volatility",
+   "impact_see_entry": null,
    "verticals": [
     "product_reviews",
     "affiliate"
@@ -11099,6 +11505,7 @@
    "end_time": null,
    "impact": 0,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -11134,6 +11541,7 @@
    "end_time": "2023-11-28T16:30:00Z",
    "impact": 4,
    "impact_basis": "ranking_volatility",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -11167,6 +11575,7 @@
    "end_time": null,
    "impact": 2,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "local_business"
    ],
@@ -11202,6 +11611,7 @@
    "end_time": null,
    "impact": null,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -11235,6 +11645,7 @@
    "end_time": "2023-10-26T15:51:00Z",
    "impact": 1,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -11268,6 +11679,7 @@
    "end_time": "2023-10-19T15:00:00Z",
    "impact": 3,
    "impact_basis": "ranking_volatility",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -11301,6 +11713,7 @@
    "end_time": "2023-10-05T23:20:00Z",
    "impact": 1,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -11335,6 +11748,7 @@
    "end_time": "2023-10-31T07:00:00Z",
    "impact": 2,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "news_publishing"
    ],
@@ -11368,6 +11782,7 @@
    "end_time": "2023-10-20T05:15:00Z",
    "impact": 2,
    "impact_basis": "ranking_volatility",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -11397,6 +11812,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -11427,6 +11843,7 @@
    "end_time": null,
    "impact": 0,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -11459,6 +11876,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -11488,6 +11906,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -11525,6 +11944,7 @@
    "end_time": null,
    "impact": 0,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -11556,6 +11976,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -11589,6 +12010,7 @@
    "end_time": "2023-09-28T07:07:00Z",
    "impact": 5,
    "impact_basis": "ranking_volatility",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -11622,6 +12044,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "reporting_only",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -11656,6 +12079,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "reporting_only",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -11690,6 +12114,7 @@
    "end_time": "2023-09-07T20:03:00Z",
    "impact": 4,
    "impact_basis": "ranking_volatility",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -11724,6 +12149,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -11754,6 +12180,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -11783,6 +12210,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -11821,6 +12249,7 @@
    "end_time": null,
    "impact": 0,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -11857,6 +12286,7 @@
    "end_time": null,
    "impact": 0,
    "impact_basis": "reporting_only",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -11891,6 +12321,7 @@
    "end_time": "2023-07-14T21:06:00Z",
    "impact": 3,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "news_publishing"
    ],
@@ -11924,6 +12355,7 @@
    "end_time": null,
    "impact": 0,
    "impact_basis": "reporting_only",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -11957,6 +12389,7 @@
    "end_time": null,
    "impact": 0,
    "impact_basis": "reporting_only",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -11990,6 +12423,7 @@
    "end_time": null,
    "impact": 3,
    "impact_basis": "ranking_volatility",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -12024,6 +12458,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "news_publishing"
    ],
@@ -12055,6 +12490,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -12088,6 +12524,7 @@
    "end_time": null,
    "impact": 0,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -12122,6 +12559,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -12155,6 +12593,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "reporting_only",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -12190,6 +12629,7 @@
    "end_time": null,
    "impact": 0,
    "impact_basis": "reporting_only",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -12227,6 +12667,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -12260,6 +12701,7 @@
    "end_time": null,
    "impact": 2,
    "impact_basis": "ranking_volatility",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -12292,6 +12734,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -12328,6 +12771,7 @@
    "end_time": null,
    "impact": 0,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -12361,6 +12805,7 @@
    "end_time": null,
    "impact": null,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -12394,6 +12839,7 @@
    "end_time": null,
    "impact": 0,
    "impact_basis": "reporting_only",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -12427,6 +12873,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "reporting_only",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -12462,6 +12909,7 @@
    "end_time": "2023-04-25T18:24:00Z",
    "impact": 2,
    "impact_basis": "ranking_volatility",
+   "impact_see_entry": null,
    "verticals": [
     "product_reviews",
     "affiliate",
@@ -12498,6 +12946,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "reporting_only",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -12529,6 +12978,7 @@
    "end_time": null,
    "impact": 2,
    "impact_basis": "availability",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -12568,6 +13018,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "news_publishing"
    ],
@@ -12602,6 +13053,7 @@
    "end_time": null,
    "impact": 0,
    "impact_basis": "reporting_only",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -12631,6 +13083,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -12667,6 +13120,7 @@
    "end_time": "2023-03-28T14:26:00Z",
    "impact": 4,
    "impact_basis": "ranking_volatility",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -12696,6 +13150,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -12725,6 +13180,7 @@
    "end_time": null,
    "impact": 0,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -12755,6 +13211,7 @@
    "end_time": null,
    "impact": 0,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -12789,6 +13246,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -12822,6 +13280,7 @@
    "end_time": "2023-03-07T08:00:00Z",
    "impact": 3,
    "impact_basis": "ranking_volatility",
+   "impact_see_entry": null,
    "verticals": [
     "product_reviews",
     "affiliate"
@@ -12857,6 +13316,7 @@
    "end_time": null,
    "impact": null,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -12894,6 +13354,7 @@
    "end_time": null,
    "impact": 2,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -12928,6 +13389,7 @@
    "end_time": null,
    "impact": 2,
    "impact_basis": "ranking_volatility",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -12964,6 +13426,7 @@
    "end_time": null,
    "impact": 0,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -12997,6 +13460,7 @@
    "end_time": null,
    "impact": 0,
    "impact_basis": "reporting_only",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -13034,6 +13498,7 @@
    "end_time": null,
    "impact": 3,
    "impact_basis": "ranking_volatility",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -13067,6 +13532,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "reporting_only",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -13101,6 +13567,7 @@
    "end_time": null,
    "impact": 2,
    "impact_basis": "ranking_volatility",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -13134,6 +13601,7 @@
    "end_time": null,
    "impact": null,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -13167,6 +13635,7 @@
    "end_time": null,
    "impact": 0,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -13201,6 +13670,7 @@
    "end_time": "2023-01-12T08:00:00Z",
    "impact": 2,
    "impact_basis": "ranking_volatility",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -13230,6 +13700,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -13263,6 +13734,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "reporting_only",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -13297,6 +13769,7 @@
    "end_time": "2023-01-12T08:00:00Z",
    "impact": 1,
    "impact_basis": "ranking_volatility",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -13327,6 +13800,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -13360,6 +13834,7 @@
    "end_time": null,
    "impact": 2,
    "impact_basis": "reporting_only",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -13394,6 +13869,7 @@
    "end_time": null,
    "impact": 2,
    "impact_basis": "ranking_volatility",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -13427,6 +13903,7 @@
    "end_time": null,
    "impact": 0,
    "impact_basis": "reporting_only",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -13460,6 +13937,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "reporting_only",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -13494,6 +13972,7 @@
    "end_time": null,
    "impact": 2,
    "impact_basis": "ranking_volatility",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -13527,6 +14006,7 @@
    "end_time": "2022-10-21T07:00:00Z",
    "impact": 1,
    "impact_basis": "ranking_volatility",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -13560,6 +14040,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "ranking_volatility",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -13594,6 +14075,7 @@
    "end_time": null,
    "impact": null,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -13627,6 +14109,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "reporting_only",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -13661,6 +14144,7 @@
    "end_time": "2022-09-26T07:00:00Z",
    "impact": 2,
    "impact_basis": "ranking_volatility",
+   "impact_see_entry": null,
    "verticals": [
     "product_reviews",
     "affiliate"
@@ -13695,6 +14179,7 @@
    "end_time": "2022-09-26T07:00:00Z",
    "impact": 3,
    "impact_basis": "ranking_volatility",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -13728,6 +14213,7 @@
    "end_time": null,
    "impact": 0,
    "impact_basis": "reporting_only",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -13761,6 +14247,7 @@
    "end_time": "2022-09-09T07:00:00Z",
    "impact": 2,
    "impact_basis": "ranking_volatility",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -13794,6 +14281,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "reporting_only",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -13828,6 +14316,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "reporting_only",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -13861,6 +14350,7 @@
    "end_time": "2022-08-02T07:00:00Z",
    "impact": 1,
    "impact_basis": "ranking_volatility",
+   "impact_see_entry": null,
    "verticals": [
     "product_reviews",
     "affiliate"
@@ -13895,6 +14385,7 @@
    "end_time": null,
    "impact": 2,
    "impact_basis": "reporting_only",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -13929,6 +14420,7 @@
    "end_time": "2022-06-09T07:00:00Z",
    "impact": 4,
    "impact_basis": "ranking_volatility",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -13962,6 +14454,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "reporting_only",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -14001,6 +14494,7 @@
    "end_time": null,
    "impact": 0,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -14034,6 +14528,7 @@
    "end_time": null,
    "impact": 2,
    "impact_basis": "reporting_only",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -14068,6 +14563,7 @@
    "end_time": null,
    "impact": 0,
    "impact_basis": "reporting_only",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -14101,6 +14597,7 @@
    "end_time": "2022-04-06T07:00:00Z",
    "impact": 3,
    "impact_basis": "ranking_volatility",
+   "impact_see_entry": null,
    "verticals": [
     "product_reviews",
     "affiliate"
@@ -14135,6 +14632,7 @@
    "end_time": null,
    "impact": 0,
    "impact_basis": "reporting_only",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -14168,6 +14666,7 @@
    "end_time": null,
    "impact": 2,
    "impact_basis": "ranking_volatility",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -14201,6 +14700,7 @@
    "end_time": null,
    "impact": 2,
    "impact_basis": "ranking_volatility",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -14235,6 +14735,7 @@
    "end_time": "2022-03-03T08:00:00Z",
    "impact": 1,
    "impact_basis": "ranking_volatility",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -14268,6 +14769,7 @@
    "end_time": null,
    "impact": 2,
    "impact_basis": "reporting_only",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -14304,6 +14806,7 @@
    "end_time": null,
    "impact": 0,
    "impact_basis": "reporting_only",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -14337,6 +14840,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "reporting_only",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -14371,6 +14875,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "reporting_only",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -14409,6 +14914,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -14442,6 +14948,7 @@
    "end_time": null,
    "impact": 0,
    "impact_basis": "reporting_only",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -14475,6 +14982,7 @@
    "end_time": null,
    "impact": 0,
    "impact_basis": "reporting_only",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -14508,6 +15016,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "reporting_only",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -14542,6 +15051,7 @@
    "end_time": null,
    "impact": 2,
    "impact_basis": "reporting_only",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -14576,6 +15086,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "reporting_only",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -14609,6 +15120,7 @@
    "end_time": "2021-12-21T08:00:00Z",
    "impact": 3,
    "impact_basis": "ranking_volatility",
+   "impact_see_entry": null,
    "verticals": [
     "product_reviews",
     "affiliate"
@@ -14643,6 +15155,7 @@
    "end_time": null,
    "impact": 3,
    "impact_basis": "ranking_volatility",
+   "impact_see_entry": null,
    "verticals": [
     "local_business"
    ],
@@ -14676,6 +15189,7 @@
    "end_time": "2021-11-30T08:00:00Z",
    "impact": 4,
    "impact_basis": "ranking_volatility",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -14709,6 +15223,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "reporting_only",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -14743,6 +15258,7 @@
    "end_time": "2021-11-11T08:00:00Z",
    "impact": 2,
    "impact_basis": "ranking_volatility",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -14776,6 +15292,7 @@
    "end_time": null,
    "impact": 0,
    "impact_basis": "reporting_only",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -14809,6 +15326,7 @@
    "end_time": null,
    "impact": 0,
    "impact_basis": "reporting_only",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -14846,6 +15364,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -14879,6 +15398,7 @@
    "end_time": null,
    "impact": 0,
    "impact_basis": "reporting_only",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -14912,6 +15432,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "reporting_only",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -14946,6 +15467,7 @@
    "end_time": null,
    "impact": 3,
    "impact_basis": "reporting_only",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -14981,6 +15503,7 @@
    "end_time": null,
    "impact": 2,
    "impact_basis": "ranking_volatility",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -15018,6 +15541,7 @@
    "end_time": null,
    "impact": null,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -15051,6 +15575,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "ranking_volatility",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -15084,6 +15609,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "reporting_only",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -15118,6 +15644,7 @@
    "end_time": null,
    "impact": 3,
    "impact_basis": "ranking_volatility",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -15151,6 +15678,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "reporting_only",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -15185,6 +15713,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "ranking_volatility",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -15219,6 +15748,7 @@
    "end_time": null,
    "impact": 2,
    "impact_basis": "ranking_volatility",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -15252,6 +15782,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -15285,6 +15816,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "ranking_volatility",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -15319,6 +15851,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -15352,6 +15885,7 @@
    "end_time": null,
    "impact": 3,
    "impact_basis": "ranking_volatility",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -15386,6 +15920,7 @@
    "end_time": null,
    "impact": 0,
    "impact_basis": "reporting_only",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -15419,6 +15954,7 @@
    "end_time": null,
    "impact": null,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -15452,6 +15988,7 @@
    "end_time": null,
    "impact": 2,
    "impact_basis": "ranking_volatility",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -15485,6 +16022,7 @@
    "end_time": null,
    "impact": 0,
    "impact_basis": "reporting_only",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -15519,6 +16057,7 @@
    "end_time": null,
    "impact": 0,
    "impact_basis": "reporting_only",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -15552,6 +16091,7 @@
    "end_time": null,
    "impact": 3,
    "impact_basis": "ranking_volatility",
+   "impact_see_entry": null,
    "verticals": [
     "product_reviews",
     "affiliate"
@@ -15586,6 +16126,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "reporting_only",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -15620,6 +16161,7 @@
    "end_time": null,
    "impact": 0,
    "impact_basis": "reporting_only",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -15653,6 +16195,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "reporting_only",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -15689,6 +16232,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "food_recipes"
    ],
@@ -15723,6 +16267,7 @@
    "end_time": null,
    "impact": 0,
    "impact_basis": "reporting_only",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -15756,6 +16301,7 @@
    "end_time": null,
    "impact": 2,
    "impact_basis": "ranking_volatility",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -15790,6 +16336,7 @@
    "end_time": null,
    "impact": 0,
    "impact_basis": "reporting_only",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -15823,6 +16370,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "reporting_only",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -15861,6 +16409,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "local_business"
    ],
@@ -15894,6 +16443,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "ranking_volatility",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -15929,6 +16479,7 @@
    "end_time": null,
    "impact": 0,
    "impact_basis": "reporting_only",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -15962,6 +16513,7 @@
    "end_time": null,
    "impact": 0,
    "impact_basis": "reporting_only",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -15995,6 +16547,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "reporting_only",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -16028,6 +16581,7 @@
    "end_time": null,
    "impact": 0,
    "impact_basis": "reporting_only",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -16061,6 +16615,7 @@
    "end_time": null,
    "impact": 2,
    "impact_basis": "ranking_volatility",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -16094,6 +16649,7 @@
    "end_time": null,
    "impact": 4,
    "impact_basis": "ranking_volatility",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -16127,6 +16683,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -16160,6 +16717,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -16193,6 +16751,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "reporting_only",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -16227,6 +16786,7 @@
    "end_time": null,
    "impact": null,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -16260,6 +16820,7 @@
    "end_time": null,
    "impact": 0,
    "impact_basis": "reporting_only",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -16293,6 +16854,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "reporting_only",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -16331,6 +16893,7 @@
    "end_time": null,
    "impact": 0,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -16368,6 +16931,7 @@
    "end_time": null,
    "impact": 2,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -16401,6 +16965,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "reporting_only",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -16438,6 +17003,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -16471,6 +17037,7 @@
    "end_time": null,
    "impact": 2,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -16505,6 +17072,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "reporting_only",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -16538,6 +17106,7 @@
    "end_time": null,
    "impact": 0,
    "impact_basis": "reporting_only",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -16571,6 +17140,7 @@
    "end_time": null,
    "impact": 0,
    "impact_basis": "reporting_only",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -16605,6 +17175,7 @@
    "end_time": null,
    "impact": 3,
    "impact_basis": "ranking_volatility",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -16638,6 +17209,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "ranking_volatility",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -16671,6 +17243,7 @@
    "end_time": null,
    "impact": 0,
    "impact_basis": "reporting_only",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -16708,6 +17281,7 @@
    "end_time": null,
    "impact": null,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -16741,6 +17315,7 @@
    "end_time": null,
    "impact": 2,
    "impact_basis": "ranking_volatility",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -16774,6 +17349,7 @@
    "end_time": null,
    "impact": null,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -16807,6 +17383,7 @@
    "end_time": null,
    "impact": 2,
    "impact_basis": "reporting_only",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -16841,6 +17418,7 @@
    "end_time": null,
    "impact": 4,
    "impact_basis": "ranking_volatility",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -16875,6 +17453,7 @@
    "end_time": null,
    "impact": 2,
    "impact_basis": "ranking_volatility",
+   "impact_see_entry": null,
    "verticals": [
     "local_business"
    ],
@@ -16908,6 +17487,7 @@
    "end_time": null,
    "impact": 0,
    "impact_basis": "reporting_only",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -16941,6 +17521,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "reporting_only",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -16977,6 +17558,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -17016,6 +17598,7 @@
    "end_time": null,
    "impact": 0,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "health",
     "local_business"
@@ -17051,6 +17634,7 @@
    "end_time": null,
    "impact": 0,
    "impact_basis": "reporting_only",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -17084,6 +17668,7 @@
    "end_time": null,
    "impact": 2,
    "impact_basis": "ranking_volatility",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -17118,6 +17703,7 @@
    "end_time": null,
    "impact": null,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -17154,6 +17740,7 @@
    "end_time": null,
    "impact": 0,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -17187,6 +17774,7 @@
    "end_time": null,
    "impact": 3,
    "impact_basis": "ranking_volatility",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -17223,6 +17811,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "ranking_volatility",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -17256,6 +17845,7 @@
    "end_time": null,
    "impact": 2,
    "impact_basis": "ranking_volatility",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -17289,6 +17879,7 @@
    "end_time": null,
    "impact": 0,
    "impact_basis": "reporting_only",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -17322,6 +17913,7 @@
    "end_time": null,
    "impact": 0,
    "impact_basis": "reporting_only",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -17355,6 +17947,7 @@
    "end_time": null,
    "impact": 3,
    "impact_basis": "ranking_volatility",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -17392,6 +17985,7 @@
    "end_time": null,
    "impact": 0,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -17425,6 +18019,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "reporting_only",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -17458,6 +18053,7 @@
    "end_time": null,
    "impact": 0,
    "impact_basis": "reporting_only",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -17491,6 +18087,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "ranking_volatility",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -17524,6 +18121,7 @@
    "end_time": null,
    "impact": 2,
    "impact_basis": "reporting_only",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -17558,6 +18156,7 @@
    "end_time": null,
    "impact": 0,
    "impact_basis": "reporting_only",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -17591,6 +18190,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -17624,6 +18224,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "reporting_only",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -17658,6 +18259,7 @@
    "end_time": null,
    "impact": 2,
    "impact_basis": "ranking_volatility",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -17692,6 +18294,7 @@
    "end_time": null,
    "impact": 2,
    "impact_basis": "ranking_volatility",
+   "impact_see_entry": null,
    "verticals": [
     "local_business"
    ],
@@ -17725,6 +18328,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "ranking_volatility",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -17760,6 +18364,7 @@
    "end_time": null,
    "impact": 0,
    "impact_basis": "reporting_only",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -17797,6 +18402,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -17830,6 +18436,7 @@
    "end_time": null,
    "impact": 0,
    "impact_basis": "reporting_only",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -17863,6 +18470,7 @@
    "end_time": null,
    "impact": 3,
    "impact_basis": "ranking_volatility",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -17896,6 +18504,7 @@
    "end_time": null,
    "impact": 2,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "local_business"
    ],
@@ -17929,6 +18538,7 @@
    "end_time": null,
    "impact": null,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -17962,6 +18572,7 @@
    "end_time": null,
    "impact": 0,
    "impact_basis": "reporting_only",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -17996,6 +18607,7 @@
    "end_time": null,
    "impact": null,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -18029,6 +18641,7 @@
    "end_time": null,
    "impact": 2,
    "impact_basis": "ranking_volatility",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -18062,6 +18675,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "reporting_only",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -18096,6 +18710,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "ranking_volatility",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -18129,6 +18744,7 @@
    "end_time": null,
    "impact": 3,
    "impact_basis": "ranking_volatility",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -18163,6 +18779,7 @@
    "end_time": null,
    "impact": null,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -18196,6 +18813,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -18230,6 +18848,7 @@
    "end_time": null,
    "impact": null,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -18263,6 +18882,7 @@
    "end_time": null,
    "impact": 2,
    "impact_basis": "reporting_only",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -18296,6 +18916,7 @@
    "end_time": null,
    "impact": 2,
    "impact_basis": "ranking_volatility",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -18329,6 +18950,7 @@
    "end_time": null,
    "impact": 0,
    "impact_basis": "reporting_only",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -18363,6 +18985,7 @@
    "end_time": null,
    "impact": 0,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -18396,6 +19019,7 @@
    "end_time": null,
    "impact": 3,
    "impact_basis": "ranking_volatility",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -18429,6 +19053,7 @@
    "end_time": null,
    "impact": 2,
    "impact_basis": "ranking_volatility",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -18462,6 +19087,7 @@
    "end_time": null,
    "impact": 2,
    "impact_basis": "reporting_only",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -18499,6 +19125,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "ranking_volatility",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -18536,6 +19163,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -18570,6 +19198,7 @@
    "end_time": null,
    "impact": 0,
    "impact_basis": "reporting_only",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -18603,6 +19232,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "reporting_only",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -18637,6 +19267,7 @@
    "end_time": null,
    "impact": 0,
    "impact_basis": "reporting_only",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -18670,6 +19301,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "ranking_volatility",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -18707,6 +19339,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -18740,6 +19373,7 @@
    "end_time": null,
    "impact": 2,
    "impact_basis": "ranking_volatility",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -18773,6 +19407,7 @@
    "end_time": null,
    "impact": 2,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -18807,6 +19442,7 @@
    "end_time": null,
    "impact": 2,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -18844,6 +19480,7 @@
    "end_time": null,
    "impact": 0,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -18877,6 +19514,7 @@
    "end_time": null,
    "impact": 4,
    "impact_basis": "ranking_volatility",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -18910,6 +19548,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -18943,6 +19582,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -18976,6 +19616,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "reporting_only",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -19010,6 +19651,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "ranking_volatility",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -19046,6 +19688,7 @@
    "end_time": null,
    "impact": 0,
    "impact_basis": "reporting_only",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -19079,6 +19722,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "reporting_only",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -19113,6 +19757,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -19146,6 +19791,7 @@
    "end_time": null,
    "impact": 2,
    "impact_basis": "ranking_volatility",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -19180,6 +19826,7 @@
    "end_time": null,
    "impact": null,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -19217,6 +19864,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -19250,6 +19898,7 @@
    "end_time": null,
    "impact": 3,
    "impact_basis": "ranking_volatility",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -19283,6 +19932,7 @@
    "end_time": null,
    "impact": 0,
    "impact_basis": "reporting_only",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -19317,6 +19967,7 @@
    "end_time": null,
    "impact": 3,
    "impact_basis": "ranking_volatility",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -19350,6 +20001,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -19383,6 +20035,7 @@
    "end_time": null,
    "impact": 2,
    "impact_basis": "ranking_volatility",
+   "impact_see_entry": null,
    "verticals": [
     "local_business"
    ],
@@ -19416,6 +20069,7 @@
    "end_time": null,
    "impact": 2,
    "impact_basis": "ranking_volatility",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -19450,6 +20104,7 @@
    "end_time": null,
    "impact": 2,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "jobs"
    ],
@@ -19486,6 +20141,7 @@
    "end_time": null,
    "impact": 2,
    "impact_basis": "ranking_volatility",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -19520,6 +20176,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "ranking_volatility",
+   "impact_see_entry": null,
    "verticals": [
     "news_publishing"
    ],
@@ -19553,6 +20210,7 @@
    "end_time": null,
    "impact": 3,
    "impact_basis": "ranking_volatility",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -19592,6 +20250,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "entertainment"
    ],
@@ -19628,6 +20287,7 @@
    "end_time": null,
    "impact": 3,
    "impact_basis": "ranking_volatility",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -19662,6 +20322,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "ranking_volatility",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -19695,6 +20356,7 @@
    "end_time": null,
    "impact": 2,
    "impact_basis": "ranking_volatility",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -19729,6 +20391,7 @@
    "end_time": null,
    "impact": null,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -19762,6 +20425,7 @@
    "end_time": null,
    "impact": 3,
    "impact_basis": "ranking_volatility",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -19795,6 +20459,7 @@
    "end_time": null,
    "impact": 2,
    "impact_basis": "ranking_volatility",
+   "impact_see_entry": null,
    "verticals": [
     "local_business"
    ],
@@ -19828,6 +20493,7 @@
    "end_time": null,
    "impact": 2,
    "impact_basis": "ranking_volatility",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -19861,6 +20527,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "ranking_volatility",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -19894,6 +20561,7 @@
    "end_time": null,
    "impact": 0,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -19927,6 +20595,7 @@
    "end_time": null,
    "impact": 2,
    "impact_basis": "ranking_volatility",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -19961,6 +20630,7 @@
    "end_time": null,
    "impact": 2,
    "impact_basis": "referral_traffic",
+   "impact_see_entry": null,
    "verticals": [
     "ecommerce"
    ],
@@ -19995,6 +20665,7 @@
    "end_time": null,
    "impact": 3,
    "impact_basis": "ranking_volatility",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -20028,6 +20699,7 @@
    "end_time": null,
    "impact": null,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -20061,6 +20733,7 @@
    "end_time": null,
    "impact": 3,
    "impact_basis": "ranking_volatility",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -20095,6 +20768,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -20128,6 +20802,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "ranking_volatility",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -20161,6 +20836,7 @@
    "end_time": null,
    "impact": 2,
    "impact_basis": "ranking_volatility",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -20195,6 +20871,7 @@
    "end_time": null,
    "impact": 2,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "news_publishing"
    ],
@@ -20229,6 +20906,7 @@
    "end_time": null,
    "impact": 2,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -20265,6 +20943,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "ranking_volatility",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -20298,6 +20977,7 @@
    "end_time": null,
    "impact": 0,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -20331,6 +21011,7 @@
    "end_time": null,
    "impact": 2,
    "impact_basis": "ranking_volatility",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -20365,6 +21046,7 @@
    "end_time": null,
    "impact": 3,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "local_business"
    ],
@@ -20399,6 +21081,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "ranking_volatility",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -20435,6 +21118,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -20469,6 +21153,7 @@
    "end_time": null,
    "impact": 3,
    "impact_basis": "ranking_volatility",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -20502,6 +21187,7 @@
    "end_time": null,
    "impact": 2,
    "impact_basis": "ranking_volatility",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -20531,6 +21217,7 @@
    "end_time": null,
    "impact": null,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -20564,6 +21251,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -20597,6 +21285,7 @@
    "end_time": null,
    "impact": 2,
    "impact_basis": "ranking_volatility",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -20633,6 +21322,7 @@
    "end_time": null,
    "impact": 0,
    "impact_basis": "ranking_volatility",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -20666,6 +21356,7 @@
    "end_time": null,
    "impact": 2,
    "impact_basis": "ranking_volatility",
+   "impact_see_entry": null,
    "verticals": [
     "local_business"
    ],
@@ -20705,6 +21396,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -20738,6 +21430,7 @@
    "end_time": null,
    "impact": 2,
    "impact_basis": "ranking_volatility",
+   "impact_see_entry": null,
    "verticals": [
     "entertainment"
    ],
@@ -20772,6 +21465,7 @@
    "end_time": null,
    "impact": 2,
    "impact_basis": "ranking_volatility",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -20805,6 +21499,7 @@
    "end_time": null,
    "impact": 3,
    "impact_basis": "ranking_volatility",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -20841,6 +21536,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "ranking_volatility",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -20874,6 +21570,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -20907,6 +21604,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "ranking_volatility",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -20940,6 +21638,7 @@
    "end_time": null,
    "impact": 3,
    "impact_basis": "ranking_volatility",
+   "impact_see_entry": null,
    "verticals": [
     "local_business"
    ],
@@ -20976,6 +21675,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -21009,6 +21709,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "ranking_volatility",
+   "impact_see_entry": null,
    "verticals": [
     "finance"
    ],
@@ -21042,6 +21743,7 @@
    "end_time": null,
    "impact": 4,
    "impact_basis": "ranking_volatility",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -21075,6 +21777,7 @@
    "end_time": null,
    "impact": 2,
    "impact_basis": "ranking_volatility",
+   "impact_see_entry": null,
    "verticals": [
     "finance"
    ],
@@ -21111,6 +21814,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "ranking_volatility",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -21144,6 +21848,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "entertainment"
    ],
@@ -21177,6 +21882,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "ranking_volatility",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -21211,6 +21917,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "entertainment"
    ],
@@ -21248,6 +21955,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "ranking_volatility",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -21282,6 +21990,7 @@
    "end_time": null,
    "impact": 3,
    "impact_basis": "ranking_volatility",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -21315,6 +22024,7 @@
    "end_time": null,
    "impact": 2,
    "impact_basis": "ranking_volatility",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -21348,6 +22058,7 @@
    "end_time": null,
    "impact": 2,
    "impact_basis": "ranking_volatility",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -21381,6 +22092,7 @@
    "end_time": null,
    "impact": 2,
    "impact_basis": "ranking_volatility",
+   "impact_see_entry": null,
    "verticals": [
     "finance"
    ],
@@ -21415,6 +22127,7 @@
    "end_time": null,
    "impact": 4,
    "impact_basis": "ranking_volatility",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -21451,6 +22164,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "ranking_volatility",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -21484,6 +22198,7 @@
    "end_time": null,
    "impact": 3,
    "impact_basis": "ranking_volatility",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -21517,6 +22232,7 @@
    "end_time": null,
    "impact": 2,
    "impact_basis": "ranking_volatility",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -21550,6 +22266,7 @@
    "end_time": null,
    "impact": 2,
    "impact_basis": "ranking_volatility",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -21583,6 +22300,7 @@
    "end_time": null,
    "impact": 2,
    "impact_basis": "ranking_volatility",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -21616,6 +22334,7 @@
    "end_time": null,
    "impact": 2,
    "impact_basis": "ranking_volatility",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -21650,6 +22369,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -21683,6 +22403,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "ranking_volatility",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -21716,6 +22437,7 @@
    "end_time": null,
    "impact": 2,
    "impact_basis": "ranking_volatility",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -21750,6 +22472,7 @@
    "end_time": null,
    "impact": null,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -21783,6 +22506,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "ranking_volatility",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -21817,6 +22541,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "ranking_volatility",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -21852,6 +22577,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -21886,6 +22612,7 @@
    "end_time": null,
    "impact": 2,
    "impact_basis": "ranking_volatility",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -21921,6 +22648,7 @@
    "end_time": null,
    "impact": 3,
    "impact_basis": "ranking_volatility",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -21954,6 +22682,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "ranking_volatility",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -21988,6 +22717,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "ranking_volatility",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -22021,6 +22751,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "ranking_volatility",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -22054,6 +22785,7 @@
    "end_time": null,
    "impact": 2,
    "impact_basis": "ranking_volatility",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -22088,6 +22820,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -22121,6 +22854,7 @@
    "end_time": null,
    "impact": 2,
    "impact_basis": "ranking_volatility",
+   "impact_see_entry": null,
    "verticals": [
     "entertainment"
    ],
@@ -22154,6 +22888,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "ranking_volatility",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -22188,6 +22923,7 @@
    "end_time": null,
    "impact": 0,
    "impact_basis": "reporting_only",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -22223,6 +22959,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -22257,6 +22994,7 @@
    "end_time": null,
    "impact": 3,
    "impact_basis": "ranking_volatility",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -22297,6 +23035,7 @@
    "end_time": null,
    "impact": 0,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -22330,6 +23069,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "ranking_volatility",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -22363,6 +23103,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "ranking_volatility",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -22397,6 +23138,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "ranking_volatility",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -22431,6 +23173,7 @@
    "end_time": null,
    "impact": 2,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -22470,6 +23213,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "ranking_volatility",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -22503,6 +23247,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "ranking_volatility",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -22537,6 +23282,7 @@
    "end_time": null,
    "impact": 5,
    "impact_basis": "ranking_volatility",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -22570,6 +23316,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "ranking_volatility",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -22604,6 +23351,7 @@
    "end_time": null,
    "impact": 2,
    "impact_basis": "ranking_volatility",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -22639,6 +23387,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -22675,6 +23424,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "ranking_volatility",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -22708,6 +23458,7 @@
    "end_time": null,
    "impact": 2,
    "impact_basis": "ranking_volatility",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -22741,6 +23492,7 @@
    "end_time": null,
    "impact": null,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -22774,6 +23526,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "ranking_volatility",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -22807,6 +23560,7 @@
    "end_time": null,
    "impact": 3,
    "impact_basis": "ranking_volatility",
+   "impact_see_entry": null,
    "verticals": [
     "local_business"
    ],
@@ -22842,6 +23596,7 @@
    "end_time": null,
    "impact": 2,
    "impact_basis": "ranking_volatility",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -22875,6 +23630,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "ranking_volatility",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -22909,6 +23665,7 @@
    "end_time": null,
    "impact": 2,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -22947,6 +23704,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "ranking_volatility",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -22980,6 +23738,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "ranking_volatility",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -23016,6 +23775,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -23049,6 +23809,7 @@
    "end_time": null,
    "impact": 3,
    "impact_basis": "ranking_volatility",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -23082,6 +23843,7 @@
    "end_time": null,
    "impact": 0,
    "impact_basis": "reporting_only",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -23117,6 +23879,7 @@
    "end_time": null,
    "impact": 2,
    "impact_basis": "ranking_volatility",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -23150,6 +23913,7 @@
    "end_time": null,
    "impact": 3,
    "impact_basis": "ranking_volatility",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -23183,6 +23947,7 @@
    "end_time": null,
    "impact": 0,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -23216,6 +23981,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -23249,6 +24015,7 @@
    "end_time": null,
    "impact": 4,
    "impact_basis": "ranking_volatility",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -23282,6 +24049,7 @@
    "end_time": null,
    "impact": 2,
    "impact_basis": "ranking_volatility",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -23316,6 +24084,7 @@
    "end_time": null,
    "impact": 2,
    "impact_basis": "ranking_volatility",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -23349,6 +24118,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -23382,6 +24152,7 @@
    "end_time": null,
    "impact": 0,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -23415,6 +24186,7 @@
    "end_time": null,
    "impact": 2,
    "impact_basis": "ranking_volatility",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -23448,6 +24220,7 @@
    "end_time": null,
    "impact": null,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -23481,6 +24254,7 @@
    "end_time": null,
    "impact": 3,
    "impact_basis": "ranking_volatility",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -23517,6 +24291,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "ranking_volatility",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -23551,6 +24326,7 @@
    "end_time": null,
    "impact": 0,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -23584,6 +24360,7 @@
    "end_time": null,
    "impact": 5,
    "impact_basis": "ranking_volatility",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -23620,6 +24397,7 @@
    "end_time": null,
    "impact": 2,
    "impact_basis": "ranking_volatility",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -23656,6 +24434,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "ranking_volatility",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -23689,6 +24468,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "ranking_volatility",
+   "impact_see_entry": null,
    "verticals": [
     "ecommerce"
    ],
@@ -23725,6 +24505,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "ranking_volatility",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -23758,6 +24539,7 @@
    "end_time": null,
    "impact": 0,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -23792,6 +24574,7 @@
    "end_time": null,
    "impact": 3,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "local_business"
    ],
@@ -23830,6 +24613,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -23864,6 +24648,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -23900,6 +24685,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "ranking_volatility",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -23934,6 +24720,7 @@
    "end_time": null,
    "impact": 2,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -23968,6 +24755,7 @@
    "end_time": null,
    "impact": 2,
    "impact_basis": "ranking_volatility",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -24001,6 +24789,7 @@
    "end_time": null,
    "impact": 3,
    "impact_basis": "ranking_volatility",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -24034,6 +24823,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "ranking_volatility",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -24070,6 +24860,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "news_publishing"
    ],
@@ -24106,6 +24897,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "ranking_volatility",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -24142,6 +24934,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "ranking_volatility",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -24175,6 +24968,7 @@
    "end_time": null,
    "impact": 0,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -24211,6 +25005,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "ranking_volatility",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -24248,6 +25043,7 @@
    "end_time": null,
    "impact": null,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -24284,6 +25080,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "ranking_volatility",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -24317,6 +25114,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -24354,6 +25152,7 @@
    "end_time": null,
    "impact": null,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -24387,6 +25186,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -24420,6 +25220,7 @@
    "end_time": null,
    "impact": 0,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -24453,6 +25254,7 @@
    "end_time": null,
    "impact": 2,
    "impact_basis": "ranking_volatility",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -24488,6 +25290,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -24521,6 +25324,7 @@
    "end_time": null,
    "impact": 2,
    "impact_basis": "ranking_volatility",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -24555,6 +25359,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -24588,6 +25393,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "ranking_volatility",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -24622,6 +25428,7 @@
    "end_time": null,
    "impact": 3,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -24659,6 +25466,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "ranking_volatility",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -24693,6 +25501,7 @@
    "end_time": null,
    "impact": 3,
    "impact_basis": "ranking_volatility",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -24726,6 +25535,7 @@
    "end_time": null,
    "impact": 3,
    "impact_basis": "ranking_volatility",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -24759,6 +25569,7 @@
    "end_time": null,
    "impact": 0,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -24793,6 +25604,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -24827,6 +25639,7 @@
    "end_time": null,
    "impact": 0,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -24862,6 +25675,7 @@
    "end_time": null,
    "impact": 2,
    "impact_basis": "ranking_volatility",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -24896,6 +25710,7 @@
    "end_time": null,
    "impact": 2,
    "impact_basis": "ranking_volatility",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -24929,6 +25744,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "forums_ugc"
    ],
@@ -24964,6 +25780,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "local_business"
    ],
@@ -25002,6 +25819,7 @@
    "end_time": null,
    "impact": 2,
    "impact_basis": "ranking_volatility",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -25036,6 +25854,7 @@
    "end_time": null,
    "impact": 3,
    "impact_basis": "ranking_volatility",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -25069,6 +25888,7 @@
    "end_time": null,
    "impact": null,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -25103,6 +25923,7 @@
    "end_time": null,
    "impact": 5,
    "impact_basis": "ranking_volatility",
+   "impact_see_entry": null,
    "verticals": [
     "ecommerce",
     "affiliate"
@@ -25138,6 +25959,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -25172,6 +25994,7 @@
    "end_time": null,
    "impact": null,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -25206,6 +26029,7 @@
    "end_time": null,
    "impact": null,
    "impact_basis": "ranking_volatility",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -25240,6 +26064,7 @@
    "end_time": null,
    "impact": 2,
    "impact_basis": "ranking_volatility",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -25273,6 +26098,7 @@
    "end_time": null,
    "impact": null,
    "impact_basis": "ranking_volatility",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -25306,6 +26132,7 @@
    "end_time": null,
    "impact": null,
    "impact_basis": "ranking_volatility",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],

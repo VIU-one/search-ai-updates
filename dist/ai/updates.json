@@ -6,7 +6,7 @@
  "license": "CC-BY-4.0",
  "license_url": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "Source: searchVIU AI Updates – https://www.searchviu.com/en/ai-updates/ (CC BY 4.0)",
- "data_updated": "2026-12-16",
+ "data_updated": "2026-12-17",
  "taxonomy_version": 3,
  "count": 211,
  "entries": [
@@ -2689,7 +2689,7 @@
      "title": "New AI Preferences",
      "type": "official",
      "published": null,
-     "accessed": "2026-12-14",
+     "accessed": "2026-12-17",
      "quote": "December 15, 2026 – temporary grounding transition preferences open in Bing Webmaster Tools"
     },
     {
@@ -2856,8 +2856,8 @@
    "confirmation": "official",
    "name": "Ads in AI Mode expand to 10 more countries; multiturn ads in the US",
    "summary": {
-    "en": "On October 28, 2026 Google expanded ads in AI Mode to Australia, Canada, India, Kenya, Malaysia, New Zealand, Nigeria, Pakistan, the Philippines and Singapore, with Brazil, Mexico and the United Kingdom planned for Q4 2026. In the US it launched multiturn ads, which can appear on follow-up questions within an AI Mode conversation and are labeled 'Sponsored'. Germany and the EU are not part of this expansion.",
-    "de": "Am 28. Oktober 2026 weitete Google Anzeigen im AI Mode auf Australien, Kanada, Indien, Kenia, Malaysia, Neuseeland, Nigeria, Pakistan, die Philippinen und Singapur aus; Brasilien, Mexiko und das Vereinigte Königreich sind für das vierte Quartal 2026 geplant. In den USA starteten „Multiturn Ads“, die bei Folgefragen innerhalb einer AI-Mode-Unterhaltung erscheinen können und als „Sponsored“ gekennzeichnet sind. Deutschland und die EU sind nicht Teil dieser Ausweitung."
+    "en": "On October 28, 2026 Google expanded ads in AI Mode to Australia, Canada, India, Kenya, Malaysia, New Zealand, Nigeria, Pakistan, the Philippines and Singapore, with Brazil, Mexico and the United Kingdom planned for Q4 2026. In the US it launched multiturn ads, which can appear on follow-up questions within an AI Mode conversation and are labeled 'Sponsored'. Germany and the EU are not part of this expansion. On December 16, 2026 Google's ads chief Dan Taylor announced ads in AI Mode and AI Overviews for users in Brazil and Mexico; the UK was still pending.",
+    "de": "Am 28. Oktober 2026 weitete Google Anzeigen im AI Mode auf Australien, Kanada, Indien, Kenia, Malaysia, Neuseeland, Nigeria, Pakistan, die Philippinen und Singapur aus; Brasilien, Mexiko und das Vereinigte Königreich sind für das vierte Quartal 2026 geplant. In den USA starteten „Multiturn Ads“, die bei Folgefragen innerhalb einer AI-Mode-Unterhaltung erscheinen können und als „Sponsored“ gekennzeichnet sind. Deutschland und die EU sind nicht Teil dieser Ausweitung. Am 16. Dezember 2026 kündigte Googles Werbechef Dan Taylor Anzeigen im AI Mode und in AI Overviews für Nutzer in Brasilien und Mexiko an; das Vereinigte Königreich stand noch aus."
    },
    "update_types": [
     "ads_monetization",
@@ -2869,21 +2869,24 @@
    "rollout_status": "completed",
    "scope": {
     "surfaces": [
-     "ai_mode"
+     "ai_mode",
+     "ai_overviews"
     ],
     "verticals": [
      "all"
     ],
     "regions": [
      "AU",
+     "BR",
      "CA",
      "IN",
      "KE",
+     "MX",
      "MY",
-     "NZ",
      "NG",
-     "PK",
+     "NZ",
      "PH",
+     "PK",
      "SG",
      "US"
     ]
@@ -2938,6 +2941,31 @@
      "type": "news",
      "published": "2026-12-04",
      "accessed": "2026-12-08"
+    },
+    {
+     "url": "https://x.com/edantaylor/status/2133203151612264795",
+     "publisher": "Dan Taylor (Google) on X",
+     "title": "Ads in AI Mode and AI Overviews in Brazil and Mexico",
+     "type": "operator_rep",
+     "published": "2026-12-16",
+     "accessed": "2026-12-17",
+     "quote": "Today: We’re bringing ads in AI Mode and AI Overviews to users in Brazil and Mexico!"
+    },
+    {
+     "url": "https://www.seroundtable.com/google-ads-ai-mode-overviews-brazil-mexico-42781.html",
+     "publisher": "Search Engine Roundtable",
+     "title": "Google Brings Ads To AI Mode & AI Overviews In Brazil & Mexico",
+     "type": "news",
+     "published": "2026-12-16",
+     "accessed": "2026-12-17"
+    },
+    {
+     "url": "https://ppc.land/google-puts-ads-inside-its-ai-search-answers-in-brazil-and-mexico/",
+     "publisher": "PPC Land",
+     "title": "Google puts ads inside its AI search answers in Brazil and Mexico",
+     "type": "news",
+     "published": "2026-12-17",
+     "accessed": "2026-12-17"
     }
    ],
    "tags": [
@@ -2951,9 +2979,11 @@
    },
    "countries": [
     "AU",
+    "BR",
     "CA",
     "IN",
     "KE",
+    "MX",
     "MY",
     "NG",
     "NZ",
@@ -2976,7 +3006,7 @@
    "duration_days": null,
    "primary_source": "https://blog.google/products/ads-commerce/ads-in-ai-mode-global/",
    "created": "2026-12-08",
-   "updated": "2026-12-08"
+   "updated": "2026-12-17"
   },
   {
    "id": "2026-10-17-deepseek-in-house-search-engine",
@@ -11578,6 +11608,7 @@
     "score": null,
     "confidence": "medium",
     "basis": "editorial",
+    "see_entry": "2024-05-14-ai-overviews-launch-us",
     "notes": {
      "en": "Not a ranking event but a structural traffic effect; two independent studies point the same way, though they are correlational. The effect is rated on the entry for the AI Overviews launch.",
      "de": "Kein Ranking-Ereignis, sondern ein struktureller Traffic-Effekt; zwei unabhängige Studien weisen in dieselbe Richtung, sind aber korrelativ. Bewertet ist der Effekt beim Eintrag zum Start der AI Overviews."
@@ -11635,7 +11666,7 @@
    "duration_days": null,
    "primary_source": "https://ahrefs.com/blog/ai-overviews-reduce-clicks/",
    "created": "2026-10-08",
-   "updated": "2026-12-16"
+   "updated": "2026-12-17"
   },
   {
    "id": "2025-04-16-chatgpt-o3-o4-mini",

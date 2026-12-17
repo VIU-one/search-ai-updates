@@ -25,7 +25,7 @@
     "id": {
       "type": "string",
       "pattern": "^\\d{4}-\\d{2}-\\d{2}-[a-z0-9-]+$",
-      "description": "<start date>-<slug>; equals the file name without .json."
+      "description": "<start date>-<slug>; equals the file name without .json. Updates that Google preannounces keep the date of the preannouncement. Never changes once published."
     },
     "kind": {
       "type": "string",
@@ -227,6 +227,10 @@
         "basis": {
           "type": "string",
           "description": "taxonomy.impact_basis — what the score measures: ranking_volatility, ai_visibility, referral_traffic, reporting_only, availability, editorial."
+        },
+        "see_entry": {
+          "type": "string",
+          "description": "Id of the entry on which this event's effect is rated, so it is not counted twice (e.g. a structural change announced with a core update, or studies that measure a launch). Only with score null; the id must also be listed in related."
         },
         "affected_verticals": {
           "type": "array",

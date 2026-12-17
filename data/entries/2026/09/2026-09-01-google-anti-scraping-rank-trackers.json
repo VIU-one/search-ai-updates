@@ -84,7 +84,8 @@
   "related": [
     "2025-01-15-javascript-required-rank-trackers",
     "2026-10-16-unconfirmed-volatility",
-    "2026-11-10-november-2026-core-update"
+    "2026-11-10-november-2026-core-update",
+    "2026-12-16-google-sign-in-after-30-results"
   ],
   "tags": [
     "rank-tracking",
@@ -97,6 +98,6 @@
   },
   "meta": {
     "created": "2026-12-08",
-    "updated": "2026-12-08"
+    "updated": "2026-12-17"
   }
 }

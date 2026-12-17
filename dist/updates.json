@@ -6,10 +6,224 @@
  "license": "CC-BY-4.0",
  "license_url": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "Source: searchVIU Search & AI Updates – https://www.searchviu.com/en/search-ai-updates/ (CC BY 4.0)",
- "data_updated": "2026-12-16",
+ "data_updated": "2026-12-17",
  "taxonomy_version": 3,
- "count": 750,
+ "count": 752,
  "entries": [
+  {
+   "id": "2026-12-16-january-2027-core-update",
+   "kind": "official_update",
+   "engines": [
+    "google"
+   ],
+   "confirmation": "official",
+   "name": "January 2027 core update",
+   "summary": {
+    "en": "On December 16, 2026 Google preannounced the January 2027 core update on its Search Status Dashboard. It focuses on how Google's systems evaluate content, including freshness, especially for longer and more complex questions, and applies to all locations and languages. Google named only January 2027 as the release month, without a day or rollout length. The notice came while the December 2026 core update was still rolling out.",
+    "de": "Am 16. Dezember 2026 kündigte Google im Search Status Dashboard das January 2027 Core Update vorab an. Es betrifft, wie Googles Systeme Inhalte bewerten, auch im Hinblick auf Aktualität, vor allem bei längeren, komplexeren Fragen, und gilt für alle Länder und Sprachen. Google nannte nur Januar 2027 als Veröffentlichungsmonat, ohne Tag und ohne Rollout-Dauer. Die Ankündigung kam, während das December 2026 Core Update noch ausgerollt wurde."
+   },
+   "update_types": [
+    "core"
+   ],
+   "start": "2026-12-16",
+   "start_time": "2026-12-16T18:00:00Z",
+   "end_time": null,
+   "end": null,
+   "rollout_status": "announced",
+   "status_updates": [
+    {
+     "time": "2026-12-16T22:51:05Z",
+     "status": "SERVICE_INFORMATION",
+     "text": "Preannounced the January 2027 core update, which focuses on improving how our systems evaluate content, including freshness, especially when people ask longer, more complex questions. This core update applies to all locations and languages where Google Search is available, and our guidance about general core updates <https://developers.google.com/search/docs/appearance/core-updates> applies. This update is scheduled to be released in January 2027."
+    }
+   ],
+   "date_precision": "day",
+   "scope": {
+    "surfaces": [
+     "web_search"
+    ],
+    "verticals": [
+     "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+   },
+   "impact": {
+    "score": null,
+    "confidence": "low",
+    "basis": "editorial",
+    "notes": {
+     "en": "Not released yet, so there is nothing to measure.",
+     "de": "Noch nicht veröffentlicht, daher gibt es nichts zu messen."
+    }
+   },
+   "sources": [
+    {
+     "url": "https://status.search.google.com/incidents/fU879N8NogSGvAqh2dqp",
+     "publisher": "Google Search Status Dashboard",
+     "title": "January 2027 core update",
+     "type": "official",
+     "published": "2026-12-16",
+     "accessed": "2026-12-17"
+    },
+    {
+     "url": "https://www.seroundtable.com/google-preannounces-january-2027-core-update-42786.html",
+     "publisher": "Search Engine Roundtable",
+     "title": "Google January 2027 Core Update Preannounced - Freshness, Longer Complex Queries",
+     "type": "news",
+     "published": "2026-12-16",
+     "accessed": "2026-12-17"
+    },
+    {
+     "url": "https://www.searchenginejournal.com/google-january-2027-core-update/601905/",
+     "publisher": "Search Engine Journal",
+     "title": "Google Announces January Core Update With December's Still Rolling Out",
+     "type": "news",
+     "published": "2026-12-16",
+     "accessed": "2026-12-17"
+    },
+    {
+     "url": "https://searchengineland.com/google-preannounces-january-2027-core-update-504540",
+     "publisher": "Search Engine Land",
+     "title": "Google preannounces January 2027 core update",
+     "type": "news",
+     "published": "2026-12-16",
+     "accessed": "2026-12-17"
+    }
+   ],
+   "status_incident": {
+    "provider": "google_search_status",
+    "id": "fU879N8NogSGvAqh2dqp",
+    "url": "https://status.search.google.com/incidents/fU879N8NogSGvAqh2dqp"
+   },
+   "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-12-17"
+   },
+   "related": [
+    "2026-11-24-december-2026-core-update",
+    "2026-11-24-search-ranking-hub"
+   ],
+   "countries": "global",
+   "countries_excluded": [],
+   "engines_indirect": [
+    "ecosia",
+    "gemini",
+    "startpage"
+   ],
+   "engine_groups": [
+    "search_engine"
+   ],
+   "year": 2026,
+   "month": 12,
+   "duration_days": null,
+   "primary_source": "https://status.search.google.com/incidents/fU879N8NogSGvAqh2dqp",
+   "created": "2026-12-17",
+   "updated": "2026-12-17"
+  },
+  {
+   "id": "2026-12-16-google-sign-in-after-30-results",
+   "kind": "observation",
+   "engines": [
+    "google"
+   ],
+   "confirmation": "unconfirmed",
+   "name": "Google requires sign-in for results beyond position 30",
+   "summary": {
+    "en": "Since about 00:25 UTC on December 16, 2026, Google has shown signed-out users a sign-in page instead of results beyond position 30 (page three). Keyword.com and AccuRanker noticed it first; tests found it in the US, the UK, Germany and Canada. Rank trackers that check positions beyond 30 can no longer see them and show the last known position. DataForSEO said the limit was no longer a test. Google has not commented.",
+    "de": "Seit etwa 00:25 Uhr UTC am 16. Dezember 2026 zeigt Google abgemeldeten Nutzern statt der Ergebnisse jenseits von Platz 30 (Seite drei) eine Anmeldeseite. Keyword.com und AccuRanker bemerkten es zuerst; Tests fanden es in den USA, im Vereinigten Königreich, in Deutschland und in Kanada. Rank-Tracker, die Positionen jenseits von Platz 30 abfragen, sehen diese nicht mehr und zeigen die letzte bekannte Position. Laut DataForSEO ist die Begrenzung kein Test mehr. Google hat sich nicht geäußert."
+   },
+   "update_types": [
+    "serving",
+    "other"
+   ],
+   "start": "2026-12-16",
+   "end": null,
+   "date_precision": "day",
+   "rollout_status": "unknown",
+   "scope": {
+    "surfaces": [
+     "web_search"
+    ],
+    "verticals": [
+     "all"
+    ],
+    "languages": "all",
+    "regions": [
+     "US",
+     "GB",
+     "DE",
+     "CA"
+    ]
+   },
+   "impact": {
+    "score": 1,
+    "confidence": "medium",
+    "basis": "reporting_only",
+    "notes": {
+     "en": "Rankings themselves are unchanged, but third-party ranking data beyond position 30 is missing or frozen from December 16, in the middle of the December 2026 core update rollout. Signed-out users who page past result 30 are affected as well.",
+     "de": "Die Rankings selbst ändern sich nicht, aber Ranking-Daten von Drittanbietern jenseits von Platz 30 fehlen seit dem 16. Dezember oder sind eingefroren, mitten im Rollout des December 2026 Core Updates. Betroffen sind auch abgemeldete Nutzer, die über Ergebnis 30 hinaus blättern."
+    }
+   },
+   "sources": [
+    {
+     "url": "https://www.seroundtable.com/google-search-login-30-results-42783.html",
+     "publisher": "Search Engine Roundtable",
+     "title": "Google Search Now Forcing Login After 30 Results - Breaking More Tools",
+     "type": "news",
+     "published": "2026-12-16",
+     "accessed": "2026-12-17"
+    },
+    {
+     "url": "https://www.searchenginejournal.com/google-rank-trackers-hit-a-sign-in-wall-after-30-results/601921/",
+     "publisher": "Search Engine Journal",
+     "title": "Google Rank Trackers Hit A Sign-In Wall After 30 Results",
+     "type": "news",
+     "published": "2026-12-16",
+     "accessed": "2026-12-17"
+    },
+    {
+     "url": "https://www.seo-suedwest.de/11079-google-zeigt-jetzt-fuer-nicht-angemeldete-nutzer-nur-noch-die-ersten-30-ergebnisse.html",
+     "publisher": "SEO Südwest",
+     "title": "Google zeigt jetzt für nicht angemeldete Nutzer nur noch die ersten 30 Ergebnisse",
+     "type": "news",
+     "published": "2026-12-17",
+     "accessed": "2026-12-17"
+    }
+   ],
+   "related": [
+    "2026-09-01-google-anti-scraping-rank-trackers",
+    "2025-09-10-num100-parameter-removed",
+    "2026-11-24-december-2026-core-update"
+   ],
+   "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-12-17"
+   },
+   "countries": [
+    "CA",
+    "DE",
+    "GB",
+    "US"
+   ],
+   "countries_excluded": [],
+   "engines_indirect": [
+    "ecosia",
+    "gemini",
+    "startpage"
+   ],
+   "engine_groups": [
+    "search_engine"
+   ],
+   "year": 2026,
+   "month": 12,
+   "duration_days": null,
+   "primary_source": "https://www.seroundtable.com/google-search-login-30-results-42783.html",
+   "created": "2026-12-17",
+   "updated": "2026-12-17"
+  },
   {
    "id": "2026-12-14-gemini-agent",
    "kind": "official_update",
@@ -127,8 +341,8 @@
    "confirmation": "unconfirmed",
    "name": "Unconfirmed ranking volatility (December 2026)",
    "summary": {
-    "en": "From around December 10, 2026, a day after the December 2026 spam update finished, Search Engine Roundtable saw a sharp rise in SEO chatter and in third-party volatility trackers, with forum reports of large traffic losses. It grew stronger over the weekend of December 12–13. Google did not comment, and the preannounced December 2026 core update had not been released by December 14. It is unclear whether this is residual impact of the spam update, a test of the core update or an unannounced change.",
-    "de": "Ab etwa dem 10. Dezember 2026, einen Tag nach dem Ende des December 2026 Spam Updates, sah Search Engine Roundtable einen starken Anstieg der Diskussionen unter SEOs und der Volatilitäts-Tracker; in Foren wurde von großen Traffic-Verlusten berichtet. Am Wochenende vom 12. auf den 13. Dezember nahm die Bewegung weiter zu. Google äußerte sich nicht, und das vorab angekündigte December 2026 Core Update war bis zum 14. Dezember nicht veröffentlicht. Ob es sich um Nachwirkungen des Spam Updates, einen Test des Core Updates oder eine nicht angekündigte Änderung handelt, ist offen."
+    "en": "From around December 10, 2026, a day after the December 2026 spam update finished, Search Engine Roundtable saw a sharp rise in SEO chatter and in third-party volatility trackers, with forum reports of large traffic losses. It grew stronger over the weekend of December 12–13. Google did not comment at the time. On December 16 Google said that the December 2026 core update had been rolling out since December 2, so this volatility falls within its rollout; Google did not attribute it explicitly.",
+    "de": "Ab etwa dem 10. Dezember 2026, einen Tag nach dem Ende des December 2026 Spam Updates, sah Search Engine Roundtable einen starken Anstieg der Diskussionen unter SEOs und der Volatilitäts-Tracker; in Foren wurde von großen Traffic-Verlusten berichtet. Am Wochenende vom 12. auf den 13. Dezember nahm die Bewegung weiter zu. Google äußerte sich damals nicht. Am 16. Dezember teilte Google mit, dass das December 2026 Core Update seit dem 2. Dezember ausgerollt wurde; die Volatilität fällt also in dessen Rollout. Ausdrücklich zugeordnet hat Google sie nicht."
    },
    "update_types": [
     "other"
@@ -152,8 +366,8 @@
     "confidence": "low",
     "basis": "ranking_volatility",
     "notes": {
-     "en": "Most of the trackers shown by Search Engine Roundtable spiked on December 10–11 and again over the weekend, and forum posts describe sudden drops in traffic. The article gives no numeric readings, and tracker data is still affected by Google's anti-scraping measures.",
-     "de": "Die meisten der von Search Engine Roundtable gezeigten Tracker schlugen am 10. und 11. Dezember und erneut am Wochenende aus; in Foren werden plötzliche Traffic-Einbrüche beschrieben. Der Artikel nennt keine Messwerte, und die Tracker-Daten sind weiterhin durch Googles Anti-Scraping-Maßnahmen beeinträchtigt."
+     "en": "Most of the trackers shown by Search Engine Roundtable spiked on December 10–11 and again over the weekend, and forum posts describe sudden drops in traffic. The article gives no numeric readings, and tracker data is still affected by Google's anti-scraping measures. Once the core update has finished, this effect will be rated on its entry.",
+     "de": "Die meisten der von Search Engine Roundtable gezeigten Tracker schlugen am 10. und 11. Dezember und erneut am Wochenende aus; in Foren werden plötzliche Traffic-Einbrüche beschrieben. Der Artikel nennt keine Messwerte, und die Tracker-Daten sind weiterhin durch Googles Anti-Scraping-Maßnahmen beeinträchtigt. Nach Abschluss des Core Updates wird dieser Effekt bei dessen Eintrag bewertet."
     }
    },
    "sources": [
@@ -165,6 +379,14 @@
      "published": "2026-12-11",
      "accessed": "2026-12-14",
      "quote": "we are seeing some significant signs that an update just landed and Google has not posted anything about this December 2026 core update yet"
+    },
+    {
+     "url": "https://www.searchenginejournal.com/google-december-2026-core-update-rollout/601825/",
+     "publisher": "Search Engine Journal",
+     "title": "Google's December Core Update Rolling Out. It Started On Dec. 2",
+     "type": "news",
+     "published": "2026-12-16",
+     "accessed": "2026-12-17"
     }
    ],
    "related": [
@@ -195,7 +417,7 @@
    "duration_days": null,
    "primary_source": "https://www.seroundtable.com/google-pre-core-update-volatility-42744.html",
    "created": "2026-12-14",
-   "updated": "2026-12-14"
+   "updated": "2026-12-17"
   },
   {
    "id": "2026-12-10-quality-rater-guidelines-update",
@@ -419,8 +641,8 @@
     "confidence": "low",
     "basis": "editorial",
     "notes": {
-     "en": "Only isolated forum reports of sites losing traffic; by December 16 no tool provider or analyst had published losses attributed to this update. Semrush Sensor was already very high before the rollout, and the strong volatility from December 10 (see related entry) is not attributed to it.",
-     "de": "Nur vereinzelte Forenberichte über Websites mit Traffic-Verlusten; bis zum 16. Dezember hatte kein Tool-Anbieter und kein Analyst diesem Update zugeordnete Verluste veröffentlicht. Der Semrush Sensor war schon vor dem Rollout sehr hoch, und die starke Volatilität ab dem 10. Dezember (siehe verknüpfter Eintrag) wird ihm nicht zugeordnet."
+     "en": "Only isolated forum reports of sites losing traffic; by December 16 no tool provider or analyst had published losses attributed to this update. Semrush Sensor was already very high before the rollout, and the strong volatility from December 10 (see related entry) is not attributed to it. Google later said the December 2026 core update had been rolling out since December 2, so the effects of the two updates cannot be separated.",
+     "de": "Nur vereinzelte Forenberichte über Websites mit Traffic-Verlusten; bis zum 16. Dezember hatte kein Tool-Anbieter und kein Analyst diesem Update zugeordnete Verluste veröffentlicht. Der Semrush Sensor war schon vor dem Rollout sehr hoch, und die starke Volatilität ab dem 10. Dezember (siehe verknüpfter Eintrag) wird ihm nicht zugeordnet. Später teilte Google mit, dass das December 2026 Core Update seit dem 2. Dezember ausgerollt wurde; die Effekte beider Updates lassen sich daher nicht trennen."
     }
    },
    "sources": [
@@ -512,7 +734,7 @@
    "duration_days": 2,
    "primary_source": "https://status.search.google.com/incidents/heo3hA3QQ3rnMjqxFW5z",
    "created": "2026-12-08",
-   "updated": "2026-12-16"
+   "updated": "2026-12-17"
   },
   {
    "id": "2026-12-08-cloudflare-page-insights-default",
@@ -1217,6 +1439,161 @@
    "updated": "2026-12-15"
   },
   {
+   "id": "2026-11-24-december-2026-core-update",
+   "kind": "official_update",
+   "engines": [
+    "google"
+   ],
+   "confirmation": "official",
+   "name": "December 2026 core update",
+   "summary": {
+    "en": "On November 24, 2026 Google preannounced a core update for the first time: the December 2026 core update focuses on how Google's systems understand and rank relevant content, including for longer and more complex questions, and on personalized results for people with personalization turned on. It applies to all locations and languages. Only on December 16 did Google say that it had released the update on December 2, two weeks earlier; it gave no reason for the late notice. The rollout may take up to three weeks, and on December 16 Google expected it to finish within one to two weeks. The December 2026 spam update (December 8–9) ran during the rollout.",
+    "de": "Am 24. November 2026 kündigte Google erstmals ein Core Update vorab an: Das December 2026 Core Update betrifft, wie Googles Systeme relevante Inhalte verstehen und ranken – auch bei längeren, komplexeren Fragen – sowie personalisierte Ergebnisse für Nutzer mit aktivierter Personalisierung. Es gilt für alle Länder und Sprachen. Erst am 16. Dezember teilte Google mit, dass das Update bereits am 2. Dezember veröffentlicht worden war, also zwei Wochen zuvor; einen Grund für die späte Meldung nannte Google nicht. Der Rollout kann bis zu drei Wochen dauern; am 16. Dezember rechnete Google mit dem Abschluss in ein bis zwei Wochen. Das December 2026 Spam Update (8.–9. Dezember) lief während des Rollouts."
+   },
+   "update_types": [
+    "core"
+   ],
+   "start": "2026-12-02",
+   "start_time": null,
+   "end_time": null,
+   "end": null,
+   "rollout_status": "rolling_out",
+   "status_updates": [
+    {
+     "time": "2026-11-24T15:03:11Z",
+     "status": "SERVICE_INFORMATION",
+     "text": "Preannounced the December 2026 core update, which focuses on multiple improvements to how our systems understand and rank relevant content (including for longer and more complex questions), as well as improving personalized results for people who have personalization turned on. This core update applies to all locations and languages where Google Search is available, and our guidance about general core updates <https://developers.google.com/search/docs/appearance/core-updates> applies. This update is scheduled to be released in December 2026."
+    },
+    {
+     "time": "2026-12-16T16:35:47Z",
+     "status": "SERVICE_INFORMATION",
+     "text": "Released the December 2026 core update on December 2, 2026. This core update applies to all locations and languages where Google Search is available. Our guidance about general core updates <https://developers.google.com/search/updates/core-updates> applies. The rollout may take up to 3 weeks to complete."
+    }
+   ],
+   "date_precision": "day",
+   "scope": {
+    "surfaces": [
+     "web_search"
+    ],
+    "verticals": [
+     "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+   },
+   "impact": {
+    "score": null,
+    "confidence": "low",
+    "basis": "editorial",
+    "notes": {
+     "en": "Still rolling out, so no rating yet. The strong volatility reported from December 10 (see related entry) falls within the rollout, and the spam update overlapped with it. Since December 16 rank trackers can no longer see positions beyond 30 for signed-out searches, which limits the data for this update.",
+     "de": "Der Rollout läuft noch, daher noch keine Bewertung. Die starke Volatilität ab dem 10. Dezember (siehe verknüpfter Eintrag) fällt in den Rollout, und das Spam Update lief parallel. Seit dem 16. Dezember sehen Rank-Tracker bei abgemeldeten Suchen keine Positionen jenseits von Platz 30 mehr, was die Datenlage für dieses Update einschränkt."
+    }
+   },
+   "sources": [
+    {
+     "url": "https://status.search.google.com/incidents/AXrqxXXdtSjj3672ux7X",
+     "publisher": "Google Search Status Dashboard",
+     "title": "December 2026 core update",
+     "type": "official",
+     "published": "2026-11-24",
+     "accessed": "2026-12-08"
+    },
+    {
+     "url": "https://developers.google.com/search/docs/ranking/stay-informed",
+     "publisher": "Google Search Central",
+     "title": "How to Stay Informed on Google Search Ranking Updates",
+     "type": "official",
+     "published": null,
+     "accessed": "2026-12-08"
+    },
+    {
+     "url": "https://www.seroundtable.com/google-december-2026-core-update-42615.html",
+     "publisher": "Search Engine Roundtable",
+     "title": "Google December 2026 Core Update Preannounced - Complex Queries & Personalization",
+     "type": "operator_rep",
+     "published": "2026-11-24",
+     "accessed": "2026-12-08",
+     "quote": "We don't have a date yet -- we will announce it as usual the day it starts rolling out."
+    },
+    {
+     "url": "https://www.searchenginejournal.com/google-december-2026-core-update/598760/",
+     "publisher": "Search Engine Journal",
+     "title": "Google Announces December 2026 Core Update Ahead Of Rollout",
+     "type": "news",
+     "published": "2026-11-24",
+     "accessed": "2026-12-08"
+    },
+    {
+     "url": "https://x.com/googlesearchc/status/2133241588738617709",
+     "publisher": "Google Search Central (X)",
+     "title": "Google Search Central on the December 2026 core update release",
+     "type": "official",
+     "published": "2026-12-16",
+     "accessed": "2026-12-17",
+     "quote": "On December 2 we released the December 2026 core update. We expect this will be complete in 1-2 weeks from now."
+    },
+    {
+     "url": "https://www.seroundtable.com/google-december-2026-core-update-42666.html",
+     "publisher": "Search Engine Roundtable",
+     "title": "Google December 2026 Core Update Began Rolling Out Two Weeks Ago",
+     "type": "news",
+     "published": "2026-12-16",
+     "accessed": "2026-12-17"
+    },
+    {
+     "url": "https://www.searchenginejournal.com/google-december-2026-core-update-rollout/601825/",
+     "publisher": "Search Engine Journal",
+     "title": "Google's December Core Update Rolling Out. It Started On Dec. 2",
+     "type": "news",
+     "published": "2026-12-16",
+     "accessed": "2026-12-17"
+    },
+    {
+     "url": "https://searchengineland.com/google-december-2026-core-update-began-rolling-out-december-2nd-503537",
+     "publisher": "Search Engine Land",
+     "title": "Google December 2026 core update began rolling out on Dec. 2",
+     "type": "news",
+     "published": "2026-12-16",
+     "accessed": "2026-12-17"
+    }
+   ],
+   "status_incident": {
+    "provider": "google_search_status",
+    "id": "AXrqxXXdtSjj3672ux7X",
+    "url": "https://status.search.google.com/incidents/AXrqxXXdtSjj3672ux7X"
+   },
+   "related": [
+    "2026-11-10-november-2026-core-update",
+    "2026-11-24-search-ranking-hub",
+    "2026-12-08-december-2026-spam-update",
+    "2026-12-10-unconfirmed-volatility",
+    "2026-12-16-january-2027-core-update",
+    "2026-12-16-google-sign-in-after-30-results"
+   ],
+   "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-12-08"
+   },
+   "countries": "global",
+   "countries_excluded": [],
+   "engines_indirect": [
+    "ecosia",
+    "gemini",
+    "startpage"
+   ],
+   "engine_groups": [
+    "search_engine"
+   ],
+   "year": 2026,
+   "month": 12,
+   "duration_days": null,
+   "primary_source": "https://status.search.google.com/incidents/AXrqxXXdtSjj3672ux7X",
+   "created": "2026-12-08",
+   "updated": "2026-12-17"
+  },
+  {
    "id": "2026-12-01-search-console-ai-clicks",
    "kind": "announcement",
    "engines": [
@@ -1847,121 +2224,6 @@
    "primary_source": "https://developers.google.com/search/updates",
    "created": "2026-12-08",
    "updated": "2026-12-08"
-  },
-  {
-   "id": "2026-11-24-december-2026-core-update",
-   "kind": "official_update",
-   "engines": [
-    "google"
-   ],
-   "confirmation": "official",
-   "name": "December 2026 core update",
-   "summary": {
-    "en": "On November 24, 2026 Google preannounced a core update for the first time: the December 2026 core update is scheduled for release in December 2026 and focuses on how Google's systems understand and rank relevant content, including for longer and more complex questions, and on personalized results for people with personalization turned on. It will apply to all locations and languages. As of December 16, 2026 the rollout had not started; Google said it would announce the start on the day.",
-    "de": "Am 24. November 2026 kündigte Google erstmals ein Core Update vorab an: Das December 2026 Core Update soll im Dezember 2026 erscheinen und betrifft, wie Googles Systeme relevante Inhalte verstehen und ranken – auch bei längeren, komplexeren Fragen – sowie personalisierte Ergebnisse für Nutzer mit aktivierter Personalisierung. Es gilt für alle Länder und Sprachen. Bis zum 16. Dezember 2026 hatte der Rollout nicht begonnen; Google will den Start am jeweiligen Tag bekannt geben."
-   },
-   "update_types": [
-    "core"
-   ],
-   "start": "2026-11-24",
-   "start_time": "2026-11-24T15:02:00Z",
-   "end_time": null,
-   "end": null,
-   "rollout_status": "announced",
-   "status_updates": [
-    {
-     "time": "2026-11-24T15:03:11Z",
-     "status": "SERVICE_INFORMATION",
-     "text": "Preannounced the December 2026 core update, which focuses on multiple improvements to how our systems understand and rank relevant content (including for longer and more complex questions), as well as improving personalized results for people who have personalization turned on. This core update applies to all locations and languages where Google Search is available, and our guidance about general core updates <https://developers.google.com/search/docs/appearance/core-updates> applies. This update is scheduled to be released in December 2026."
-    }
-   ],
-   "date_precision": "day",
-   "scope": {
-    "surfaces": [
-     "web_search"
-    ],
-    "verticals": [
-     "all"
-    ],
-    "languages": "all",
-    "regions": "global"
-   },
-   "impact": {
-    "score": null,
-    "confidence": "low",
-    "basis": "editorial",
-    "notes": {
-     "en": "Not released yet, so there is nothing to measure. The advance notice follows Google's new practice of preannouncing significant ranking changes on the Search Status Dashboard, which Google ties to the UK CMA's conduct requirements.",
-     "de": "Noch nicht veröffentlicht, daher gibt es nichts zu messen. Die Vorankündigung folgt Googles neuer Praxis, größere Ranking-Änderungen vorab im Search Status Dashboard anzukündigen; Google verweist dabei auf die Verhaltensauflagen der britischen CMA."
-    }
-   },
-   "sources": [
-    {
-     "url": "https://status.search.google.com/incidents/AXrqxXXdtSjj3672ux7X",
-     "publisher": "Google Search Status Dashboard",
-     "title": "December 2026 core update",
-     "type": "official",
-     "published": "2026-11-24",
-     "accessed": "2026-12-08"
-    },
-    {
-     "url": "https://developers.google.com/search/docs/ranking/stay-informed",
-     "publisher": "Google Search Central",
-     "title": "How to Stay Informed on Google Search Ranking Updates",
-     "type": "official",
-     "published": null,
-     "accessed": "2026-12-08"
-    },
-    {
-     "url": "https://www.seroundtable.com/google-december-2026-core-update-42615.html",
-     "publisher": "Search Engine Roundtable",
-     "title": "Google December 2026 Core Update Preannounced - Complex Queries & Personalization",
-     "type": "operator_rep",
-     "published": "2026-11-24",
-     "accessed": "2026-12-08",
-     "quote": "We don't have a date yet -- we will announce it as usual the day it starts rolling out."
-    },
-    {
-     "url": "https://www.searchenginejournal.com/google-december-2026-core-update/598760/",
-     "publisher": "Search Engine Journal",
-     "title": "Google Announces December 2026 Core Update Ahead Of Rollout",
-     "type": "news",
-     "published": "2026-11-24",
-     "accessed": "2026-12-08"
-    }
-   ],
-   "status_incident": {
-    "provider": "google_search_status",
-    "id": "AXrqxXXdtSjj3672ux7X",
-    "url": "https://status.search.google.com/incidents/AXrqxXXdtSjj3672ux7X"
-   },
-   "related": [
-    "2026-11-10-november-2026-core-update",
-    "2026-11-24-search-ranking-hub",
-    "2026-12-08-december-2026-spam-update",
-    "2026-12-10-unconfirmed-volatility"
-   ],
-   "review": {
-    "status": "verified",
-    "by": "searchviu",
-    "date": "2026-12-08"
-   },
-   "countries": "global",
-   "countries_excluded": [],
-   "engines_indirect": [
-    "ecosia",
-    "gemini",
-    "startpage"
-   ],
-   "engine_groups": [
-    "search_engine"
-   ],
-   "year": 2026,
-   "month": 11,
-   "duration_days": null,
-   "primary_source": "https://status.search.google.com/incidents/AXrqxXXdtSjj3672ux7X",
-   "created": "2026-12-08",
-   "updated": "2026-12-16"
   },
   {
    "id": "2026-11-23-chatgpt-shopping-partnership-wording",
@@ -3691,7 +3953,7 @@
      "title": "New AI Preferences",
      "type": "official",
      "published": null,
-     "accessed": "2026-12-14",
+     "accessed": "2026-12-17",
      "quote": "December 15, 2026 – temporary grounding transition preferences open in Bing Webmaster Tools"
     },
     {
@@ -3858,8 +4120,8 @@
    "confirmation": "official",
    "name": "Ads in AI Mode expand to 10 more countries; multiturn ads in the US",
    "summary": {
-    "en": "On October 28, 2026 Google expanded ads in AI Mode to Australia, Canada, India, Kenya, Malaysia, New Zealand, Nigeria, Pakistan, the Philippines and Singapore, with Brazil, Mexico and the United Kingdom planned for Q4 2026. In the US it launched multiturn ads, which can appear on follow-up questions within an AI Mode conversation and are labeled 'Sponsored'. Germany and the EU are not part of this expansion.",
-    "de": "Am 28. Oktober 2026 weitete Google Anzeigen im AI Mode auf Australien, Kanada, Indien, Kenia, Malaysia, Neuseeland, Nigeria, Pakistan, die Philippinen und Singapur aus; Brasilien, Mexiko und das Vereinigte Königreich sind für das vierte Quartal 2026 geplant. In den USA starteten „Multiturn Ads“, die bei Folgefragen innerhalb einer AI-Mode-Unterhaltung erscheinen können und als „Sponsored“ gekennzeichnet sind. Deutschland und die EU sind nicht Teil dieser Ausweitung."
+    "en": "On October 28, 2026 Google expanded ads in AI Mode to Australia, Canada, India, Kenya, Malaysia, New Zealand, Nigeria, Pakistan, the Philippines and Singapore, with Brazil, Mexico and the United Kingdom planned for Q4 2026. In the US it launched multiturn ads, which can appear on follow-up questions within an AI Mode conversation and are labeled 'Sponsored'. Germany and the EU are not part of this expansion. On December 16, 2026 Google's ads chief Dan Taylor announced ads in AI Mode and AI Overviews for users in Brazil and Mexico; the UK was still pending.",
+    "de": "Am 28. Oktober 2026 weitete Google Anzeigen im AI Mode auf Australien, Kanada, Indien, Kenia, Malaysia, Neuseeland, Nigeria, Pakistan, die Philippinen und Singapur aus; Brasilien, Mexiko und das Vereinigte Königreich sind für das vierte Quartal 2026 geplant. In den USA starteten „Multiturn Ads“, die bei Folgefragen innerhalb einer AI-Mode-Unterhaltung erscheinen können und als „Sponsored“ gekennzeichnet sind. Deutschland und die EU sind nicht Teil dieser Ausweitung. Am 16. Dezember 2026 kündigte Googles Werbechef Dan Taylor Anzeigen im AI Mode und in AI Overviews für Nutzer in Brasilien und Mexiko an; das Vereinigte Königreich stand noch aus."
    },
    "update_types": [
     "ads_monetization",
@@ -3871,21 +4133,24 @@
    "rollout_status": "completed",
    "scope": {
     "surfaces": [
-     "ai_mode"
+     "ai_mode",
+     "ai_overviews"
     ],
     "verticals": [
      "all"
     ],
     "regions": [
      "AU",
+     "BR",
      "CA",
      "IN",
      "KE",
+     "MX",
      "MY",
-     "NZ",
      "NG",
-     "PK",
+     "NZ",
      "PH",
+     "PK",
      "SG",
      "US"
     ]
@@ -3940,6 +4205,31 @@
      "type": "news",
      "published": "2026-12-04",
      "accessed": "2026-12-08"
+    },
+    {
+     "url": "https://x.com/edantaylor/status/2133203151612264795",
+     "publisher": "Dan Taylor (Google) on X",
+     "title": "Ads in AI Mode and AI Overviews in Brazil and Mexico",
+     "type": "operator_rep",
+     "published": "2026-12-16",
+     "accessed": "2026-12-17",
+     "quote": "Today: We’re bringing ads in AI Mode and AI Overviews to users in Brazil and Mexico!"
+    },
+    {
+     "url": "https://www.seroundtable.com/google-ads-ai-mode-overviews-brazil-mexico-42781.html",
+     "publisher": "Search Engine Roundtable",
+     "title": "Google Brings Ads To AI Mode & AI Overviews In Brazil & Mexico",
+     "type": "news",
+     "published": "2026-12-16",
+     "accessed": "2026-12-17"
+    },
+    {
+     "url": "https://ppc.land/google-puts-ads-inside-its-ai-search-answers-in-brazil-and-mexico/",
+     "publisher": "PPC Land",
+     "title": "Google puts ads inside its AI search answers in Brazil and Mexico",
+     "type": "news",
+     "published": "2026-12-17",
+     "accessed": "2026-12-17"
     }
    ],
    "tags": [
@@ -3953,9 +4243,11 @@
    },
    "countries": [
     "AU",
+    "BR",
     "CA",
     "IN",
     "KE",
+    "MX",
     "MY",
     "NG",
     "NZ",
@@ -3978,7 +4270,7 @@
    "duration_days": null,
    "primary_source": "https://blog.google/products/ads-commerce/ads-in-ai-mode-global/",
    "created": "2026-12-08",
-   "updated": "2026-12-08"
+   "updated": "2026-12-17"
   },
   {
    "id": "2026-10-17-deepseek-in-house-search-engine",
@@ -5915,7 +6207,8 @@
    "related": [
     "2025-01-15-javascript-required-rank-trackers",
     "2026-10-16-unconfirmed-volatility",
-    "2026-11-10-november-2026-core-update"
+    "2026-11-10-november-2026-core-update",
+    "2026-12-16-google-sign-in-after-30-results"
    ],
    "tags": [
     "rank-tracking",
@@ -5941,7 +6234,7 @@
    "duration_days": null,
    "primary_source": "https://www.seroundtable.com/third-party-google-rank-tracking-broken-42272.html",
    "created": "2026-12-08",
-   "updated": "2026-12-08"
+   "updated": "2026-12-17"
   },
   {
    "id": "2026-09-01-claude-fable-5-1",
@@ -15183,6 +15476,9 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "related": [
+    "2026-12-16-google-sign-in-after-30-results"
+   ],
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -15198,7 +15494,7 @@
    "duration_days": null,
    "primary_source": "https://www.seroundtable.com/google-search-console-reporting-off-40106.html",
    "created": "2026-10-08",
-   "updated": "2026-10-09"
+   "updated": "2026-12-17"
   },
   {
    "id": "2025-08-29-bing-webmaster-tools-sitemap-index-coverage-missing",
@@ -18787,6 +19083,7 @@
     "score": null,
     "confidence": "medium",
     "basis": "editorial",
+    "see_entry": "2024-05-14-ai-overviews-launch-us",
     "notes": {
      "en": "Not a ranking event but a structural traffic effect; two independent studies point the same way, though they are correlational. The effect is rated on the entry for the AI Overviews launch.",
      "de": "Kein Ranking-Ereignis, sondern ein struktureller Traffic-Effekt; zwei unabhängige Studien weisen in dieselbe Richtung, sind aber korrelativ. Bewertet ist der Effekt beim Eintrag zum Start der AI Overviews."
@@ -18844,7 +19141,7 @@
    "duration_days": null,
    "primary_source": "https://ahrefs.com/blog/ai-overviews-reduce-clicks/",
    "created": "2026-10-08",
-   "updated": "2026-12-16"
+   "updated": "2026-12-17"
   },
   {
    "id": "2025-04-16-chatgpt-o3-o4-mini",
@@ -27551,6 +27848,7 @@
     "score": null,
     "confidence": "high",
     "basis": "editorial",
+    "see_entry": "2024-03-05-march-2024-core-update",
     "notes": {
      "en": "Structural change announced with the March 2024 core update; volatility is recorded on that update's entry.",
      "de": "Strukturelle Änderung, angekündigt mit dem Core Update im März 2024; die Volatilität ist beim Eintrag dieses Updates erfasst."
@@ -27592,7 +27890,7 @@
    "duration_days": null,
    "primary_source": "https://developers.google.com/search/blog/2024/03/core-update-spam-policies",
    "created": "2026-10-08",
-   "updated": "2026-10-08"
+   "updated": "2026-12-17"
   },
   {
    "id": "2024-03-04-event-appearance-change",

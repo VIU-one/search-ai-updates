@@ -1,0 +1,85 @@
+{
+  "id": "2026-12-16-google-sign-in-after-30-results",
+  "kind": "observation",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "unconfirmed",
+  "name": "Google requires sign-in for results beyond position 30",
+  "summary": {
+    "en": "Since about 00:25 UTC on December 16, 2026, Google has shown signed-out users a sign-in page instead of results beyond position 30 (page three). Keyword.com and AccuRanker noticed it first; tests found it in the US, the UK, Germany and Canada. Rank trackers that check positions beyond 30 can no longer see them and show the last known position. DataForSEO said the limit was no longer a test. Google has not commented.",
+    "de": "Seit etwa 00:25 Uhr UTC am 16. Dezember 2026 zeigt Google abgemeldeten Nutzern statt der Ergebnisse jenseits von Platz 30 (Seite drei) eine Anmeldeseite. Keyword.com und AccuRanker bemerkten es zuerst; Tests fanden es in den USA, im Vereinigten Königreich, in Deutschland und in Kanada. Rank-Tracker, die Positionen jenseits von Platz 30 abfragen, sehen diese nicht mehr und zeigen die letzte bekannte Position. Laut DataForSEO ist die Begrenzung kein Test mehr. Google hat sich nicht geäußert."
+  },
+  "update_types": [
+    "serving",
+    "other"
+  ],
+  "start": "2026-12-16",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "unknown",
+  "scope": {
+    "surfaces": [
+      "web_search"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": [
+      "US",
+      "GB",
+      "DE",
+      "CA"
+    ]
+  },
+  "impact": {
+    "score": 1,
+    "confidence": "medium",
+    "basis": "reporting_only",
+    "notes": {
+      "en": "Rankings themselves are unchanged, but third-party ranking data beyond position 30 is missing or frozen from December 16, in the middle of the December 2026 core update rollout. Signed-out users who page past result 30 are affected as well.",
+      "de": "Die Rankings selbst ändern sich nicht, aber Ranking-Daten von Drittanbietern jenseits von Platz 30 fehlen seit dem 16. Dezember oder sind eingefroren, mitten im Rollout des December 2026 Core Updates. Betroffen sind auch abgemeldete Nutzer, die über Ergebnis 30 hinaus blättern."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.seroundtable.com/google-search-login-30-results-42783.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Google Search Now Forcing Login After 30 Results - Breaking More Tools",
+      "type": "news",
+      "published": "2026-12-16",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.searchenginejournal.com/google-rank-trackers-hit-a-sign-in-wall-after-30-results/601921/",
+      "publisher": "Search Engine Journal",
+      "title": "Google Rank Trackers Hit A Sign-In Wall After 30 Results",
+      "type": "news",
+      "published": "2026-12-16",
+      "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.seo-suedwest.de/11079-google-zeigt-jetzt-fuer-nicht-angemeldete-nutzer-nur-noch-die-ersten-30-ergebnisse.html",
+      "publisher": "SEO Südwest",
+      "title": "Google zeigt jetzt für nicht angemeldete Nutzer nur noch die ersten 30 Ergebnisse",
+      "type": "news",
+      "published": "2026-12-17",
+      "accessed": "2026-12-17"
+    }
+  ],
+  "related": [
+    "2026-09-01-google-anti-scraping-rank-trackers",
+    "2025-09-10-num100-parameter-removed",
+    "2026-11-24-december-2026-core-update"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-12-17"
+  },
+  "meta": {
+    "created": "2026-12-17",
+    "updated": "2026-12-17"
+  }
+}

@@ -105,9 +105,14 @@ def validate(entry, path):
     if not is_date(entry["start"]):
         e("start must be YYYY-MM-DD")
     else:
-        if not entry["id"].startswith(entry["start"]):
-            e("id must start with the start date")
-        y, m = entry["start"][:4], entry["start"][5:7]
+        id_day = entry["id"][:10]
+        # Preannounced updates keep the date of the preannouncement in their id; start is the release.
+        notices = entry.get("status_updates") or [{}]
+        preannounced = bool(entry.get("status_incident")) and id_day == str(notices[0].get("time", ""))[:10] \
+            and str(notices[0].get("text", "")).lower().startswith("preannounced") and entry["start"] > id_day
+        if id_day != entry["start"] and not preannounced:
+            e("id must start with the start date (preannounced updates: the date of the preannouncement)")
+        y, m = id_day[:4], id_day[5:7]
         if path.parent.name != m or path.parent.parent.name != y:
             e(f"file must be in data/entries/{y}/{m}/")
     if entry.get("end") is not None:
@@ -187,6 +192,12 @@ def validate(entry, path):
     for r in imp.get("tracker_readings", []):
         if not r.get("source_url", "").startswith("http"):
             e("impact.tracker_readings need a source_url")
+    see = imp.get("see_entry")
+    if see is not None:
+        if score is not None:
+            e("impact.see_entry only with score null (the effect is rated on the other entry)")
+        if see not in entry.get("related", []):
+            e("impact.see_entry must also be listed in related")
 
     if not entry["sources"]:
         e("at least one source is required")
@@ -251,6 +262,9 @@ def load():
         for rel in en.get("related", []):
             if rel not in ids:
                 errors.append(f"{en['id']}: related id '{rel}' does not exist")
+        see = en.get("impact", {}).get("see_entry")
+        if see in ids and ids[see]["impact"].get("see_entry"):
+            errors.append(f"{en['id']}: impact.see_entry '{see}' points to an entry that itself uses see_entry")
     return entries, errors
 
 
@@ -329,7 +343,8 @@ def write_feed(directory, feed, rows, stamp):
         "confirmation": r["confirmation"], "name": r["name"],
         "types": r["update_types"], "start": r["start"], "end": r.get("end"),
         "start_time": r.get("start_time"), "end_time": r.get("end_time"),
-        "impact": r["impact"]["score"], "impact_basis": r["impact"]["basis"], "verticals": r["scope"]["verticals"],
+        "impact": r["impact"]["score"], "impact_basis": r["impact"]["basis"],
+        "impact_see_entry": r["impact"].get("see_entry"), "verticals": r["scope"]["verticals"],
         "surfaces": r["scope"]["surfaces"], "countries": r["countries"],
         "countries_excluded": r["countries_excluded"], "review": r["review"]["status"], "url": r["primary_source"],
     } for r in rows]})
@@ -338,7 +353,7 @@ def write_feed(directory, feed, rows, stamp):
             "rollout_status", "update_types", "surfaces", "verticals", "languages", "regions", "regions_excluded",
             "impact_score",
             "impact_confidence", "impact_basis", "affected_verticals", "summary_en", "summary_de",
-            "primary_source", "source_count", "status_incident", "review_status", "updated"]
+            "primary_source", "source_count", "status_incident", "review_status", "updated", "impact_see_entry"]
     join = lambda v: v if isinstance(v, str) else "|".join(v or [])
     with open(directory / "updates.csv", "w", newline="") as f:
         w = csv.writer(f)
@@ -353,7 +368,7 @@ def write_feed(directory, feed, rows, stamp):
                 "" if imp["score"] is None else imp["score"], imp["confidence"], imp["basis"],
                 join(imp.get("affected_verticals", [])), r["summary"]["en"], r["summary"]["de"],
                 r["primary_source"], len(r["sources"]), f"{inc['provider']}:{inc['id']}" if inc else "",
-                r["review"]["status"], r["updated"],
+                r["review"]["status"], r["updated"], imp.get("see_entry") or "",
             ])
 
 

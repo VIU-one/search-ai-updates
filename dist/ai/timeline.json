@@ -6,7 +6,7 @@
  "license": "CC-BY-4.0",
  "license_url": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "Source: searchVIU AI Updates – https://www.searchviu.com/en/ai-updates/ (CC BY 4.0)",
- "data_updated": "2026-12-16",
+ "data_updated": "2026-12-17",
  "taxonomy_version": 3,
  "count": 211,
  "entries": [
@@ -28,6 +28,7 @@
    "end_time": null,
    "impact": null,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "ecommerce",
     "local_business"
@@ -65,6 +66,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -96,6 +98,7 @@
    "end_time": null,
    "impact": null,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -157,6 +160,7 @@
    "end_time": null,
    "impact": 0,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -192,6 +196,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -226,6 +231,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -288,6 +294,7 @@
    "end_time": null,
    "impact": null,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -356,6 +363,7 @@
    "end_time": null,
    "impact": null,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -393,6 +401,7 @@
    "end_time": null,
    "impact": 0,
    "impact_basis": "reporting_only",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -432,6 +441,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -465,6 +475,7 @@
    "end_time": null,
    "impact": null,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "entertainment"
    ],
@@ -496,6 +507,7 @@
    "end_time": null,
    "impact": null,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "entertainment"
    ],
@@ -532,6 +544,7 @@
    "end_time": null,
    "impact": 0,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -564,6 +577,7 @@
    "end_time": null,
    "impact": 0,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "ecommerce"
    ],
@@ -594,6 +608,7 @@
    "end_time": null,
    "impact": null,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -628,6 +643,7 @@
    "end_time": null,
    "impact": null,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -665,6 +681,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -701,6 +718,7 @@
    "end_time": null,
    "impact": 0,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -730,6 +748,7 @@
    "end_time": null,
    "impact": null,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "ecommerce",
     "local_business"
@@ -769,6 +788,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -805,6 +825,7 @@
    "end_time": null,
    "impact": 2,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -838,6 +859,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -900,6 +922,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -935,6 +958,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "reporting_only",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -966,6 +990,7 @@
    "end_time": null,
    "impact": null,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -999,6 +1024,7 @@
    "end_time": null,
    "impact": 3,
    "impact_basis": "ai_visibility",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -1037,6 +1063,7 @@
    "end_time": null,
    "impact": null,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -1070,6 +1097,7 @@
    "end_time": null,
    "impact": 0,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -1104,17 +1132,21 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
    "surfaces": [
-    "ai_mode"
+    "ai_mode",
+    "ai_overviews"
    ],
    "countries": [
     "AU",
+    "BR",
     "CA",
     "IN",
     "KE",
+    "MX",
     "MY",
     "NG",
     "NZ",
@@ -1146,6 +1178,7 @@
    "end_time": null,
    "impact": null,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -1180,6 +1213,7 @@
    "end_time": null,
    "impact": null,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "ecommerce"
    ],
@@ -1217,6 +1251,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "ai_visibility",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -1252,6 +1287,7 @@
    "end_time": null,
    "impact": null,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -1282,6 +1318,7 @@
    "end_time": null,
    "impact": null,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -1311,6 +1348,7 @@
    "end_time": null,
    "impact": 2,
    "impact_basis": "referral_traffic",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -1340,6 +1378,7 @@
    "end_time": null,
    "impact": null,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -1370,6 +1409,7 @@
    "end_time": null,
    "impact": 2,
    "impact_basis": "ai_visibility",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -1400,6 +1440,7 @@
    "end_time": null,
    "impact": null,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -1463,6 +1504,7 @@
    "end_time": null,
    "impact": null,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -1492,6 +1534,7 @@
    "end_time": null,
    "impact": null,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -1521,6 +1564,7 @@
    "end_time": null,
    "impact": null,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "ecommerce",
     "travel"
@@ -1563,6 +1607,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -1592,6 +1637,7 @@
    "end_time": null,
    "impact": null,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -1622,6 +1668,7 @@
    "end_time": null,
    "impact": 2,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -1661,6 +1708,7 @@
    "end_time": null,
    "impact": null,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -1695,6 +1743,7 @@
    "end_time": null,
    "impact": null,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -1729,6 +1778,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "reporting_only",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -1760,6 +1810,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -1789,6 +1840,7 @@
    "end_time": null,
    "impact": 2,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -1819,6 +1871,7 @@
    "end_time": null,
    "impact": null,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -1853,6 +1906,7 @@
    "end_time": null,
    "impact": 3,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -1885,6 +1939,7 @@
    "end_time": null,
    "impact": 0,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -1914,6 +1969,7 @@
    "end_time": null,
    "impact": 0,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -1943,6 +1999,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -1972,6 +2029,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "availability",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -2001,6 +2059,7 @@
    "end_time": null,
    "impact": null,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -2038,6 +2097,7 @@
    "end_time": null,
    "impact": 0,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -2073,6 +2133,7 @@
    "end_time": null,
    "impact": 0,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -2110,6 +2171,7 @@
    "end_time": null,
    "impact": 0,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -2142,6 +2204,7 @@
    "end_time": null,
    "impact": 0,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -2171,6 +2234,7 @@
    "end_time": null,
    "impact": null,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -2209,6 +2273,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -2244,6 +2309,7 @@
    "end_time": null,
    "impact": null,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -2279,6 +2345,7 @@
    "end_time": null,
    "impact": 0,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -2310,6 +2377,7 @@
    "end_time": null,
    "impact": 3,
    "impact_basis": "referral_traffic",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -2348,6 +2416,7 @@
    "end_time": null,
    "impact": 0,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -2378,6 +2447,7 @@
    "end_time": null,
    "impact": 2,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -2407,6 +2477,7 @@
    "end_time": null,
    "impact": null,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -2436,6 +2507,7 @@
    "end_time": null,
    "impact": 0,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -2465,6 +2537,7 @@
    "end_time": null,
    "impact": null,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -2495,6 +2568,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -2529,6 +2603,7 @@
    "end_time": null,
    "impact": null,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -2559,6 +2634,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "ecommerce"
    ],
@@ -2590,6 +2666,7 @@
    "end_time": null,
    "impact": 2,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -2620,6 +2697,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -2657,6 +2735,7 @@
    "end_time": null,
    "impact": 0,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -2687,6 +2766,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -2716,6 +2796,7 @@
    "end_time": null,
    "impact": null,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -2745,6 +2826,7 @@
    "end_time": null,
    "impact": 0,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -2774,6 +2856,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -2803,6 +2886,7 @@
    "end_time": null,
    "impact": 2,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -2834,6 +2918,7 @@
    "end_time": null,
    "impact": null,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -2863,6 +2948,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -2901,6 +2987,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -2936,6 +3023,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "education",
     "ai_generated_content"
@@ -2969,6 +3057,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -3001,6 +3090,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -3030,6 +3120,7 @@
    "end_time": null,
    "impact": null,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -3059,6 +3150,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -3088,6 +3180,7 @@
    "end_time": null,
    "impact": 2,
    "impact_basis": "referral_traffic",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -3117,6 +3210,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "ecommerce"
    ],
@@ -3149,6 +3243,7 @@
    "end_time": null,
    "impact": null,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -3178,6 +3273,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "ecommerce",
     "product_reviews"
@@ -3209,6 +3305,7 @@
    "end_time": null,
    "impact": 2,
    "impact_basis": "referral_traffic",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -3243,6 +3340,7 @@
    "end_time": null,
    "impact": null,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -3275,6 +3373,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -3304,6 +3403,7 @@
    "end_time": null,
    "impact": 2,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "education"
    ],
@@ -3333,6 +3433,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -3371,6 +3472,7 @@
    "end_time": null,
    "impact": 0,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -3405,6 +3507,7 @@
    "end_time": null,
    "impact": 2,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -3435,6 +3538,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -3464,6 +3568,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -3493,6 +3598,7 @@
    "end_time": null,
    "impact": 2,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "ecommerce"
    ],
@@ -3525,6 +3631,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -3557,6 +3664,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -3587,6 +3695,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -3616,6 +3725,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -3645,6 +3755,7 @@
    "end_time": null,
    "impact": null,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -3674,6 +3785,7 @@
    "end_time": null,
    "impact": 3,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -3703,6 +3815,7 @@
    "end_time": null,
    "impact": null,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -3732,6 +3845,7 @@
    "end_time": null,
    "impact": 2,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -3770,6 +3884,7 @@
    "end_time": null,
    "impact": 0,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -3799,6 +3914,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -3833,6 +3949,7 @@
    "end_time": null,
    "impact": 2,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -3864,6 +3981,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -3894,6 +4012,7 @@
    "end_time": null,
    "impact": 2,
    "impact_basis": "referral_traffic",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -3923,6 +4042,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -3953,6 +4073,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -3982,6 +4103,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -4011,6 +4133,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -4047,6 +4170,7 @@
    "end_time": null,
    "impact": 2,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -4083,6 +4207,7 @@
    "end_time": null,
    "impact": 0,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -4114,6 +4239,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -4144,6 +4270,7 @@
    "end_time": "2025-06-10T22:00:00Z",
    "impact": 3,
    "impact_basis": "availability",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -4174,6 +4301,7 @@
    "end_time": null,
    "impact": 2,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -4203,6 +4331,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -4232,6 +4361,7 @@
    "end_time": null,
    "impact": null,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -4265,6 +4395,7 @@
    "end_time": null,
    "impact": 2,
    "impact_basis": "referral_traffic",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -4298,6 +4429,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -4328,6 +4460,7 @@
    "end_time": null,
    "impact": 2,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "ecommerce"
    ],
@@ -4359,6 +4492,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -4392,6 +4526,7 @@
    "end_time": null,
    "impact": null,
    "impact_basis": "editorial",
+   "impact_see_entry": "2024-05-14-ai-overviews-launch-us",
    "verticals": [
     "all"
    ],
@@ -4425,6 +4560,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -4456,6 +4592,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -4498,6 +4635,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -4533,6 +4671,7 @@
    "end_time": null,
    "impact": 3,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -4572,6 +4711,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -4635,6 +4775,7 @@
    "end_time": null,
    "impact": 2,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -4667,6 +4808,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -4701,6 +4843,7 @@
    "end_time": null,
    "impact": 0,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -4733,6 +4876,7 @@
    "end_time": null,
    "impact": 0,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -4762,6 +4906,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -4792,6 +4937,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -4821,6 +4967,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -4850,6 +4997,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -4879,6 +5027,7 @@
    "end_time": null,
    "impact": 2,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -4909,6 +5058,7 @@
    "end_time": null,
    "impact": null,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -4938,6 +5088,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -4970,6 +5121,7 @@
    "end_time": null,
    "impact": 2,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -4999,6 +5151,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "news_publishing"
    ],
@@ -5028,6 +5181,7 @@
    "end_time": "2024-12-27T04:16:00Z",
    "impact": 2,
    "impact_basis": "availability",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -5058,6 +5212,7 @@
    "end_time": null,
    "impact": 3,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -5090,6 +5245,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -5120,6 +5276,7 @@
    "end_time": "2024-12-12T03:38:00Z",
    "impact": 2,
    "impact_basis": "availability",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -5149,6 +5306,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -5178,6 +5336,7 @@
    "end_time": null,
    "impact": 2,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "ecommerce"
    ],
@@ -5212,6 +5371,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -5242,6 +5402,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -5271,6 +5432,7 @@
    "end_time": null,
    "impact": 0,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -5304,6 +5466,7 @@
    "end_time": null,
    "impact": 3,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -5339,6 +5502,7 @@
    "end_time": null,
    "impact": 3,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -5369,6 +5533,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -5398,6 +5563,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -5428,6 +5594,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "news_publishing"
    ],
@@ -5458,6 +5625,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -5488,6 +5656,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -5526,6 +5695,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -5556,6 +5726,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -5585,6 +5756,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -5614,6 +5786,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -5643,6 +5816,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "news_publishing"
    ],
@@ -5672,6 +5846,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -5703,6 +5878,7 @@
    "end_time": null,
    "impact": 2,
    "impact_basis": "availability",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -5733,6 +5909,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -5769,6 +5946,7 @@
    "end_time": null,
    "impact": 2,
    "impact_basis": "availability",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -5799,6 +5977,7 @@
    "end_time": null,
    "impact": 0,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -5856,6 +6035,7 @@
    "end_time": null,
    "impact": 0,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -5918,6 +6098,7 @@
    "end_time": null,
    "impact": 5,
    "impact_basis": "referral_traffic",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -5951,6 +6132,7 @@
    "end_time": null,
    "impact": 2,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -5981,6 +6163,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -6028,6 +6211,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -6058,6 +6242,7 @@
    "end_time": null,
    "impact": null,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -6087,6 +6272,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -6116,6 +6302,7 @@
    "end_time": null,
    "impact": 0,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -6146,6 +6333,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -6175,6 +6363,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -6213,6 +6402,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -6243,6 +6433,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -6272,6 +6463,7 @@
    "end_time": null,
    "impact": 0,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -6301,6 +6493,7 @@
    "end_time": null,
    "impact": 0,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -6332,6 +6525,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -6362,6 +6556,7 @@
    "end_time": null,
    "impact": 0,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -6394,6 +6589,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -6423,6 +6619,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -6454,6 +6651,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -6483,6 +6681,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -6512,6 +6711,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -6550,6 +6750,7 @@
    "end_time": null,
    "impact": 0,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -6583,6 +6784,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -6616,6 +6818,7 @@
    "end_time": null,
    "impact": 0,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -6650,6 +6853,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -6687,6 +6891,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -6717,6 +6922,7 @@
    "end_time": null,
    "impact": 2,
    "impact_basis": "availability",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -6756,6 +6962,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "news_publishing"
    ],
@@ -6785,6 +6992,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -6817,6 +7025,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -6846,6 +7055,7 @@
    "end_time": null,
    "impact": 0,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -6876,6 +7086,7 @@
    "end_time": null,
    "impact": 0,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -6914,6 +7125,7 @@
    "end_time": null,
    "impact": 2,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -6944,6 +7156,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],
@@ -6974,6 +7187,7 @@
    "end_time": null,
    "impact": 1,
    "impact_basis": "editorial",
+   "impact_see_entry": null,
    "verticals": [
     "all"
    ],

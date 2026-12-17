@@ -49,8 +49,8 @@
     "confidence": "low",
     "basis": "editorial",
     "notes": {
-      "en": "Only isolated forum reports of sites losing traffic; by December 16 no tool provider or analyst had published losses attributed to this update. Semrush Sensor was already very high before the rollout, and the strong volatility from December 10 (see related entry) is not attributed to it.",
-      "de": "Nur vereinzelte Forenberichte über Websites mit Traffic-Verlusten; bis zum 16. Dezember hatte kein Tool-Anbieter und kein Analyst diesem Update zugeordnete Verluste veröffentlicht. Der Semrush Sensor war schon vor dem Rollout sehr hoch, und die starke Volatilität ab dem 10. Dezember (siehe verknüpfter Eintrag) wird ihm nicht zugeordnet."
+      "en": "Only isolated forum reports of sites losing traffic; by December 16 no tool provider or analyst had published losses attributed to this update. Semrush Sensor was already very high before the rollout, and the strong volatility from December 10 (see related entry) is not attributed to it. Google later said the December 2026 core update had been rolling out since December 2, so the effects of the two updates cannot be separated.",
+      "de": "Nur vereinzelte Forenberichte über Websites mit Traffic-Verlusten; bis zum 16. Dezember hatte kein Tool-Anbieter und kein Analyst diesem Update zugeordnete Verluste veröffentlicht. Der Semrush Sensor war schon vor dem Rollout sehr hoch, und die starke Volatilität ab dem 10. Dezember (siehe verknüpfter Eintrag) wird ihm nicht zugeordnet. Später teilte Google mit, dass das December 2026 Core Update seit dem 2. Dezember ausgerollt wurde; die Effekte beider Updates lassen sich daher nicht trennen."
     }
   },
   "sources": [
@@ -129,6 +129,6 @@
   },
   "meta": {
     "created": "2026-12-08",
-    "updated": "2026-12-16"
+    "updated": "2026-12-17"
   }
 }
