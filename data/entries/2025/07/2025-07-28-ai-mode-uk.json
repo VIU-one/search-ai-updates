@@ -33,12 +33,12 @@
     ]
   },
   "impact": {
-    "score": null,
-    "confidence": "medium",
+    "score": 2,
+    "confidence": "low",
     "basis": "editorial",
     "notes": {
-      "en": "First European AI Mode market; matters for UK traffic patterns, not for rankings directly.",
-      "de": "Erster europäischer AI-Mode-Markt; relevant für Traffic-Muster in Großbritannien, nicht direkt für Rankings."
+      "en": "Rated like the US launch, with low confidence: there is no UK-specific usage or traffic data, and until December 2026 clicks from AI Mode could not be told apart from other Google traffic (see the googsrc=ai-uk entry).",
+      "de": "Bewertet wie der Start in den USA, mit geringer Sicherheit: Nutzungs- oder Traffic-Daten für Großbritannien gibt es nicht, und bis Dezember 2026 ließen sich Klicks aus AI Mode nicht von anderem Google-Traffic unterscheiden (siehe Eintrag zu googsrc=ai-uk)."
     }
   },
   "sources": [
@@ -61,7 +61,8 @@
   ],
   "related": [
     "2025-06-24-ai-mode-india",
-    "2025-10-07-ai-mode-expands-germany"
+    "2025-10-07-ai-mode-expands-germany",
+    "2026-12-01-googsrc-ai-uk-parameter"
   ],
   "tags": [
     "ai-mode",
@@ -74,6 +75,6 @@
   },
   "meta": {
     "created": "2026-10-08",
-    "updated": "2026-10-09"
+    "updated": "2026-12-16"
   }
 }

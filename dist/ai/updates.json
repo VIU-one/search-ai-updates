@@ -1394,7 +1394,7 @@
     "regions": "global"
    },
    "impact": {
-    "score": null,
+    "score": 0,
     "confidence": "low",
     "basis": "editorial",
     "notes": {
@@ -1431,7 +1431,7 @@
    "duration_days": null,
    "primary_source": "https://www.seroundtable.com/chatgpt-product-results-may-be-influenced-by-openai-partnerships-42588.html",
    "created": "2026-12-08",
-   "updated": "2026-12-08"
+   "updated": "2026-12-16"
   },
   {
    "id": "2026-11-23-chatgpt-gpt-6-2",
@@ -5544,7 +5544,7 @@
     "regions": "global"
    },
    "impact": {
-    "score": null,
+    "score": 0,
     "confidence": "high",
     "basis": "editorial",
     "notes": {
@@ -5589,7 +5589,7 @@
    "duration_days": null,
    "primary_source": "https://developers.google.com/search/blog/2026/06/gen-ai-performance-reports",
    "created": "2026-10-08",
-   "updated": "2026-10-08"
+   "updated": "2026-12-16"
   },
   {
    "id": "2026-06-03-generative-ai-opt-out-control",
@@ -5625,7 +5625,7 @@
     "regions": "global"
    },
    "impact": {
-    "score": null,
+    "score": 0,
     "confidence": "high",
     "basis": "editorial",
     "notes": {
@@ -5677,7 +5677,7 @@
    "duration_days": null,
    "primary_source": "https://blog.google/products-and-platforms/products/search/new-controls-website-owners/",
    "created": "2026-10-08",
-   "updated": "2026-10-08"
+   "updated": "2026-12-16"
   },
   {
    "id": "2026-05-29-le-chat-renamed-vibe",
@@ -6052,7 +6052,7 @@
     "regions": "global"
    },
    "impact": {
-    "score": null,
+    "score": 0,
     "confidence": "high",
     "basis": "editorial",
     "notes": {
@@ -6119,7 +6119,7 @@
    "duration_days": null,
    "primary_source": "https://developers.google.com/search/updates",
    "created": "2026-10-08",
-   "updated": "2026-10-09"
+   "updated": "2026-12-16"
   },
   {
    "id": "2026-05-07-chatgpt-brand-links-referral-increase",
@@ -8968,12 +8968,12 @@
     "regions": "global"
    },
    "impact": {
-    "score": null,
-    "confidence": "medium",
+    "score": 2,
+    "confidence": "low",
     "basis": "editorial",
     "notes": {
-     "en": "Market expansion of AI Mode; affects traffic patterns in DACH, not rankings directly.",
-     "de": "Markterweiterung von AI Mode; beeinflusst Traffic-Muster im DACH-Raum, nicht direkt die Rankings."
+     "en": "Rated like the US launch, with low confidence: there is no German usage or click data for AI Mode. SISTRIX counted about 15 source links per German AI Mode answer, with YouTube in about 40% of answers and Google often linking its own services (October 2025).",
+     "de": "Bewertet wie der Start in den USA, mit geringer Sicherheit: Nutzungs- oder Klickdaten zu AI Mode in Deutschland gibt es nicht. SISTRIX zählte rund 15 Quellenlinks pro deutscher AI-Mode-Antwort, YouTube in rund 40 % der Antworten, und Google verlinkte häufig eigene Dienste (Oktober 2025)."
     }
    },
    "sources": [
@@ -8992,6 +8992,15 @@
      "type": "news",
      "published": null,
      "accessed": "2026-10-08"
+    },
+    {
+     "url": "https://www.sistrix.de/news/top-quellen-im-ai-mode-deutschland-google-liebt-sich-selbst-am-meisten/",
+     "publisher": "SISTRIX",
+     "title": "Top-Quellen im AI Mode Deutschland: Google liebt sich selbst am meisten",
+     "type": "study",
+     "published": "2025-10-27",
+     "accessed": "2026-12-16",
+     "quote": "Am liebsten verlinkt Google auf die eigenen Angebote."
     }
    ],
    "related": [
@@ -9022,7 +9031,7 @@
    "duration_days": null,
    "primary_source": "https://blog.google/products-and-platforms/products/search/ai-mode-expands-languages-locations/",
    "created": "2026-10-08",
-   "updated": "2026-10-08"
+   "updated": "2026-12-16"
   },
   {
    "id": "2025-10-02-perplexity-comet-free",
@@ -10104,12 +10113,12 @@
     ]
    },
    "impact": {
-    "score": null,
-    "confidence": "medium",
+    "score": 2,
+    "confidence": "low",
     "basis": "editorial",
     "notes": {
-     "en": "First European AI Mode market; matters for UK traffic patterns, not for rankings directly.",
-     "de": "Erster europäischer AI-Mode-Markt; relevant für Traffic-Muster in Großbritannien, nicht direkt für Rankings."
+     "en": "Rated like the US launch, with low confidence: there is no UK-specific usage or traffic data, and until December 2026 clicks from AI Mode could not be told apart from other Google traffic (see the googsrc=ai-uk entry).",
+     "de": "Bewertet wie der Start in den USA, mit geringer Sicherheit: Nutzungs- oder Traffic-Daten für Großbritannien gibt es nicht, und bis Dezember 2026 ließen sich Klicks aus AI Mode nicht von anderem Google-Traffic unterscheiden (siehe Eintrag zu googsrc=ai-uk)."
     }
    },
    "sources": [
@@ -10132,7 +10141,8 @@
    ],
    "related": [
     "2025-06-24-ai-mode-india",
-    "2025-10-07-ai-mode-expands-germany"
+    "2025-10-07-ai-mode-expands-germany",
+    "2026-12-01-googsrc-ai-uk-parameter"
    ],
    "tags": [
     "ai-mode",
@@ -10160,7 +10170,7 @@
    "duration_days": null,
    "primary_source": "https://blog.google/around-the-globe/google-europe/united-kingdom/ai-mode-search-uk/",
    "created": "2026-10-08",
-   "updated": "2026-10-09"
+   "updated": "2026-12-16"
   },
   {
    "id": "2025-07-25-chatgpt-google-results-tests",
@@ -10619,8 +10629,8 @@
    "confirmation": "official",
    "name": "AI Mode launches in India",
    "summary": {
-    "en": "India became the first market outside the US to get AI Mode: Google launched it on 24 June 2025 as an English-language Search Labs experiment, and opened it to everyone in India without Labs sign-up in early July 2025.",
-    "de": "Indien war der erste Markt außerhalb der USA mit AI Mode: Google startete es am 24. Juni 2025 als englischsprachiges Search-Labs-Experiment und öffnete es Anfang Juli 2025 für alle Nutzer in Indien ohne Labs-Anmeldung."
+    "en": "India became the first market outside the US to get AI Mode: Google launched it on 24 June 2025 as an English-language Search Labs experiment, and opened it to everyone in India without Labs sign-up on July 8, 2025.",
+    "de": "Indien war der erste Markt außerhalb der USA mit AI Mode: Google startete es am 24. Juni 2025 als englischsprachiges Search-Labs-Experiment und öffnete es am 8. Juli 2025 für alle Nutzer in Indien ohne Labs-Anmeldung."
    },
    "update_types": [
     "ai_search",
@@ -10645,12 +10655,12 @@
     ]
    },
    "impact": {
-    "score": null,
-    "confidence": "medium",
+    "score": 2,
+    "confidence": "low",
     "basis": "editorial",
     "notes": {
-     "en": "First international expansion of AI Mode; relevant for traffic from India, not for rankings directly.",
-     "de": "Erste internationale Ausweitung von AI Mode; relevant für Traffic aus Indien, nicht direkt für Rankings."
+     "en": "Rated like the US launch, with low confidence: there is no India-specific traffic data; Google only reported more than 100 million monthly users for the US and India combined (July 2025).",
+     "de": "Bewertet wie der Start in den USA, mit geringer Sicherheit: Daten zum Traffic in Indien gibt es nicht; Google nannte nur mehr als 100 Millionen monatliche Nutzer für die USA und Indien zusammen (Juli 2025)."
     }
    },
    "sources": [
@@ -10669,6 +10679,22 @@
      "type": "news",
      "published": "2025-06-24",
      "accessed": "2026-10-09"
+    },
+    {
+     "url": "https://blog.google/intl/en-in/feed/ai-mode-in-google-search-rolling-out-in-india/",
+     "publisher": "Google India Blog",
+     "title": "AI Mode in Google Search rolling out in India",
+     "type": "official",
+     "published": "2025-07-08",
+     "accessed": "2026-12-16"
+    },
+    {
+     "url": "https://blog.google/inside-google/message-ceo/alphabet-earnings-q2-2025/",
+     "publisher": "Google",
+     "title": "Q2 2025 earnings call: remarks from our CEO",
+     "type": "official",
+     "published": "2025-07-23",
+     "accessed": "2026-12-16"
     }
    ],
    "related": [
@@ -10701,7 +10727,7 @@
    "duration_days": null,
    "primary_source": "https://blog.google/intl/en-in/products/google-search-introducing-ai-mode-in-india/",
    "created": "2026-10-08",
-   "updated": "2026-10-09"
+   "updated": "2026-12-16"
   },
   {
    "id": "2025-06-16-ai-mode-in-search-console",
@@ -10735,7 +10761,7 @@
     "regions": "global"
    },
    "impact": {
-    "score": null,
+    "score": 0,
     "confidence": "medium",
     "basis": "editorial",
     "notes": {
@@ -10785,7 +10811,7 @@
    "duration_days": null,
    "primary_source": "https://developers.google.com/search/updates",
    "created": "2026-10-08",
-   "updated": "2026-10-08"
+   "updated": "2026-12-16"
   },
   {
    "id": "2025-06-13-chatgpt-search-quality-upgrade",
@@ -11215,12 +11241,12 @@
     ]
    },
    "impact": {
-    "score": null,
-    "confidence": "high",
-    "basis": "editorial",
+    "score": 2,
+    "confidence": "medium",
+    "basis": "referral_traffic",
     "notes": {
-     "en": "Major product launch; impact shows mainly in traffic and CTR, not in ranking volatility.",
-     "de": "Großer Produktstart; Wirkung vor allem bei Traffic und CTR, nicht in der Ranking-Volatilität."
+     "en": "Almost no clicks per use: in Semrush clickstream data (US desktop, May to July 2025) 92–94% of AI Mode sessions ended without a visit to another site. But AI Mode was a separate tab used for a small share of searches at first (about 1% of desktop sessions in July 2025 according to Semrush; Google reported more than 100 million monthly users in the US and India); its share only grew substantially in 2026.",
+     "de": "Kaum Klicks pro Nutzung: In Semrush-Clickstream-Daten (USA, Desktop, Mai bis Juli 2025) endeten 92–94 % der AI-Mode-Sitzungen ohne Besuch einer anderen Website. AI Mode war aber ein eigener Tab mit anfangs kleinem Anteil an den Suchen (laut Semrush rund 1 % der Desktop-Sitzungen im Juli 2025; Google nannte mehr als 100 Millionen monatliche Nutzer in den USA und Indien); deutlich wuchs der Anteil erst 2026."
     }
    },
    "sources": [
@@ -11231,6 +11257,22 @@
      "type": "official",
      "published": "2025-05-20",
      "accessed": "2026-10-08"
+    },
+    {
+     "url": "https://www.semrush.com/blog/google-ai-mode-seo-impact/",
+     "publisher": "Semrush",
+     "title": "Google AI Mode: SEO impact study",
+     "type": "study",
+     "published": "2025-07-30",
+     "accessed": "2026-12-16"
+    },
+    {
+     "url": "https://blog.google/inside-google/message-ceo/alphabet-earnings-q2-2025/",
+     "publisher": "Google",
+     "title": "Q2 2025 earnings call: remarks from our CEO",
+     "type": "official",
+     "published": "2025-07-23",
+     "accessed": "2026-12-16"
     }
    ],
    "related": [
@@ -11263,7 +11305,7 @@
    "duration_days": null,
    "primary_source": "https://blog.google/products/search/google-search-ai-mode-update/",
    "created": "2026-10-08",
-   "updated": "2026-10-08"
+   "updated": "2026-12-16"
   },
   {
    "id": "2025-04-29-meta-ai-app",
@@ -11537,8 +11579,8 @@
     "confidence": "medium",
     "basis": "editorial",
     "notes": {
-     "en": "Not a ranking event but a structural traffic effect; two independent studies point the same way, though they are correlational.",
-     "de": "Kein Ranking-Ereignis, sondern ein struktureller Traffic-Effekt; zwei unabhängige Studien weisen in dieselbe Richtung, sind aber korrelativ."
+     "en": "Not a ranking event but a structural traffic effect; two independent studies point the same way, though they are correlational. The effect is rated on the entry for the AI Overviews launch.",
+     "de": "Kein Ranking-Ereignis, sondern ein struktureller Traffic-Effekt; zwei unabhängige Studien weisen in dieselbe Richtung, sind aber korrelativ. Bewertet ist der Effekt beim Eintrag zum Start der AI Overviews."
     },
     "affected_verticals": [
      "news_publishing",
@@ -11573,6 +11615,9 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "related": [
+    "2024-05-14-ai-overviews-launch-us"
+   ],
    "countries": [
     "US"
    ],
@@ -11590,7 +11635,7 @@
    "duration_days": null,
    "primary_source": "https://ahrefs.com/blog/ai-overviews-reduce-clicks/",
    "created": "2026-10-08",
-   "updated": "2026-10-08"
+   "updated": "2026-12-16"
   },
   {
    "id": "2025-04-16-chatgpt-o3-o4-mini",
@@ -12276,7 +12321,7 @@
     ]
    },
    "impact": {
-    "score": null,
+    "score": 0,
     "confidence": "medium",
     "basis": "editorial",
     "notes": {
@@ -12320,7 +12365,7 @@
    "duration_days": null,
    "primary_source": "https://blog.google/products/search/ai-mode-search/",
    "created": "2026-10-08",
-   "updated": "2026-10-08"
+   "updated": "2026-12-16"
   },
   {
    "id": "2025-02-27-chatgpt-gpt-4-5-preview",
@@ -13877,12 +13922,12 @@
     "regions": "global"
    },
    "impact": {
-    "score": null,
-    "confidence": "medium",
+    "score": 3,
+    "confidence": "low",
     "basis": "editorial",
     "notes": {
-     "en": "SERP feature expansion; affects CTR in newly covered markets, not rankings.",
-     "de": "Ausweitung eines SERP-Features; betrifft die CTR in neuen Märkten, nicht die Rankings."
+     "en": "Rated like the later launches in Germany and France: AI summaries above the results reduce clicks to websites in every newly covered market. There are no market-by-market measurements for this wave.",
+     "de": "Bewertet wie die späteren Starts in Deutschland und Frankreich: KI-Zusammenfassungen über den Ergebnissen verringern in jedem neuen Markt die Klicks auf Websites. Messungen je Markt gibt es für diese Welle nicht."
     }
    },
    "sources": [
@@ -13896,7 +13941,9 @@
     }
    ],
    "related": [
-    "2024-05-14-ai-overviews-launch-us"
+    "2024-05-14-ai-overviews-launch-us",
+    "2025-03-26-ai-overviews-germany-europe",
+    "2026-07-22-ai-overviews-ai-mode-france"
    ],
    "tags": [
     "ai-overviews",
@@ -13922,7 +13969,7 @@
    "duration_days": null,
    "primary_source": "https://blog.google/products/search/ai-overviews-search-october-2024/",
    "created": "2026-10-08",
-   "updated": "2026-10-08"
+   "updated": "2026-12-16"
   },
   {
    "id": "2024-10-22-claude-3-5-sonnet-upgrade",
@@ -15262,12 +15309,12 @@
     ]
    },
    "impact": {
-    "score": null,
+    "score": 5,
     "confidence": "high",
-    "basis": "editorial",
+    "basis": "referral_traffic",
     "notes": {
-     "en": "Major SERP change affecting click-through rates rather than rankings; no single volatility spike attributed to it.",
-     "de": "Große SERP-Änderung mit Auswirkung auf Klickraten statt auf Rankings; keine einzelne Volatilitätsspitze zuzuordnen."
+     "en": "Named in our scale as an example of a historic change: AI summaries above the results moved clicks away from websites rather than reshuffling rankings. Ahrefs measured about a third fewer clicks for the top result on informational keywords with an AI Overview, and Pew found users clicked a result in 8% of visits with an AI summary versus 15% without (see related entry).",
+     "de": "In unserer Skala als Beispiel für eine historische Änderung genannt: KI-Zusammenfassungen über den Ergebnissen zogen Klicks von Websites ab, statt Rankings umzuwerfen. Ahrefs maß rund ein Drittel weniger Klicks für das erste Ergebnis bei informationalen Keywords mit AI Overview, Pew fand Klicks auf ein Ergebnis in 8 % der Besuche mit KI-Zusammenfassung gegenüber 15 % ohne (siehe verknüpfter Eintrag)."
     }
    },
    "sources": [
@@ -15278,10 +15325,27 @@
      "type": "official",
      "published": "2024-05-14",
      "accessed": "2026-10-08"
+    },
+    {
+     "url": "https://ahrefs.com/blog/ai-overviews-reduce-clicks/",
+     "publisher": "Ahrefs",
+     "title": "AI Overviews Reduce Clicks by 34.5%",
+     "type": "study",
+     "published": "2025-04-17",
+     "accessed": "2026-10-08"
+    },
+    {
+     "url": "https://www.pewresearch.org/short-reads/2025/07/22/google-users-are-less-likely-to-click-on-links-when-an-ai-summary-appears-in-the-results/",
+     "publisher": "Pew Research Center",
+     "title": "Google users are less likely to click on links when an AI summary appears in the results",
+     "type": "study",
+     "published": "2025-07-22",
+     "accessed": "2026-10-08"
     }
    ],
    "related": [
-    "2023-05-10-search-generative-experience-launch"
+    "2023-05-10-search-generative-experience-launch",
+    "2025-04-17-ai-overviews-ctr-studies"
    ],
    "tags": [
     "ai-overviews",
@@ -15309,7 +15373,7 @@
    "duration_days": null,
    "primary_source": "https://blog.google/products/search/generative-ai-google-search-may-2024/",
    "created": "2026-10-08",
-   "updated": "2026-10-08"
+   "updated": "2026-12-16"
   },
   {
    "id": "2024-05-13-chatgpt-gpt-4o-default",
@@ -17059,7 +17123,7 @@
     ]
    },
    "impact": {
-    "score": null,
+    "score": 0,
     "confidence": "medium",
     "basis": "editorial",
     "notes": {
@@ -17103,7 +17167,7 @@
    "duration_days": null,
    "primary_source": "https://blog.google/products/search/generative-ai-search/",
    "created": "2026-10-08",
-   "updated": "2026-10-08"
+   "updated": "2026-12-16"
   },
   {
    "id": "2023-05-10-gemini-bard-waitlist-removed",

@@ -32,12 +32,12 @@
     ]
   },
   "impact": {
-    "score": null,
-    "confidence": "medium",
-    "basis": "editorial",
+    "score": 4,
+    "confidence": "high",
+    "basis": "ranking_volatility",
     "notes": {
-      "en": "A gradual, year-long shift rather than a volatility event, so no score; matters for queries where forum results compete with publishers.",
-      "de": "Eine allmähliche, ganzjährige Verschiebung statt eines Volatilitätsereignisses, daher kein Score; relevant für Suchanfragen, bei denen Foren mit Publishern konkurrieren."
+      "en": "SISTRIX measured reddit.com's US visibility rising from 69 to 668 points in 2023 and to 1,942 in 2024 (+191%), making it the third most visible US domain; Amsive found niche review and travel sites dropping out of the top 100 for queries where Reddit now ranked. A major shift with clear losers, built up over two years rather than in a single update.",
+      "de": "SISTRIX maß für reddit.com in den USA einen Anstieg der Sichtbarkeit von 69 auf 668 Punkte im Jahr 2023 und auf 1.942 im Jahr 2024 (+191 %), womit die Domain auf Platz 3 der sichtbarsten US-Domains kam; Amsive fand Nischen-Testseiten und Reiseseiten, die bei Suchanfragen mit Reddit-Rankings aus den Top 100 fielen. Eine große Verschiebung mit klaren Verlierern, die sich über zwei Jahre aufbaute statt in einem einzelnen Update."
     },
     "affected_verticals": [
       "forums_ugc",
@@ -58,8 +58,34 @@
       "publisher": "Search Engine Journal",
       "title": "Does Google Favor UGC? Reddit Leads In Search Growth [STUDY]",
       "type": "news",
-      "published": null,
-      "accessed": "2026-10-08"
+      "published": "2025-01-23",
+      "accessed": "2026-12-16"
+    },
+    {
+      "url": "https://www.sistrix.com/blog/indexwatch-2023-us-winners/",
+      "publisher": "SISTRIX",
+      "title": "IndexWatch 2023: US Winners",
+      "type": "study",
+      "published": "2024-01-26",
+      "accessed": "2026-12-16",
+      "quote": "Reddit, which saw an unprecedented spike in visibility beginning around the end of July."
+    },
+    {
+      "url": "https://www.sistrix.com/blog/indexwatch-seo-winners-in-google-us-search-2024/",
+      "publisher": "SISTRIX",
+      "title": "IndexWatch: SEO Winners in Google US Search 2024",
+      "type": "study",
+      "published": "2025-01-17",
+      "accessed": "2026-12-16",
+      "quote": "Reddit was once again the biggest absolute winner of SEO visibility in 2024"
+    },
+    {
+      "url": "https://amsive.com/insights/seo/reddit-is-seeing-explosive-seo-growth-but-is-it-truly-helpful-to-users",
+      "publisher": "Amsive",
+      "title": "Reddit's SEO Growth: A Deep Dive",
+      "type": "study",
+      "published": "2024-07-31",
+      "accessed": "2026-12-16"
     }
   ],
   "tags": [
@@ -73,6 +99,6 @@
   },
   "meta": {
     "created": "2026-10-08",
-    "updated": "2026-10-08"
+    "updated": "2026-12-16"
   }
 }

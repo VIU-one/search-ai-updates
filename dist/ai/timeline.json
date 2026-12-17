@@ -562,7 +562,7 @@
    "end": null,
    "start_time": null,
    "end_time": null,
-   "impact": null,
+   "impact": 0,
    "impact_basis": "editorial",
    "verticals": [
     "ecommerce"
@@ -2071,7 +2071,7 @@
    "end": null,
    "start_time": null,
    "end_time": null,
-   "impact": null,
+   "impact": 0,
    "impact_basis": "editorial",
    "verticals": [
     "all"
@@ -2108,7 +2108,7 @@
    "end": null,
    "start_time": null,
    "end_time": null,
-   "impact": null,
+   "impact": 0,
    "impact_basis": "editorial",
    "verticals": [
     "all"
@@ -2277,7 +2277,7 @@
    "end": null,
    "start_time": null,
    "end_time": null,
-   "impact": null,
+   "impact": 0,
    "impact_basis": "editorial",
    "verticals": [
     "all"
@@ -3403,7 +3403,7 @@
    "end": null,
    "start_time": null,
    "end_time": null,
-   "impact": null,
+   "impact": 2,
    "impact_basis": "editorial",
    "verticals": [
     "all"
@@ -3831,7 +3831,7 @@
    "end": null,
    "start_time": null,
    "end_time": null,
-   "impact": null,
+   "impact": 2,
    "impact_basis": "editorial",
    "verticals": [
     "all"
@@ -4045,7 +4045,7 @@
    "end": null,
    "start_time": null,
    "end_time": null,
-   "impact": null,
+   "impact": 2,
    "impact_basis": "editorial",
    "verticals": [
     "all"
@@ -4081,7 +4081,7 @@
    "end": null,
    "start_time": null,
    "end_time": null,
-   "impact": null,
+   "impact": 0,
    "impact_basis": "editorial",
    "verticals": [
     "all"
@@ -4263,8 +4263,8 @@
    "end": null,
    "start_time": null,
    "end_time": null,
-   "impact": null,
-   "impact_basis": "editorial",
+   "impact": 2,
+   "impact_basis": "referral_traffic",
    "verticals": [
     "all"
    ],
@@ -4699,7 +4699,7 @@
    "end": null,
    "start_time": null,
    "end_time": null,
-   "impact": null,
+   "impact": 0,
    "impact_basis": "editorial",
    "verticals": [
     "all"
@@ -5337,7 +5337,7 @@
    "end": null,
    "start_time": null,
    "end_time": null,
-   "impact": null,
+   "impact": 3,
    "impact_basis": "editorial",
    "verticals": [
     "all"
@@ -5916,8 +5916,8 @@
    "end": null,
    "start_time": null,
    "end_time": null,
-   "impact": null,
-   "impact_basis": "editorial",
+   "impact": 5,
+   "impact_basis": "referral_traffic",
    "verticals": [
     "all"
    ],
@@ -6614,7 +6614,7 @@
    "end": null,
    "start_time": null,
    "end_time": null,
-   "impact": null,
+   "impact": 0,
    "impact_basis": "editorial",
    "verticals": [
     "all"

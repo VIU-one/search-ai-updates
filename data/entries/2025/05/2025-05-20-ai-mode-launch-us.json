@@ -34,12 +34,12 @@
     ]
   },
   "impact": {
-    "score": null,
-    "confidence": "high",
-    "basis": "editorial",
+    "score": 2,
+    "confidence": "medium",
+    "basis": "referral_traffic",
     "notes": {
-      "en": "Major product launch; impact shows mainly in traffic and CTR, not in ranking volatility.",
-      "de": "Großer Produktstart; Wirkung vor allem bei Traffic und CTR, nicht in der Ranking-Volatilität."
+      "en": "Almost no clicks per use: in Semrush clickstream data (US desktop, May to July 2025) 92–94% of AI Mode sessions ended without a visit to another site. But AI Mode was a separate tab used for a small share of searches at first (about 1% of desktop sessions in July 2025 according to Semrush; Google reported more than 100 million monthly users in the US and India); its share only grew substantially in 2026.",
+      "de": "Kaum Klicks pro Nutzung: In Semrush-Clickstream-Daten (USA, Desktop, Mai bis Juli 2025) endeten 92–94 % der AI-Mode-Sitzungen ohne Besuch einer anderen Website. AI Mode war aber ein eigener Tab mit anfangs kleinem Anteil an den Suchen (laut Semrush rund 1 % der Desktop-Sitzungen im Juli 2025; Google nannte mehr als 100 Millionen monatliche Nutzer in den USA und Indien); deutlich wuchs der Anteil erst 2026."
     }
   },
   "sources": [
@@ -50,6 +50,22 @@
       "type": "official",
       "published": "2025-05-20",
       "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://www.semrush.com/blog/google-ai-mode-seo-impact/",
+      "publisher": "Semrush",
+      "title": "Google AI Mode: SEO impact study",
+      "type": "study",
+      "published": "2025-07-30",
+      "accessed": "2026-12-16"
+    },
+    {
+      "url": "https://blog.google/inside-google/message-ceo/alphabet-earnings-q2-2025/",
+      "publisher": "Google",
+      "title": "Q2 2025 earnings call: remarks from our CEO",
+      "type": "official",
+      "published": "2025-07-23",
+      "accessed": "2026-12-16"
     }
   ],
   "related": [
@@ -67,6 +83,6 @@
   },
   "meta": {
     "created": "2026-10-08",
-    "updated": "2026-10-08"
+    "updated": "2026-12-16"
   }
 }

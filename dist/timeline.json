@@ -167,7 +167,7 @@
    "end": "2026-12-09",
    "start_time": "2026-12-08T08:29:00Z",
    "end_time": "2026-12-09T12:45:00Z",
-   "impact": null,
+   "impact": 1,
    "impact_basis": "editorial",
    "verticals": [
     "all"
@@ -762,7 +762,7 @@
    "end": null,
    "start_time": null,
    "end_time": null,
-   "impact": null,
+   "impact": 0,
    "impact_basis": "editorial",
    "verticals": [
     "ecommerce"
@@ -1904,7 +1904,7 @@
    "end": null,
    "start_time": null,
    "end_time": null,
-   "impact": null,
+   "impact": 0,
    "impact_basis": "editorial",
    "verticals": [
     "all"
@@ -2206,7 +2206,7 @@
    "end": null,
    "start_time": null,
    "end_time": null,
-   "impact": null,
+   "impact": 1,
    "impact_basis": "editorial",
    "verticals": [
     "large_brands",
@@ -2312,7 +2312,7 @@
    "end": null,
    "start_time": null,
    "end_time": null,
-   "impact": null,
+   "impact": 0,
    "impact_basis": "editorial",
    "verticals": [
     "all"
@@ -3089,7 +3089,7 @@
    "end": null,
    "start_time": null,
    "end_time": null,
-   "impact": null,
+   "impact": 0,
    "impact_basis": "editorial",
    "verticals": [
     "all"
@@ -3126,7 +3126,7 @@
    "end": null,
    "start_time": null,
    "end_time": null,
-   "impact": null,
+   "impact": 0,
    "impact_basis": "editorial",
    "verticals": [
     "all"
@@ -3431,7 +3431,7 @@
    "end": null,
    "start_time": null,
    "end_time": null,
-   "impact": null,
+   "impact": 0,
    "impact_basis": "editorial",
    "verticals": [
     "all"
@@ -3855,7 +3855,7 @@
    "end": null,
    "start_time": null,
    "end_time": null,
-   "impact": null,
+   "impact": 1,
    "impact_basis": "editorial",
    "verticals": [
     "all"
@@ -4866,7 +4866,7 @@
    "end": null,
    "start_time": null,
    "end_time": null,
-   "impact": null,
+   "impact": 0,
    "impact_basis": "editorial",
    "verticals": [
     "all"
@@ -5182,7 +5182,7 @@
    "end": null,
    "start_time": null,
    "end_time": null,
-   "impact": null,
+   "impact": 1,
    "impact_basis": "editorial",
    "verticals": [
     "all"
@@ -5346,7 +5346,7 @@
    "end": null,
    "start_time": null,
    "end_time": null,
-   "impact": null,
+   "impact": 2,
    "impact_basis": "editorial",
    "verticals": [
     "all"
@@ -5765,7 +5765,7 @@
    "end": null,
    "start_time": null,
    "end_time": null,
-   "impact": null,
+   "impact": 1,
    "impact_basis": "editorial",
    "verticals": [
     "news_publishing"
@@ -6090,7 +6090,7 @@
    "end": null,
    "start_time": null,
    "end_time": null,
-   "impact": null,
+   "impact": 2,
    "impact_basis": "editorial",
    "verticals": [
     "all"
@@ -6433,7 +6433,7 @@
    "end": null,
    "start_time": null,
    "end_time": null,
-   "impact": null,
+   "impact": 2,
    "impact_basis": "editorial",
    "verticals": [
     "all"
@@ -6502,7 +6502,7 @@
    "end": null,
    "start_time": null,
    "end_time": null,
-   "impact": null,
+   "impact": 0,
    "impact_basis": "editorial",
    "verticals": [
     "all"
@@ -6568,7 +6568,7 @@
    "end": null,
    "start_time": null,
    "end_time": null,
-   "impact": null,
+   "impact": 1,
    "impact_basis": "editorial",
    "verticals": [
     "all"
@@ -6788,8 +6788,8 @@
    "end": null,
    "start_time": null,
    "end_time": null,
-   "impact": null,
-   "impact_basis": "editorial",
+   "impact": 2,
+   "impact_basis": "referral_traffic",
    "verticals": [
     "all"
    ],
@@ -7393,7 +7393,7 @@
    "end": null,
    "start_time": null,
    "end_time": null,
-   "impact": null,
+   "impact": 0,
    "impact_basis": "editorial",
    "verticals": [
     "all"
@@ -8644,7 +8644,7 @@
    "end": null,
    "start_time": null,
    "end_time": null,
-   "impact": null,
+   "impact": 3,
    "impact_basis": "editorial",
    "verticals": [
     "all"
@@ -9832,8 +9832,8 @@
    "end": null,
    "start_time": null,
    "end_time": null,
-   "impact": null,
-   "impact_basis": "editorial",
+   "impact": 5,
+   "impact_basis": "referral_traffic",
    "verticals": [
     "all"
    ],
@@ -10738,8 +10738,8 @@
    "end": "2024-12-31",
    "start_time": null,
    "end_time": null,
-   "impact": null,
-   "impact_basis": "editorial",
+   "impact": 4,
+   "impact_basis": "ranking_volatility",
    "verticals": [
     "forums_ugc"
    ],
@@ -12086,7 +12086,7 @@
    "end": null,
    "start_time": null,
    "end_time": null,
-   "impact": null,
+   "impact": 0,
    "impact_basis": "editorial",
    "verticals": [
     "all"

@@ -29,7 +29,7 @@
     "regions": "global"
   },
   "impact": {
-    "score": null,
+    "score": 1,
     "confidence": "high",
     "basis": "editorial",
     "notes": {
@@ -58,6 +58,6 @@
   },
   "meta": {
     "created": "2026-10-08",
-    "updated": "2026-10-08"
+    "updated": "2026-12-16"
   }
 }

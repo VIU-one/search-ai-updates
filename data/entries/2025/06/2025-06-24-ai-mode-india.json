@@ -7,8 +7,8 @@
   "confirmation": "official",
   "name": "AI Mode launches in India",
   "summary": {
-    "en": "India became the first market outside the US to get AI Mode: Google launched it on 24 June 2025 as an English-language Search Labs experiment, and opened it to everyone in India without Labs sign-up in early July 2025.",
-    "de": "Indien war der erste Markt außerhalb der USA mit AI Mode: Google startete es am 24. Juni 2025 als englischsprachiges Search-Labs-Experiment und öffnete es Anfang Juli 2025 für alle Nutzer in Indien ohne Labs-Anmeldung."
+    "en": "India became the first market outside the US to get AI Mode: Google launched it on 24 June 2025 as an English-language Search Labs experiment, and opened it to everyone in India without Labs sign-up on July 8, 2025.",
+    "de": "Indien war der erste Markt außerhalb der USA mit AI Mode: Google startete es am 24. Juni 2025 als englischsprachiges Search-Labs-Experiment und öffnete es am 8. Juli 2025 für alle Nutzer in Indien ohne Labs-Anmeldung."
   },
   "update_types": [
     "ai_search",
@@ -33,12 +33,12 @@
     ]
   },
   "impact": {
-    "score": null,
-    "confidence": "medium",
+    "score": 2,
+    "confidence": "low",
     "basis": "editorial",
     "notes": {
-      "en": "First international expansion of AI Mode; relevant for traffic from India, not for rankings directly.",
-      "de": "Erste internationale Ausweitung von AI Mode; relevant für Traffic aus Indien, nicht direkt für Rankings."
+      "en": "Rated like the US launch, with low confidence: there is no India-specific traffic data; Google only reported more than 100 million monthly users for the US and India combined (July 2025).",
+      "de": "Bewertet wie der Start in den USA, mit geringer Sicherheit: Daten zum Traffic in Indien gibt es nicht; Google nannte nur mehr als 100 Millionen monatliche Nutzer für die USA und Indien zusammen (Juli 2025)."
     }
   },
   "sources": [
@@ -57,6 +57,22 @@
       "type": "news",
       "published": "2025-06-24",
       "accessed": "2026-10-09"
+    },
+    {
+      "url": "https://blog.google/intl/en-in/feed/ai-mode-in-google-search-rolling-out-in-india/",
+      "publisher": "Google India Blog",
+      "title": "AI Mode in Google Search rolling out in India",
+      "type": "official",
+      "published": "2025-07-08",
+      "accessed": "2026-12-16"
+    },
+    {
+      "url": "https://blog.google/inside-google/message-ceo/alphabet-earnings-q2-2025/",
+      "publisher": "Google",
+      "title": "Q2 2025 earnings call: remarks from our CEO",
+      "type": "official",
+      "published": "2025-07-23",
+      "accessed": "2026-12-16"
     }
   ],
   "related": [
@@ -74,6 +90,6 @@
   },
   "meta": {
     "created": "2026-10-08",
-    "updated": "2026-10-09"
+    "updated": "2026-12-16"
   }
 }

@@ -34,12 +34,12 @@
     ]
   },
   "impact": {
-    "score": null,
+    "score": 5,
     "confidence": "high",
-    "basis": "editorial",
+    "basis": "referral_traffic",
     "notes": {
-      "en": "Major SERP change affecting click-through rates rather than rankings; no single volatility spike attributed to it.",
-      "de": "Große SERP-Änderung mit Auswirkung auf Klickraten statt auf Rankings; keine einzelne Volatilitätsspitze zuzuordnen."
+      "en": "Named in our scale as an example of a historic change: AI summaries above the results moved clicks away from websites rather than reshuffling rankings. Ahrefs measured about a third fewer clicks for the top result on informational keywords with an AI Overview, and Pew found users clicked a result in 8% of visits with an AI summary versus 15% without (see related entry).",
+      "de": "In unserer Skala als Beispiel für eine historische Änderung genannt: KI-Zusammenfassungen über den Ergebnissen zogen Klicks von Websites ab, statt Rankings umzuwerfen. Ahrefs maß rund ein Drittel weniger Klicks für das erste Ergebnis bei informationalen Keywords mit AI Overview, Pew fand Klicks auf ein Ergebnis in 8 % der Besuche mit KI-Zusammenfassung gegenüber 15 % ohne (siehe verknüpfter Eintrag)."
     }
   },
   "sources": [
@@ -50,10 +50,27 @@
       "type": "official",
       "published": "2024-05-14",
       "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://ahrefs.com/blog/ai-overviews-reduce-clicks/",
+      "publisher": "Ahrefs",
+      "title": "AI Overviews Reduce Clicks by 34.5%",
+      "type": "study",
+      "published": "2025-04-17",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://www.pewresearch.org/short-reads/2025/07/22/google-users-are-less-likely-to-click-on-links-when-an-ai-summary-appears-in-the-results/",
+      "publisher": "Pew Research Center",
+      "title": "Google users are less likely to click on links when an AI summary appears in the results",
+      "type": "study",
+      "published": "2025-07-22",
+      "accessed": "2026-10-08"
     }
   ],
   "related": [
-    "2023-05-10-search-generative-experience-launch"
+    "2023-05-10-search-generative-experience-launch",
+    "2025-04-17-ai-overviews-ctr-studies"
   ],
   "tags": [
     "ai-overviews",
@@ -66,6 +83,6 @@
   },
   "meta": {
     "created": "2026-10-08",
-    "updated": "2026-10-08"
+    "updated": "2026-12-16"
   }
 }

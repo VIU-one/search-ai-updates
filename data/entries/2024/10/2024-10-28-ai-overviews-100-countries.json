@@ -30,12 +30,12 @@
     "regions": "global"
   },
   "impact": {
-    "score": null,
-    "confidence": "medium",
+    "score": 3,
+    "confidence": "low",
     "basis": "editorial",
     "notes": {
-      "en": "SERP feature expansion; affects CTR in newly covered markets, not rankings.",
-      "de": "Ausweitung eines SERP-Features; betrifft die CTR in neuen Märkten, nicht die Rankings."
+      "en": "Rated like the later launches in Germany and France: AI summaries above the results reduce clicks to websites in every newly covered market. There are no market-by-market measurements for this wave.",
+      "de": "Bewertet wie die späteren Starts in Deutschland und Frankreich: KI-Zusammenfassungen über den Ergebnissen verringern in jedem neuen Markt die Klicks auf Websites. Messungen je Markt gibt es für diese Welle nicht."
     }
   },
   "sources": [
@@ -49,7 +49,9 @@
     }
   ],
   "related": [
-    "2024-05-14-ai-overviews-launch-us"
+    "2024-05-14-ai-overviews-launch-us",
+    "2025-03-26-ai-overviews-germany-europe",
+    "2026-07-22-ai-overviews-ai-mode-france"
   ],
   "tags": [
     "ai-overviews",
@@ -62,6 +64,6 @@
   },
   "meta": {
     "created": "2026-10-08",
-    "updated": "2026-10-08"
+    "updated": "2026-12-16"
   }
 }

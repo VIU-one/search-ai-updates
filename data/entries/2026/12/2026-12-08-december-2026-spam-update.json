@@ -45,12 +45,12 @@
     "regions": "global"
   },
   "impact": {
-    "score": null,
+    "score": 1,
     "confidence": "low",
     "basis": "editorial",
     "notes": {
-      "en": "No impact analysis has been published; Search Engine Roundtable only saw anecdotal forum reports. The strong volatility from December 10 (see related entry) may be residual impact of this update, but that is not confirmed.",
-      "de": "Eine Analyse der Auswirkungen wurde nicht veröffentlicht; Search Engine Roundtable sah nur einzelne Forenberichte. Die starke Volatilität ab dem 10. Dezember (siehe verknüpfter Eintrag) könnte eine Nachwirkung dieses Updates sein, bestätigt ist das nicht."
+      "en": "Only isolated forum reports of sites losing traffic; by December 16 no tool provider or analyst had published losses attributed to this update. Semrush Sensor was already very high before the rollout, and the strong volatility from December 10 (see related entry) is not attributed to it.",
+      "de": "Nur vereinzelte Forenberichte über Websites mit Traffic-Verlusten; bis zum 16. Dezember hatte kein Tool-Anbieter und kein Analyst diesem Update zugeordnete Verluste veröffentlicht. Der Semrush Sensor war schon vor dem Rollout sehr hoch, und die starke Volatilität ab dem 10. Dezember (siehe verknüpfter Eintrag) wird ihm nicht zugeordnet."
     }
   },
   "sources": [
@@ -101,6 +101,15 @@
       "type": "news",
       "published": "2026-12-09",
       "accessed": "2026-12-14"
+    },
+    {
+      "url": "https://www.semrush.com/blog/google-spam-update-december-2026/",
+      "publisher": "Semrush",
+      "title": "Google December 2026 spam update",
+      "type": "tool",
+      "published": "2026-12-15",
+      "accessed": "2026-12-16",
+      "quote": "Sensor's score for all categories was in the very high range on December 8 and 9, then fell to 6.8 on December 10."
     }
   ],
   "status_incident": {
@@ -120,6 +129,6 @@
   },
   "meta": {
     "created": "2026-12-08",
-    "updated": "2026-12-14"
+    "updated": "2026-12-16"
   }
 }

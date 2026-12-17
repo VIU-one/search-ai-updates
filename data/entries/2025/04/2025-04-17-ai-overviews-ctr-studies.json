@@ -35,8 +35,8 @@
     "confidence": "medium",
     "basis": "editorial",
     "notes": {
-      "en": "Not a ranking event but a structural traffic effect; two independent studies point the same way, though they are correlational.",
-      "de": "Kein Ranking-Ereignis, sondern ein struktureller Traffic-Effekt; zwei unabhängige Studien weisen in dieselbe Richtung, sind aber korrelativ."
+      "en": "Not a ranking event but a structural traffic effect; two independent studies point the same way, though they are correlational. The effect is rated on the entry for the AI Overviews launch.",
+      "de": "Kein Ranking-Ereignis, sondern ein struktureller Traffic-Effekt; zwei unabhängige Studien weisen in dieselbe Richtung, sind aber korrelativ. Bewertet ist der Effekt beim Eintrag zum Start der AI Overviews."
     },
     "affected_verticals": [
       "news_publishing",
@@ -73,6 +73,9 @@
   },
   "meta": {
     "created": "2026-10-08",
-    "updated": "2026-10-08"
-  }
+    "updated": "2026-12-16"
+  },
+  "related": [
+    "2024-05-14-ai-overviews-launch-us"
+  ]
 }

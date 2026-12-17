@@ -33,7 +33,7 @@
     ]
   },
   "impact": {
-    "score": null,
+    "score": 0,
     "confidence": "medium",
     "basis": "editorial",
     "notes": {
@@ -62,6 +62,6 @@
   },
   "meta": {
     "created": "2026-10-08",
-    "updated": "2026-10-08"
+    "updated": "2026-12-16"
   }
 }

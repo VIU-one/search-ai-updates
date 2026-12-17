@@ -28,12 +28,12 @@
     "regions": "global"
   },
   "impact": {
-    "score": null,
-    "confidence": "medium",
+    "score": 2,
+    "confidence": "low",
     "basis": "editorial",
     "notes": {
-      "en": "Market expansion of AI Mode; affects traffic patterns in DACH, not rankings directly.",
-      "de": "Markterweiterung von AI Mode; beeinflusst Traffic-Muster im DACH-Raum, nicht direkt die Rankings."
+      "en": "Rated like the US launch, with low confidence: there is no German usage or click data for AI Mode. SISTRIX counted about 15 source links per German AI Mode answer, with YouTube in about 40% of answers and Google often linking its own services (October 2025).",
+      "de": "Bewertet wie der Start in den USA, mit geringer Sicherheit: Nutzungs- oder Klickdaten zu AI Mode in Deutschland gibt es nicht. SISTRIX zählte rund 15 Quellenlinks pro deutscher AI-Mode-Antwort, YouTube in rund 40 % der Antworten, und Google verlinkte häufig eigene Dienste (Oktober 2025)."
     }
   },
   "sources": [
@@ -52,6 +52,15 @@
       "type": "news",
       "published": null,
       "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://www.sistrix.de/news/top-quellen-im-ai-mode-deutschland-google-liebt-sich-selbst-am-meisten/",
+      "publisher": "SISTRIX",
+      "title": "Top-Quellen im AI Mode Deutschland: Google liebt sich selbst am meisten",
+      "type": "study",
+      "published": "2025-10-27",
+      "accessed": "2026-12-16",
+      "quote": "Am liebsten verlinkt Google auf die eigenen Angebote."
     }
   ],
   "related": [
@@ -69,6 +78,6 @@
   },
   "meta": {
     "created": "2026-10-08",
-    "updated": "2026-10-08"
+    "updated": "2026-12-16"
   }
 }
