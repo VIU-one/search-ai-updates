@@ -7,17 +7,17 @@
   "confirmation": "official",
   "name": "December 2026 core update",
   "summary": {
-    "en": "On November 24, 2026 Google preannounced a core update for the first time: the December 2026 core update focuses on how Google's systems understand and rank relevant content, including for longer and more complex questions, and on personalized results for people with personalization turned on. It applies to all locations and languages. Only on December 16 did Google say that it had released the update on December 2, two weeks earlier; it gave no reason for the late notice. The rollout may take up to three weeks, and on December 16 Google expected it to finish within one to two weeks. The December 2026 spam update (December 8–9) ran during the rollout.",
-    "de": "Am 24. November 2026 kündigte Google erstmals ein Core Update vorab an: Das December 2026 Core Update betrifft, wie Googles Systeme relevante Inhalte verstehen und ranken – auch bei längeren, komplexeren Fragen – sowie personalisierte Ergebnisse für Nutzer mit aktivierter Personalisierung. Es gilt für alle Länder und Sprachen. Erst am 16. Dezember teilte Google mit, dass das Update bereits am 2. Dezember veröffentlicht worden war, also zwei Wochen zuvor; einen Grund für die späte Meldung nannte Google nicht. Der Rollout kann bis zu drei Wochen dauern; am 16. Dezember rechnete Google mit dem Abschluss in ein bis zwei Wochen. Das December 2026 Spam Update (8.–9. Dezember) lief während des Rollouts."
+    "en": "On November 24, 2026 Google preannounced a core update for the first time: the December 2026 core update focuses on how Google's systems understand and rank relevant content, including for longer and more complex questions, and on personalized results for people with personalization turned on. It applies to all locations and languages. Only on December 16 did Google say that it had released the update on December 2, two weeks earlier; it gave no reason for the late notice. Google reported the rollout complete on December 18, 2026, after 16 days. The December 2026 spam update (December 8–9) ran during the rollout.",
+    "de": "Am 24. November 2026 kündigte Google erstmals ein Core Update vorab an: Das December 2026 Core Update betrifft, wie Googles Systeme relevante Inhalte verstehen und ranken – auch bei längeren, komplexeren Fragen – sowie personalisierte Ergebnisse für Nutzer mit aktivierter Personalisierung. Es gilt für alle Länder und Sprachen. Erst am 16. Dezember teilte Google mit, dass das Update bereits am 2. Dezember veröffentlicht worden war, also zwei Wochen zuvor; einen Grund für die späte Meldung nannte Google nicht. Am 18. Dezember 2026 meldete Google den Rollout nach 16 Tagen als abgeschlossen. Das December 2026 Spam Update (8.–9. Dezember) lief während des Rollouts."
   },
   "update_types": [
     "core"
   ],
   "start": "2026-12-02",
   "start_time": null,
-  "end_time": null,
-  "end": null,
-  "rollout_status": "rolling_out",
+  "end_time": "2026-12-18T10:10:00Z",
+  "end": "2026-12-18",
+  "rollout_status": "completed",
   "status_updates": [
     {
       "time": "2026-11-24T15:03:11Z",
@@ -28,6 +28,11 @@
       "time": "2026-12-16T16:35:47Z",
       "status": "SERVICE_INFORMATION",
       "text": "Released the December 2026 core update on December 2, 2026. This core update applies to all locations and languages where Google Search is available. Our guidance about general core updates <https://developers.google.com/search/updates/core-updates> applies. The rollout may take up to 3 weeks to complete."
+    },
+    {
+      "time": "2026-12-18T10:09:53Z",
+      "status": "AVAILABLE",
+      "text": "The rollout was complete as of December 18, 2026. If you'd like to submit feedback on this update <https://developers.google.com/search/docs/ranking/submit-feedback>, include this hashtag in your submission: #December2026CoreUpdate."
     }
   ],
   "date_precision": "day",
@@ -42,12 +47,17 @@
     "regions": "global"
   },
   "impact": {
-    "score": null,
+    "score": 3,
     "confidence": "low",
-    "basis": "editorial",
+    "basis": "ranking_volatility",
+    "affected_verticals": [
+      "ecommerce",
+      "product_reviews",
+      "forums_ugc"
+    ],
     "notes": {
-      "en": "Still rolling out, so no rating yet. The strong volatility reported from December 10 (see related entry) falls within the rollout, and the spam update overlapped with it. Since December 16 rank trackers can no longer see positions beyond 30 for signed-out searches, which limits the data for this update. Interim data for Germany (SEO Südwest, SISTRIX visibility index of 48 selected domains, December 1–18): price comparison sites gained most (billiger.de +25%), while LinkedIn (−23%), test portals and Reddit (−6.5%) lost; part of the November 2026 core update losses was reversed, others continued.",
-      "de": "Der Rollout läuft noch, daher noch keine Bewertung. Die starke Volatilität ab dem 10. Dezember (siehe verknüpfter Eintrag) fällt in den Rollout, und das Spam Update lief parallel. Seit dem 16. Dezember sehen Rank-Tracker bei abgemeldeten Suchen keine Positionen jenseits von Platz 30 mehr, was die Datenlage für dieses Update einschränkt. Zwischenstand für Deutschland (SEO Südwest, SISTRIX-Sichtbarkeitsindex von 48 ausgewählten Domains, 1.–18. Dezember): Preisvergleichsseiten gewannen am stärksten (billiger.de +25 %), LinkedIn (−23 %), Testportale und Reddit (−6,5 %) verloren; ein Teil der Verluste aus dem November 2026 Core Update wurde zurückgedreht, andere setzten sich fort."
+      "en": "First rating after the rollout finished on December 18. Most trackers shown by Search Engine Roundtable spiked from December 10–11 and again over the following weekend (the separate volatility entry is rated here), and forum posts described sudden traffic drops; the spam update overlapped. Data for Germany (SEO Südwest, SISTRIX visibility index of 48 selected domains, December 1–18) shows clear winners and losers: price comparison sites gained most (billiger.de +25%), while LinkedIn (−23%), test portals and Reddit (−6.5%) lost, and part of the November 2026 core update losses was reversed. Confidence stays low: few quantitative analyses so far, and since December 16 rank trackers cannot see positions beyond 30 for signed-out searches.",
+      "de": "Erste Bewertung nach Abschluss des Rollouts am 18. Dezember. Die meisten von Search Engine Roundtable gezeigten Tracker schlugen ab dem 10./11. Dezember und erneut am folgenden Wochenende aus (der eigene Eintrag zu dieser Volatilität wird hier bewertet); in Foren wurden plötzliche Traffic-Einbrüche beschrieben, und das Spam Update lief parallel. Die Daten für Deutschland (SEO Südwest, SISTRIX-Sichtbarkeitsindex von 48 ausgewählten Domains, 1.–18. Dezember) zeigen klare Gewinner und Verlierer: Preisvergleichsseiten gewannen am stärksten (billiger.de +25 %), LinkedIn (−23 %), Testportale und Reddit (−6,5 %) verloren, und ein Teil der Verluste aus dem November 2026 Core Update wurde zurückgedreht. Die Konfidenz bleibt niedrig: bisher wenige quantitative Analysen, und seit dem 16. Dezember sehen Rank-Tracker bei abgemeldeten Suchen keine Positionen jenseits von Platz 30."
     }
   },
   "sources": [
@@ -57,7 +67,7 @@
       "title": "December 2026 core update",
       "type": "official",
       "published": "2026-11-24",
-      "accessed": "2026-12-08"
+      "accessed": "2026-12-18"
     },
     {
       "url": "https://developers.google.com/search/docs/ranking/stay-informed",
@@ -125,6 +135,14 @@
       "published": "2026-12-18",
       "accessed": "2026-12-18",
       "quote": "Das Core Update vom Dezember korrigiert einen Teil der Verluste aus dem November-Update."
+    },
+    {
+      "url": "https://www.seroundtable.com/google-december-2026-core-update-done-42784.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Google December 2026 Core Update Has Completed Rolling Out",
+      "type": "news",
+      "published": "2026-12-18",
+      "accessed": "2026-12-18"
     }
   ],
   "status_incident": {

@@ -141,9 +141,9 @@
    "end": null,
    "start_time": null,
    "end_time": null,
-   "impact": 2,
+   "impact": null,
    "impact_basis": "ranking_volatility",
-   "impact_see_entry": null,
+   "impact_see_entry": "2026-11-24-december-2026-core-update",
    "verticals": [
     "all"
    ],
@@ -412,11 +412,11 @@
     "core"
    ],
    "start": "2026-12-02",
-   "end": null,
+   "end": "2026-12-18",
    "start_time": null,
-   "end_time": null,
-   "impact": null,
-   "impact_basis": "editorial",
+   "end_time": "2026-12-18T10:10:00Z",
+   "impact": 3,
+   "impact_basis": "ranking_volatility",
    "impact_see_entry": null,
    "verticals": [
     "all"

@@ -28,12 +28,13 @@
     "regions": "global"
   },
   "impact": {
-    "score": 2,
+    "score": null,
     "confidence": "low",
     "basis": "ranking_volatility",
+    "see_entry": "2026-11-24-december-2026-core-update",
     "notes": {
-      "en": "Most of the trackers shown by Search Engine Roundtable spiked on December 10–11 and again over the weekend, and forum posts describe sudden drops in traffic. The article gives no numeric readings, and tracker data is still affected by Google's anti-scraping measures. Once the core update has finished, this effect will be rated on its entry.",
-      "de": "Die meisten der von Search Engine Roundtable gezeigten Tracker schlugen am 10. und 11. Dezember und erneut am Wochenende aus; in Foren werden plötzliche Traffic-Einbrüche beschrieben. Der Artikel nennt keine Messwerte, und die Tracker-Daten sind weiterhin durch Googles Anti-Scraping-Maßnahmen beeinträchtigt. Nach Abschluss des Core Updates wird dieser Effekt bei dessen Eintrag bewertet."
+      "en": "Most of the trackers shown by Search Engine Roundtable spiked on December 10–11 and again over the weekend, and forum posts describe sudden drops in traffic. The volatility falls within the December 2026 core update rollout (December 2–18), so its effect is rated on that entry.",
+      "de": "Die meisten der von Search Engine Roundtable gezeigten Tracker schlugen am 10. und 11. Dezember und erneut am Wochenende aus; in Foren werden plötzliche Traffic-Einbrüche beschrieben. Die Volatilität fällt in den Rollout des December 2026 Core Updates (2.–18. Dezember), daher wird ihr Effekt bei dessen Eintrag bewertet."
     }
   },
   "sources": [
@@ -70,6 +71,6 @@
   },
   "meta": {
     "created": "2026-12-14",
-    "updated": "2026-12-17"
+    "updated": "2026-12-18"
   }
 }
