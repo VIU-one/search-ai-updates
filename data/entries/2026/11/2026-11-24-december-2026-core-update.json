@@ -46,8 +46,8 @@
     "confidence": "low",
     "basis": "editorial",
     "notes": {
-      "en": "Still rolling out, so no rating yet. The strong volatility reported from December 10 (see related entry) falls within the rollout, and the spam update overlapped with it. Since December 16 rank trackers can no longer see positions beyond 30 for signed-out searches, which limits the data for this update.",
-      "de": "Der Rollout läuft noch, daher noch keine Bewertung. Die starke Volatilität ab dem 10. Dezember (siehe verknüpfter Eintrag) fällt in den Rollout, und das Spam Update lief parallel. Seit dem 16. Dezember sehen Rank-Tracker bei abgemeldeten Suchen keine Positionen jenseits von Platz 30 mehr, was die Datenlage für dieses Update einschränkt."
+      "en": "Still rolling out, so no rating yet. The strong volatility reported from December 10 (see related entry) falls within the rollout, and the spam update overlapped with it. Since December 16 rank trackers can no longer see positions beyond 30 for signed-out searches, which limits the data for this update. Interim data for Germany (SEO Südwest, SISTRIX visibility index of 48 selected domains, December 1–18): price comparison sites gained most (billiger.de +25%), while LinkedIn (−23%), test portals and Reddit (−6.5%) lost; part of the November 2026 core update losses was reversed, others continued.",
+      "de": "Der Rollout läuft noch, daher noch keine Bewertung. Die starke Volatilität ab dem 10. Dezember (siehe verknüpfter Eintrag) fällt in den Rollout, und das Spam Update lief parallel. Seit dem 16. Dezember sehen Rank-Tracker bei abgemeldeten Suchen keine Positionen jenseits von Platz 30 mehr, was die Datenlage für dieses Update einschränkt. Zwischenstand für Deutschland (SEO Südwest, SISTRIX-Sichtbarkeitsindex von 48 ausgewählten Domains, 1.–18. Dezember): Preisvergleichsseiten gewannen am stärksten (billiger.de +25 %), LinkedIn (−23 %), Testportale und Reddit (−6,5 %) verloren; ein Teil der Verluste aus dem November 2026 Core Update wurde zurückgedreht, andere setzten sich fort."
     }
   },
   "sources": [
@@ -116,6 +116,15 @@
       "type": "news",
       "published": "2026-12-16",
       "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.seo-suedwest.de/11080-google-dezember-2026-core-update-zwischenstand.html",
+      "publisher": "SEO Südwest",
+      "title": "Google Dezember 2026 Core Update: Zwischenstand",
+      "type": "news",
+      "published": "2026-12-18",
+      "accessed": "2026-12-18",
+      "quote": "Das Core Update vom Dezember korrigiert einen Teil der Verluste aus dem November-Update."
     }
   ],
   "status_incident": {
@@ -138,6 +147,6 @@
   },
   "meta": {
     "created": "2026-12-08",
-    "updated": "2026-12-17"
+    "updated": "2026-12-18"
   }
 }
