@@ -49,7 +49,7 @@ https://mcp.searchviu.com/mcp
 Add this address as a custom connector or remote MCP server (Streamable HTTP) in your AI client. In Claude Code, for example:
 
 ```bash
-claude mcp add --transport http searchviu https://mcp.searchviu.com/mcp
+claude mcp add --transport http searchviu-seo-geo https://mcp.searchviu.com/mcp
 ```
 
 | | |
