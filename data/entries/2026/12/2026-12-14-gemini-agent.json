@@ -77,7 +77,8 @@
   ],
   "related": [
     "2026-11-17-gemini-tasks-expansion",
-    "2026-10-15-google-universal-cart"
+    "2026-10-15-google-universal-cart",
+    "2026-12-18-gemini-helium"
   ],
   "tags": [
     "ai-agent",
@@ -90,6 +91,6 @@
   },
   "meta": {
     "created": "2026-12-15",
-    "updated": "2026-12-15"
+    "updated": "2026-12-19"
   }
 }

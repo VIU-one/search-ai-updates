@@ -6,10 +6,101 @@
  "license": "CC-BY-4.0",
  "license_url": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "Source: searchVIU AI Updates – https://www.searchviu.com/en/ai-updates/ (CC BY 4.0)",
- "data_updated": "2026-12-18",
+ "data_updated": "2026-12-19",
  "taxonomy_version": 3,
- "count": 211,
+ "count": 212,
  "entries": [
+  {
+   "id": "2026-12-18-gemini-helium",
+   "kind": "official_update",
+   "engines": [
+    "gemini",
+    "google"
+   ],
+   "confirmation": "official",
+   "name": "Gemini Helium in the Gemini app and AI Mode",
+   "summary": {
+    "en": "On December 18, 2026 Google released Gemini Helium, a model built for speed and efficiency that Google says outperforms Gemini 4 Hydrogen at lower latency and cost. It is rolling out globally: in the Gemini app it is the default model of the new Gemini agent, and free users get it through automatic model selection; in AI Mode in Search it is available to Google AI Pro and Ultra subscribers. Google did not say whether it becomes the default in AI Mode or name countries or languages for it.",
+    "de": "Am 18. Dezember 2026 veröffentlichte Google Gemini Helium, ein auf Geschwindigkeit und Effizienz ausgelegtes Modell, das laut Google besser abschneidet als Gemini 4 Hydrogen, bei geringerer Latenz und niedrigeren Kosten. Es wird weltweit ausgerollt: In der Gemini App ist es das Standardmodell des neuen Gemini-Agenten, kostenlose Nutzer erhalten es über die automatische Modellauswahl; im AI Mode der Google Suche steht es Abonnenten von Google AI Pro und Ultra zur Verfügung. Ob es im AI Mode zum Standard wird und für welche Länder und Sprachen es dort gilt, sagte Google nicht."
+   },
+   "update_types": [
+    "model_release",
+    "ai_search"
+   ],
+   "start": "2026-12-18",
+   "end": null,
+   "date_precision": "day",
+   "rollout_status": "rolling_out",
+   "scope": {
+    "surfaces": [
+     "ai_answers",
+     "ai_mode"
+    ],
+    "verticals": [
+     "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+   },
+   "impact": {
+    "score": null,
+    "confidence": "low",
+    "basis": "editorial",
+    "notes": {
+     "en": "Not rated yet. In Search it reaches only paying subscribers who use AI Mode; in the Gemini app it changes the model behind answers for free users. There are no public measurements of citations or referral traffic yet.",
+     "de": "Noch nicht bewertet. In der Suche erreicht es nur zahlende Abonnenten im AI Mode; in der Gemini App ändert es das Modell hinter den Antworten für kostenlose Nutzer. Öffentliche Messungen zu Zitaten oder Referral-Traffic gibt es noch nicht."
+    }
+   },
+   "sources": [
+    {
+     "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+     "publisher": "The Keyword (Google blog)",
+     "title": "Introducing Gemini Helium",
+     "type": "official",
+     "published": "2026-12-18",
+     "accessed": "2026-12-19",
+     "quote": "for Google AI Pro and Ultra subscribers in AI Mode in Search"
+    },
+    {
+     "url": "https://www.seroundtable.com/google-ai-mode-gemini-helium-42798.html",
+     "publisher": "Search Engine Roundtable",
+     "title": "Gemini Helium Now On Google AI Mode For Subscribers",
+     "type": "news",
+     "published": "2026-12-18",
+     "accessed": "2026-12-19"
+    }
+   ],
+   "related": [
+    "2026-11-12-gemini-4-hydrogen-search",
+    "2026-10-13-gemini-4-argon",
+    "2026-12-14-gemini-agent"
+   ],
+   "tags": [
+    "gemini",
+    "ai-mode"
+   ],
+   "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-12-19"
+   },
+   "countries": "global",
+   "countries_excluded": [],
+   "engines_indirect": [
+    "ecosia",
+    "startpage"
+   ],
+   "engine_groups": [
+    "ai_assistant",
+    "search_engine"
+   ],
+   "year": 2026,
+   "month": 12,
+   "duration_days": null,
+   "primary_source": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+   "created": "2026-12-19",
+   "updated": "2026-12-19"
+  },
   {
    "id": "2026-12-14-gemini-agent",
    "kind": "official_update",
@@ -89,7 +180,8 @@
    ],
    "related": [
     "2026-11-17-gemini-tasks-expansion",
-    "2026-10-15-google-universal-cart"
+    "2026-10-15-google-universal-cart",
+    "2026-12-18-gemini-helium"
    ],
    "tags": [
     "ai-agent",
@@ -116,7 +208,7 @@
    "duration_days": null,
    "primary_source": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/",
    "created": "2026-12-15",
-   "updated": "2026-12-15"
+   "updated": "2026-12-19"
   },
   {
    "id": "2026-12-08-cloudflare-page-insights-default",

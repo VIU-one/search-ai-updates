@@ -6,10 +6,46 @@
  "license": "CC-BY-4.0",
  "license_url": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "Source: searchVIU Search & AI Updates – https://www.searchviu.com/en/search-ai-updates/ (CC BY 4.0)",
- "data_updated": "2026-12-18",
+ "data_updated": "2026-12-19",
  "taxonomy_version": 3,
- "count": 752,
+ "count": 753,
  "entries": [
+  {
+   "id": "2026-12-18-gemini-helium",
+   "kind": "official_update",
+   "engines": [
+    "gemini",
+    "google"
+   ],
+   "engines_indirect": [
+    "ecosia",
+    "startpage"
+   ],
+   "confirmation": "official",
+   "name": "Gemini Helium in the Gemini app and AI Mode",
+   "types": [
+    "model_release",
+    "ai_search"
+   ],
+   "start": "2026-12-18",
+   "end": null,
+   "start_time": null,
+   "end_time": null,
+   "impact": null,
+   "impact_basis": "editorial",
+   "impact_see_entry": null,
+   "verticals": [
+    "all"
+   ],
+   "surfaces": [
+    "ai_answers",
+    "ai_mode"
+   ],
+   "countries": "global",
+   "countries_excluded": [],
+   "review": "verified",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/"
+  },
   {
    "id": "2026-12-16-january-2027-core-update",
    "kind": "official_update",
