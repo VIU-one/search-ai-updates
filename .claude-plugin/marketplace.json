@@ -8,7 +8,7 @@
   "plugins": [
     {
       "name": "searchviu-seo-geo",
-      "source": "./",
+      "source": "./mcp",
       "description": "Google, Bing and AI search updates since 2003 via the searchVIU SEO & GEO MCP server, with two skills for reading the data and checking traffic changes."
     }
   ]

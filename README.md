@@ -46,36 +46,19 @@ The data is also available as a free, read-only MCP server, the **searchVIU SEO 
 https://mcp.searchviu.com/mcp
 ```
 
-Add this address as a custom connector or remote MCP server (Streamable HTTP) in your AI client. In Claude Code, for example:
-
-```bash
-claude mcp add --transport http searchviu-seo-geo https://mcp.searchviu.com/mcp
-```
-
-**As a Claude plugin** (server and both skills in one step). This repository is also a plugin marketplace. In Claude Code:
+As a Claude plugin, with the server and two skills, in Claude Code:
 
 ```
 /plugin install searchviu-seo-geo --marketplace VIU-one/search-ai-updates
 ```
 
-On older versions: `/plugin marketplace add VIU-one/search-ai-updates`, then `/plugin install searchviu-seo-geo@searchviu`. In the Claude apps, add the marketplace `VIU-one/search-ai-updates` under Customize › Plugins.
-
-| | |
-|---|---|
-| Tools | `updates_around_date` (what happened around a date, including rollouts that started earlier), `current_updates` (what is rolling out or announced now), `search_updates` (filter by engine, kind, type, surface, period, impact, country and text), `get_update` (one entry with all sources) |
-| Prompts | `check-traffic-drop`, `update-review` |
-| Resources | taxonomy, editorial rules, license |
-| Skills | [`seo-geo-updates`](skills/seo-geo-updates/SKILL.md) (how to read the data) and [`seo-geo-update-check`](skills/seo-geo-update-check/SKILL.md) (does an update explain a change in traffic?). The server offers them through the MCP Skills extension; you can also copy the folders from [`skills/`](skills/) into your own skills folder. |
-
-Try: *"Our organic traffic has dropped by 15% since December 5. Was there a Google update?"* or *"Is a Google update rolling out right now?"*
-
-The server returns verified entries only. It keeps no record of what you ask: it counts calls per tool and client name, without IP addresses or arguments.
+Other clients, the tools, the skills and all files: [`mcp/`](mcp/).
 
 ## License
 
 - **Data** (`data/`, `dist/`, `schema/`): [CC BY 4.0](LICENSE-DATA.md). Use it for anything, including commercially, as long as you credit the source:
   > Source: searchVIU Search & AI Updates – https://www.searchviu.com/en/search-ai-updates/ (CC BY 4.0)
-- **Code, skills and plugin files** (`scripts/`, `.github/`, `skills/`, `.claude-plugin/`, `.mcp.json`): [MIT](LICENSE)
+- **Code, skills and plugin files** (`scripts/`, `.github/`, `mcp/`, `.claude-plugin/`): [MIT](LICENSE)
 
 ## Repository layout
 
@@ -88,8 +71,8 @@ schema/source-domains.json       domains community PRs may link without review
 scripts/build.py                 validate + generate dist/
 scripts/pr_guard.py              auto-merge policy for community PRs
 docs/EDITORIAL.md                how to classify, rate and source entries
-skills/                          skills for AI agents (also served by the MCP server)
-.claude-plugin/, .mcp.json        Claude plugin and marketplace (MCP server + skills)
+mcp/                             MCP server: Claude plugin, skills, registry entry
+.claude-plugin/marketplace.json  plugin marketplace (points to mcp/)
 ```
 
 ## Building locally
