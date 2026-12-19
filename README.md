@@ -52,7 +52,7 @@ As a Claude plugin, with the server and two skills, in Claude Code:
 /plugin install searchviu-seo-geo --marketplace VIU-one/search-ai-updates
 ```
 
-Other clients, the tools, the skills and all files: [`mcp/`](mcp/).
+Other clients, the tools, the skills and all files: [`mcp/`](mcp/). About the server: [searchviu.com/en/seo-geo-mcp](https://www.searchviu.com/en/seo-geo-mcp/).
 
 ## License
 

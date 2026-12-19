@@ -1,13 +1,14 @@
 {
   "name": "searchviu-seo-geo",
   "displayName": "searchVIU SEO & GEO",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "description": "Google algorithm updates, Bing and AI search updates since 2003, with impact ratings and sources. Connects the searchVIU SEO & GEO MCP server and adds two skills: how to read the data, and how to check whether an update explains a change in traffic, rankings or AI visibility.",
   "author": {
     "name": "searchVIU",
     "url": "https://www.searchviu.com/"
   },
-  "homepage": "https://www.searchviu.com/en/search-ai-updates/",
+  "homepage": "https://www.searchviu.com/en/seo-geo-mcp/",
+  "privacyPolicyUrl": "https://www.searchviu.com/en/privacy/#seo-geo-mcp",
   "repository": "https://github.com/VIU-one/search-ai-updates",
   "license": "MIT",
   "keywords": [

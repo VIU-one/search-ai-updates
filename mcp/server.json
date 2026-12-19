@@ -3,8 +3,8 @@
   "name": "com.searchviu/seo-geo",
   "title": "searchVIU SEO & GEO MCP",
   "description": "Google algorithm updates, Bing and AI search updates since 2003, with impact ratings and sources.",
-  "version": "1.0.1",
-  "websiteUrl": "https://www.searchviu.com/en/search-ai-updates/",
+  "version": "1.0.2",
+  "websiteUrl": "https://www.searchviu.com/en/seo-geo-mcp/",
   "remotes": [
     {
       "type": "streamable-http",
@@ -13,7 +13,7 @@
   ],
   "icons": [
     {
-      "src": "https://raw.githubusercontent.com/VIU-one/search-ai-updates/main/.claude-plugin/icon.png",
+      "src": "https://raw.githubusercontent.com/VIU-one/search-ai-updates/main/mcp/.claude-plugin/icon.png",
       "mimeType": "image/png",
       "sizes": [
         "1024x1024"

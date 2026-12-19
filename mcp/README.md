@@ -8,6 +8,8 @@ https://mcp.searchviu.com/mcp
 
 This folder holds everything that belongs to it: the Claude plugin, the two skills and the entry for the official MCP Registry. The server answers from the data in this repository. Its own code is not public.
 
+About the server: [searchviu.com/en/seo-geo-mcp](https://www.searchviu.com/en/seo-geo-mcp/) ([Deutsch](https://www.searchviu.com/de/seo-geo-mcp/)). Privacy: [privacy policy, section on the MCP server](https://www.searchviu.com/en/privacy/#seo-geo-mcp).
+
 ## Install
 
 **Claude plugin** (server and both skills in one step). In Claude Code:
