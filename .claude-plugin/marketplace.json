@@ -1,0 +1,15 @@
+{
+  "name": "searchviu",
+  "description": "Plugins by searchVIU",
+  "owner": {
+    "name": "searchVIU",
+    "url": "https://www.searchviu.com/"
+  },
+  "plugins": [
+    {
+      "name": "searchviu-seo-geo",
+      "source": "./",
+      "description": "Google, Bing and AI search updates since 2003 via the searchVIU SEO & GEO MCP server, with two skills for reading the data and checking traffic changes."
+    }
+  ]
+}
