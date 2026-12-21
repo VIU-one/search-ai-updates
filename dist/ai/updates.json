@@ -6,9 +6,9 @@
  "license": "CC-BY-4.0",
  "license_url": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "Source: searchVIU AI Updates – https://www.searchviu.com/en/ai-updates/ (CC BY 4.0)",
- "data_updated": "2026-12-19",
+ "data_updated": "2026-12-21",
  "taxonomy_version": 3,
- "count": 212,
+ "count": 213,
  "entries": [
   {
    "id": "2026-12-18-gemini-helium",
@@ -1339,6 +1339,91 @@
    "primary_source": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
    "created": "2026-12-15",
    "updated": "2026-12-15"
+  },
+  {
+   "id": "2026-11-30-ai-mode-multiple-choice-follow-ups",
+   "kind": "observation",
+   "engines": [
+    "google"
+   ],
+   "confirmation": "unconfirmed",
+   "name": "AI Mode asks follow-up questions with answer choices",
+   "summary": {
+    "en": "Google is testing follow-up questions in AI Mode that users answer by picking from several options, like a short questionnaire, to narrow down the answer. Search Engine Roundtable reported the test on November 30, 2026, after earlier tests with predefined answers. On December 19, SEO Südwest saw the multiple-choice follow-ups in German-language searches as well. Google has not announced the feature.",
+    "de": "Google testet im AI Mode Folgefragen, die Nutzer durch Auswahl aus mehreren Optionen beantworten, ähnlich einem kurzen Fragebogen, um die Antwort einzugrenzen. Search Engine Roundtable berichtete am 30. November 2026 über den Test, nach früheren Tests mit vorgegebenen Antworten. Am 19. Dezember sah SEO Südwest die Folgefragen mit Mehrfachauswahl auch in der deutschsprachigen Suche. Google hat die Funktion nicht angekündigt."
+   },
+   "update_types": [
+    "ai_search",
+    "serp_features"
+   ],
+   "start": "2026-11-30",
+   "end": null,
+   "date_precision": "day",
+   "rollout_status": "unknown",
+   "scope": {
+    "surfaces": [
+     "ai_mode"
+    ],
+    "verticals": [
+     "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+   },
+   "impact": {
+    "score": 0,
+    "confidence": "low",
+    "basis": "editorial",
+    "notes": {
+     "en": "A change in how users refine questions inside AI Mode; there is no data on how it affects clicks to websites.",
+     "de": "Eine Änderung daran, wie Nutzer ihre Fragen im AI Mode verfeinern; Daten zur Wirkung auf Klicks zu Websites gibt es nicht."
+    }
+   },
+   "sources": [
+    {
+     "url": "https://www.seroundtable.com/google-ai-mode-follow-up-questionnaire-42640.html",
+     "publisher": "Search Engine Roundtable",
+     "title": "Google AI Mode Questionnaire Style Follow-Up Responses",
+     "type": "news",
+     "published": "2026-11-30",
+     "accessed": "2026-12-21",
+     "quote": "Now, Google is testing the ability to select responses to questions, like a multiple-choice questionnaire."
+    },
+    {
+     "url": "https://www.seo-suedwest.de/11082-google-ai-mode-jetzt-auch-in-deutschsprachiger-suche-mit-folgefragen-per-multiple-choice.html",
+     "publisher": "SEO Südwest",
+     "title": "Google AI Mode jetzt auch in deutschsprachiger Suche mit Folgefragen per Multiple Choice",
+     "type": "news",
+     "published": "2026-12-19",
+     "accessed": "2026-12-21",
+     "quote": "Jetzt sind die Folgefragen mit Mehrfachauswahl auch in der deutschsprachigen Suche zu sehen."
+    }
+   ],
+   "tags": [
+    "ai-mode",
+    "follow-up-questions"
+   ],
+   "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-12-21"
+   },
+   "countries": "global",
+   "countries_excluded": [],
+   "engines_indirect": [
+    "ecosia",
+    "gemini",
+    "startpage"
+   ],
+   "engine_groups": [
+    "search_engine"
+   ],
+   "year": 2026,
+   "month": 11,
+   "duration_days": null,
+   "primary_source": "https://www.seroundtable.com/google-ai-mode-follow-up-questionnaire-42640.html",
+   "created": "2026-12-21",
+   "updated": "2026-12-21"
   },
   {
    "id": "2026-11-24-search-ranking-hub",

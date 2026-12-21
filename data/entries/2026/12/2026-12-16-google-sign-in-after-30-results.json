@@ -7,8 +7,8 @@
   "confirmation": "unconfirmed",
   "name": "Google requires sign-in for results beyond position 30",
   "summary": {
-    "en": "Since about 00:25 UTC on December 16, 2026, Google has shown signed-out users a sign-in page instead of results beyond position 30 (page three). Keyword.com and AccuRanker noticed it first; tests found it in the US, the UK, Germany and Canada. Rank trackers that check positions beyond 30 can no longer see them and show the last known position. DataForSEO said the limit was no longer a test. Google has not commented.",
-    "de": "Seit etwa 00:25 Uhr UTC am 16. Dezember 2026 zeigt Google abgemeldeten Nutzern statt der Ergebnisse jenseits von Platz 30 (Seite drei) eine Anmeldeseite. Keyword.com und AccuRanker bemerkten es zuerst; Tests fanden es in den USA, im Vereinigten Königreich, in Deutschland und in Kanada. Rank-Tracker, die Positionen jenseits von Platz 30 abfragen, sehen diese nicht mehr und zeigen die letzte bekannte Position. Laut DataForSEO ist die Begrenzung kein Test mehr. Google hat sich nicht geäußert."
+    "en": "Since about 00:25 UTC on December 16, 2026, Google has shown signed-out users a sign-in page instead of results beyond position 30 (page three). Keyword.com and AccuRanker noticed it first; tests found it in the US, the UK, Germany and Canada. Rank trackers that check positions beyond 30 can no longer see them and show the last known position. DataForSEO said the limit was no longer a test. Google has not commented. By December 21, DataForSEO and SearchApi said they could retrieve results beyond position 30 again: DataForSEO up to 100 results about two days after the limit started, SearchApi pages 4 to 10 in tests for the US, Brazil and Germany. Whether such results match what real users see is open.",
+    "de": "Seit etwa 00:25 Uhr UTC am 16. Dezember 2026 zeigt Google abgemeldeten Nutzern statt der Ergebnisse jenseits von Platz 30 (Seite drei) eine Anmeldeseite. Keyword.com und AccuRanker bemerkten es zuerst; Tests fanden es in den USA, im Vereinigten Königreich, in Deutschland und in Kanada. Rank-Tracker, die Positionen jenseits von Platz 30 abfragen, sehen diese nicht mehr und zeigen die letzte bekannte Position. Laut DataForSEO ist die Begrenzung kein Test mehr. Google hat sich nicht geäußert. Bis zum 21. Dezember meldeten DataForSEO und SearchApi, dass sie wieder Ergebnisse jenseits von Platz 30 abrufen können: DataForSEO bis zu 100 Ergebnisse, etwa zwei Tage nach Beginn der Sperre, SearchApi die Seiten 4 bis 10 in Tests für die USA, Brasilien und Deutschland. Ob diese Ergebnisse dem entsprechen, was echte Nutzer sehen, ist offen."
   },
   "update_types": [
     "serving",
@@ -66,6 +66,15 @@
       "type": "news",
       "published": "2026-12-17",
       "accessed": "2026-12-17"
+    },
+    {
+      "url": "https://www.seo-suedwest.de/11085-searchapi-und-dataforseo-melden-umgehung-der-google-begrenzung-auf-30-ergebnisse.html",
+      "publisher": "SEO Südwest",
+      "title": "SearchApi und DataForSEO melden Umgehung der Google Begrenzung auf 30 Ergebnisse",
+      "type": "news",
+      "published": "2026-12-21",
+      "accessed": "2026-12-21",
+      "quote": "Mehrere Toolanbieter melden die erfolgreiche Umgehung der Google Begrenzung auf 30 Ergebnisse für nicht eingeloggte Nutzer."
     }
   ],
   "related": [
@@ -80,6 +89,6 @@
   },
   "meta": {
     "created": "2026-12-17",
-    "updated": "2026-12-17"
+    "updated": "2026-12-21"
   }
 }
