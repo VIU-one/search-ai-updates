@@ -8,8 +8,38 @@
  "attribution": "Source: searchVIU AI Updates – https://www.searchviu.com/en/ai-updates/ (CC BY 4.0)",
  "data_updated": "2026-12-21",
  "taxonomy_version": 3,
- "count": 214,
+ "count": 215,
  "entries": [
+  {
+   "id": "2026-12-21-claude-opus-5-6-sonnet-5-6",
+   "kind": "official_update",
+   "engines": [
+    "claude"
+   ],
+   "engines_indirect": [],
+   "confirmation": "official",
+   "name": "Claude Opus 5.6 and Claude Sonnet 5.6",
+   "types": [
+    "model_release"
+   ],
+   "start": "2026-12-21",
+   "end": null,
+   "start_time": null,
+   "end_time": null,
+   "impact": null,
+   "impact_basis": "editorial",
+   "impact_see_entry": null,
+   "verticals": [
+    "all"
+   ],
+   "surfaces": [
+    "ai_answers"
+   ],
+   "countries": "global",
+   "countries_excluded": [],
+   "review": "verified",
+   "url": "https://www.anthropic.com/news/claude-opus-5-6"
+  },
   {
    "id": "2026-12-18-gemini-helium",
    "kind": "official_update",

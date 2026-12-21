@@ -8,8 +8,88 @@
  "attribution": "Source: searchVIU Search & AI Updates – https://www.searchviu.com/en/search-ai-updates/ (CC BY 4.0)",
  "data_updated": "2026-12-21",
  "taxonomy_version": 3,
- "count": 755,
+ "count": 756,
  "entries": [
+  {
+   "id": "2026-12-21-claude-opus-5-6-sonnet-5-6",
+   "kind": "official_update",
+   "engines": [
+    "claude"
+   ],
+   "confirmation": "official",
+   "name": "Claude Opus 5.6 and Claude Sonnet 5.6",
+   "summary": {
+    "en": "Anthropic released Claude Opus 5.6 and Claude Sonnet 5.6, which it describes as clear improvements on the 5.5 models at the same price. Sonnet 5.6 became the default model on the Free plan on claude.ai; both models are available in the Claude apps and Claude Code on paid plans. On Enterprise they are off until an owner turns them on, and on January 5 access and defaults change unless the owner opts out.",
+    "de": "Anthropic veröffentlichte Claude Opus 5.6 und Claude Sonnet 5.6, laut Anthropic deutlich bessere Nachfolger der 5.5-Modelle zum gleichen Preis. Sonnet 5.6 wurde zum Standardmodell im kostenlosen Tarif von claude.ai; in den Claude-Apps und Claude Code stehen beide Modelle in den bezahlten Tarifen bereit. Bei Enterprise sind sie ausgeschaltet, bis ein Owner sie aktiviert; am 5. Januar ändern sich Zugriff und Standards, sofern der Owner nicht widerspricht."
+   },
+   "update_types": [
+    "model_release"
+   ],
+   "start": "2026-12-21",
+   "end": null,
+   "date_precision": "day",
+   "rollout_status": "completed",
+   "scope": {
+    "surfaces": [
+     "ai_answers"
+    ],
+    "verticals": [
+     "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+   },
+   "impact": {
+    "score": null,
+    "confidence": "low",
+    "basis": "editorial",
+    "notes": {
+     "en": "Sonnet 5.6 is now the model free users get by default, so answers change for many users; no public data on changed answers or citations yet, so no score.",
+     "de": "Sonnet 5.6 ist jetzt das Standardmodell für kostenlose Nutzer, die Antworten ändern sich also für viele; noch keine öffentlichen Daten zu veränderten Antworten oder Quellenangaben, daher kein Score."
+    }
+   },
+   "sources": [
+    {
+     "url": "https://www.anthropic.com/news/claude-opus-5-6",
+     "publisher": "Anthropic",
+     "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6",
+     "type": "official",
+     "published": "2026-12-21",
+     "accessed": "2026-12-21",
+     "quote": "We've made it the new default model on our Free plan on claude.ai"
+    },
+    {
+     "url": "https://claude.com/changelog/claude-opus-5-6-and-sonnet-5-6",
+     "publisher": "Claude changelog (Anthropic)",
+     "title": "Claude Opus 5.6 and Claude Sonnet 5.6",
+     "type": "official",
+     "published": "2026-12-21",
+     "accessed": "2026-12-21",
+     "quote": "You can use both in the Claude apps and Claude Code on paid plans, and Sonnet 5.6 in the Claude apps on the Free plan."
+    }
+   ],
+   "tags": [
+    "claude-opus-5-6",
+    "claude-sonnet-5-6"
+   ],
+   "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-12-21"
+   },
+   "countries": "global",
+   "countries_excluded": [],
+   "engines_indirect": [],
+   "engine_groups": [
+    "ai_assistant"
+   ],
+   "year": 2026,
+   "month": 12,
+   "duration_days": null,
+   "primary_source": "https://www.anthropic.com/news/claude-opus-5-6",
+   "created": "2026-12-21",
+   "updated": "2026-12-21"
+  },
   {
    "id": "2026-12-18-gemini-helium",
    "kind": "official_update",
