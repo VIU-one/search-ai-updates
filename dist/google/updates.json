@@ -333,8 +333,8 @@
    "confirmation": "unconfirmed",
    "name": "Google Cloud blog post says far fewer people click through to sources, then is removed",
    "summary": {
-    "en": "On December 15, 2026 two Google Cloud employees published a post on the Google Cloud blog about making websites ready for AI crawlers with Cloud CDN. It said that with AI answer engines far fewer people click through to the source, and it recommended Markdown versions of pages and an llms.txt file, both of which the Google Search team had been sceptical about. After Search Engine Roundtable reported on the post on December 20, Google took it down. Google Search had disputed studies showing fewer clicks from AI Overviews. Nothing changed in Search itself; the entry records the statement.",
-    "de": "Am 15. Dezember 2026 veröffentlichten zwei Mitarbeiter von Google Cloud im Google-Cloud-Blog einen Beitrag dazu, wie man Websites mit Cloud CDN für KI-Crawler vorbereitet. Darin hieß es, dass bei KI-Antwortmaschinen weit weniger Menschen zur Quelle durchklicken; außerdem empfahl der Beitrag Markdown-Versionen von Seiten und eine llms.txt-Datei, beides Dinge, die das Google-Suche-Team bisher skeptisch sah. Nachdem Search Engine Roundtable am 20. Dezember darüber berichtet hatte, nahm Google den Beitrag offline. Google Search hatte Studien widersprochen, die weniger Klicks durch AI Overviews zeigten. An der Suche selbst hat sich nichts geändert; der Eintrag hält die Aussage fest."
+    "en": "On December 15, 2026 two Google Cloud employees published a post on the Google Cloud blog about making websites ready for AI crawlers with Cloud CDN. It said that with AI answer engines far fewer people click through to the source, and it recommended Markdown versions of pages and an llms.txt file, although Google Search's own guide to generative AI features says Search does not use such files. After Search Engine Roundtable reported on the post on December 20, Google took it down. Google Search had disputed studies showing fewer clicks from AI Overviews. Nothing changed in Search itself; the entry records the statement.",
+    "de": "Am 15. Dezember 2026 veröffentlichten zwei Mitarbeiter von Google Cloud im Google-Cloud-Blog einen Beitrag dazu, wie man Websites mit Cloud CDN für KI-Crawler vorbereitet. Darin hieß es, dass bei KI-Antwortmaschinen weit weniger Menschen zur Quelle durchklicken; außerdem empfahl der Beitrag Markdown-Versionen von Seiten und eine llms.txt-Datei, obwohl der Leitfaden von Google Search zu den KI-Funktionen sagt, dass die Suche solche Dateien nicht nutzt. Nachdem Search Engine Roundtable am 20. Dezember darüber berichtet hatte, nahm Google den Beitrag offline. Google Search hatte Studien widersprochen, die weniger Klicks durch AI Overviews zeigten. An der Suche selbst hat sich nichts geändert; der Eintrag hält die Aussage fest."
    },
    "update_types": [
     "ai_search",
@@ -393,6 +393,23 @@
      "published": "2026-12-21",
      "accessed": "2026-12-21",
      "quote": "Google hat den Beitrag inzwischen gelöscht, man kommt jetzt auf eine 404-Seite."
+    },
+    {
+     "url": "https://developers.google.com/search/docs/fundamentals/ai-optimization-guide",
+     "publisher": "Google Search Central",
+     "title": "Optimizing your website for generative AI features on Google Search",
+     "type": "official",
+     "published": "2026-05-15",
+     "accessed": "2026-12-21",
+     "quote": "You don't need to create new machine readable files, AI text files, markup, or Markdown to appear in Google Search (including its generative AI capabilities), as Google Search itself doesn't use them."
+    },
+    {
+     "url": "https://www.seroundtable.com/google-markdown-files-llms-txt-42805.html",
+     "publisher": "Search Engine Roundtable",
+     "title": "Google Posts Contradictory Advice On Markdown Files & llms.txt",
+     "type": "news",
+     "published": "2026-12-21",
+     "accessed": "2026-12-21"
     }
    ],
    "related": [
@@ -423,7 +440,7 @@
    "year": 2026,
    "month": 12,
    "duration_days": null,
-   "primary_source": "https://cloud.google.com/blog/products/networking/make-your-website-ai-crawler-ready-with-cloud-cdn",
+   "primary_source": "https://developers.google.com/search/docs/fundamentals/ai-optimization-guide",
    "created": "2026-12-21",
    "updated": "2026-12-21"
   },
