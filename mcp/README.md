@@ -6,7 +6,7 @@ Google algorithm updates, Bing and AI search updates since 2003, with impact rat
 https://mcp.searchviu.com/mcp
 ```
 
-This folder holds everything that belongs to it: the Claude plugin, the two skills and the entry for the official MCP Registry. The server answers from the data in this repository. Its own code is not public.
+This folder holds everything that belongs to it: the plugin for Claude, Cursor and Antigravity, the two skills and the entry for the official MCP Registry. The server answers from the data in this repository. Its own code is not public.
 
 About the server: [searchviu.com/en/seo-geo-mcp](https://www.searchviu.com/en/seo-geo-mcp/) ([Deutsch](https://www.searchviu.com/de/seo-geo-mcp/)). Privacy: [privacy policy, section on the MCP server](https://www.searchviu.com/en/privacy/#seo-geo-mcp).
 
@@ -42,13 +42,18 @@ The server returns verified entries only. It keeps no record of what you ask: it
 ## Files
 
 ```
-.claude-plugin/plugin.json   the plugin (name searchviu-seo-geo)
-.claude-plugin/icon.png      its icon
-.mcp.json                    the server entry the plugin adds
-skills/                      the two skills
-server.json                  the entry in the official MCP Registry (com.searchviu/seo-geo)
+.claude-plugin/plugin.json       the Claude plugin (name searchviu-seo-geo)
+.claude-plugin/icon.png          its icon
+.mcp.json                        the server entry the Claude plugin adds
+.cursor-plugin/plugin.json       the same plugin for Cursor
+mcp.json                         the server entry for Cursor
+.antigravity-plugin/plugin.json  the same plugin for Antigravity
+mcp_config.json                  the server entry for Antigravity
+assets/logo.png                  the logo for Cursor and Antigravity
+skills/                          the two skills (shared by all three)
+server.json                      the entry in the official MCP Registry (com.searchviu/seo-geo)
 ```
 
-The marketplace file is [`../.claude-plugin/marketplace.json`](../.claude-plugin/marketplace.json), at the repository root, where Claude Code looks for it.
+The marketplace files are [`../.claude-plugin/marketplace.json`](../.claude-plugin/marketplace.json) and [`../.cursor-plugin/marketplace.json`](../.cursor-plugin/marketplace.json), at the repository root, where Claude Code and Cursor look for them.
 
 Data: CC BY 4.0. Plugin files and skills: MIT. Questions and corrections: [GitHub issues](https://github.com/VIU-one/search-ai-updates/issues).
