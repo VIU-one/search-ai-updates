@@ -8,7 +8,7 @@
  "attribution": "Source: searchVIU Google Algorithm Updates – https://www.searchviu.com/en/google-algorithm-updates/ (CC BY 4.0)",
  "data_updated": "2026-12-21",
  "taxonomy_version": 3,
- "count": 533,
+ "count": 534,
  "entries": [
   {
    "id": "2026-12-18-gemini-helium",
@@ -322,6 +322,109 @@
    "duration_days": null,
    "primary_source": "https://www.seroundtable.com/google-search-login-30-results-42783.html",
    "created": "2026-12-17",
+   "updated": "2026-12-21"
+  },
+  {
+   "id": "2026-12-15-google-cloud-post-fewer-clicks",
+   "kind": "observation",
+   "engines": [
+    "google"
+   ],
+   "confirmation": "unconfirmed",
+   "name": "Google Cloud blog post says far fewer people click through to sources, then is removed",
+   "summary": {
+    "en": "On December 15, 2026 two Google Cloud employees published a post on the Google Cloud blog about making websites ready for AI crawlers with Cloud CDN. It said that with AI answer engines far fewer people click through to the source, and it recommended Markdown versions of pages and an llms.txt file, both of which the Google Search team had been sceptical about. After Search Engine Roundtable reported on the post on December 20, Google took it down. Google Search had disputed studies showing fewer clicks from AI Overviews. Nothing changed in Search itself; the entry records the statement.",
+    "de": "Am 15. Dezember 2026 veröffentlichten zwei Mitarbeiter von Google Cloud im Google-Cloud-Blog einen Beitrag dazu, wie man Websites mit Cloud CDN für KI-Crawler vorbereitet. Darin hieß es, dass bei KI-Antwortmaschinen weit weniger Menschen zur Quelle durchklicken; außerdem empfahl der Beitrag Markdown-Versionen von Seiten und eine llms.txt-Datei, beides Dinge, die das Google-Suche-Team bisher skeptisch sah. Nachdem Search Engine Roundtable am 20. Dezember darüber berichtet hatte, nahm Google den Beitrag offline. Google Search hatte Studien widersprochen, die weniger Klicks durch AI Overviews zeigten. An der Suche selbst hat sich nichts geändert; der Eintrag hält die Aussage fest."
+   },
+   "update_types": [
+    "ai_search",
+    "crawler_bots"
+   ],
+   "start": "2026-12-15",
+   "end": null,
+   "date_precision": "day",
+   "rollout_status": "completed",
+   "scope": {
+    "surfaces": [
+     "ai_overviews",
+     "ai_mode",
+     "ai_answers"
+    ],
+    "verticals": [
+     "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+   },
+   "impact": {
+    "score": 0,
+    "confidence": "medium",
+    "basis": "editorial",
+    "notes": {
+     "en": "A statement, not a change: rankings and traffic are not affected by it. It is notable as a written statement from inside Google that AI answers reduce clicks to sources, published outside the Search team and then withdrawn.",
+     "de": "Eine Aussage, keine Änderung: Rankings und Traffic sind davon nicht betroffen. Bemerkenswert ist sie als schriftliche Aussage aus Google, dass KI-Antworten die Klicks zu den Quellen verringern, veröffentlicht außerhalb des Search-Teams und dann zurückgezogen."
+    }
+   },
+   "sources": [
+    {
+     "url": "https://cloud.google.com/blog/products/networking/make-your-website-ai-crawler-ready-with-cloud-cdn",
+     "publisher": "Google Cloud Blog",
+     "title": "Make your website AI-crawler ready with Cloud CDN",
+     "type": "operator_rep",
+     "published": "2026-12-15",
+     "accessed": "2026-12-21",
+     "quote": "Far fewer people click through to see the source.",
+     "archive_url": "https://web.archive.org/web/20261215173508/https://cloud.google.com/blog/products/networking/make-your-website-ai-crawler-ready-with-cloud-cdn"
+    },
+    {
+     "url": "https://www.seroundtable.com/google-far-fewer-people-click-through-to-see-the-source-42804.html",
+     "publisher": "Search Engine Roundtable",
+     "title": "Google Confirms: Far Fewer People Click Through To See The Source",
+     "type": "news",
+     "published": "2026-12-20",
+     "accessed": "2026-12-21",
+     "quote": "Update: as expected, Google took down the blog post."
+    },
+    {
+     "url": "https://www.seo-suedwest.de/11086-weniger-klicks-aus-der-ki-suche-google-entfernt-beitrag-zu-llms-txt-und-markdown-fuer-ki-crawler.html",
+     "publisher": "SEO Südwest",
+     "title": "Weniger Klicks aus der KI-Suche: Google entfernt Beitrag zu llms.txt und Markdown für KI-Crawler",
+     "type": "news",
+     "published": "2026-12-21",
+     "accessed": "2026-12-21",
+     "quote": "Google hat den Beitrag inzwischen gelöscht, man kommt jetzt auf eine 404-Seite."
+    }
+   ],
+   "related": [
+    "2025-04-17-ai-overviews-ctr-studies",
+    "2024-05-14-ai-overviews-launch-us",
+    "2026-12-01-search-console-ai-clicks"
+   ],
+   "tags": [
+    "ai-clicks",
+    "llms-txt",
+    "statement"
+   ],
+   "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-12-21"
+   },
+   "countries": "global",
+   "countries_excluded": [],
+   "engines_indirect": [
+    "ecosia",
+    "gemini",
+    "startpage"
+   ],
+   "engine_groups": [
+    "search_engine"
+   ],
+   "year": 2026,
+   "month": 12,
+   "duration_days": null,
+   "primary_source": "https://cloud.google.com/blog/products/networking/make-your-website-ai-crawler-ready-with-cloud-cdn",
+   "created": "2026-12-21",
    "updated": "2026-12-21"
   },
   {
@@ -10842,7 +10945,8 @@
     "date": "2026-10-08"
    },
    "related": [
-    "2024-05-14-ai-overviews-launch-us"
+    "2024-05-14-ai-overviews-launch-us",
+    "2026-12-15-google-cloud-post-fewer-clicks"
    ],
    "countries": [
     "US"
@@ -10861,7 +10965,7 @@
    "duration_days": null,
    "primary_source": "https://ahrefs.com/blog/ai-overviews-reduce-clicks/",
    "created": "2026-10-08",
-   "updated": "2026-12-17"
+   "updated": "2026-12-21"
   },
   {
    "id": "2025-04-09-unconfirmed-volatility",

@@ -8,7 +8,7 @@
  "attribution": "Source: searchVIU Google Algorithm Updates – https://www.searchviu.com/en/google-algorithm-updates/ (CC BY 4.0)",
  "data_updated": "2026-12-21",
  "taxonomy_version": 3,
- "count": 533,
+ "count": 534,
  "entries": [
   {
    "id": "2026-12-18-gemini-helium",
@@ -119,6 +119,43 @@
    "countries_excluded": [],
    "review": "verified",
    "url": "https://www.seroundtable.com/google-search-login-30-results-42783.html"
+  },
+  {
+   "id": "2026-12-15-google-cloud-post-fewer-clicks",
+   "kind": "observation",
+   "engines": [
+    "google"
+   ],
+   "engines_indirect": [
+    "ecosia",
+    "gemini",
+    "startpage"
+   ],
+   "confirmation": "unconfirmed",
+   "name": "Google Cloud blog post says far fewer people click through to sources, then is removed",
+   "types": [
+    "ai_search",
+    "crawler_bots"
+   ],
+   "start": "2026-12-15",
+   "end": null,
+   "start_time": null,
+   "end_time": null,
+   "impact": 0,
+   "impact_basis": "editorial",
+   "impact_see_entry": null,
+   "verticals": [
+    "all"
+   ],
+   "surfaces": [
+    "ai_overviews",
+    "ai_mode",
+    "ai_answers"
+   ],
+   "countries": "global",
+   "countries_excluded": [],
+   "review": "verified",
+   "url": "https://cloud.google.com/blog/products/networking/make-your-website-ai-crawler-ready-with-cloud-cdn"
   },
   {
    "id": "2026-12-14-gemini-agent",
