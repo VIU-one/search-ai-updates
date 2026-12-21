@@ -410,6 +410,14 @@
      "type": "news",
      "published": "2026-12-21",
      "accessed": "2026-12-21"
+    },
+    {
+     "url": "https://searchengineland.com/google-removes-blog-post-saying-it-broke-the-contract-with-the-web-504754",
+     "publisher": "Search Engine Land",
+     "title": "Google removes blog post saying it broke the contract with the web",
+     "type": "news",
+     "published": "2026-12-21",
+     "accessed": "2026-12-21"
     }
    ],
    "related": [
@@ -2556,8 +2564,8 @@
      "health"
     ],
     "notes": {
-     "en": "SISTRIX and SEO Südwest report large visibility shifts for well-known German domains between November 9 and 29 (for example gutefrage.net −33%, idealo −15%, DeepL +52%), and SISTRIX saw losses for reference sites, publishers and apparel brands in the UK. Volatility trackers were muted and partly unreliable because of Google's anti-scraping measures, so the score rests mainly on visibility-index analyses. SISTRIX's December Top 100 for Germany shows that idealo.de and kleinanzeigen.de began losing visibility in late October, before the update started. An analysis of 352 sites shared by Lily Ray (Ahrefs organic traffic, compared with October 19 to November 8) found that self-promotional listicles fell to 54% of their pre-update traffic, while independent listicles stayed at 93% and review platforms rose to 114%.",
-     "de": "SISTRIX und SEO Südwest berichten für bekannte deutsche Domains von großen Sichtbarkeitsverschiebungen zwischen dem 9. und 29. November (zum Beispiel gutefrage.net −33 %, idealo −15 %, DeepL +52 %); im Vereinigten Königreich sah SISTRIX Verluste bei Nachschlagewerken, Publishern und Modemarken. Volatilitäts-Tracker schlugen nur verhalten aus und waren wegen Googles Anti-Scraping-Maßnahmen teils unzuverlässig; der Score stützt sich daher vor allem auf Sichtbarkeitsanalysen. Die Top-100-Auswertung von SISTRIX für Deutschland im Dezember zeigt, dass idealo.de und kleinanzeigen.de schon Ende Oktober, vor dem Start des Updates, an Sichtbarkeit verloren. Eine von Lily Ray geteilte Auswertung von 352 Websites (organischer Traffic laut Ahrefs, verglichen mit dem 19. Oktober bis 8. November) ergab, dass Listicles als Eigenwerbung auf 54 % ihres Traffics vor dem Update fielen, unabhängige Listicles bei 93 % lagen und Bewertungsplattformen auf 114 % stiegen."
+     "en": "SISTRIX and SEO Südwest report large visibility shifts for well-known German domains between November 9 and 29 (for example gutefrage.net −33%, idealo −15%, DeepL +52%), and SISTRIX saw losses for reference sites, publishers and apparel brands in the UK. Volatility trackers were muted and partly unreliable because of Google's anti-scraping measures, so the score rests mainly on visibility-index analyses. SISTRIX's December Top 100 for Germany shows that idealo.de and kleinanzeigen.de began losing visibility in late October, before the update started. An analysis of 352 sites shared by Lily Ray (Ahrefs organic traffic, compared with October 19 to November 8) found that self-promotional listicles fell to 54% of their pre-update traffic, while independent listicles stayed at 93% and review platforms rose to 114%. Search Console and GA4 data from more than 40 B2B sites in one agency portfolio (Search Engine Land, December 21; one post-update week, compared with the same week in 2025) showed a loss of about 3% of Google clicks overall: sites with fewer than 2,000 weekly clicks lost a median 14%, sites with more than 10,000 weekly clicks 2%, and longer queries of four or five words lost 6–8%.",
+     "de": "SISTRIX und SEO Südwest berichten für bekannte deutsche Domains von großen Sichtbarkeitsverschiebungen zwischen dem 9. und 29. November (zum Beispiel gutefrage.net −33 %, idealo −15 %, DeepL +52 %); im Vereinigten Königreich sah SISTRIX Verluste bei Nachschlagewerken, Publishern und Modemarken. Volatilitäts-Tracker schlugen nur verhalten aus und waren wegen Googles Anti-Scraping-Maßnahmen teils unzuverlässig; der Score stützt sich daher vor allem auf Sichtbarkeitsanalysen. Die Top-100-Auswertung von SISTRIX für Deutschland im Dezember zeigt, dass idealo.de und kleinanzeigen.de schon Ende Oktober, vor dem Start des Updates, an Sichtbarkeit verloren. Eine von Lily Ray geteilte Auswertung von 352 Websites (organischer Traffic laut Ahrefs, verglichen mit dem 19. Oktober bis 8. November) ergab, dass Listicles als Eigenwerbung auf 54 % ihres Traffics vor dem Update fielen, unabhängige Listicles bei 93 % lagen und Bewertungsplattformen auf 114 % stiegen. Search-Console- und GA4-Daten von mehr als 40 B2B-Websites aus dem Kundenstamm einer Agentur (Search Engine Land, 21. Dezember; eine Woche nach dem Update, verglichen mit derselben Woche 2025) zeigten insgesamt rund 3 % weniger Google-Klicks: Websites mit weniger als 2.000 Klicks pro Woche verloren im Median 14 %, Websites mit mehr als 10.000 Klicks 2 %, längere Suchanfragen mit vier oder fünf Wörtern 6–8 %."
     }
    },
    "sources": [
@@ -2658,6 +2666,15 @@
      "published": "2026-12-15",
      "accessed": "2026-12-15",
      "quote": "Wie es aussieht, hat auch das Google Core Update vom November eigennützige Listicles abgewertet."
+    },
+    {
+     "url": "https://searchengineland.com/google-november-2026-core-update-impact-b2b-504702",
+     "publisher": "Search Engine Land",
+     "title": "Google's November 2026 core update hit smaller B2B sites hard",
+     "type": "study",
+     "published": "2026-12-21",
+     "accessed": "2026-12-21",
+     "quote": "Sites with fewer than 2,000 weekly clicks experienced a median 14% decline after adjusting for seasonality."
     }
    ],
    "status_incident": {
@@ -2693,7 +2710,7 @@
    "duration_days": 15,
    "primary_source": "https://status.search.google.com/incidents/WLxcJyC6jMWMfryxsKMc",
    "created": "2026-12-08",
-   "updated": "2026-12-16"
+   "updated": "2026-12-21"
   },
   {
    "id": "2026-11-09-generative-ai-report-logging-error",
