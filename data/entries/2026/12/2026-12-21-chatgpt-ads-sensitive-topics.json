@@ -1,0 +1,72 @@
+{
+  "id": "2026-12-21-chatgpt-ads-sensitive-topics",
+  "kind": "official_update",
+  "engines": [
+    "chatgpt"
+  ],
+  "confirmation": "official",
+  "name": "ChatGPT ad policy: no ads next to sensitive health, legal or financial topics",
+  "summary": {
+    "en": "OpenAI updated its ad policies for ChatGPT (version 1.8, December 21, 2026) and clarified that no ads appear alongside content focused on sensitive health, legal or financial issues, even when the question is phrased in general terms or does not say who is affected. Routine questions such as filing a tax return or renewing a visa can still carry ads.",
+    "de": "OpenAI hat seine Werberichtlinien für ChatGPT aktualisiert (Version 1.8, 21. Dezember 2026) und klargestellt, dass neben Inhalten zu sensiblen Gesundheits-, Rechts- oder Finanzthemen keine Anzeigen erscheinen, auch wenn die Frage allgemein formuliert ist oder offenlässt, wen sie betrifft. Routinefragen wie zur Steuererklärung oder zur Visumverlängerung können weiterhin Anzeigen erhalten."
+  },
+  "update_types": [
+    "ads_monetization"
+  ],
+  "start": "2026-12-21",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "ai_answers"
+    ],
+    "verticals": [
+      "health",
+      "legal",
+      "finance"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 0,
+    "confidence": "low",
+    "basis": "editorial",
+    "notes": {
+      "en": "Policy clarification that narrows where ads can appear; it does not change answers or citations.",
+      "de": "Klarstellung der Richtlinie, die einschränkt, wo Anzeigen erscheinen dürfen; Antworten und Quellenangaben ändern sich nicht."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://openai.com/policies/ad-policies/",
+      "publisher": "OpenAI",
+      "title": "Ad policies",
+      "type": "official",
+      "published": "2026-12-21",
+      "accessed": "2026-12-22",
+      "quote": "We do not show ads alongside content focused on sensitive health, legal, or financial issues, even if the question is phrased generally or doesn’t identify who is affected."
+    },
+    {
+      "url": "https://www.seroundtable.com/openai-ad-policy-no-ads-sensitive-health-legal-or-financial-issues-42817.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "OpenAI Updates Ad Policy: No Ads For Sensitive Health, Legal, Or Financial Issues",
+      "type": "news",
+      "published": "2026-12-21",
+      "accessed": "2026-12-22"
+    }
+  ],
+  "tags": [
+    "chatgpt-ads"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-12-22"
+  },
+  "meta": {
+    "created": "2026-12-22",
+    "updated": "2026-12-22"
+  }
+}

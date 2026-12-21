@@ -6,9 +6,9 @@
  "license": "CC-BY-4.0",
  "license_url": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "Source: searchVIU Search & AI Updates – https://www.searchviu.com/en/search-ai-updates/ (CC BY 4.0)",
- "data_updated": "2026-12-21",
+ "data_updated": "2026-12-22",
  "taxonomy_version": 3,
- "count": 756,
+ "count": 757,
  "entries": [
   {
    "id": "2026-12-21-claude-opus-5-6-sonnet-5-6",
@@ -39,6 +39,38 @@
    "countries_excluded": [],
    "review": "verified",
    "url": "https://www.anthropic.com/news/claude-opus-5-6"
+  },
+  {
+   "id": "2026-12-21-chatgpt-ads-sensitive-topics",
+   "kind": "official_update",
+   "engines": [
+    "chatgpt"
+   ],
+   "engines_indirect": [],
+   "confirmation": "official",
+   "name": "ChatGPT ad policy: no ads next to sensitive health, legal or financial topics",
+   "types": [
+    "ads_monetization"
+   ],
+   "start": "2026-12-21",
+   "end": null,
+   "start_time": null,
+   "end_time": null,
+   "impact": 0,
+   "impact_basis": "editorial",
+   "impact_see_entry": null,
+   "verticals": [
+    "health",
+    "legal",
+    "finance"
+   ],
+   "surfaces": [
+    "ai_answers"
+   ],
+   "countries": "global",
+   "countries_excluded": [],
+   "review": "verified",
+   "url": "https://openai.com/policies/ad-policies/"
   },
   {
    "id": "2026-12-18-gemini-helium",
