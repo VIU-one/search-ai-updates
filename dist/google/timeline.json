@@ -6,7 +6,7 @@
  "license": "CC-BY-4.0",
  "license_url": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "Source: searchVIU Google Algorithm Updates – https://www.searchviu.com/en/google-algorithm-updates/ (CC BY 4.0)",
- "data_updated": "2026-12-22",
+ "data_updated": "2026-12-23",
  "taxonomy_version": 3,
  "count": 535,
  "entries": [
@@ -42,7 +42,7 @@
    "countries": "global",
    "countries_excluded": [],
    "review": "verified",
-   "url": "https://www.seo-suedwest.de/11089-google-search-console-bietet-jetzt-mcp-server.html"
+   "url": "https://docs.cloud.google.com/mcp/supported-products"
   },
   {
    "id": "2026-12-18-gemini-helium",

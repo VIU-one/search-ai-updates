@@ -32,8 +32,8 @@
     "confidence": "low",
     "basis": "editorial",
     "notes": {
-      "en": "New access route for AI agents to existing Search Console data; rankings and reports are unchanged. Checked on December 22: the endpoint answers an MCP initialize request and lists the tools query and sites_list. Testers quoted by Search Engine Roundtable report that it needs a user's own OAuth client in Google Cloud, and that AI figures come by date and page but not by query.",
-      "de": "Neuer Zugang für KI-Agenten zu vorhandenen Search-Console-Daten; Rankings und Berichte ändern sich nicht. Geprüft am 22. Dezember: Der Endpunkt beantwortet eine MCP-Initialisierung und listet die Tools query und sites_list. Von Search Engine Roundtable zitierte Tester berichten, dass ein eigener OAuth-Client in Google Cloud nötig ist und KI-Zahlen nach Datum und Seite, aber nicht nach Suchanfrage kommen."
+      "en": "New access route for AI agents to existing Search Console data; rankings and reports are unchanged. Checked on December 22: the endpoint answers an MCP initialize request and lists the tools query and sites_list. It needs an OAuth token with read access to Search Console (testers use the OAuth Playground or their own OAuth client), and according to testers AI figures come by date and page but not by query. The server is not on Google Cloud's list of supported MCP servers; Search Engine Journal found references to it from October 2026, when it still listed a third tool.",
+      "de": "Neuer Zugang für KI-Agenten zu vorhandenen Search-Console-Daten; Rankings und Berichte ändern sich nicht. Geprüft am 22. Dezember: Der Endpunkt beantwortet eine MCP-Initialisierung und listet die Tools query und sites_list. Nötig ist ein OAuth-Token mit Lesezugriff auf Search Console (Tester nutzen den OAuth Playground oder einen eigenen OAuth-Client); KI-Zahlen kommen laut Testern nach Datum und Seite, aber nicht nach Suchanfrage. Der Server steht nicht auf der Liste der unterstützten MCP-Server von Google Cloud; Search Engine Journal fand Hinweise auf ihn ab Oktober 2026, als er noch ein drittes Tool listete."
     }
   },
   "sources": [
@@ -54,6 +54,22 @@
       "published": "2026-12-22",
       "accessed": "2026-12-22",
       "quote": "Google has not announced MCP support for Search Console, not yet at least."
+    },
+    {
+      "url": "https://www.searchenginejournal.com/google-server-lets-ai-assistants-query-search-console-data/602670/",
+      "publisher": "Search Engine Journal",
+      "title": "Google Server Lets AI Assistants Query Search Console Data",
+      "type": "news",
+      "published": "2026-12-22",
+      "accessed": "2026-12-23"
+    },
+    {
+      "url": "https://docs.cloud.google.com/mcp/supported-products",
+      "publisher": "Google Cloud",
+      "title": "Supported products | Google Cloud MCP servers",
+      "type": "official",
+      "published": "2026-12-17",
+      "accessed": "2026-12-23"
     }
   ],
   "tags": [
@@ -67,6 +83,6 @@
   },
   "meta": {
     "created": "2026-12-22",
-    "updated": "2026-12-22"
+    "updated": "2026-12-23"
   }
 }
