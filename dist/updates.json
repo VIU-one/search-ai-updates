@@ -8,8 +8,83 @@
  "attribution": "Source: searchVIU Search & AI Updates – https://www.searchviu.com/en/search-ai-updates/ (CC BY 4.0)",
  "data_updated": "2026-12-22",
  "taxonomy_version": 3,
- "count": 757,
+ "count": 758,
  "entries": [
+  {
+   "id": "2026-12-22-search-console-mcp-server",
+   "kind": "observation",
+   "engines": [
+    "google"
+   ],
+   "confirmation": "unconfirmed",
+   "name": "Unannounced MCP server for the Search Console API",
+   "summary": {
+    "en": "An MCP server for the Search Console API responds at searchconsole.googleapis.com/mcp. SEO Südwest reported it on December 22, 2026, after a find shared on LinkedIn; Google has not announced or documented it. The server offers two tools, a list of the properties the signed-in user can access and a Search Analytics query (clicks, impressions, CTR, position, including the generative AI search appearance). According to SEO Südwest it returns no data the API did not already offer.",
+    "de": "Unter searchconsole.googleapis.com/mcp antwortet ein MCP-Server für die Search-Console-API. SEO Südwest berichtete am 22. Dezember 2026 darüber, nachdem der Fund auf LinkedIn geteilt worden war; Google hat ihn weder angekündigt noch dokumentiert. Der Server bietet zwei Tools: eine Liste der Properties, auf die der angemeldete Nutzer Zugriff hat, und eine Search-Analytics-Abfrage (Klicks, Impressionen, CTR, Position, auch für die Darstellung in generativer KI-Suche). Laut SEO Südwest liefert er keine Daten, die die API nicht schon bot."
+   },
+   "update_types": [
+    "search_console"
+   ],
+   "start": "2026-12-22",
+   "end": null,
+   "date_precision": "day",
+   "rollout_status": "completed",
+   "scope": {
+    "surfaces": [
+     "search_console"
+    ],
+    "verticals": [
+     "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+   },
+   "impact": {
+    "score": 0,
+    "confidence": "low",
+    "basis": "editorial",
+    "notes": {
+     "en": "New access route for AI agents to existing Search Console data; rankings and reports are unchanged. Checked on December 22: the endpoint answers an MCP initialize request and lists the tools query and sites_list.",
+     "de": "Neuer Zugang für KI-Agenten zu vorhandenen Search-Console-Daten; Rankings und Berichte ändern sich nicht. Geprüft am 22. Dezember: Der Endpunkt beantwortet eine MCP-Initialisierung und listet die Tools query und sites_list."
+    }
+   },
+   "sources": [
+    {
+     "url": "https://www.seo-suedwest.de/11089-google-search-console-bietet-jetzt-mcp-server.html",
+     "publisher": "SEO Südwest",
+     "title": "Google Search Console bietet jetzt MCP-Server",
+     "type": "news",
+     "published": "2026-12-22",
+     "accessed": "2026-12-22",
+     "quote": "Zusätzliche, bisher nicht verfügbare Daten liefert er jedoch nicht"
+    }
+   ],
+   "tags": [
+    "search-console",
+    "mcp"
+   ],
+   "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-12-22"
+   },
+   "countries": "global",
+   "countries_excluded": [],
+   "engines_indirect": [
+    "ecosia",
+    "gemini",
+    "startpage"
+   ],
+   "engine_groups": [
+    "search_engine"
+   ],
+   "year": 2026,
+   "month": 12,
+   "duration_days": null,
+   "primary_source": "https://www.seo-suedwest.de/11089-google-search-console-bietet-jetzt-mcp-server.html",
+   "created": "2026-12-22",
+   "updated": "2026-12-22"
+  },
   {
    "id": "2026-12-21-claude-opus-5-6-sonnet-5-6",
    "kind": "official_update",
