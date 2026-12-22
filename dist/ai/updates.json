@@ -270,8 +270,8 @@
    "confirmation": "unconfirmed",
    "name": "Google Cloud blog post says far fewer people click through to sources, then is removed",
    "summary": {
-    "en": "On December 15, 2026 two Google Cloud employees published a post on the Google Cloud blog about making websites ready for AI crawlers with Cloud CDN. It said that with AI answer engines far fewer people click through to the source, and it recommended Markdown versions of pages and an llms.txt file, although Google Search's own guide to generative AI features says Search does not use such files. After Search Engine Roundtable reported on the post on December 20, Google took it down. Google Search had disputed studies showing fewer clicks from AI Overviews. Nothing changed in Search itself; the entry records the statement.",
-    "de": "Am 15. Dezember 2026 veröffentlichten zwei Mitarbeiter von Google Cloud im Google-Cloud-Blog einen Beitrag dazu, wie man Websites mit Cloud CDN für KI-Crawler vorbereitet. Darin hieß es, dass bei KI-Antwortmaschinen weit weniger Menschen zur Quelle durchklicken; außerdem empfahl der Beitrag Markdown-Versionen von Seiten und eine llms.txt-Datei, obwohl der Leitfaden von Google Search zu den KI-Funktionen sagt, dass die Suche solche Dateien nicht nutzt. Nachdem Search Engine Roundtable am 20. Dezember darüber berichtet hatte, nahm Google den Beitrag offline. Google Search hatte Studien widersprochen, die weniger Klicks durch AI Overviews zeigten. An der Suche selbst hat sich nichts geändert; der Eintrag hält die Aussage fest."
+    "en": "On December 15, 2026 two Google Cloud employees published a post on the Google Cloud blog about making websites ready for AI crawlers with Cloud CDN. It said that with AI answer engines far fewer people click through to the source, and it recommended Markdown versions of pages and an llms.txt file, although Google Search's own guide to generative AI features says Search does not use such files. After Search Engine Roundtable reported on the post on December 20, Google took it down. On December 21 a Google spokesperson told TechCrunch that the Cloud Networking team had written the post for specific AI-crawler use cases, that it was framed too broadly and did not reflect Google Search's guidance, and apologised for an editorial lapse. Google Search had disputed studies showing fewer clicks from AI Overviews. Nothing changed in Search itself; the entry records the statement.",
+    "de": "Am 15. Dezember 2026 veröffentlichten zwei Mitarbeiter von Google Cloud im Google-Cloud-Blog einen Beitrag dazu, wie man Websites mit Cloud CDN für KI-Crawler vorbereitet. Darin hieß es, dass bei KI-Antwortmaschinen weit weniger Menschen zur Quelle durchklicken; außerdem empfahl der Beitrag Markdown-Versionen von Seiten und eine llms.txt-Datei, obwohl der Leitfaden von Google Search zu den KI-Funktionen sagt, dass die Suche solche Dateien nicht nutzt. Nachdem Search Engine Roundtable am 20. Dezember darüber berichtet hatte, nahm Google den Beitrag offline. Am 21. Dezember erklärte ein Google-Sprecher gegenüber TechCrunch, das Cloud-Networking-Team habe den Beitrag für bestimmte Anwendungsfälle mit KI-Crawlern geschrieben, er sei zu allgemein formuliert gewesen und gebe nicht die Empfehlungen von Google Search wieder; Google entschuldigte sich für ein redaktionelles Versehen. Google Search hatte Studien widersprochen, die weniger Klicks durch AI Overviews zeigten. An der Suche selbst hat sich nichts geändert; der Eintrag hält die Aussage fest."
    },
    "update_types": [
     "ai_search",
@@ -355,6 +355,23 @@
      "type": "news",
      "published": "2026-12-21",
      "accessed": "2026-12-21"
+    },
+    {
+     "url": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
+     "publisher": "TechCrunch",
+     "title": "Google blames 'editorial lapse' for deleted blog post on AI search and traffic declines",
+     "type": "news",
+     "published": "2026-12-21",
+     "accessed": "2026-12-22",
+     "quote": "This post was written by our Cloud Networking team for customers focused on specific AI agent crawling use cases, but it was framed too broadly and didn't reflect Google Search's guidance."
+    },
+    {
+     "url": "https://www.seo-suedwest.de/11088-google-begruendet-geloeschten-artikel-zur-ki-suche-mit-redaktionellem-versehen.html",
+     "publisher": "SEO Südwest",
+     "title": "Google begründet gelöschten Artikel zur KI-Suche mit 'redaktionellem Versehen'",
+     "type": "news",
+     "published": "2026-12-22",
+     "accessed": "2026-12-22"
     }
    ],
    "related": [
@@ -387,7 +404,7 @@
    "duration_days": null,
    "primary_source": "https://developers.google.com/search/docs/fundamentals/ai-optimization-guide",
    "created": "2026-12-21",
-   "updated": "2026-12-21"
+   "updated": "2026-12-22"
   },
   {
    "id": "2026-12-14-gemini-agent",
