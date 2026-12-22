@@ -19,8 +19,8 @@
    "confirmation": "unconfirmed",
    "name": "Unannounced MCP server for the Search Console API",
    "summary": {
-    "en": "An MCP server for the Search Console API responds at searchconsole.googleapis.com/mcp. SEO Südwest reported it on December 22, 2026, after a find shared on LinkedIn; Google has not announced or documented it. The server offers two tools, a list of the properties the signed-in user can access and a Search Analytics query (clicks, impressions, CTR, position, including the generative AI search appearance). According to SEO Südwest it returns no data the API did not already offer.",
-    "de": "Unter searchconsole.googleapis.com/mcp antwortet ein MCP-Server für die Search-Console-API. SEO Südwest berichtete am 22. Dezember 2026 darüber, nachdem der Fund auf LinkedIn geteilt worden war; Google hat ihn weder angekündigt noch dokumentiert. Der Server bietet zwei Tools: eine Liste der Properties, auf die der angemeldete Nutzer Zugriff hat, und eine Search-Analytics-Abfrage (Klicks, Impressionen, CTR, Position, auch für die Darstellung in generativer KI-Suche). Laut SEO Südwest liefert er keine Daten, die die API nicht schon bot."
+    "en": "An MCP server for the Search Console API responds at searchconsole.googleapis.com/mcp. SEO Südwest reported it on December 22, 2026, after a find shared on LinkedIn; Google has not announced or documented it; according to Search Engine Roundtable the endpoint had already been shared on X weeks earlier. The server offers two tools, a list of the properties the signed-in user can access and a Search Analytics query (clicks, impressions, CTR, position, including the generative AI search appearance). According to SEO Südwest it returns no data the API did not already offer.",
+    "de": "Unter searchconsole.googleapis.com/mcp antwortet ein MCP-Server für die Search-Console-API. SEO Südwest berichtete am 22. Dezember 2026 darüber, nachdem der Fund auf LinkedIn geteilt worden war; Google hat ihn weder angekündigt noch dokumentiert; laut Search Engine Roundtable war der Endpunkt schon Wochen zuvor auf X geteilt worden. Der Server bietet zwei Tools: eine Liste der Properties, auf die der angemeldete Nutzer Zugriff hat, und eine Search-Analytics-Abfrage (Klicks, Impressionen, CTR, Position, auch für die Darstellung in generativer KI-Suche). Laut SEO Südwest liefert er keine Daten, die die API nicht schon bot."
    },
    "update_types": [
     "search_console"
@@ -44,8 +44,8 @@
     "confidence": "low",
     "basis": "editorial",
     "notes": {
-     "en": "New access route for AI agents to existing Search Console data; rankings and reports are unchanged. Checked on December 22: the endpoint answers an MCP initialize request and lists the tools query and sites_list.",
-     "de": "Neuer Zugang für KI-Agenten zu vorhandenen Search-Console-Daten; Rankings und Berichte ändern sich nicht. Geprüft am 22. Dezember: Der Endpunkt beantwortet eine MCP-Initialisierung und listet die Tools query und sites_list."
+     "en": "New access route for AI agents to existing Search Console data; rankings and reports are unchanged. Checked on December 22: the endpoint answers an MCP initialize request and lists the tools query and sites_list. Testers quoted by Search Engine Roundtable report that it needs a user's own OAuth client in Google Cloud, and that AI figures come by date and page but not by query.",
+     "de": "Neuer Zugang für KI-Agenten zu vorhandenen Search-Console-Daten; Rankings und Berichte ändern sich nicht. Geprüft am 22. Dezember: Der Endpunkt beantwortet eine MCP-Initialisierung und listet die Tools query und sites_list. Von Search Engine Roundtable zitierte Tester berichten, dass ein eigener OAuth-Client in Google Cloud nötig ist und KI-Zahlen nach Datum und Seite, aber nicht nach Suchanfrage kommen."
     }
    },
    "sources": [
@@ -57,6 +57,15 @@
      "published": "2026-12-22",
      "accessed": "2026-12-22",
      "quote": "Zusätzliche, bisher nicht verfügbare Daten liefert er jedoch nicht"
+    },
+    {
+     "url": "https://www.seroundtable.com/google-search-console-mcp-42834.html",
+     "publisher": "Search Engine Roundtable",
+     "title": "Google Search Console MCP Leaked",
+     "type": "news",
+     "published": "2026-12-22",
+     "accessed": "2026-12-22",
+     "quote": "Google has not announced MCP support for Search Console, not yet at least."
     }
    ],
    "tags": [
