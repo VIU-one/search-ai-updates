@@ -6,7 +6,7 @@
  "license": "CC-BY-4.0",
  "license_url": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "Source: searchVIU Google Algorithm Updates – https://www.searchviu.com/en/google-algorithm-updates/ (CC BY 4.0)",
- "data_updated": "2026-12-23",
+ "data_updated": "2026-12-25",
  "taxonomy_version": 3,
  "count": 535,
  "entries": [
@@ -21,7 +21,7 @@
     "gemini",
     "startpage"
    ],
-   "confirmation": "unconfirmed",
+   "confirmation": "confirmed_later",
    "name": "Unannounced MCP server for the Search Console API",
    "types": [
     "search_console"

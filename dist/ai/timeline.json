@@ -6,10 +6,41 @@
  "license": "CC-BY-4.0",
  "license_url": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "Source: searchVIU AI Updates – https://www.searchviu.com/en/ai-updates/ (CC BY 4.0)",
- "data_updated": "2026-12-23",
+ "data_updated": "2026-12-25",
  "taxonomy_version": 3,
- "count": 216,
+ "count": 217,
  "entries": [
+  {
+   "id": "2026-12-23-chatgpt-search-ranking-doc",
+   "kind": "announcement",
+   "engines": [
+    "chatgpt"
+   ],
+   "engines_indirect": [],
+   "confirmation": "official",
+   "name": "OpenAI documents how ChatGPT search ranks and personalizes results",
+   "types": [
+    "ai_search",
+    "retrieval_source"
+   ],
+   "start": "2026-12-23",
+   "end": null,
+   "start_time": null,
+   "end_time": null,
+   "impact": 0,
+   "impact_basis": "editorial",
+   "impact_see_entry": null,
+   "verticals": [
+    "all"
+   ],
+   "surfaces": [
+    "ai_answers"
+   ],
+   "countries": "global",
+   "countries_excluded": [],
+   "review": "verified",
+   "url": "https://help.openai.com/en/articles/20001763-chatgpt-search-recommendation-ranking-and-personalization"
+  },
   {
    "id": "2026-12-21-claude-opus-5-6-sonnet-5-6",
    "kind": "official_update",

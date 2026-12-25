@@ -4,11 +4,11 @@
   "engines": [
     "google"
   ],
-  "confirmation": "unconfirmed",
+  "confirmation": "confirmed_later",
   "name": "Unannounced MCP server for the Search Console API",
   "summary": {
-    "en": "An MCP server for the Search Console API responds at searchconsole.googleapis.com/mcp. SEO Südwest reported it on December 22, 2026, after a find shared on LinkedIn; Google has not announced or documented it; according to Search Engine Roundtable the endpoint had already been shared on X weeks earlier. The server offers two tools, a list of the properties the signed-in user can access and a Search Analytics query (clicks, impressions, CTR, position, including the generative AI search appearance). According to SEO Südwest it returns no data the API did not already offer.",
-    "de": "Unter searchconsole.googleapis.com/mcp antwortet ein MCP-Server für die Search-Console-API. SEO Südwest berichtete am 22. Dezember 2026 darüber, nachdem der Fund auf LinkedIn geteilt worden war; Google hat ihn weder angekündigt noch dokumentiert; laut Search Engine Roundtable war der Endpunkt schon Wochen zuvor auf X geteilt worden. Der Server bietet zwei Tools: eine Liste der Properties, auf die der angemeldete Nutzer Zugriff hat, und eine Search-Analytics-Abfrage (Klicks, Impressionen, CTR, Position, auch für die Darstellung in generativer KI-Suche). Laut SEO Südwest liefert er keine Daten, die die API nicht schon bot."
+    "en": "An MCP server for the Search Console API responds at searchconsole.googleapis.com/mcp. SEO Südwest reported it on December 22, 2026, after a find shared on LinkedIn; Google has not announced or documented it; according to Search Engine Roundtable the endpoint had already been shared on X weeks earlier. The server offers two tools, a list of the properties the signed-in user can access and a Search Analytics query (clicks, impressions, CTR, position, including the generative AI search appearance). According to SEO Südwest it returns no data the API did not already offer. On December 24, Google's John Mueller said it is not an official MCP server yet and that it will be taken down; he recommended the regular Search Console API for permanent integrations.",
+    "de": "Unter searchconsole.googleapis.com/mcp antwortet ein MCP-Server für die Search-Console-API. SEO Südwest berichtete am 22. Dezember 2026 darüber, nachdem der Fund auf LinkedIn geteilt worden war; Google hat ihn weder angekündigt noch dokumentiert; laut Search Engine Roundtable war der Endpunkt schon Wochen zuvor auf X geteilt worden. Der Server bietet zwei Tools: eine Liste der Properties, auf die der angemeldete Nutzer Zugriff hat, und eine Search-Analytics-Abfrage (Klicks, Impressionen, CTR, Position, auch für die Darstellung in generativer KI-Suche). Laut SEO Südwest liefert er keine Daten, die die API nicht schon bot. Am 24. Dezember erklärte John Mueller von Google, es handle sich noch nicht um einen offiziellen MCP-Server und er werde wieder abgeschaltet; für dauerhafte Integrationen empfahl er die normale Search-Console-API."
   },
   "update_types": [
     "search_console"
@@ -32,8 +32,8 @@
     "confidence": "low",
     "basis": "editorial",
     "notes": {
-      "en": "New access route for AI agents to existing Search Console data; rankings and reports are unchanged. Checked on December 22: the endpoint answers an MCP initialize request and lists the tools query and sites_list. It needs an OAuth token with read access to Search Console (testers use the OAuth Playground or their own OAuth client), and according to testers AI figures come by date and page but not by query. The server is not on Google Cloud's list of supported MCP servers; Search Engine Journal found references to it from October 2026, when it still listed a third tool.",
-      "de": "Neuer Zugang für KI-Agenten zu vorhandenen Search-Console-Daten; Rankings und Berichte ändern sich nicht. Geprüft am 22. Dezember: Der Endpunkt beantwortet eine MCP-Initialisierung und listet die Tools query und sites_list. Nötig ist ein OAuth-Token mit Lesezugriff auf Search Console (Tester nutzen den OAuth Playground oder einen eigenen OAuth-Client); KI-Zahlen kommen laut Testern nach Datum und Seite, aber nicht nach Suchanfrage. Der Server steht nicht auf der Liste der unterstützten MCP-Server von Google Cloud; Search Engine Journal fand Hinweise auf ihn ab Oktober 2026, als er noch ein drittes Tool listete."
+      "en": "New access route for AI agents to existing Search Console data; rankings and reports are unchanged. Checked on December 22: the endpoint answers an MCP initialize request and lists the tools query and sites_list. It needs an OAuth token with read access to Search Console (testers use the OAuth Playground or their own OAuth client), and according to testers AI figures come by date and page but not by query. The server is not on Google Cloud's list of supported MCP servers; Search Engine Journal found references to it from October 2026, when it still listed a third tool. On December 25 the endpoint still answered.",
+      "de": "Neuer Zugang für KI-Agenten zu vorhandenen Search-Console-Daten; Rankings und Berichte ändern sich nicht. Geprüft am 22. Dezember: Der Endpunkt beantwortet eine MCP-Initialisierung und listet die Tools query und sites_list. Nötig ist ein OAuth-Token mit Lesezugriff auf Search Console (Tester nutzen den OAuth Playground oder einen eigenen OAuth-Client); KI-Zahlen kommen laut Testern nach Datum und Seite, aber nicht nach Suchanfrage. Der Server steht nicht auf der Liste der unterstützten MCP-Server von Google Cloud; Search Engine Journal fand Hinweise auf ihn ab Oktober 2026, als er noch ein drittes Tool listete. Am 25. Dezember antwortete der Endpunkt noch."
     }
   },
   "sources": [
@@ -70,6 +70,23 @@
       "type": "official",
       "published": "2026-12-17",
       "accessed": "2026-12-23"
+    },
+    {
+      "url": "https://bsky.app/profile/johnmu.com/post/3n5h2iv7pk22u",
+      "publisher": "John Mueller (Bluesky)",
+      "title": "John Mueller on the Search Console MCP server",
+      "type": "operator_rep",
+      "published": "2026-12-24",
+      "accessed": "2026-12-25",
+      "quote": "Yes, it will be taken down."
+    },
+    {
+      "url": "https://www.seroundtable.com/google-search-console-mcp-going-away-42854.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Google: The Search Console MCP To Be Taken Down",
+      "type": "news",
+      "published": "2026-12-24",
+      "accessed": "2026-12-25"
     }
   ],
   "tags": [
@@ -83,6 +100,6 @@
   },
   "meta": {
     "created": "2026-12-22",
-    "updated": "2026-12-23"
+    "updated": "2026-12-25"
   }
 }

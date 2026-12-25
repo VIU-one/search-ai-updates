@@ -53,11 +53,13 @@
     "affected_verticals": [
       "ecommerce",
       "product_reviews",
-      "forums_ugc"
+      "forums_ugc",
+      "health",
+      "travel"
     ],
     "notes": {
-      "en": "First rating after the rollout finished on December 18. Most trackers shown by Search Engine Roundtable spiked from December 10–11 and again over the following weekend (the separate volatility entry is rated here), and forum posts described sudden traffic drops; the spam update overlapped. Data for Germany (SEO Südwest, SISTRIX visibility index of 48 selected domains, December 1–18) shows clear winners and losers: price comparison sites gained most (billiger.de +25%), while LinkedIn (−23%), test portals and Reddit (−6.5%) lost, and part of the November 2026 core update losses was reversed. In the US, the SISTRIX visibility index shared by Lily Ray (December 1–21, covering the core and spam updates) shows Reddit down about 20%, Yelp up 55% and YouTube up 20%; part of this is recovery from the November update, and visibility was still moving on December 21. Confidence is medium: visibility data for Germany and the US point the same way, but since December 16 rank trackers cannot see positions beyond 30 for signed-out searches.",
-      "de": "Erste Bewertung nach Abschluss des Rollouts am 18. Dezember. Die meisten von Search Engine Roundtable gezeigten Tracker schlugen ab dem 10./11. Dezember und erneut am folgenden Wochenende aus (der eigene Eintrag zu dieser Volatilität wird hier bewertet); in Foren wurden plötzliche Traffic-Einbrüche beschrieben, und das Spam Update lief parallel. Die Daten für Deutschland (SEO Südwest, SISTRIX-Sichtbarkeitsindex von 48 ausgewählten Domains, 1.–18. Dezember) zeigen klare Gewinner und Verlierer: Preisvergleichsseiten gewannen am stärksten (billiger.de +25 %), LinkedIn (−23 %), Testportale und Reddit (−6,5 %) verloren, und ein Teil der Verluste aus dem November 2026 Core Update wurde zurückgedreht. In den USA zeigt der von Lily Ray geteilte SISTRIX-Sichtbarkeitsindex (1. bis 21. Dezember, Core- und Spam-Update zusammen) für Reddit rund −20 %, für Yelp +55 % und für YouTube +20 %; ein Teil davon ist Erholung vom November-Update, und am 21. Dezember bewegte sich die Sichtbarkeit noch. Die Konfidenz ist mittel: Sichtbarkeitsdaten für Deutschland und die USA zeigen in dieselbe Richtung, doch seit dem 16. Dezember sehen Rank-Tracker bei abgemeldeten Suchen keine Positionen jenseits von Platz 30."
+      "en": "First rating after the rollout finished on December 18. Most trackers shown by Search Engine Roundtable spiked from December 10–11 and again over the following weekend (the separate volatility entry is rated here), and forum posts described sudden traffic drops; the spam update overlapped. Data for Germany (SEO Südwest, SISTRIX visibility index of 48 selected domains, December 1–18) shows clear winners and losers: price comparison sites gained most (billiger.de +25%), while LinkedIn (−23%), test portals and Reddit (−6.5%) lost, and part of the November 2026 core update losses was reversed. In the US, the SISTRIX visibility index shared by Lily Ray (December 1–21, covering the core and spam updates) shows Reddit down about 20%, Yelp up 55% and YouTube up 20%; part of this is recovery from the November update, and visibility was still moving on December 21. SISTRIX's analysis for Germany after the rollout (December 1 vs. 22) counts 618 losers and 382 winners among the 1,000 most visible domains: social networks lost broadly (X about a third, LinkedIn −20%, Reddit −12%), as did booking portals and private insurers, while YouTube (+13%), local directories and health authorities gained; the largest shifts came in the last rollout week and shortly after. Confidence is medium: visibility data for Germany and the US point the same way, but since December 16 rank trackers cannot see positions beyond 30 for signed-out searches.",
+      "de": "Erste Bewertung nach Abschluss des Rollouts am 18. Dezember. Die meisten von Search Engine Roundtable gezeigten Tracker schlugen ab dem 10./11. Dezember und erneut am folgenden Wochenende aus (der eigene Eintrag zu dieser Volatilität wird hier bewertet); in Foren wurden plötzliche Traffic-Einbrüche beschrieben, und das Spam Update lief parallel. Die Daten für Deutschland (SEO Südwest, SISTRIX-Sichtbarkeitsindex von 48 ausgewählten Domains, 1.–18. Dezember) zeigen klare Gewinner und Verlierer: Preisvergleichsseiten gewannen am stärksten (billiger.de +25 %), LinkedIn (−23 %), Testportale und Reddit (−6,5 %) verloren, und ein Teil der Verluste aus dem November 2026 Core Update wurde zurückgedreht. In den USA zeigt der von Lily Ray geteilte SISTRIX-Sichtbarkeitsindex (1. bis 21. Dezember, Core- und Spam-Update zusammen) für Reddit rund −20 %, für Yelp +55 % und für YouTube +20 %; ein Teil davon ist Erholung vom November-Update, und am 21. Dezember bewegte sich die Sichtbarkeit noch. Die SISTRIX-Auswertung für Deutschland nach dem Rollout (1. gegen 22. Dezember) zählt unter den 1.000 sichtbarsten Domains 618 Verlierer und 382 Gewinner: Soziale Netzwerke verloren breit (X rund ein Drittel, LinkedIn −20 %, Reddit −12 %), ebenso Buchungsportale und private Versicherer, während YouTube (+13 %), lokale Verzeichnisse und Gesundheitsbehörden zulegten; die größten Verschiebungen kamen in der letzten Rollout-Woche und kurz danach. Die Konfidenz ist mittel: Sichtbarkeitsdaten für Deutschland und die USA zeigen in dieselbe Richtung, doch seit dem 16. Dezember sehen Rank-Tracker bei abgemeldeten Suchen keine Positionen jenseits von Platz 30."
     }
   },
   "sources": [
@@ -152,6 +154,15 @@
       "published": "2026-12-22",
       "accessed": "2026-12-23",
       "quote": "Since Dec. 1, Reddit is down about 20% in U.S. search visibility."
+    },
+    {
+      "url": "https://www.sistrix.de/news/google-core-update-dezember-2026/",
+      "publisher": "SISTRIX",
+      "title": "Google Core Update Dezember 2026",
+      "type": "study",
+      "published": "2026-12-23",
+      "accessed": "2026-12-25",
+      "quote": "Von den 1.000 sichtbarsten Domains haben 618 verloren und nur 382 gewonnen."
     }
   ],
   "status_incident": {
@@ -174,6 +185,6 @@
   },
   "meta": {
     "created": "2026-12-08",
-    "updated": "2026-12-23"
+    "updated": "2026-12-25"
   }
 }

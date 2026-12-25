@@ -1,0 +1,81 @@
+{
+  "id": "2026-12-23-chatgpt-search-ranking-doc",
+  "kind": "announcement",
+  "engines": [
+    "chatgpt"
+  ],
+  "confirmation": "official",
+  "name": "OpenAI documents how ChatGPT search ranks and personalizes results",
+  "summary": {
+    "en": "On December 23, 2026 OpenAI published a help page on ranking and personalization in ChatGPT search. It names relevance, recency and intent as factors for which web results appear and how prominently, and says that other search providers' ranking systems can influence the order of related links in the Sources panel. Location and, if enabled, Memory can shape the search queries ChatGPT generates and how the answer is presented; Memory is off by default in the EEA. Results can still be influenced by the conversation, custom instructions, connected apps and approximate location when Memory is off.",
+    "de": "Am 23. Dezember 2026 veröffentlichte OpenAI eine Hilfeseite zu Ranking und Personalisierung in der ChatGPT-Suche. Als Faktoren dafür, welche Web-Ergebnisse erscheinen und wie prominent, nennt sie Relevanz, Aktualität und Suchintention; außerdem können die Ranking-Systeme anderer Suchanbieter die Reihenfolge der weiterführenden Links in der Quellenleiste beeinflussen. Der Standort und, falls aktiviert, die Memory-Funktion können die von ChatGPT erzeugten Suchanfragen beeinflussen, Memory auch die Darstellung der Antwort; im EWR ist Memory standardmäßig aus. Auch ohne Memory können der Gesprächsverlauf, individuelle Hinweise, verbundene Apps und der ungefähre Standort die Ergebnisse beeinflussen."
+  },
+  "update_types": [
+    "ai_search",
+    "retrieval_source"
+  ],
+  "start": "2026-12-23",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "completed",
+  "scope": {
+    "surfaces": [
+      "ai_answers"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 0,
+    "confidence": "medium",
+    "basis": "editorial",
+    "notes": {
+      "en": "Documentation, not a ranking change. According to Search Engine Journal, OpenAI had already named the three factors on its transparency page; the definitions and examples are new, and site quality or authority is not mentioned as a factor.",
+      "de": "Dokumentation, keine Ranking-Änderung. Laut Search Engine Journal hatte OpenAI die drei Faktoren bereits auf seiner Transparenzseite genannt; neu sind Definitionen und Beispiele. Qualität oder Autorität einer Website wird nicht als Faktor erwähnt."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://help.openai.com/en/articles/20001763-chatgpt-search-recommendation-ranking-and-personalization",
+      "publisher": "OpenAI Help Center",
+      "title": "ChatGPT search recommendation, ranking, and personalization",
+      "type": "official",
+      "published": "2026-12-23",
+      "accessed": "2026-12-25",
+      "quote": "Several factors can influence which results appear and how prominently they are displayed."
+    },
+    {
+      "url": "https://www.seroundtable.com/openai-chatgpt-search-ranks-web-results-42844.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "OpenAI On How ChatGPT Search Ranks Web Results With Personalization",
+      "type": "news",
+      "published": "2026-12-24",
+      "accessed": "2026-12-25"
+    },
+    {
+      "url": "https://www.searchenginejournal.com/openai-explains-how-chatgpt-search-ranks-web-results/603007/",
+      "publisher": "Search Engine Journal",
+      "title": "OpenAI Explains How ChatGPT Search Ranks Web Results",
+      "type": "news",
+      "published": "2026-12-25",
+      "accessed": "2026-12-25"
+    }
+  ],
+  "tags": [
+    "documentation",
+    "ranking-factors",
+    "personalization"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2026-12-25"
+  },
+  "meta": {
+    "created": "2026-12-25",
+    "updated": "2026-12-25"
+  }
+}
