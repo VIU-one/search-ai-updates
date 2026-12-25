@@ -13,8 +13,9 @@
   "update_types": [
     "core"
   ],
-  "start": "2026-12-16",
-  "start_time": "2026-12-16T18:00:00Z",
+  "announced": "2026-12-16",
+  "start": null,
+  "start_time": null,
   "end_time": null,
   "end": null,
   "rollout_status": "announced",
@@ -91,7 +92,7 @@
   },
   "meta": {
     "created": "2026-12-17",
-    "updated": "2026-12-17"
+    "updated": "2026-12-25"
   },
   "related": [
     "2026-11-24-december-2026-core-update",

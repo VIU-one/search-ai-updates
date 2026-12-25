@@ -5,7 +5,7 @@ The schema is in [`schema/entry.schema.json`](../schema/entry.schema.json), the 
 
 ## 1. One entry per event
 
-- One file per entry: `data/entries/YYYY/MM/<id>.json`, where `id` = `<start date>-<slug>`, e.g. `2024-03-05-march-2024-core-update`. Exception: an update that Google preannounces keeps the date of the preannouncement in its id (and folder), while `start` is the day it was released. Ids never change once published.
+- One file per entry: `data/entries/YYYY/MM/<id>.json`, where `id` = `<start date>-<slug>`, e.g. `2024-03-05-march-2024-core-update`. Exception: a change that is announced ahead of its start uses the date of the announcement in its id (and folder) and keeps it. Ids never change once published.
 - Slugs are lowercase, use hyphens, and are short (max ~6 words): `2024-01-31-indexing-issue`, not a full sentence.
 - An update and the volatility around it are **one** entry. A *separate* entry is only justified for a distinct event (e.g. a second spike two weeks after a core update finished, or a Google-confirmed bug during a rollout). Link the two via `related`.
 - Never delete entries. If an observation turns out to be wrong, set `confirmation: "denied"` (Google denied it) or lower the impact, and explain why in `impact.notes`.
@@ -69,6 +69,7 @@ The feeds add `countries` (`"global"` or the expanded list of country codes) and
 `rollout_status`: `announced` (not started yet) · `rolling_out` (started, not finished) · `completed` · `unknown`.
 
 - An `announcement` stays `announced` only while the announced change has not started. Once it has (or if it applies right away, like new documentation), it is `completed`; if the change has its own entry, link both via `related`.
+- While an entry is `announced`, `start` is `null` and the field `announced` holds the day of the announcement (required). When the change starts, fill in `start` and keep `announced`. If it has already started for some sites, users or providers, it is `rolling_out`, not `announced`.
 - A rollout without a documented end becomes `completed` 90 days after `start`, unless a source says it is still rolling out. `end` then stays empty. Later expansions to more countries extend the entry (see §2) without reopening it. The build lists entries that are `rolling_out` for more than 90 days.
 
 `update_types`, `scope.surfaces`, `scope.verticals`: pick from the taxonomy. `verticals: ["all"]` means the update is broad. List specific verticals only when Google says it targets them (e.g. product reviews) or several sources report them.

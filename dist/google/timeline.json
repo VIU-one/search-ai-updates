@@ -26,6 +26,7 @@
    "types": [
     "search_console"
    ],
+   "announced": null,
    "start": "2026-12-22",
    "end": null,
    "start_time": null,
@@ -61,6 +62,7 @@
     "model_release",
     "ai_search"
    ],
+   "announced": null,
    "start": "2026-12-18",
    "end": null,
    "start_time": null,
@@ -96,9 +98,10 @@
    "types": [
     "core"
    ],
-   "start": "2026-12-16",
+   "announced": "2026-12-16",
+   "start": null,
    "end": null,
-   "start_time": "2026-12-16T18:00:00Z",
+   "start_time": null,
    "end_time": null,
    "impact": null,
    "impact_basis": "editorial",
@@ -131,6 +134,7 @@
     "serving",
     "other"
    ],
+   "announced": null,
    "start": "2026-12-16",
    "end": null,
    "start_time": null,
@@ -171,6 +175,7 @@
     "ai_search",
     "crawler_bots"
    ],
+   "announced": null,
    "start": "2026-12-15",
    "end": null,
    "start_time": null,
@@ -203,6 +208,7 @@
    "types": [
     "product_launch"
    ],
+   "announced": null,
    "start": "2026-12-14",
    "end": null,
    "start_time": null,
@@ -244,6 +250,7 @@
    "types": [
     "other"
    ],
+   "announced": null,
    "start": "2026-12-10",
    "end": null,
    "start_time": null,
@@ -278,6 +285,7 @@
    "types": [
     "content_quality"
    ],
+   "announced": null,
    "start": "2026-12-10",
    "end": null,
    "start_time": null,
@@ -313,6 +321,7 @@
     "crawling",
     "other"
    ],
+   "announced": null,
    "start": "2026-12-09",
    "end": null,
    "start_time": null,
@@ -348,6 +357,7 @@
    "types": [
     "spam"
    ],
+   "announced": null,
    "start": "2026-12-08",
    "end": "2026-12-09",
    "start_time": "2026-12-08T08:29:00Z",
@@ -382,6 +392,7 @@
    "types": [
     "search_console"
    ],
+   "announced": null,
    "start": "2026-12-05",
    "end": null,
    "start_time": null,
@@ -417,6 +428,7 @@
     "ai_search",
     "serp_features"
    ],
+   "announced": null,
    "start": "2026-12-04",
    "end": null,
    "start_time": null,
@@ -452,6 +464,7 @@
     "serp_features",
     "ai_search"
    ],
+   "announced": null,
    "start": "2026-12-03",
    "end": null,
    "start_time": null,
@@ -518,6 +531,7 @@
    "types": [
     "core"
    ],
+   "announced": "2026-11-24",
    "start": "2026-12-02",
    "end": "2026-12-18",
    "start_time": null,
@@ -553,6 +567,7 @@
     "search_console",
     "ai_search"
    ],
+   "announced": null,
    "start": "2026-12-01",
    "end": null,
    "start_time": null,
@@ -591,6 +606,7 @@
     "ai_search",
     "other"
    ],
+   "announced": null,
    "start": "2026-12-01",
    "end": null,
    "start_time": null,
@@ -631,6 +647,7 @@
     "discover",
     "news"
    ],
+   "announced": null,
    "start": "2026-12-01",
    "end": null,
    "start_time": null,
@@ -670,6 +687,7 @@
     "ai_search",
     "serp_features"
    ],
+   "announced": null,
    "start": "2026-11-30",
    "end": null,
    "start_time": null,
@@ -705,6 +723,7 @@
     "other",
     "ai_search"
    ],
+   "announced": null,
    "start": "2026-11-24",
    "end": null,
    "start_time": null,
@@ -741,6 +760,7 @@
    "types": [
     "ai_search"
    ],
+   "announced": null,
    "start": "2026-11-23",
    "end": null,
    "start_time": null,
@@ -776,6 +796,7 @@
    "types": [
     "crawler_bots"
    ],
+   "announced": null,
    "start": "2026-11-17",
    "end": null,
    "start_time": null,
@@ -806,6 +827,7 @@
    "types": [
     "product_launch"
    ],
+   "announced": null,
    "start": "2026-11-17",
    "end": null,
    "start_time": null,
@@ -851,6 +873,7 @@
     "product_launch",
     "local"
    ],
+   "announced": null,
    "start": "2026-11-16",
    "end": null,
    "start_time": null,
@@ -892,6 +915,7 @@
     "model_release",
     "citation_behavior"
    ],
+   "announced": null,
    "start": "2026-11-12",
    "end": null,
    "start_time": null,
@@ -928,6 +952,7 @@
    "types": [
     "core"
    ],
+   "announced": null,
    "start": "2026-11-10",
    "end": "2026-11-24",
    "start_time": "2026-11-10T18:06:00Z",
@@ -963,6 +988,7 @@
     "search_console",
     "ai_search"
    ],
+   "announced": null,
    "start": "2026-11-09",
    "end": "2026-11-11",
    "start_time": null,
@@ -999,6 +1025,7 @@
    "types": [
     "ai_search"
    ],
+   "announced": null,
    "start": "2026-11-02",
    "end": null,
    "start_time": null,
@@ -1035,6 +1062,7 @@
    "types": [
     "search_console"
    ],
+   "announced": null,
    "start": "2026-10-31",
    "end": null,
    "start_time": null,
@@ -1067,6 +1095,7 @@
    "types": [
     "crawler_bots"
    ],
+   "announced": null,
    "start": "2026-10-30",
    "end": null,
    "start_time": null,
@@ -1102,6 +1131,7 @@
     "ads_monetization",
     "market_launch"
    ],
+   "announced": null,
    "start": "2026-10-28",
    "end": null,
    "start_time": null,
@@ -1151,6 +1181,7 @@
    "types": [
     "other"
    ],
+   "announced": null,
    "start": "2026-10-16",
    "end": "2026-10-29",
    "start_time": null,
@@ -1185,6 +1216,7 @@
    "types": [
     "product_launch"
    ],
+   "announced": null,
    "start": "2026-10-15",
    "end": null,
    "start_time": null,
@@ -1223,6 +1255,7 @@
     "citation_behavior",
     "ai_search"
    ],
+   "announced": null,
    "start": "2026-10-15",
    "end": null,
    "start_time": null,
@@ -1259,6 +1292,7 @@
     "model_release",
     "ai_search"
    ],
+   "announced": null,
    "start": "2026-10-13",
    "end": null,
    "start_time": null,
@@ -1290,6 +1324,7 @@
    "types": [
     "model_release"
    ],
+   "announced": null,
    "start": "2026-10-09",
    "end": null,
    "start_time": null,
@@ -1324,6 +1359,7 @@
    "types": [
     "spam"
    ],
+   "announced": null,
    "start": "2026-09-24",
    "end": "2026-10-08",
    "start_time": "2026-09-24T16:15:00Z",
@@ -1359,6 +1395,7 @@
     "search_console",
     "images_video"
    ],
+   "announced": null,
    "start": "2026-09-24",
    "end": null,
    "start_time": null,
@@ -1394,6 +1431,7 @@
    "types": [
     "serp_features"
    ],
+   "announced": null,
    "start": "2026-09-08",
    "end": null,
    "start_time": null,
@@ -1428,6 +1466,7 @@
    "types": [
     "other"
    ],
+   "announced": null,
    "start": "2026-09-03",
    "end": "2026-09-15",
    "start_time": null,
@@ -1464,6 +1503,7 @@
     "citation_behavior",
     "serving"
    ],
+   "announced": null,
    "start": "2026-09-03",
    "end": "2026-09-04",
    "start_time": null,
@@ -1499,6 +1539,7 @@
     "serving",
     "other"
    ],
+   "announced": null,
    "start": "2026-09-01",
    "end": null,
    "start_time": null,
@@ -1535,6 +1576,7 @@
     "manual_actions",
     "spam"
    ],
+   "announced": null,
    "start": "2026-08-28",
    "end": null,
    "start_time": null,
@@ -1602,6 +1644,7 @@
    "types": [
     "other"
    ],
+   "announced": null,
    "start": "2026-08-19",
    "end": null,
    "start_time": null,
@@ -1636,6 +1679,7 @@
    "types": [
     "spam"
    ],
+   "announced": null,
    "start": "2026-08-18",
    "end": "2026-08-21",
    "start_time": "2026-08-18T16:27:00Z",
@@ -1671,6 +1715,7 @@
     "serving",
     "serp_features"
    ],
+   "announced": null,
    "start": "2026-08-17",
    "end": "2026-08-23",
    "start_time": null,
@@ -1706,6 +1751,7 @@
     "ai_search",
     "model_release"
    ],
+   "announced": null,
    "start": "2026-08-14",
    "end": null,
    "start_time": null,
@@ -1741,6 +1787,7 @@
     "search_console",
     "ai_search"
    ],
+   "announced": null,
    "start": "2026-08-13",
    "end": "2026-08-17",
    "start_time": null,
@@ -1777,6 +1824,7 @@
    "types": [
     "search_console"
    ],
+   "announced": null,
    "start": "2026-08-13",
    "end": null,
    "start_time": null,
@@ -1812,6 +1860,7 @@
    "types": [
     "other"
    ],
+   "announced": null,
    "start": "2026-08-01",
    "end": "2026-08-13",
    "start_time": null,
@@ -1847,6 +1896,7 @@
     "market_launch",
     "ai_search"
    ],
+   "announced": null,
    "start": "2026-07-22",
    "end": null,
    "start_time": null,
@@ -1884,6 +1934,7 @@
    "types": [
     "other"
    ],
+   "announced": null,
    "start": "2026-07-11",
    "end": "2026-07-26",
    "start_time": null,
@@ -1918,6 +1969,7 @@
    "types": [
     "spam"
    ],
+   "announced": null,
    "start": "2026-06-24",
    "end": "2026-06-26",
    "start_time": "2026-06-24T16:00:00Z",
@@ -1952,6 +2004,7 @@
    "types": [
     "search_console"
    ],
+   "announced": null,
    "start": "2026-06-24",
    "end": null,
    "start_time": null,
@@ -1983,6 +2036,7 @@
    "types": [
     "serving"
    ],
+   "announced": null,
    "start": "2026-06-10",
    "end": null,
    "start_time": null,
@@ -2017,6 +2071,7 @@
    "types": [
     "other"
    ],
+   "announced": null,
    "start": "2026-06-06",
    "end": "2026-06-19",
    "start_time": null,
@@ -2052,6 +2107,7 @@
     "search_console",
     "ai_search"
    ],
+   "announced": null,
    "start": "2026-06-03",
    "end": null,
    "start_time": null,
@@ -2090,6 +2146,7 @@
     "ai_search",
     "search_console"
    ],
+   "announced": null,
    "start": "2026-06-03",
    "end": null,
    "start_time": null,
@@ -2127,6 +2184,7 @@
    "types": [
     "core"
    ],
+   "announced": null,
    "start": "2026-05-21",
    "end": "2026-06-02",
    "start_time": "2026-05-21T15:40:00Z",
@@ -2161,6 +2219,7 @@
    "types": [
     "search_console"
    ],
+   "announced": null,
    "start": "2026-05-21",
    "end": "2026-06-12",
    "start_time": null,
@@ -2195,6 +2254,7 @@
    "types": [
     "search_console"
    ],
+   "announced": null,
    "start": "2026-05-21",
    "end": null,
    "start_time": null,
@@ -2230,6 +2290,7 @@
    "types": [
     "model_release"
    ],
+   "announced": null,
    "start": "2026-05-19",
    "end": null,
    "start_time": null,
@@ -2266,6 +2327,7 @@
     "spam",
     "ai_search"
    ],
+   "announced": null,
    "start": "2026-05-15",
    "end": null,
    "start_time": null,
@@ -2302,6 +2364,7 @@
    "types": [
     "other"
    ],
+   "announced": null,
    "start": "2026-05-08",
    "end": "2026-05-19",
    "start_time": null,
@@ -2337,6 +2400,7 @@
     "serp_features",
     "search_console"
    ],
+   "announced": null,
    "start": "2026-05-07",
    "end": null,
    "start_time": null,
@@ -2372,6 +2436,7 @@
    "types": [
     "search_console"
    ],
+   "announced": null,
    "start": "2026-05-07",
    "end": "2026-05-08",
    "start_time": null,
@@ -2407,6 +2472,7 @@
    "types": [
     "other"
    ],
+   "announced": null,
    "start": "2026-04-23",
    "end": "2026-04-28",
    "start_time": null,
@@ -2441,6 +2507,7 @@
    "types": [
     "search_console"
    ],
+   "announced": null,
    "start": "2026-04-16",
    "end": "2026-04-27",
    "start_time": null,
@@ -2477,6 +2544,7 @@
     "spam",
     "manual_actions"
    ],
+   "announced": null,
    "start": "2026-04-13",
    "end": null,
    "start_time": null,
@@ -2511,6 +2579,7 @@
    "types": [
     "core"
    ],
+   "announced": null,
    "start": "2026-03-27",
    "end": "2026-04-08",
    "start_time": "2026-03-27T09:00:00Z",
@@ -2545,6 +2614,7 @@
    "types": [
     "spam"
    ],
+   "announced": null,
    "start": "2026-03-24",
    "end": "2026-03-25",
    "start_time": "2026-03-24T19:00:00Z",
@@ -2580,6 +2650,7 @@
     "product_launch",
     "local"
    ],
+   "announced": null,
    "start": "2026-03-12",
    "end": null,
    "start_time": null,
@@ -2623,6 +2694,7 @@
    "types": [
     "search_console"
    ],
+   "announced": null,
    "start": "2026-02-28",
    "end": "2026-03-01",
    "start_time": null,
@@ -2653,6 +2725,7 @@
    "types": [
     "citation_behavior"
    ],
+   "announced": null,
    "start": "2026-02-27",
    "end": null,
    "start_time": null,
@@ -2687,6 +2760,7 @@
    "types": [
     "serving"
    ],
+   "announced": null,
    "start": "2026-02-25",
    "end": "2026-02-25",
    "start_time": "2026-02-25T03:55:00Z",
@@ -2717,6 +2791,7 @@
    "types": [
     "model_release"
    ],
+   "announced": null,
    "start": "2026-02-19",
    "end": null,
    "start_time": null,
@@ -2752,6 +2827,7 @@
     "discover",
     "core"
    ],
+   "announced": null,
    "start": "2026-02-05",
    "end": "2026-02-27",
    "start_time": "2026-02-05T17:00:00Z",
@@ -2788,6 +2864,7 @@
    "types": [
     "other"
    ],
+   "announced": null,
    "start": "2026-02-02",
    "end": "2026-03-10",
    "start_time": null,
@@ -2823,6 +2900,7 @@
     "content_quality",
     "ai_search"
    ],
+   "announced": null,
    "start": "2026-02-01",
    "end": null,
    "start_time": null,
@@ -2862,6 +2940,7 @@
     "reviews",
     "citation_behavior"
    ],
+   "announced": null,
    "start": "2026-01-20",
    "end": null,
    "start_time": null,
@@ -2896,6 +2975,7 @@
    "types": [
     "other"
    ],
+   "announced": null,
    "start": "2026-01-06",
    "end": "2026-01-30",
    "start_time": null,
@@ -2926,6 +3006,7 @@
    "types": [
     "model_release"
    ],
+   "announced": null,
    "start": "2025-12-17",
    "end": null,
    "start_time": null,
@@ -2960,6 +3041,7 @@
    "types": [
     "core"
    ],
+   "announced": null,
    "start": "2025-12-11",
    "end": "2025-12-29",
    "start_time": "2025-12-11T17:25:00Z",
@@ -2994,6 +3076,7 @@
    "types": [
     "core"
    ],
+   "announced": null,
    "start": "2025-12-09",
    "end": null,
    "start_time": null,
@@ -3028,6 +3111,7 @@
    "types": [
     "other"
    ],
+   "announced": null,
    "start": "2025-12-03",
    "end": "2025-12-08",
    "start_time": null,
@@ -3058,6 +3142,7 @@
    "types": [
     "other"
    ],
+   "announced": null,
    "start": "2025-12-01",
    "end": "2026-01-31",
    "start_time": null,
@@ -3088,6 +3173,7 @@
    "types": [
     "model_release"
    ],
+   "announced": null,
    "start": "2025-11-18",
    "end": null,
    "start_time": null,
@@ -3123,6 +3209,7 @@
     "ai_search",
     "model_release"
    ],
+   "announced": null,
    "start": "2025-11-18",
    "end": null,
    "start_time": null,
@@ -3160,6 +3247,7 @@
    "types": [
     "other"
    ],
+   "announced": null,
    "start": "2025-11-07",
    "end": "2025-11-26",
    "start_time": null,
@@ -3195,6 +3283,7 @@
     "serp_features",
     "search_console"
    ],
+   "announced": null,
    "start": "2025-11-05",
    "end": null,
    "start_time": null,
@@ -3230,6 +3319,7 @@
    "types": [
     "other"
    ],
+   "announced": null,
    "start": "2025-10-07",
    "end": "2025-10-28",
    "start_time": null,
@@ -3264,6 +3354,7 @@
    "types": [
     "ai_search"
    ],
+   "announced": null,
    "start": "2025-10-07",
    "end": null,
    "start_time": null,
@@ -3298,6 +3389,7 @@
    "types": [
     "serving"
    ],
+   "announced": null,
    "start": "2025-10-03",
    "end": "2025-10-06",
    "start_time": "2025-10-03T20:00:00Z",
@@ -3328,6 +3420,7 @@
    "types": [
     "product_launch"
    ],
+   "announced": null,
    "start": "2025-09-18",
    "end": null,
    "start_time": null,
@@ -3365,6 +3458,7 @@
     "search_console",
     "other"
    ],
+   "announced": null,
    "start": "2025-09-10",
    "end": null,
    "start_time": null,
@@ -3400,6 +3494,7 @@
    "types": [
     "spam"
    ],
+   "announced": null,
    "start": "2025-08-26",
    "end": "2025-09-22",
    "start_time": "2025-08-26T16:00:00Z",
@@ -3435,6 +3530,7 @@
     "news",
     "serp_features"
    ],
+   "announced": null,
    "start": "2025-08-12",
    "end": null,
    "start_time": null,
@@ -3474,6 +3570,7 @@
     "ai_search",
     "market_launch"
    ],
+   "announced": null,
    "start": "2025-07-28",
    "end": null,
    "start_time": null,
@@ -3510,6 +3607,7 @@
    "types": [
     "other"
    ],
+   "announced": null,
    "start": "2025-07-19",
    "end": "2025-08-11",
    "start_time": null,
@@ -3544,6 +3642,7 @@
    "types": [
     "core"
    ],
+   "announced": null,
    "start": "2025-06-30",
    "end": "2025-07-17",
    "start_time": "2025-06-30T14:30:00Z",
@@ -3578,6 +3677,7 @@
    "types": [
     "search_console"
    ],
+   "announced": null,
    "start": "2025-06-25",
    "end": null,
    "start_time": null,
@@ -3613,6 +3713,7 @@
     "ai_search",
     "market_launch"
    ],
+   "announced": null,
    "start": "2025-06-24",
    "end": null,
    "start_time": null,
@@ -3649,6 +3750,7 @@
    "types": [
     "other"
    ],
+   "announced": null,
    "start": "2025-06-18",
    "end": "2025-06-28",
    "start_time": null,
@@ -3684,6 +3786,7 @@
     "search_console",
     "ai_search"
    ],
+   "announced": null,
    "start": "2025-06-16",
    "end": null,
    "start_time": null,
@@ -3720,6 +3823,7 @@
     "serp_features",
     "search_console"
    ],
+   "announced": null,
    "start": "2025-06-12",
    "end": null,
    "start_time": null,
@@ -3755,6 +3859,7 @@
    "types": [
     "serving"
    ],
+   "announced": null,
    "start": "2025-06-12",
    "end": "2025-06-12",
    "start_time": "2025-06-12T18:00:00Z",
@@ -3791,6 +3896,7 @@
    "types": [
     "indexing"
    ],
+   "announced": null,
    "start": "2025-06-12",
    "end": "2025-06-13",
    "start_time": "2025-06-12T23:54:00Z",
@@ -3822,6 +3928,7 @@
    "types": [
     "model_release"
    ],
+   "announced": null,
    "start": "2025-05-20",
    "end": null,
    "start_time": null,
@@ -3856,6 +3963,7 @@
    "types": [
     "ai_search"
    ],
+   "announced": null,
    "start": "2025-05-20",
    "end": null,
    "start_time": null,
@@ -3894,6 +4002,7 @@
    "types": [
     "search_console"
    ],
+   "announced": null,
    "start": "2025-05-13",
    "end": "2026-04-27",
    "start_time": null,
@@ -3929,6 +4038,7 @@
    "types": [
     "other"
    ],
+   "announced": null,
    "start": "2025-05-08",
    "end": "2025-05-21",
    "start_time": null,
@@ -3960,6 +4070,7 @@
     "crawler_bots",
     "retrieval_source"
    ],
+   "announced": null,
    "start": "2025-04-25",
    "end": null,
    "start_time": null,
@@ -3994,6 +4105,7 @@
    "types": [
     "ai_search"
    ],
+   "announced": null,
    "start": "2025-04-17",
    "end": null,
    "start_time": null,
@@ -4031,6 +4143,7 @@
    "types": [
     "other"
    ],
+   "announced": null,
    "start": "2025-04-09",
    "end": "2025-04-25",
    "start_time": null,
@@ -4066,6 +4179,7 @@
     "market_launch",
     "ai_search"
    ],
+   "announced": null,
    "start": "2025-03-26",
    "end": null,
    "start_time": null,
@@ -4110,6 +4224,7 @@
    "types": [
     "core"
    ],
+   "announced": null,
    "start": "2025-03-13",
    "end": "2025-03-27",
    "start_time": "2025-03-13T16:00:00Z",
@@ -4144,6 +4259,7 @@
    "types": [
     "ai_search"
    ],
+   "announced": null,
    "start": "2025-03-05",
    "end": null,
    "start_time": null,
@@ -4181,6 +4297,7 @@
    "types": [
     "other"
    ],
+   "announced": null,
    "start": "2025-02-26",
    "end": "2025-03-06",
    "start_time": null,
@@ -4215,6 +4332,7 @@
    "types": [
     "other"
    ],
+   "announced": null,
    "start": "2025-02-04",
    "end": "2025-02-10",
    "start_time": null,
@@ -4245,6 +4363,7 @@
    "types": [
     "model_release"
    ],
+   "announced": null,
    "start": "2025-01-30",
    "end": null,
    "start_time": null,
@@ -4279,6 +4398,7 @@
    "types": [
     "serp_features"
    ],
+   "announced": null,
    "start": "2025-01-23",
    "end": null,
    "start_time": null,
@@ -4314,6 +4434,7 @@
     "site_reputation",
     "manual_actions"
    ],
+   "announced": null,
    "start": "2025-01-22",
    "end": null,
    "start_time": null,
@@ -4354,6 +4475,7 @@
    "types": [
     "other"
    ],
+   "announced": null,
    "start": "2025-01-20",
    "end": "2025-01-30",
    "start_time": null,
@@ -4389,6 +4511,7 @@
     "serving",
     "other"
    ],
+   "announced": null,
    "start": "2025-01-15",
    "end": null,
    "start_time": null,
@@ -4423,6 +4546,7 @@
    "types": [
     "local"
    ],
+   "announced": null,
    "start": "2025-01-05",
    "end": null,
    "start_time": null,
@@ -4457,6 +4581,7 @@
    "types": [
     "spam"
    ],
+   "announced": null,
    "start": "2024-12-19",
    "end": "2024-12-26",
    "start_time": "2024-12-19T17:00:00Z",
@@ -4491,6 +4616,7 @@
    "types": [
     "core"
    ],
+   "announced": null,
    "start": "2024-12-13",
    "end": null,
    "start_time": null,
@@ -4525,6 +4651,7 @@
    "types": [
     "serving"
    ],
+   "announced": null,
    "start": "2024-12-12",
    "end": "2024-12-13",
    "start_time": "2024-12-12T13:38:00Z",
@@ -4559,6 +4686,7 @@
    "types": [
     "core"
    ],
+   "announced": null,
    "start": "2024-12-12",
    "end": "2024-12-18",
    "start_time": "2024-12-12T15:30:00Z",
@@ -4591,6 +4719,7 @@
     "retrieval_source",
     "citation_behavior"
    ],
+   "announced": null,
    "start": "2024-12-11",
    "end": null,
    "start_time": null,
@@ -4626,6 +4755,7 @@
    "types": [
     "indexing"
    ],
+   "announced": null,
    "start": "2024-12-09",
    "end": "2024-12-10",
    "start_time": "2024-12-09T21:30:00Z",
@@ -4662,6 +4792,7 @@
     "site_reputation",
     "manual_actions"
    ],
+   "announced": null,
    "start": "2024-11-19",
    "end": null,
    "start_time": null,
@@ -4698,6 +4829,7 @@
    "types": [
     "core"
    ],
+   "announced": null,
    "start": "2024-11-11",
    "end": "2024-12-05",
    "start_time": "2024-11-11T19:00:00Z",
@@ -4732,6 +4864,7 @@
    "types": [
     "other"
    ],
+   "announced": null,
    "start": "2024-10-31",
    "end": "2024-11-06",
    "start_time": null,
@@ -4767,6 +4900,7 @@
     "site_reputation",
     "content_quality"
    ],
+   "announced": null,
    "start": "2024-10-28",
    "end": null,
    "start_time": null,
@@ -4803,6 +4937,7 @@
     "ai_search",
     "serp_features"
    ],
+   "announced": null,
    "start": "2024-10-28",
    "end": null,
    "start_time": null,
@@ -4838,6 +4973,7 @@
    "types": [
     "other"
    ],
+   "announced": null,
    "start": "2024-10-10",
    "end": "2024-10-27",
    "start_time": null,
@@ -4872,6 +5008,7 @@
    "types": [
     "serving"
    ],
+   "announced": null,
    "start": "2024-09-15",
    "end": "2024-09-15",
    "start_time": "2024-09-15T05:22:00Z",
@@ -4906,6 +5043,7 @@
    "types": [
     "other"
    ],
+   "announced": null,
    "start": "2024-09-06",
    "end": "2024-10-02",
    "start_time": null,
@@ -4940,6 +5078,7 @@
    "types": [
     "serving"
    ],
+   "announced": null,
    "start": "2024-08-16",
    "end": "2024-08-20",
    "start_time": "2024-08-16T00:15:00Z",
@@ -4974,6 +5113,7 @@
    "types": [
     "core"
    ],
+   "announced": null,
    "start": "2024-08-15",
    "end": "2024-09-03",
    "start_time": "2024-08-15T14:58:00Z",
@@ -5008,6 +5148,7 @@
    "types": [
     "search_console"
    ],
+   "announced": null,
    "start": "2024-08-13",
    "end": "2024-09-20",
    "start_time": null,
@@ -5044,6 +5185,7 @@
     "local",
     "serp_features"
    ],
+   "announced": null,
    "start": "2024-08-01",
    "end": null,
    "start_time": null,
@@ -5080,6 +5222,7 @@
     "content_quality",
     "other"
    ],
+   "announced": null,
    "start": "2024-07-31",
    "end": null,
    "start_time": null,
@@ -5112,6 +5255,7 @@
     "model_release",
     "citation_behavior"
    ],
+   "announced": null,
    "start": "2024-07-25",
    "end": null,
    "start_time": null,
@@ -5146,6 +5290,7 @@
    "types": [
     "other"
    ],
+   "announced": null,
    "start": "2024-07-09",
    "end": "2024-08-14",
    "start_time": null,
@@ -5180,6 +5325,7 @@
    "types": [
     "indexing"
    ],
+   "announced": null,
    "start": "2024-07-08",
    "end": "2024-07-08",
    "start_time": "2024-07-08T21:32:00Z",
@@ -5215,6 +5361,7 @@
    "types": [
     "other"
    ],
+   "announced": null,
    "start": "2024-06-28",
    "end": "2024-06-29",
    "start_time": null,
@@ -5249,6 +5396,7 @@
    "types": [
     "spam"
    ],
+   "announced": null,
    "start": "2024-06-20",
    "end": "2024-06-27",
    "start_time": "2024-06-20T15:12:00Z",
@@ -5283,6 +5431,7 @@
    "types": [
     "indexing"
    ],
+   "announced": null,
    "start": "2024-06-20",
    "end": "2024-06-21",
    "start_time": "2024-06-20T18:00:00Z",
@@ -5317,6 +5466,7 @@
    "types": [
     "serving"
    ],
+   "announced": null,
    "start": "2024-05-31",
    "end": "2024-05-31",
    "start_time": "2024-05-31T02:36:00Z",
@@ -5353,6 +5503,7 @@
    "types": [
     "other"
    ],
+   "announced": null,
    "start": "2024-05-27",
    "end": null,
    "start_time": null,
@@ -5387,6 +5538,7 @@
    "types": [
     "search_console"
    ],
+   "announced": null,
    "start": "2024-05-15",
    "end": "2024-05-27",
    "start_time": null,
@@ -5423,6 +5575,7 @@
     "ai_search",
     "serp_features"
    ],
+   "announced": null,
    "start": "2024-05-14",
    "end": null,
    "start_time": null,
@@ -5461,6 +5614,7 @@
     "site_reputation",
     "manual_actions"
    ],
+   "announced": null,
    "start": "2024-05-06",
    "end": null,
    "start_time": null,
@@ -5498,6 +5652,7 @@
    "types": [
     "other"
    ],
+   "announced": null,
    "start": "2024-05-03",
    "end": "2024-05-16",
    "start_time": null,
@@ -5532,6 +5687,7 @@
    "types": [
     "search_console"
    ],
+   "announced": null,
    "start": "2024-03-28",
    "end": "2024-04-02",
    "start_time": null,
@@ -5569,6 +5725,7 @@
     "speed",
     "search_console"
    ],
+   "announced": null,
    "start": "2024-03-12",
    "end": null,
    "start_time": null,
@@ -5604,6 +5761,7 @@
    "types": [
     "search_console"
    ],
+   "announced": null,
    "start": "2024-03-06",
    "end": null,
    "start_time": null,
@@ -5638,6 +5796,7 @@
    "types": [
     "content_quality"
    ],
+   "announced": null,
    "start": "2024-03-05",
    "end": null,
    "start_time": null,
@@ -5673,6 +5832,7 @@
     "spam",
     "site_reputation"
    ],
+   "announced": null,
    "start": "2024-03-05",
    "end": null,
    "start_time": null,
@@ -5707,6 +5867,7 @@
    "types": [
     "spam"
    ],
+   "announced": null,
    "start": "2024-03-05",
    "end": "2024-03-20",
    "start_time": "2024-03-05T17:03:00Z",
@@ -5742,6 +5903,7 @@
     "core",
     "helpful_content"
    ],
+   "announced": null,
    "start": "2024-03-05",
    "end": "2024-04-19",
    "start_time": "2024-03-05T17:02:00Z",
@@ -5777,6 +5939,7 @@
     "helpful_content",
     "core"
    ],
+   "announced": null,
    "start": "2024-03-05",
    "end": null,
    "start_time": null,
@@ -5811,6 +5974,7 @@
    "types": [
     "search_console"
    ],
+   "announced": null,
    "start": "2024-03-04",
    "end": null,
    "start_time": null,
@@ -5846,6 +6010,7 @@
    "types": [
     "other"
    ],
+   "announced": null,
    "start": "2024-02-23",
    "end": "2024-02-24",
    "start_time": null,
@@ -5880,6 +6045,7 @@
    "types": [
     "other"
    ],
+   "announced": null,
    "start": "2024-02-14",
    "end": "2024-02-15",
    "start_time": null,
@@ -5911,6 +6077,7 @@
     "product_launch",
     "model_release"
    ],
+   "announced": null,
    "start": "2024-02-08",
    "end": null,
    "start_time": null,
@@ -5945,6 +6112,7 @@
    "types": [
     "indexing"
    ],
+   "announced": null,
    "start": "2024-01-31",
    "end": "2024-02-08",
    "start_time": "2024-01-31T23:16:00Z",
@@ -5980,6 +6148,7 @@
    "types": [
     "search_console"
    ],
+   "announced": null,
    "start": "2024-01-09",
    "end": null,
    "start_time": null,
@@ -6015,6 +6184,7 @@
    "types": [
     "serving"
    ],
+   "announced": null,
    "start": "2024-01-08",
    "end": "2024-01-09",
    "start_time": "2024-01-08T15:33:00Z",
@@ -6049,6 +6219,7 @@
    "types": [
     "other"
    ],
+   "announced": null,
    "start": "2024-01-05",
    "end": "2024-01-24",
    "start_time": null,
@@ -6083,6 +6254,7 @@
    "types": [
     "local"
    ],
+   "announced": null,
    "start": "2024-01-04",
    "end": "2024-01-09",
    "start_time": null,
@@ -6117,6 +6289,7 @@
    "types": [
     "other"
    ],
+   "announced": null,
    "start": "2024-01-01",
    "end": "2024-12-31",
    "start_time": null,
@@ -6153,6 +6326,7 @@
    "types": [
     "indexing"
    ],
+   "announced": null,
    "start": "2023-12-21",
    "end": "2023-12-21",
    "start_time": "2023-12-21T17:00:00Z",
@@ -6183,6 +6357,7 @@
    "types": [
     "model_release"
    ],
+   "announced": null,
    "start": "2023-12-06",
    "end": null,
    "start_time": null,
@@ -6217,6 +6392,7 @@
    "types": [
     "search_console"
    ],
+   "announced": null,
    "start": "2023-11-30",
    "end": null,
    "start_time": null,
@@ -6253,6 +6429,7 @@
    "types": [
     "search_console"
    ],
+   "announced": null,
    "start": "2023-11-27",
    "end": null,
    "start_time": null,
@@ -6287,6 +6464,7 @@
    "types": [
     "search_console"
    ],
+   "announced": null,
    "start": "2023-11-17",
    "end": null,
    "start_time": null,
@@ -6321,6 +6499,7 @@
    "types": [
     "serp_features"
    ],
+   "announced": null,
    "start": "2023-11-15",
    "end": null,
    "start_time": null,
@@ -6356,6 +6535,7 @@
    "types": [
     "reviews"
    ],
+   "announced": null,
    "start": "2023-11-08",
    "end": "2023-12-07",
    "start_time": "2023-11-08T16:58:00Z",
@@ -6391,6 +6571,7 @@
    "types": [
     "core"
    ],
+   "announced": null,
    "start": "2023-11-02",
    "end": "2023-11-28",
    "start_time": "2023-11-02T19:09:00Z",
@@ -6425,6 +6606,7 @@
    "types": [
     "local"
    ],
+   "announced": null,
    "start": "2023-11-01",
    "end": null,
    "start_time": null,
@@ -6461,6 +6643,7 @@
     "indexing",
     "crawling"
    ],
+   "announced": null,
    "start": "2023-10-31",
    "end": null,
    "start_time": null,
@@ -6495,6 +6678,7 @@
    "types": [
     "serving"
    ],
+   "announced": null,
    "start": "2023-10-26",
    "end": "2023-10-26",
    "start_time": "2023-10-26T09:45:00Z",
@@ -6529,6 +6713,7 @@
    "types": [
     "core"
    ],
+   "announced": null,
    "start": "2023-10-05",
    "end": "2023-10-19",
    "start_time": "2023-10-05T16:00:00Z",
@@ -6563,6 +6748,7 @@
    "types": [
     "indexing"
    ],
+   "announced": null,
    "start": "2023-10-05",
    "end": "2023-10-05",
    "start_time": "2023-10-05T17:30:00Z",
@@ -6598,6 +6784,7 @@
     "core",
     "discover"
    ],
+   "announced": null,
    "start": "2023-10-05",
    "end": "2023-10-31",
    "start_time": "2023-10-05T07:00:00Z",
@@ -6632,6 +6819,7 @@
    "types": [
     "spam"
    ],
+   "announced": null,
    "start": "2023-10-04",
    "end": "2023-10-20",
    "start_time": "2023-10-04T16:51:00Z",
@@ -6662,6 +6850,7 @@
    "types": [
     "crawler_bots"
    ],
+   "announced": null,
    "start": "2023-09-28",
    "end": null,
    "start_time": null,
@@ -6694,6 +6883,7 @@
     "retrieval_source",
     "product_launch"
    ],
+   "announced": null,
    "start": "2023-09-19",
    "end": null,
    "start_time": null,
@@ -6728,6 +6918,7 @@
    "types": [
     "helpful_content"
    ],
+   "announced": null,
    "start": "2023-09-14",
    "end": "2023-09-28",
    "start_time": "2023-09-14T20:19:00Z",
@@ -6762,6 +6953,7 @@
    "types": [
     "search_console"
    ],
+   "announced": null,
    "start": "2023-09-13",
    "end": null,
    "start_time": null,
@@ -6797,6 +6989,7 @@
    "types": [
     "search_console"
    ],
+   "announced": null,
    "start": "2023-08-28",
    "end": "2024-03-26",
    "start_time": null,
@@ -6832,6 +7025,7 @@
    "types": [
     "core"
    ],
+   "announced": null,
    "start": "2023-08-22",
    "end": "2023-09-07",
    "start_time": "2023-08-22T17:30:00Z",
@@ -6867,6 +7061,7 @@
     "serp_features",
     "search_console"
    ],
+   "announced": null,
    "start": "2023-08-08",
    "end": null,
    "start_time": null,
@@ -6898,6 +7093,7 @@
    "types": [
     "market_launch"
    ],
+   "announced": null,
    "start": "2023-07-13",
    "end": null,
    "start_time": null,
@@ -6940,6 +7136,7 @@
    "types": [
     "search_console"
    ],
+   "announced": null,
    "start": "2023-07-02",
    "end": null,
    "start_time": null,
@@ -6975,6 +7172,7 @@
     "indexing",
     "news"
    ],
+   "announced": null,
    "start": "2023-06-21",
    "end": "2023-07-14",
    "start_time": "2023-06-21T07:00:00Z",
@@ -7009,6 +7207,7 @@
    "types": [
     "search_console"
    ],
+   "announced": null,
    "start": "2023-06-12",
    "end": null,
    "start_time": null,
@@ -7043,6 +7242,7 @@
    "types": [
     "search_console"
    ],
+   "announced": null,
    "start": "2023-06-08",
    "end": null,
    "start_time": null,
@@ -7077,6 +7277,7 @@
    "types": [
     "other"
    ],
+   "announced": null,
    "start": "2023-06-06",
    "end": "2023-07-24",
    "start_time": null,
@@ -7112,6 +7313,7 @@
     "news",
     "content_quality"
    ],
+   "announced": null,
    "start": "2023-05-23",
    "end": null,
    "start_time": null,
@@ -7147,6 +7349,7 @@
    "types": [
     "ai_search"
    ],
+   "announced": null,
    "start": "2023-05-10",
    "end": null,
    "start_time": null,
@@ -7182,6 +7385,7 @@
     "market_launch",
     "citation_behavior"
    ],
+   "announced": null,
    "start": "2023-05-10",
    "end": null,
    "start_time": null,
@@ -7216,6 +7420,7 @@
    "types": [
     "search_console"
    ],
+   "announced": null,
    "start": "2023-05-04",
    "end": "2023-05-17",
    "start_time": null,
@@ -7252,6 +7457,7 @@
    "types": [
     "search_console"
    ],
+   "announced": null,
    "start": "2023-05-04",
    "end": null,
    "start_time": null,
@@ -7286,6 +7492,7 @@
    "types": [
     "other"
    ],
+   "announced": null,
    "start": "2023-05-01",
    "end": "2023-05-23",
    "start_time": null,
@@ -7321,6 +7528,7 @@
     "crawler_bots",
     "crawling"
    ],
+   "announced": null,
    "start": "2023-04-20",
    "end": null,
    "start_time": null,
@@ -7355,6 +7563,7 @@
    "types": [
     "page_experience"
    ],
+   "announced": null,
    "start": "2023-04-19",
    "end": null,
    "start_time": null,
@@ -7389,6 +7598,7 @@
    "types": [
     "search_console"
    ],
+   "announced": null,
    "start": "2023-04-17",
    "end": null,
    "start_time": null,
@@ -7423,6 +7633,7 @@
    "types": [
     "search_console"
    ],
+   "announced": null,
    "start": "2023-04-13",
    "end": null,
    "start_time": null,
@@ -7459,6 +7670,7 @@
    "types": [
     "reviews"
    ],
+   "announced": null,
    "start": "2023-04-12",
    "end": "2023-04-25",
    "start_time": "2023-04-12T16:00:00Z",
@@ -7496,6 +7708,7 @@
    "types": [
     "search_console"
    ],
+   "announced": null,
    "start": "2023-04-05",
    "end": null,
    "start_time": null,
@@ -7532,6 +7745,7 @@
     "search_console",
     "page_experience"
    ],
+   "announced": null,
    "start": "2023-03-27",
    "end": null,
    "start_time": null,
@@ -7562,6 +7776,7 @@
    "types": [
     "product_launch"
    ],
+   "announced": null,
    "start": "2023-03-21",
    "end": null,
    "start_time": null,
@@ -7599,6 +7814,7 @@
    "types": [
     "core"
    ],
+   "announced": null,
    "start": "2023-03-15",
    "end": "2023-03-28",
    "start_time": "2023-03-15T07:00:00Z",
@@ -7633,6 +7849,7 @@
    "types": [
     "serp_features"
    ],
+   "announced": null,
    "start": "2023-03-08",
    "end": null,
    "start_time": null,
@@ -7667,6 +7884,7 @@
    "types": [
     "reviews"
    ],
+   "announced": null,
    "start": "2023-02-21",
    "end": "2023-03-07",
    "start_time": "2023-02-21T08:00:00Z",
@@ -7703,6 +7921,7 @@
     "content_quality",
     "spam"
    ],
+   "announced": null,
    "start": "2023-02-08",
    "end": null,
    "start_time": null,
@@ -7737,6 +7956,7 @@
    "types": [
     "other"
    ],
+   "announced": null,
    "start": "2023-02-03",
    "end": "2023-02-15",
    "start_time": null,
@@ -7771,6 +7991,7 @@
    "types": [
     "search_console"
    ],
+   "announced": null,
    "start": "2023-01-19",
    "end": null,
    "start_time": null,
@@ -7805,6 +8026,7 @@
    "types": [
     "search_console"
    ],
+   "announced": null,
    "start": "2023-01-06",
    "end": null,
    "start_time": null,
@@ -7840,6 +8062,7 @@
    "types": [
     "other"
    ],
+   "announced": null,
    "start": "2023-01-03",
    "end": "2023-01-27",
    "start_time": null,
@@ -7874,6 +8097,7 @@
    "types": [
     "content_quality"
    ],
+   "announced": null,
    "start": "2022-12-15",
    "end": null,
    "start_time": null,
@@ -7908,6 +8132,7 @@
    "types": [
     "webmaster_tools"
    ],
+   "announced": null,
    "start": "2022-12-14",
    "end": null,
    "start_time": null,
@@ -7943,6 +8168,7 @@
     "link_spam",
     "spam"
    ],
+   "announced": null,
    "start": "2022-12-14",
    "end": "2023-01-12",
    "start_time": "2022-12-14T08:00:00Z",
@@ -7977,6 +8203,7 @@
    "types": [
     "search_console"
    ],
+   "announced": null,
    "start": "2022-12-06",
    "end": null,
    "start_time": null,
@@ -8012,6 +8239,7 @@
    "types": [
     "helpful_content"
    ],
+   "announced": null,
    "start": "2022-12-05",
    "end": "2023-01-12",
    "start_time": "2022-12-05T08:00:00Z",
@@ -8046,6 +8274,7 @@
    "types": [
     "search_console"
    ],
+   "announced": null,
    "start": "2022-11-28",
    "end": null,
    "start_time": null,
@@ -8081,6 +8310,7 @@
    "types": [
     "other"
    ],
+   "announced": null,
    "start": "2022-11-04",
    "end": "2022-11-26",
    "start_time": null,
@@ -8115,6 +8345,7 @@
    "types": [
     "search_console"
    ],
+   "announced": null,
    "start": "2022-10-25",
    "end": null,
    "start_time": null,
@@ -8149,6 +8380,7 @@
    "types": [
     "search_console"
    ],
+   "announced": null,
    "start": "2022-10-23",
    "end": null,
    "start_time": null,
@@ -8184,6 +8416,7 @@
    "types": [
     "other"
    ],
+   "announced": null,
    "start": "2022-10-22",
    "end": "2022-10-29",
    "start_time": null,
@@ -8218,6 +8451,7 @@
    "types": [
     "spam"
    ],
+   "announced": null,
    "start": "2022-10-19",
    "end": "2022-10-21",
    "start_time": "2022-10-19T07:00:00Z",
@@ -8252,6 +8486,7 @@
    "types": [
     "other"
    ],
+   "announced": null,
    "start": "2022-10-13",
    "end": "2022-10-14",
    "start_time": null,
@@ -8287,6 +8522,7 @@
     "spam",
     "content_quality"
    ],
+   "announced": null,
    "start": "2022-10-13",
    "end": null,
    "start_time": null,
@@ -8321,6 +8557,7 @@
    "types": [
     "search_console"
    ],
+   "announced": null,
    "start": "2022-09-21",
    "end": null,
    "start_time": null,
@@ -8356,6 +8593,7 @@
    "types": [
     "reviews"
    ],
+   "announced": null,
    "start": "2022-09-20",
    "end": "2022-09-26",
    "start_time": "2022-09-20T07:00:00Z",
@@ -8391,6 +8629,7 @@
    "types": [
     "core"
    ],
+   "announced": null,
    "start": "2022-09-12",
    "end": "2022-09-26",
    "start_time": "2022-09-12T07:00:00Z",
@@ -8425,6 +8664,7 @@
    "types": [
     "search_console"
    ],
+   "announced": null,
    "start": "2022-09-12",
    "end": null,
    "start_time": null,
@@ -8459,6 +8699,7 @@
    "types": [
     "helpful_content"
    ],
+   "announced": null,
    "start": "2022-08-25",
    "end": "2022-09-09",
    "start_time": "2022-08-25T07:00:00Z",
@@ -8493,6 +8734,7 @@
    "types": [
     "search_console"
    ],
+   "announced": null,
    "start": "2022-08-22",
    "end": null,
    "start_time": null,
@@ -8528,6 +8770,7 @@
    "types": [
     "search_console"
    ],
+   "announced": null,
    "start": "2022-08-17",
    "end": null,
    "start_time": null,
@@ -8562,6 +8805,7 @@
    "types": [
     "reviews"
    ],
+   "announced": null,
    "start": "2022-07-27",
    "end": "2022-08-02",
    "start_time": "2022-07-27T07:00:00Z",
@@ -8597,6 +8841,7 @@
    "types": [
     "search_console"
    ],
+   "announced": null,
    "start": "2022-07-26",
    "end": null,
    "start_time": null,
@@ -8632,6 +8877,7 @@
    "types": [
     "core"
    ],
+   "announced": null,
    "start": "2022-05-25",
    "end": "2022-06-09",
    "start_time": "2022-05-25T07:00:00Z",
@@ -8666,6 +8912,7 @@
    "types": [
     "search_console"
    ],
+   "announced": null,
    "start": "2022-05-13",
    "end": null,
    "start_time": null,
@@ -8702,6 +8949,7 @@
    "types": [
     "search_console"
    ],
+   "announced": null,
    "start": "2022-05-12",
    "end": "2022-05-26",
    "start_time": null,
@@ -8737,6 +8985,7 @@
    "types": [
     "search_console"
    ],
+   "announced": null,
    "start": "2022-03-28",
    "end": null,
    "start_time": null,
@@ -8771,6 +9020,7 @@
    "types": [
     "reviews"
    ],
+   "announced": null,
    "start": "2022-03-23",
    "end": "2022-04-06",
    "start_time": "2022-03-23T07:00:00Z",
@@ -8806,6 +9056,7 @@
    "types": [
     "search_console"
    ],
+   "announced": null,
    "start": "2022-03-22",
    "end": null,
    "start_time": null,
@@ -8840,6 +9091,7 @@
    "types": [
     "other"
    ],
+   "announced": null,
    "start": "2022-03-18",
    "end": "2022-03-20",
    "start_time": null,
@@ -8874,6 +9126,7 @@
    "types": [
     "other"
    ],
+   "announced": null,
    "start": "2022-03-04",
    "end": "2022-03-05",
    "start_time": null,
@@ -8909,6 +9162,7 @@
     "page_experience",
     "speed"
    ],
+   "announced": null,
    "start": "2022-02-22",
    "end": "2022-03-03",
    "start_time": "2022-02-22T08:00:00Z",
@@ -8943,6 +9197,7 @@
    "types": [
     "search_console"
    ],
+   "announced": null,
    "start": "2022-02-01",
    "end": "2022-02-03",
    "start_time": null,
@@ -8980,6 +9235,7 @@
    "types": [
     "search_console"
    ],
+   "announced": null,
    "start": "2022-01-31",
    "end": null,
    "start_time": null,
@@ -9014,6 +9270,7 @@
    "types": [
     "search_console"
    ],
+   "announced": null,
    "start": "2022-01-24",
    "end": "2022-01-27",
    "start_time": null,
@@ -9049,6 +9306,7 @@
    "types": [
     "search_console"
    ],
+   "announced": null,
    "start": "2022-01-15",
    "end": null,
    "start_time": null,
@@ -9084,6 +9342,7 @@
    "types": [
     "search_console"
    ],
+   "announced": null,
    "start": "2021-12-28",
    "end": null,
    "start_time": null,
@@ -9118,6 +9377,7 @@
    "types": [
     "search_console"
    ],
+   "announced": null,
    "start": "2021-12-14",
    "end": null,
    "start_time": null,
@@ -9152,6 +9412,7 @@
    "types": [
     "search_console"
    ],
+   "announced": null,
    "start": "2021-12-12",
    "end": "2022-01-13",
    "start_time": null,
@@ -9187,6 +9448,7 @@
    "types": [
     "search_console"
    ],
+   "announced": null,
    "start": "2021-12-09",
    "end": null,
    "start_time": null,
@@ -9222,6 +9484,7 @@
    "types": [
     "search_console"
    ],
+   "announced": null,
    "start": "2021-12-06",
    "end": "2021-12-14",
    "start_time": null,
@@ -9256,6 +9519,7 @@
    "types": [
     "reviews"
    ],
+   "announced": null,
    "start": "2021-12-01",
    "end": "2021-12-21",
    "start_time": "2021-12-01T08:00:00Z",
@@ -9291,6 +9555,7 @@
    "types": [
     "local"
    ],
+   "announced": null,
    "start": "2021-11-30",
    "end": "2021-12-08",
    "start_time": null,
@@ -9325,6 +9590,7 @@
    "types": [
     "core"
    ],
+   "announced": null,
    "start": "2021-11-17",
    "end": "2021-11-30",
    "start_time": "2021-11-17T08:00:00Z",
@@ -9359,6 +9625,7 @@
    "types": [
     "search_console"
    ],
+   "announced": null,
    "start": "2021-11-10",
    "end": null,
    "start_time": null,
@@ -9394,6 +9661,7 @@
    "types": [
     "spam"
    ],
+   "announced": null,
    "start": "2021-11-03",
    "end": "2021-11-11",
    "start_time": "2021-11-03T07:00:00Z",
@@ -9428,6 +9696,7 @@
    "types": [
     "search_console"
    ],
+   "announced": null,
    "start": "2021-10-19",
    "end": null,
    "start_time": null,
@@ -9462,6 +9731,7 @@
    "types": [
     "search_console"
    ],
+   "announced": null,
    "start": "2021-10-18",
    "end": null,
    "start_time": null,
@@ -9496,6 +9766,7 @@
    "types": [
     "search_console"
    ],
+   "announced": null,
    "start": "2021-09-29",
    "end": null,
    "start_time": null,
@@ -9530,6 +9801,7 @@
    "types": [
     "search_console"
    ],
+   "announced": null,
    "start": "2021-09-13",
    "end": null,
    "start_time": null,
@@ -9565,6 +9837,7 @@
    "types": [
     "search_console"
    ],
+   "announced": null,
    "start": "2021-08-23",
    "end": "2021-08-24",
    "start_time": null,
@@ -9601,6 +9874,7 @@
    "types": [
     "other"
    ],
+   "announced": null,
    "start": "2021-08-06",
    "end": "2021-08-11",
    "start_time": null,
@@ -9635,6 +9909,7 @@
    "types": [
     "link_spam"
    ],
+   "announced": null,
    "start": "2021-07-26",
    "end": "2021-08-24",
    "start_time": null,
@@ -9669,6 +9944,7 @@
    "types": [
     "search_console"
    ],
+   "announced": null,
    "start": "2021-07-21",
    "end": "2021-07-27",
    "start_time": null,
@@ -9704,6 +9980,7 @@
    "types": [
     "core"
    ],
+   "announced": null,
    "start": "2021-07-01",
    "end": "2021-07-12",
    "start_time": null,
@@ -9738,6 +10015,7 @@
    "types": [
     "search_console"
    ],
+   "announced": null,
    "start": "2021-06-29",
    "end": "2021-11-01",
    "start_time": null,
@@ -9773,6 +10051,7 @@
    "types": [
     "spam"
    ],
+   "announced": null,
    "start": "2021-06-28",
    "end": "2021-06-28",
    "start_time": null,
@@ -9808,6 +10087,7 @@
    "types": [
     "spam"
    ],
+   "announced": null,
    "start": "2021-06-23",
    "end": "2021-06-23",
    "start_time": null,
@@ -9843,6 +10123,7 @@
    "types": [
     "page_experience"
    ],
+   "announced": null,
    "start": "2021-06-15",
    "end": "2021-09-02",
    "start_time": null,
@@ -9878,6 +10159,7 @@
    "types": [
     "webspam_links"
    ],
+   "announced": null,
    "start": "2021-06-10",
    "end": null,
    "start_time": null,
@@ -9912,6 +10194,7 @@
    "types": [
     "core"
    ],
+   "announced": null,
    "start": "2021-06-02",
    "end": "2021-06-12",
    "start_time": null,
@@ -9947,6 +10230,7 @@
     "search_console",
     "page_experience"
    ],
+   "announced": null,
    "start": "2021-06-01",
    "end": null,
    "start_time": null,
@@ -9981,6 +10265,7 @@
    "types": [
     "query_understanding"
    ],
+   "announced": null,
    "start": "2021-05-18",
    "end": null,
    "start_time": null,
@@ -10015,6 +10300,7 @@
    "types": [
     "other"
    ],
+   "announced": null,
    "start": "2021-05-13",
    "end": "2021-05-16",
    "start_time": null,
@@ -10049,6 +10335,7 @@
    "types": [
     "search_console"
    ],
+   "announced": null,
    "start": "2021-05-10",
    "end": null,
    "start_time": null,
@@ -10084,6 +10371,7 @@
     "search_console",
     "page_experience"
    ],
+   "announced": null,
    "start": "2021-04-13",
    "end": null,
    "start_time": null,
@@ -10118,6 +10406,7 @@
    "types": [
     "reviews"
    ],
+   "announced": null,
    "start": "2021-04-08",
    "end": "2021-04-22",
    "start_time": null,
@@ -10153,6 +10442,7 @@
    "types": [
     "search_console"
    ],
+   "announced": null,
    "start": "2021-04-06",
    "end": null,
    "start_time": null,
@@ -10188,6 +10478,7 @@
    "types": [
     "search_console"
    ],
+   "announced": null,
    "start": "2021-03-11",
    "end": null,
    "start_time": null,
@@ -10222,6 +10513,7 @@
    "types": [
     "search_console"
    ],
+   "announced": null,
    "start": "2021-03-10",
    "end": "2021-03-23",
    "start_time": null,
@@ -10256,6 +10548,7 @@
    "types": [
     "search_console"
    ],
+   "announced": null,
    "start": "2021-03-02",
    "end": null,
    "start_time": null,
@@ -10290,6 +10583,7 @@
    "types": [
     "serp_features"
    ],
+   "announced": null,
    "start": "2021-02-18",
    "end": "2021-03-11",
    "start_time": null,
@@ -10325,6 +10619,7 @@
     "search_console",
     "page_experience"
    ],
+   "announced": null,
    "start": "2021-02-17",
    "end": null,
    "start_time": null,
@@ -10359,6 +10654,7 @@
    "types": [
     "search_console"
    ],
+   "announced": null,
    "start": "2021-02-16",
    "end": null,
    "start_time": null,
@@ -10394,6 +10690,7 @@
    "types": [
     "query_understanding"
    ],
+   "announced": null,
    "start": "2021-02-10",
    "end": null,
    "start_time": null,
@@ -10430,6 +10727,7 @@
    "types": [
     "search_console"
    ],
+   "announced": null,
    "start": "2021-02-01",
    "end": null,
    "start_time": null,
@@ -10464,6 +10762,7 @@
    "types": [
     "search_console"
    ],
+   "announced": null,
    "start": "2021-01-19",
    "end": null,
    "start_time": null,
@@ -10498,6 +10797,7 @@
    "types": [
     "search_console"
    ],
+   "announced": null,
    "start": "2021-01-16",
    "end": null,
    "start_time": null,
@@ -10532,6 +10832,7 @@
    "types": [
     "search_console"
    ],
+   "announced": null,
    "start": "2021-01-09",
    "end": null,
    "start_time": null,
@@ -10566,6 +10867,7 @@
    "types": [
     "other"
    ],
+   "announced": null,
    "start": "2021-01-07",
    "end": "2021-01-08",
    "start_time": null,
@@ -10600,6 +10902,7 @@
    "types": [
     "core"
    ],
+   "announced": null,
    "start": "2020-12-03",
    "end": "2020-12-16",
    "start_time": null,
@@ -10634,6 +10937,7 @@
    "types": [
     "query_understanding"
    ],
+   "announced": null,
    "start": "2020-11-01",
    "end": null,
    "start_time": null,
@@ -10668,6 +10972,7 @@
    "types": [
     "images_video"
    ],
+   "announced": null,
    "start": "2020-11-01",
    "end": null,
    "start_time": null,
@@ -10702,6 +11007,7 @@
    "types": [
     "search_console"
    ],
+   "announced": null,
    "start": "2020-10-28",
    "end": null,
    "start_time": null,
@@ -10737,6 +11043,7 @@
    "types": [
     "query_understanding"
    ],
+   "announced": null,
    "start": "2020-10-15",
    "end": null,
    "start_time": null,
@@ -10771,6 +11078,7 @@
    "types": [
     "search_console"
    ],
+   "announced": null,
    "start": "2020-10-14",
    "end": "2020-12-22",
    "start_time": null,
@@ -10805,6 +11113,7 @@
    "types": [
     "search_console"
    ],
+   "announced": null,
    "start": "2020-10-06",
    "end": null,
    "start_time": null,
@@ -10840,6 +11149,7 @@
    "types": [
     "search_console"
    ],
+   "announced": null,
    "start": "2020-09-25",
    "end": "2020-09-28",
    "start_time": null,
@@ -10875,6 +11185,7 @@
    "types": [
     "indexing"
    ],
+   "announced": null,
    "start": "2020-09-01",
    "end": "2020-10-14",
    "start_time": null,
@@ -10910,6 +11221,7 @@
    "types": [
     "search_console"
    ],
+   "announced": null,
    "start": "2020-09-01",
    "end": null,
    "start_time": null,
@@ -10944,6 +11256,7 @@
    "types": [
     "search_console"
    ],
+   "announced": null,
    "start": "2020-08-26",
    "end": null,
    "start_time": null,
@@ -10978,6 +11291,7 @@
    "types": [
     "search_console"
    ],
+   "announced": null,
    "start": "2020-08-18",
    "end": null,
    "start_time": null,
@@ -11013,6 +11327,7 @@
     "indexing",
     "serving"
    ],
+   "announced": null,
    "start": "2020-08-10",
    "end": "2020-08-11",
    "start_time": null,
@@ -11047,6 +11362,7 @@
    "types": [
     "other"
    ],
+   "announced": null,
    "start": "2020-07-06",
    "end": "2020-08-01",
    "start_time": null,
@@ -11081,6 +11397,7 @@
    "types": [
     "search_console"
    ],
+   "announced": null,
    "start": "2020-07-01",
    "end": null,
    "start_time": null,
@@ -11115,6 +11432,7 @@
    "types": [
     "other"
    ],
+   "announced": null,
    "start": "2020-06-18",
    "end": "2020-06-25",
    "start_time": null,
@@ -11149,6 +11467,7 @@
    "types": [
     "page_experience"
    ],
+   "announced": null,
    "start": "2020-05-28",
    "end": null,
    "start_time": null,
@@ -11183,6 +11502,7 @@
    "types": [
     "search_console"
    ],
+   "announced": null,
    "start": "2020-05-12",
    "end": "2020-05-15",
    "start_time": null,
@@ -11218,6 +11538,7 @@
    "types": [
     "core"
    ],
+   "announced": null,
    "start": "2020-05-04",
    "end": "2020-05-18",
    "start_time": null,
@@ -11253,6 +11574,7 @@
     "local",
     "serving"
    ],
+   "announced": null,
    "start": "2020-05-01",
    "end": "2020-05-14",
    "start_time": null,
@@ -11287,6 +11609,7 @@
    "types": [
     "search_console"
    ],
+   "announced": null,
    "start": "2020-04-29",
    "end": null,
    "start_time": null,
@@ -11321,6 +11644,7 @@
    "types": [
     "search_console"
    ],
+   "announced": null,
    "start": "2020-04-12",
    "end": null,
    "start_time": null,
@@ -11355,6 +11679,7 @@
    "types": [
     "search_console"
    ],
+   "announced": null,
    "start": "2020-03-19",
    "end": null,
    "start_time": null,
@@ -11389,6 +11714,7 @@
    "types": [
     "other"
    ],
+   "announced": null,
    "start": "2020-03-09",
    "end": "2020-03-31",
    "start_time": null,
@@ -11424,6 +11750,7 @@
     "mobile",
     "indexing"
    ],
+   "announced": null,
    "start": "2020-03-05",
    "end": "2023-10-31",
    "start_time": null,
@@ -11458,6 +11785,7 @@
    "types": [
     "other"
    ],
+   "announced": null,
    "start": "2020-02-07",
    "end": "2020-02-12",
    "start_time": null,
@@ -11492,6 +11820,7 @@
    "types": [
     "serp_features"
    ],
+   "announced": null,
    "start": "2020-01-22",
    "end": "2020-01-22",
    "start_time": null,
@@ -11526,6 +11855,7 @@
    "types": [
     "search_console"
    ],
+   "announced": null,
    "start": "2020-01-21",
    "end": null,
    "start_time": null,
@@ -11560,6 +11890,7 @@
    "types": [
     "search_console"
    ],
+   "announced": null,
    "start": "2020-01-13",
    "end": "2020-01-16",
    "start_time": null,
@@ -11594,6 +11925,7 @@
    "types": [
     "core"
    ],
+   "announced": null,
    "start": "2020-01-13",
    "end": "2020-01-16",
    "start_time": null,
@@ -11628,6 +11960,7 @@
    "types": [
     "search_console"
    ],
+   "announced": null,
    "start": "2019-12-15",
    "end": null,
    "start_time": null,
@@ -11662,6 +11995,7 @@
    "types": [
     "search_console"
    ],
+   "announced": null,
    "start": "2019-12-10",
    "end": null,
    "start_time": null,
@@ -11696,6 +12030,7 @@
    "types": [
     "query_understanding"
    ],
+   "announced": null,
    "start": "2019-12-09",
    "end": null,
    "start_time": null,
@@ -11730,6 +12065,7 @@
    "types": [
     "search_console"
    ],
+   "announced": null,
    "start": "2019-12-08",
    "end": "2019-12-13",
    "start_time": null,
@@ -11765,6 +12101,7 @@
    "types": [
     "search_console"
    ],
+   "announced": null,
    "start": "2019-12-03",
    "end": null,
    "start_time": null,
@@ -11799,6 +12136,7 @@
    "types": [
     "indexing"
    ],
+   "announced": null,
    "start": "2019-12-01",
    "end": "2020-06-20",
    "start_time": null,
@@ -11833,6 +12171,7 @@
    "types": [
     "search_console"
    ],
+   "announced": null,
    "start": "2019-11-14",
    "end": "2019-11-19",
    "start_time": null,
@@ -11868,6 +12207,7 @@
    "types": [
     "other"
    ],
+   "announced": null,
    "start": "2019-11-07",
    "end": "2019-11-12",
    "start_time": null,
@@ -11903,6 +12243,7 @@
     "local",
     "query_understanding"
    ],
+   "announced": null,
    "start": "2019-11-01",
    "end": null,
    "start_time": null,
@@ -11937,6 +12278,7 @@
    "types": [
     "query_understanding"
    ],
+   "announced": null,
    "start": "2019-10-21",
    "end": null,
    "start_time": null,
@@ -11973,6 +12315,7 @@
    "types": [
     "search_console"
    ],
+   "announced": null,
    "start": "2019-10-16",
    "end": null,
    "start_time": null,
@@ -12007,6 +12350,7 @@
    "types": [
     "search_console"
    ],
+   "announced": null,
    "start": "2019-09-26",
    "end": null,
    "start_time": null,
@@ -12041,6 +12385,7 @@
    "types": [
     "core"
    ],
+   "announced": null,
    "start": "2019-09-24",
    "end": null,
    "start_time": null,
@@ -12075,6 +12420,7 @@
    "types": [
     "serp_features"
    ],
+   "announced": null,
    "start": "2019-09-16",
    "end": null,
    "start_time": null,
@@ -12109,6 +12455,7 @@
    "types": [
     "webspam_links"
    ],
+   "announced": null,
    "start": "2019-09-10",
    "end": "2020-03-01",
    "start_time": null,
@@ -12143,6 +12490,7 @@
    "types": [
     "search_console"
    ],
+   "announced": null,
    "start": "2019-08-13",
    "end": null,
    "start_time": null,
@@ -12178,6 +12526,7 @@
     "core",
     "content_quality"
    ],
+   "announced": null,
    "start": "2019-08-01",
    "end": null,
    "start_time": null,
@@ -12212,6 +12561,7 @@
    "types": [
     "other"
    ],
+   "announced": null,
    "start": "2019-07-11",
    "end": "2019-07-19",
    "start_time": null,
@@ -12246,6 +12596,7 @@
    "types": [
     "search_console"
    ],
+   "announced": null,
    "start": "2019-06-05",
    "end": "2019-06-07",
    "start_time": null,
@@ -12281,6 +12632,7 @@
    "types": [
     "serp_features"
    ],
+   "announced": null,
    "start": "2019-06-04",
    "end": "2019-06-06",
    "start_time": null,
@@ -12315,6 +12667,7 @@
    "types": [
     "core"
    ],
+   "announced": null,
    "start": "2019-06-03",
    "end": "2019-06-08",
    "start_time": null,
@@ -12350,6 +12703,7 @@
     "mobile",
     "indexing"
    ],
+   "announced": null,
    "start": "2019-05-28",
    "end": null,
    "start_time": null,
@@ -12384,6 +12738,7 @@
    "types": [
     "indexing"
    ],
+   "announced": null,
    "start": "2019-05-22",
    "end": "2019-05-22",
    "start_time": null,
@@ -12419,6 +12774,7 @@
    "types": [
     "content_quality"
    ],
+   "announced": null,
    "start": "2019-05-16",
    "end": null,
    "start_time": null,
@@ -12453,6 +12809,7 @@
    "types": [
     "search_console"
    ],
+   "announced": null,
    "start": "2019-04-09",
    "end": "2019-04-25",
    "start_time": null,
@@ -12487,6 +12844,7 @@
    "types": [
     "indexing"
    ],
+   "announced": null,
    "start": "2019-04-05",
    "end": "2019-04-11",
    "start_time": null,
@@ -12521,6 +12879,7 @@
    "types": [
     "search_console"
    ],
+   "announced": null,
    "start": "2019-04-03",
    "end": null,
    "start_time": null,
@@ -12556,6 +12915,7 @@
     "crawling",
     "indexing"
    ],
+   "announced": null,
    "start": "2019-03-21",
    "end": null,
    "start_time": null,
@@ -12590,6 +12950,7 @@
    "types": [
     "core"
    ],
+   "announced": null,
    "start": "2019-03-12",
    "end": null,
    "start_time": null,
@@ -12624,6 +12985,7 @@
    "types": [
     "other"
    ],
+   "announced": null,
    "start": "2019-02-06",
    "end": "2019-03-02",
    "start_time": null,
@@ -12658,6 +13020,7 @@
    "types": [
     "search_console"
    ],
+   "announced": null,
    "start": "2019-02-06",
    "end": null,
    "start_time": null,
@@ -12693,6 +13056,7 @@
    "types": [
     "search_console"
    ],
+   "announced": null,
    "start": "2019-01-23",
    "end": null,
    "start_time": null,
@@ -12727,6 +13091,7 @@
    "types": [
     "search_console"
    ],
+   "announced": null,
    "start": "2018-12-01",
    "end": "2018-12-03",
    "start_time": null,
@@ -12762,6 +13127,7 @@
    "types": [
     "search_console"
    ],
+   "announced": null,
    "start": "2018-11-26",
    "end": null,
    "start_time": null,
@@ -12796,6 +13162,7 @@
    "types": [
     "core"
    ],
+   "announced": null,
    "start": "2018-10-31",
    "end": "2018-11-07",
    "start_time": null,
@@ -12830,6 +13197,7 @@
    "types": [
     "core"
    ],
+   "announced": null,
    "start": "2018-09-27",
    "end": null,
    "start_time": null,
@@ -12864,6 +13232,7 @@
    "types": [
     "images_video"
    ],
+   "announced": null,
    "start": "2018-09-24",
    "end": null,
    "start_time": null,
@@ -12899,6 +13268,7 @@
     "discover",
     "product_launch"
    ],
+   "announced": null,
    "start": "2018-09-24",
    "end": null,
    "start_time": null,
@@ -12933,6 +13303,7 @@
    "types": [
     "core"
    ],
+   "announced": null,
    "start": "2018-08-01",
    "end": "2018-08-08",
    "start_time": null,
@@ -12967,6 +13338,7 @@
    "types": [
     "https_security"
    ],
+   "announced": null,
    "start": "2018-07-24",
    "end": null,
    "start_time": null,
@@ -13001,6 +13373,7 @@
    "types": [
     "content_quality"
    ],
+   "announced": null,
    "start": "2018-07-20",
    "end": null,
    "start_time": null,
@@ -13035,6 +13408,7 @@
    "types": [
     "search_console"
    ],
+   "announced": null,
    "start": "2018-07-14",
    "end": "2018-08-01",
    "start_time": null,
@@ -13070,6 +13444,7 @@
     "speed",
     "mobile"
    ],
+   "announced": null,
    "start": "2018-07-09",
    "end": null,
    "start_time": null,
@@ -13104,6 +13479,7 @@
    "types": [
     "search_console"
    ],
+   "announced": null,
    "start": "2018-05-29",
    "end": null,
    "start_time": null,
@@ -13139,6 +13515,7 @@
    "types": [
     "serp_features"
    ],
+   "announced": null,
    "start": "2018-05-13",
    "end": null,
    "start_time": null,
@@ -13173,6 +13550,7 @@
    "types": [
     "core"
    ],
+   "announced": null,
    "start": "2018-04-16",
    "end": null,
    "start_time": null,
@@ -13208,6 +13586,7 @@
     "mobile",
     "indexing"
    ],
+   "announced": null,
    "start": "2018-03-26",
    "end": "2023-10-31",
    "start_time": null,
@@ -13242,6 +13621,7 @@
    "types": [
     "core"
    ],
+   "announced": null,
    "start": "2018-03-01",
    "end": null,
    "start_time": null,
@@ -13276,6 +13656,7 @@
    "types": [
     "search_console"
    ],
+   "announced": null,
    "start": "2018-01-08",
    "end": null,
    "start_time": null,
@@ -13311,6 +13692,7 @@
     "core",
     "content_quality"
    ],
+   "announced": null,
    "start": "2017-12-12",
    "end": null,
    "start_time": null,
@@ -13345,6 +13727,7 @@
    "types": [
     "serp_features"
    ],
+   "announced": null,
    "start": "2017-11-30",
    "end": null,
    "start_time": null,
@@ -13379,6 +13762,7 @@
    "types": [
     "local"
    ],
+   "announced": null,
    "start": "2017-08-22",
    "end": null,
    "start_time": null,
@@ -13413,6 +13797,7 @@
    "types": [
     "core"
    ],
+   "announced": null,
    "start": "2017-06-25",
    "end": null,
    "start_time": null,
@@ -13448,6 +13833,7 @@
     "serp_features",
     "product_launch"
    ],
+   "announced": null,
    "start": "2017-06-20",
    "end": null,
    "start_time": null,
@@ -13485,6 +13871,7 @@
     "core",
     "content_quality"
    ],
+   "announced": null,
    "start": "2017-05-17",
    "end": null,
    "start_time": null,
@@ -13520,6 +13907,7 @@
     "content_quality",
     "serp_features"
    ],
+   "announced": null,
    "start": "2017-04-25",
    "end": null,
    "start_time": null,
@@ -13554,6 +13942,7 @@
    "types": [
     "content_quality"
    ],
+   "announced": null,
    "start": "2017-03-07",
    "end": null,
    "start_time": null,
@@ -13594,6 +13983,7 @@
    "types": [
     "other"
    ],
+   "announced": null,
    "start": "2017-02-20",
    "end": null,
    "start_time": null,
@@ -13631,6 +14021,7 @@
     "content_quality",
     "core"
    ],
+   "announced": null,
    "start": "2017-02-07",
    "end": null,
    "start_time": null,
@@ -13666,6 +14057,7 @@
     "mobile",
     "page_experience"
    ],
+   "announced": null,
    "start": "2017-01-10",
    "end": null,
    "start_time": null,
@@ -13700,6 +14092,7 @@
    "types": [
     "core"
    ],
+   "announced": null,
    "start": "2016-11-10",
    "end": "2016-11-18",
    "start_time": null,
@@ -13735,6 +14128,7 @@
     "mobile",
     "indexing"
    ],
+   "announced": null,
    "start": "2016-11-04",
    "end": null,
    "start_time": null,
@@ -13769,6 +14163,7 @@
    "types": [
     "webspam_links"
    ],
+   "announced": null,
    "start": "2016-09-23",
    "end": null,
    "start_time": null,
@@ -13803,6 +14198,7 @@
    "types": [
     "local"
    ],
+   "announced": null,
    "start": "2016-09-01",
    "end": null,
    "start_time": null,
@@ -13837,6 +14233,7 @@
    "types": [
     "content_quality"
    ],
+   "announced": null,
    "start": "2016-06-01",
    "end": "2016-06-26",
    "start_time": null,
@@ -13871,6 +14268,7 @@
    "types": [
     "mobile"
    ],
+   "announced": null,
    "start": "2016-05-01",
    "end": "2016-05-12",
    "start_time": null,
@@ -13905,6 +14303,7 @@
    "types": [
     "other"
    ],
+   "announced": null,
    "start": "2016-03-07",
    "end": "2016-04-15",
    "start_time": null,
@@ -13939,6 +14338,7 @@
    "types": [
     "content_quality"
    ],
+   "announced": null,
    "start": "2016-03-03",
    "end": "2016-03-26",
    "start_time": null,
@@ -13974,6 +14374,7 @@
     "ads_monetization",
     "serp_features"
    ],
+   "announced": null,
    "start": "2016-02-19",
    "end": null,
    "start_time": null,
@@ -14009,6 +14410,7 @@
     "core",
     "content_quality"
    ],
+   "announced": null,
    "start": "2016-01-09",
    "end": null,
    "start_time": null,
@@ -14043,6 +14445,7 @@
    "types": [
     "content_quality"
    ],
+   "announced": null,
    "start": "2015-11-19",
    "end": null,
    "start_time": null,
@@ -14077,6 +14480,7 @@
    "types": [
     "content_quality"
    ],
+   "announced": null,
    "start": "2015-11-19",
    "end": null,
    "start_time": null,
@@ -14112,6 +14516,7 @@
     "mobile",
     "page_experience"
    ],
+   "announced": null,
    "start": "2015-11-02",
    "end": null,
    "start_time": null,
@@ -14146,6 +14551,7 @@
    "types": [
     "query_understanding"
    ],
+   "announced": null,
    "start": "2015-10-26",
    "end": null,
    "start_time": null,
@@ -14180,6 +14586,7 @@
    "types": [
     "core"
    ],
+   "announced": null,
    "start": "2015-10-14",
    "end": "2015-10-21",
    "start_time": null,
@@ -14215,6 +14622,7 @@
     "mobile",
     "product_launch"
    ],
+   "announced": null,
    "start": "2015-10-07",
    "end": null,
    "start_time": null,
@@ -14250,6 +14658,7 @@
    "types": [
     "spam"
    ],
+   "announced": null,
    "start": "2015-10-06",
    "end": null,
    "start_time": null,
@@ -14284,6 +14693,7 @@
    "types": [
     "manual_actions"
    ],
+   "announced": null,
    "start": "2015-09-18",
    "end": null,
    "start_time": null,
@@ -14318,6 +14728,7 @@
    "types": [
     "content_quality"
    ],
+   "announced": null,
    "start": "2015-09-02",
    "end": "2015-09-16",
    "start_time": null,
@@ -14353,6 +14764,7 @@
     "local",
     "serp_features"
    ],
+   "announced": null,
    "start": "2015-08-06",
    "end": null,
    "start_time": null,
@@ -14388,6 +14800,7 @@
    "types": [
     "content_quality"
    ],
+   "announced": null,
    "start": "2015-07-18",
    "end": null,
    "start_time": null,
@@ -14423,6 +14836,7 @@
     "core",
     "content_quality"
    ],
+   "announced": null,
    "start": "2015-05-01",
    "end": null,
    "start_time": null,
@@ -14457,6 +14871,7 @@
    "types": [
     "mobile"
    ],
+   "announced": null,
    "start": "2015-04-21",
    "end": null,
    "start_time": null,
@@ -14491,6 +14906,7 @@
    "types": [
     "spam"
    ],
+   "announced": null,
    "start": "2015-03-16",
    "end": null,
    "start_time": null,
@@ -14525,6 +14941,7 @@
    "types": [
     "core"
    ],
+   "announced": null,
    "start": "2015-02-05",
    "end": null,
    "start_time": null,
@@ -14559,6 +14976,7 @@
    "types": [
     "local"
    ],
+   "announced": null,
    "start": "2014-12-22",
    "end": null,
    "start_time": null,
@@ -14599,6 +15017,7 @@
     "mobile",
     "serp_features"
    ],
+   "announced": null,
    "start": "2014-11-18",
    "end": null,
    "start_time": null,
@@ -14633,6 +15052,7 @@
    "types": [
     "other"
    ],
+   "announced": null,
    "start": "2014-10-17",
    "end": null,
    "start_time": null,
@@ -14668,6 +15088,7 @@
     "webspam_links",
     "link_spam"
    ],
+   "announced": null,
    "start": "2014-10-17",
    "end": null,
    "start_time": null,
@@ -14702,6 +15123,7 @@
    "types": [
     "content_quality"
    ],
+   "announced": null,
    "start": "2014-09-25",
    "end": null,
    "start_time": null,
@@ -14736,6 +15158,7 @@
    "types": [
     "serp_features"
    ],
+   "announced": null,
    "start": "2014-08-28",
    "end": null,
    "start_time": null,
@@ -14770,6 +15193,7 @@
    "types": [
     "https_security"
    ],
+   "announced": null,
    "start": "2014-08-06",
    "end": null,
    "start_time": null,
@@ -14804,6 +15228,7 @@
    "types": [
     "local"
    ],
+   "announced": null,
    "start": "2014-07-24",
    "end": null,
    "start_time": null,
@@ -14841,6 +15266,7 @@
    "types": [
     "serp_features"
    ],
+   "announced": null,
    "start": "2014-06-25",
    "end": null,
    "start_time": null,
@@ -14875,6 +15301,7 @@
    "types": [
     "spam"
    ],
+   "announced": null,
    "start": "2014-06-12",
    "end": null,
    "start_time": null,
@@ -14909,6 +15336,7 @@
    "types": [
     "content_quality"
    ],
+   "announced": null,
    "start": "2014-05-20",
    "end": null,
    "start_time": null,
@@ -14943,6 +15371,7 @@
    "types": [
     "spam"
    ],
+   "announced": null,
    "start": "2014-05-17",
    "end": null,
    "start_time": null,
@@ -14977,6 +15406,7 @@
    "types": [
     "serving"
    ],
+   "announced": null,
    "start": "2014-02-14",
    "end": "2014-02-25",
    "start_time": null,
@@ -15011,6 +15441,7 @@
    "types": [
     "page_experience"
    ],
+   "announced": null,
    "start": "2014-02-06",
    "end": null,
    "start_time": null,
@@ -15046,6 +15477,7 @@
     "manual_actions",
     "webspam_links"
    ],
+   "announced": null,
    "start": "2013-12-25",
    "end": "2014-01-04",
    "start_time": null,
@@ -15081,6 +15513,7 @@
     "webspam_links",
     "link_spam"
    ],
+   "announced": null,
    "start": "2013-10-04",
    "end": null,
    "start_time": null,
@@ -15115,6 +15548,7 @@
    "types": [
     "query_understanding"
    ],
+   "announced": null,
    "start": "2013-08-01",
    "end": null,
    "start_time": null,
@@ -15149,6 +15583,7 @@
    "types": [
     "content_quality"
    ],
+   "announced": null,
    "start": "2013-07-18",
    "end": null,
    "start_time": null,
@@ -15183,6 +15618,7 @@
    "types": [
     "spam"
    ],
+   "announced": null,
    "start": "2013-06-11",
    "end": null,
    "start_time": null,
@@ -15218,6 +15654,7 @@
     "webspam_links",
     "link_spam"
    ],
+   "announced": null,
    "start": "2013-05-22",
    "end": null,
    "start_time": null,
@@ -15252,6 +15689,7 @@
    "types": [
     "content_quality"
    ],
+   "announced": null,
    "start": "2013-05-08",
    "end": null,
    "start_time": null,
@@ -15286,6 +15724,7 @@
    "types": [
     "content_quality"
    ],
+   "announced": null,
    "start": "2013-03-14",
    "end": null,
    "start_time": null,
@@ -15320,6 +15759,7 @@
    "types": [
     "content_quality"
    ],
+   "announced": null,
    "start": "2013-01-22",
    "end": null,
    "start_time": null,
@@ -15354,6 +15794,7 @@
    "types": [
     "content_quality"
    ],
+   "announced": null,
    "start": "2012-12-21",
    "end": null,
    "start_time": null,
@@ -15388,6 +15829,7 @@
    "types": [
     "core"
    ],
+   "announced": null,
    "start": "2012-12-13",
    "end": null,
    "start_time": null,
@@ -15423,6 +15865,7 @@
     "serp_features",
     "market_launch"
    ],
+   "announced": null,
    "start": "2012-12-04",
    "end": null,
    "start_time": null,
@@ -15457,6 +15900,7 @@
    "types": [
     "content_quality"
    ],
+   "announced": null,
    "start": "2012-11-21",
    "end": null,
    "start_time": null,
@@ -15491,6 +15935,7 @@
    "types": [
     "content_quality"
    ],
+   "announced": null,
    "start": "2012-11-05",
    "end": null,
    "start_time": null,
@@ -15526,6 +15971,7 @@
     "webspam_links",
     "manual_actions"
    ],
+   "announced": null,
    "start": "2012-10-16",
    "end": null,
    "start_time": null,
@@ -15560,6 +16006,7 @@
    "types": [
     "content_quality"
    ],
+   "announced": null,
    "start": "2012-10-09",
    "end": null,
    "start_time": null,
@@ -15595,6 +16042,7 @@
     "webspam_links",
     "spam"
    ],
+   "announced": null,
    "start": "2012-10-05",
    "end": null,
    "start_time": null,
@@ -15631,6 +16079,7 @@
     "serp_features",
     "query_understanding"
    ],
+   "announced": null,
    "start": "2012-10-04",
    "end": null,
    "start_time": null,
@@ -15666,6 +16115,7 @@
     "spam",
     "content_quality"
    ],
+   "announced": null,
    "start": "2012-09-28",
    "end": null,
    "start_time": null,
@@ -15702,6 +16152,7 @@
    "types": [
     "content_quality"
    ],
+   "announced": null,
    "start": "2012-09-27",
    "end": null,
    "start_time": null,
@@ -15736,6 +16187,7 @@
    "types": [
     "content_quality"
    ],
+   "announced": null,
    "start": "2012-09-18",
    "end": null,
    "start_time": null,
@@ -15771,6 +16223,7 @@
     "serp_features",
     "core"
    ],
+   "announced": null,
    "start": "2012-09-14",
    "end": null,
    "start_time": null,
@@ -15805,6 +16258,7 @@
    "types": [
     "content_quality"
    ],
+   "announced": null,
    "start": "2012-08-20",
    "end": null,
    "start_time": null,
@@ -15839,6 +16293,7 @@
    "types": [
     "serp_features"
    ],
+   "announced": null,
    "start": "2012-08-16",
    "end": null,
    "start_time": null,
@@ -15874,6 +16329,7 @@
     "content_quality",
     "serp_features"
    ],
+   "announced": null,
    "start": "2012-08-10",
    "end": null,
    "start_time": null,
@@ -15908,6 +16364,7 @@
    "types": [
     "other"
    ],
+   "announced": null,
    "start": "2012-08-10",
    "end": null,
    "start_time": null,
@@ -15942,6 +16399,7 @@
    "types": [
     "content_quality"
    ],
+   "announced": null,
    "start": "2012-07-24",
    "end": null,
    "start_time": null,
@@ -15977,6 +16435,7 @@
     "webmaster_tools",
     "indexing"
    ],
+   "announced": null,
    "start": "2012-07-24",
    "end": null,
    "start_time": null,
@@ -16013,6 +16472,7 @@
     "manual_actions",
     "webmaster_tools"
    ],
+   "announced": null,
    "start": "2012-07-20",
    "end": null,
    "start_time": null,
@@ -16048,6 +16508,7 @@
    "types": [
     "content_quality"
    ],
+   "announced": null,
    "start": "2012-07-17",
    "end": null,
    "start_time": null,
@@ -16085,6 +16546,7 @@
    "types": [
     "content_quality"
    ],
+   "announced": null,
    "start": "2012-06-25",
    "end": null,
    "start_time": null,
@@ -16119,6 +16581,7 @@
    "types": [
     "content_quality"
    ],
+   "announced": null,
    "start": "2012-06-08",
    "end": null,
    "start_time": null,
@@ -16154,6 +16617,7 @@
     "webspam_links",
     "spam"
    ],
+   "announced": null,
    "start": "2012-05-25",
    "end": null,
    "start_time": null,
@@ -16189,6 +16653,7 @@
     "serp_features",
     "query_understanding"
    ],
+   "announced": null,
    "start": "2012-05-16",
    "end": null,
    "start_time": null,
@@ -16225,6 +16690,7 @@
    "types": [
     "content_quality"
    ],
+   "announced": null,
    "start": "2012-04-27",
    "end": null,
    "start_time": null,
@@ -16260,6 +16726,7 @@
     "webspam_links",
     "link_spam"
    ],
+   "announced": null,
    "start": "2012-04-24",
    "end": null,
    "start_time": null,
@@ -16294,6 +16761,7 @@
    "types": [
     "content_quality"
    ],
+   "announced": null,
    "start": "2012-04-19",
    "end": null,
    "start_time": null,
@@ -16329,6 +16797,7 @@
     "serving",
     "spam"
    ],
+   "announced": null,
    "start": "2012-04-17",
    "end": null,
    "start_time": null,
@@ -16365,6 +16834,7 @@
     "core",
     "serp_features"
    ],
+   "announced": null,
    "start": "2012-04-03",
    "end": null,
    "start_time": null,
@@ -16399,6 +16869,7 @@
    "types": [
     "content_quality"
    ],
+   "announced": null,
    "start": "2012-03-23",
    "end": null,
    "start_time": null,
@@ -16433,6 +16904,7 @@
    "types": [
     "webspam_links"
    ],
+   "announced": null,
    "start": "2012-03-10",
    "end": null,
    "start_time": null,
@@ -16467,6 +16939,7 @@
    "types": [
     "content_quality"
    ],
+   "announced": null,
    "start": "2012-02-27",
    "end": null,
    "start_time": null,
@@ -16501,6 +16974,7 @@
    "types": [
     "local"
    ],
+   "announced": null,
    "start": "2012-02-01",
    "end": null,
    "start_time": null,
@@ -16537,6 +17011,7 @@
     "page_experience",
     "content_quality"
    ],
+   "announced": null,
    "start": "2012-01-19",
    "end": null,
    "start_time": null,
@@ -16571,6 +17046,7 @@
    "types": [
     "content_quality"
    ],
+   "announced": null,
    "start": "2012-01-18",
    "end": null,
    "start_time": null,
@@ -16606,6 +17082,7 @@
     "serp_features",
     "product_launch"
    ],
+   "announced": null,
    "start": "2012-01-10",
    "end": null,
    "start_time": null,
@@ -16642,6 +17119,7 @@
    "types": [
     "content_quality"
    ],
+   "announced": null,
    "start": "2011-11-18",
    "end": null,
    "start_time": null,
@@ -16679,6 +17157,7 @@
     "indexing",
     "serp_features"
    ],
+   "announced": null,
    "start": "2011-11-14",
    "end": null,
    "start_time": null,
@@ -16713,6 +17192,7 @@
    "types": [
     "other"
    ],
+   "announced": null,
    "start": "2011-11-03",
    "end": null,
    "start_time": null,
@@ -16747,6 +17227,7 @@
    "types": [
     "other"
    ],
+   "announced": null,
    "start": "2011-10-18",
    "end": null,
    "start_time": null,
@@ -16783,6 +17264,7 @@
    "types": [
     "content_quality"
    ],
+   "announced": null,
    "start": "2011-10-05",
    "end": "2011-10-20",
    "start_time": null,
@@ -16817,6 +17299,7 @@
    "types": [
     "content_quality"
    ],
+   "announced": null,
    "start": "2011-09-27",
    "end": null,
    "start_time": null,
@@ -16851,6 +17334,7 @@
    "types": [
     "indexing"
    ],
+   "announced": null,
    "start": "2011-09-15",
    "end": null,
    "start_time": null,
@@ -16885,6 +17369,7 @@
    "types": [
     "serp_features"
    ],
+   "announced": null,
    "start": "2011-08-16",
    "end": null,
    "start_time": null,
@@ -16919,6 +17404,7 @@
    "types": [
     "content_quality"
    ],
+   "announced": null,
    "start": "2011-08-12",
    "end": null,
    "start_time": null,
@@ -16953,6 +17439,7 @@
    "types": [
     "content_quality"
    ],
+   "announced": null,
    "start": "2011-07-23",
    "end": null,
    "start_time": null,
@@ -16988,6 +17475,7 @@
     "content_quality",
     "spam"
    ],
+   "announced": null,
    "start": "2011-06-16",
    "end": null,
    "start_time": null,
@@ -17022,6 +17510,7 @@
    "types": [
     "serp_features"
    ],
+   "announced": null,
    "start": "2011-06-07",
    "end": null,
    "start_time": null,
@@ -17056,6 +17545,7 @@
    "types": [
     "serp_features"
    ],
+   "announced": null,
    "start": "2011-06-02",
    "end": null,
    "start_time": null,
@@ -17090,6 +17580,7 @@
    "types": [
     "content_quality"
    ],
+   "announced": null,
    "start": "2011-05-09",
    "end": null,
    "start_time": null,
@@ -17124,6 +17615,7 @@
    "types": [
     "content_quality"
    ],
+   "announced": null,
    "start": "2011-05-06",
    "end": null,
    "start_time": null,
@@ -17158,6 +17650,7 @@
    "types": [
     "content_quality"
    ],
+   "announced": null,
    "start": "2011-04-11",
    "end": null,
    "start_time": null,
@@ -17193,6 +17686,7 @@
     "serp_features",
     "product_launch"
    ],
+   "announced": null,
    "start": "2011-03-30",
    "end": null,
    "start_time": null,
@@ -17227,6 +17721,7 @@
    "types": [
     "content_quality"
    ],
+   "announced": null,
    "start": "2011-02-24",
    "end": null,
    "start_time": null,
@@ -17264,6 +17759,7 @@
     "content_quality",
     "spam"
    ],
+   "announced": null,
    "start": "2011-01-01",
    "end": null,
    "start_time": null,
@@ -17298,6 +17794,7 @@
    "types": [
     "other"
    ],
+   "announced": null,
    "start": "2010-12-01",
    "end": null,
    "start_time": null,
@@ -17332,6 +17829,7 @@
    "types": [
     "serp_features"
    ],
+   "announced": null,
    "start": "2010-11-09",
    "end": null,
    "start_time": null,
@@ -17367,6 +17865,7 @@
     "local",
     "serp_features"
    ],
+   "announced": null,
    "start": "2010-10-27",
    "end": null,
    "start_time": null,
@@ -17403,6 +17902,7 @@
     "serp_features",
     "product_launch"
    ],
+   "announced": null,
    "start": "2010-09-08",
    "end": null,
    "start_time": null,
@@ -17438,6 +17938,7 @@
     "serp_features",
     "query_understanding"
    ],
+   "announced": null,
    "start": "2010-08-01",
    "end": null,
    "start_time": null,
@@ -17473,6 +17974,7 @@
     "infrastructure",
     "indexing"
    ],
+   "announced": null,
    "start": "2010-06-08",
    "end": null,
    "start_time": null,
@@ -17507,6 +18009,7 @@
    "types": [
     "content_quality"
    ],
+   "announced": null,
    "start": "2010-04-28",
    "end": "2010-05-03",
    "start_time": null,
@@ -17541,6 +18044,7 @@
    "types": [
     "speed"
    ],
+   "announced": null,
    "start": "2010-04-09",
    "end": null,
    "start_time": null,
@@ -17578,6 +18082,7 @@
     "serp_features",
     "product_launch"
    ],
+   "announced": null,
    "start": "2009-12-07",
    "end": null,
    "start_time": null,
@@ -17612,6 +18117,7 @@
    "types": [
     "other"
    ],
+   "announced": null,
    "start": "2009-09-21",
    "end": null,
    "start_time": null,
@@ -17646,6 +18152,7 @@
    "types": [
     "webspam_links"
    ],
+   "announced": null,
    "start": "2009-06-15",
    "end": null,
    "start_time": null,
@@ -17680,6 +18187,7 @@
    "types": [
     "serp_features"
    ],
+   "announced": null,
    "start": "2009-05-12",
    "end": null,
    "start_time": null,
@@ -17714,6 +18222,7 @@
    "types": [
     "indexing"
    ],
+   "announced": null,
    "start": "2009-02-12",
    "end": null,
    "start_time": null,
@@ -17748,6 +18257,7 @@
    "types": [
     "other"
    ],
+   "announced": null,
    "start": "2009-02-01",
    "end": null,
    "start_time": null,
@@ -17784,6 +18294,7 @@
     "product_launch",
     "query_understanding"
    ],
+   "announced": null,
    "start": "2008-08-25",
    "end": null,
    "start_time": null,
@@ -17818,6 +18329,7 @@
    "types": [
     "core"
    ],
+   "announced": null,
    "start": "2008-03-01",
    "end": null,
    "start_time": null,
@@ -17853,6 +18365,7 @@
     "webspam_links",
     "manual_actions"
    ],
+   "announced": null,
    "start": "2007-10-07",
    "end": null,
    "start_time": null,
@@ -17887,6 +18400,7 @@
    "types": [
     "core"
    ],
+   "announced": null,
    "start": "2007-06-01",
    "end": null,
    "start_time": null,
@@ -17922,6 +18436,7 @@
     "serp_features",
     "product_launch"
    ],
+   "announced": null,
    "start": "2007-05-16",
    "end": null,
    "start_time": null,
@@ -17960,6 +18475,7 @@
    "types": [
     "core"
    ],
+   "announced": null,
    "start": "2006-06-27",
    "end": "2006-08-17",
    "start_time": null,
@@ -17995,6 +18511,7 @@
     "infrastructure",
     "indexing"
    ],
+   "announced": null,
    "start": "2006-01-04",
    "end": "2006-03-27",
    "start_time": null,
@@ -18029,6 +18546,7 @@
    "types": [
     "webspam_links"
    ],
+   "announced": null,
    "start": "2005-10-01",
    "end": null,
    "start_time": null,
@@ -18063,6 +18581,7 @@
    "types": [
     "other"
    ],
+   "announced": null,
    "start": "2005-09-01",
    "end": null,
    "start_time": null,
@@ -18098,6 +18617,7 @@
     "product_launch",
     "query_understanding"
    ],
+   "announced": null,
    "start": "2005-06-28",
    "end": null,
    "start_time": null,
@@ -18133,6 +18653,7 @@
     "crawling",
     "webmaster_tools"
    ],
+   "announced": null,
    "start": "2005-06-02",
    "end": null,
    "start_time": null,
@@ -18169,6 +18690,7 @@
     "core",
     "webspam_links"
    ],
+   "announced": null,
    "start": "2005-05-01",
    "end": null,
    "start_time": null,
@@ -18204,6 +18726,7 @@
     "webspam_links",
     "core"
    ],
+   "announced": null,
    "start": "2005-02-02",
    "end": null,
    "start_time": null,
@@ -18238,6 +18761,7 @@
    "types": [
     "webspam_links"
    ],
+   "announced": null,
    "start": "2005-01-18",
    "end": null,
    "start_time": null,
@@ -18274,6 +18798,7 @@
     "product_launch",
     "serp_features"
    ],
+   "announced": null,
    "start": "2004-03-17",
    "end": null,
    "start_time": null,
@@ -18313,6 +18838,7 @@
     "query_understanding",
     "indexing"
    ],
+   "announced": null,
    "start": "2004-02-01",
    "end": null,
    "start_time": null,
@@ -18348,6 +18874,7 @@
     "webspam_links",
     "core"
    ],
+   "announced": null,
    "start": "2004-01-23",
    "end": null,
    "start_time": null,
@@ -18382,6 +18909,7 @@
    "types": [
     "query_understanding"
    ],
+   "announced": null,
    "start": "2003-11-01",
    "end": null,
    "start_time": null,
@@ -18417,6 +18945,7 @@
     "spam",
     "webspam_links"
    ],
+   "announced": null,
    "start": "2003-11-01",
    "end": null,
    "start_time": null,
@@ -18453,6 +18982,7 @@
     "indexing",
     "infrastructure"
    ],
+   "announced": null,
    "start": "2003-09-01",
    "end": null,
    "start_time": null,
@@ -18488,6 +19018,7 @@
     "infrastructure",
     "indexing"
    ],
+   "announced": null,
    "start": "2003-07-01",
    "end": null,
    "start_time": null,
@@ -18523,6 +19054,7 @@
     "infrastructure",
     "indexing"
    ],
+   "announced": null,
    "start": "2003-06-01",
    "end": null,
    "start_time": null,
@@ -18558,6 +19090,7 @@
     "webspam_links",
     "indexing"
    ],
+   "announced": null,
    "start": "2003-05-01",
    "end": null,
    "start_time": null,
@@ -18592,6 +19125,7 @@
    "types": [
     "webspam_links"
    ],
+   "announced": null,
    "start": "2003-04-01",
    "end": null,
    "start_time": null,
@@ -18626,6 +19160,7 @@
    "types": [
     "core"
    ],
+   "announced": null,
    "start": "2003-03-01",
    "end": null,
    "start_time": null,

@@ -25,7 +25,7 @@
     "id": {
       "type": "string",
       "pattern": "^\\d{4}-\\d{2}-\\d{2}-[a-z0-9-]+$",
-      "description": "<start date>-<slug>; equals the file name without .json. Updates that Google preannounces keep the date of the preannouncement. Never changes once published."
+      "description": "<start date>-<slug>; equals the file name without .json. Changes announced ahead of their start use the date of the announcement and keep it. Never changes once published."
     },
     "kind": {
       "type": "string",
@@ -89,9 +89,17 @@
       "description": "Named Google systems involved, free text lowercase, e.g. 'panda', 'spambrain', 'helpful-content-system'."
     },
     "start": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "format": "date",
+      "description": "First day (UTC) of rollout or of observed volatility. null exactly while rollout_status is 'announced': the change has not started yet, see 'announced'."
+    },
+    "announced": {
       "type": "string",
       "format": "date",
-      "description": "First day (UTC) of rollout or of observed volatility."
+      "description": "Day (UTC) on which the operator announced the change ahead of its start. Required while rollout_status is 'announced'; stays when 'start' is filled in."
     },
     "end": {
       "type": [

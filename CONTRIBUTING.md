@@ -9,7 +9,7 @@ Additions and corrections are welcome at any time. You can contribute in two way
 
 1. Read [docs/EDITORIAL.md](docs/EDITORIAL.md): classification, impact scale and source rules. The source rules are important.
 2. Copy an existing entry of the same kind and engine as a template, for example from `data/entries/2025/`. Set `engines` (see the editorial guidelines, §2).
-3. Save it as `data/entries/YYYY/MM/<start-date>-<short-slug>.json`. The `id` must equal the file name.
+3. Save it as `data/entries/YYYY/MM/<start-date>-<short-slug>.json` (for a change that has not started yet: the announcement date, with `start: null` and the field `announced`). The `id` must equal the file name.
 4. Set `"review": {"status": "community", "by": "<your GitHub handle>"}` and the dates in `meta`.
 5. Run `python3 scripts/build.py --check`. You only need Python 3.9+, no dependencies.
 6. Open the PR and fill in the checklist.

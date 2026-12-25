@@ -87,7 +87,7 @@ def main():
     existing, _ = build.load()
     by_incident = {(e["status_incident"]["provider"], e["status_incident"]["id"]): e["id"]
                    for e in existing if e.get("status_incident")}
-    by_day = {(e["start"], e["kind"], t): e["id"] for e in existing for t in e["update_types"]}
+    by_day = {(build.sort_day(e), e["kind"], t): e["id"] for e in existing for t in e["update_types"]}
 
     for f in files:
         name, status = f["filename"], f["status"]
@@ -119,7 +119,7 @@ def main():
             if key in by_incident:
                 review.append(f"`{name}`: status incident already covered by `{by_incident[key]}`")
             for t in entry.get("update_types", []):
-                dup = by_day.get((entry.get("start"), entry.get("kind"), t))
+                dup = by_day.get((build.sort_day(entry), entry.get("kind"), t))
                 if dup:
                     review.append(f"`{name}`: possible duplicate of `{dup}`")
         urls = [s.get("url", "") for s in entry.get("sources", [])]

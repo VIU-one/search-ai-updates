@@ -86,6 +86,7 @@
     "by": "searchviu",
     "date": "2026-12-25"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [],
@@ -199,6 +200,7 @@
     "by": "searchviu",
     "date": "2026-12-22"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -283,6 +285,7 @@
     "by": "searchviu",
     "date": "2026-12-21"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [],
@@ -363,6 +366,7 @@
     "by": "searchviu",
     "date": "2026-12-22"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [],
@@ -450,6 +454,7 @@
     "by": "searchviu",
     "date": "2026-12-19"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -482,8 +487,9 @@
    "update_types": [
     "core"
    ],
-   "start": "2026-12-16",
-   "start_time": "2026-12-16T18:00:00Z",
+   "announced": "2026-12-16",
+   "start": null,
+   "start_time": null,
    "end_time": null,
    "end": null,
    "rollout_status": "announced",
@@ -577,7 +583,7 @@
    "duration_days": null,
    "primary_source": "https://status.search.google.com/incidents/fU879N8NogSGvAqh2dqp",
    "created": "2026-12-17",
-   "updated": "2026-12-17"
+   "updated": "2026-12-25"
   },
   {
    "id": "2026-12-16-google-sign-in-after-30-results",
@@ -668,6 +674,7 @@
     "by": "searchviu",
     "date": "2026-12-17"
    },
+   "announced": null,
    "countries": [
     "CA",
     "DE",
@@ -818,6 +825,7 @@
     "by": "searchviu",
     "date": "2026-12-21"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -926,6 +934,7 @@
     "by": "searchviu",
     "date": "2026-12-15"
    },
+   "announced": null,
    "countries": [
     "AU",
     "CA",
@@ -1015,6 +1024,7 @@
     "by": "searchviu",
     "date": "2026-12-14"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -1100,6 +1110,7 @@
     "by": "searchviu",
     "date": "2026-12-14"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -1186,6 +1197,7 @@
     "by": "searchviu",
     "date": "2026-12-14"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -1332,6 +1344,7 @@
     "by": "searchviu",
     "date": "2026-12-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -1368,7 +1381,7 @@
    "start": "2026-12-08",
    "end": null,
    "date_precision": "day",
-   "rollout_status": "announced",
+   "rollout_status": "rolling_out",
    "scope": {
     "surfaces": [
      "ai_answers",
@@ -1418,6 +1431,7 @@
     "by": "searchviu",
     "date": "2026-12-14"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [],
@@ -1429,7 +1443,7 @@
    "duration_days": null,
    "primary_source": "https://blog.cloudflare.com/ai-discovery/",
    "created": "2026-12-14",
-   "updated": "2026-12-14"
+   "updated": "2026-12-25"
   },
   {
    "id": "2026-12-07-meta-muse-eu-launch",
@@ -1516,6 +1530,7 @@
     "by": "searchviu",
     "date": "2026-12-08"
    },
+   "announced": null,
    "countries": [
     "AT",
     "BE",
@@ -1616,6 +1631,7 @@
     "by": "searchviu",
     "date": "2026-12-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -1704,6 +1720,7 @@
     "by": "searchviu",
     "date": "2026-12-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -1780,6 +1797,7 @@
     "by": "searchviu",
     "date": "2026-12-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -1882,6 +1900,7 @@
     "by": "searchviu",
     "date": "2026-12-08"
    },
+   "announced": null,
    "countries": [
     "AT",
     "BE",
@@ -2005,6 +2024,7 @@
     "by": "searchviu",
     "date": "2026-12-15"
    },
+   "announced": null,
    "countries": [
     "AT",
     "BE",
@@ -2066,6 +2086,7 @@
    "update_types": [
     "core"
    ],
+   "announced": "2026-11-24",
    "start": "2026-12-02",
    "start_time": null,
    "end_time": "2026-12-18T10:10:00Z",
@@ -2384,6 +2405,7 @@
     "by": "searchviu",
     "date": "2026-12-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -2472,6 +2494,7 @@
     "by": "searchviu",
     "date": "2026-12-08"
    },
+   "announced": null,
    "countries": [
     "GB"
    ],
@@ -2597,6 +2620,7 @@
     "by": "searchviu",
     "date": "2026-12-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -2678,6 +2702,7 @@
     "by": "searchviu",
     "date": "2026-12-15"
    },
+   "announced": null,
    "countries": [
     "US"
    ],
@@ -2756,6 +2781,7 @@
     "by": "searchviu",
     "date": "2026-12-15"
    },
+   "announced": null,
    "countries": [
     "US"
    ],
@@ -2839,6 +2865,7 @@
     "by": "searchviu",
     "date": "2026-12-21"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -2953,6 +2980,7 @@
     "by": "searchviu",
     "date": "2026-12-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -3028,6 +3056,7 @@
     "by": "searchviu",
     "date": "2026-12-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [],
@@ -3110,6 +3139,7 @@
     "by": "searchviu",
     "date": "2026-12-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [],
@@ -3185,6 +3215,7 @@
     "by": "searchviu",
     "date": "2026-12-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -3280,6 +3311,7 @@
     "by": "searchviu",
     "date": "2026-12-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [
     "CN"
@@ -3367,6 +3399,7 @@
     "by": "searchviu",
     "date": "2026-12-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -3463,6 +3496,7 @@
     "by": "searchviu",
     "date": "2026-12-15"
    },
+   "announced": null,
    "countries": [
     "AU",
     "CA",
@@ -3570,6 +3604,7 @@
     "by": "searchviu",
     "date": "2026-12-15"
    },
+   "announced": null,
    "countries": [
     "AT",
     "CH",
@@ -3667,6 +3702,7 @@
     "by": "searchviu",
     "date": "2026-12-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [],
@@ -3797,6 +3833,7 @@
     "by": "searchviu",
     "date": "2026-12-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -3900,6 +3937,7 @@
     "by": "searchviu",
     "date": "2026-12-08"
    },
+   "announced": null,
    "countries": [
     "AT",
     "BE",
@@ -4129,6 +4167,7 @@
     "by": "searchviu",
     "date": "2026-12-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -4248,6 +4287,7 @@
     "by": "searchviu",
     "date": "2026-12-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [],
@@ -4335,6 +4375,7 @@
     "by": "searchviu",
     "date": "2026-12-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -4420,6 +4461,7 @@
     "by": "searchviu",
     "date": "2026-12-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [],
@@ -4524,6 +4566,7 @@
    "related": [
     "2025-03-26-ai-overviews-germany-europe"
    ],
+   "announced": null,
    "countries": [
     "DE"
    ],
@@ -4625,6 +4668,7 @@
     "by": "searchviu",
     "date": "2026-12-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -4742,6 +4786,7 @@
     "by": "searchviu",
     "date": "2026-12-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -4782,7 +4827,7 @@
    "start": "2026-10-30",
    "end": null,
    "date_precision": "day",
-   "rollout_status": "announced",
+   "rollout_status": "rolling_out",
    "scope": {
     "surfaces": [
      "ai_answers"
@@ -4852,6 +4897,7 @@
     "by": "searchviu",
     "date": "2026-12-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [],
@@ -4863,7 +4909,7 @@
    "duration_days": null,
    "primary_source": "https://developers.google.com/search/blog/2026/10/ai-training-control",
    "created": "2026-12-08",
-   "updated": "2026-12-08"
+   "updated": "2026-12-25"
   },
   {
    "id": "2026-10-28-ai-mode-ads-expansion",
@@ -4995,6 +5041,7 @@
     "by": "searchviu",
     "date": "2026-12-08"
    },
+   "announced": null,
    "countries": [
     "AU",
     "BR",
@@ -5097,6 +5144,7 @@
     "by": "searchviu",
     "date": "2026-12-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [],
@@ -5198,6 +5246,7 @@
     "by": "searchviu",
     "date": "2026-12-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -5288,6 +5337,7 @@
     "by": "searchviu",
     "date": "2026-12-08"
    },
+   "announced": null,
    "countries": [
     "US"
    ],
@@ -5418,6 +5468,7 @@
     "by": "searchviu",
     "date": "2026-12-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -5515,6 +5566,7 @@
     "by": "searchviu",
     "date": "2026-12-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -5594,6 +5646,7 @@
     "by": "searchviu",
     "date": "2026-12-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -5688,6 +5741,7 @@
     "by": "searchviu",
     "date": "2026-12-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [],
@@ -5797,6 +5851,7 @@
     "by": "searchviu",
     "date": "2026-12-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [],
@@ -5883,6 +5938,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [],
@@ -5978,6 +6034,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [],
@@ -6068,6 +6125,7 @@
     "by": "searchviu",
     "date": "2026-12-15"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [
     "AT",
@@ -6178,6 +6236,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [],
@@ -6313,6 +6372,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -6390,6 +6450,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -6471,6 +6532,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [],
@@ -6553,6 +6615,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -6690,6 +6753,7 @@
     "by": "searchviu",
     "date": "2026-12-15"
    },
+   "announced": null,
    "countries": [
     "AU",
     "GB",
@@ -6778,6 +6842,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -6858,6 +6923,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -6973,6 +7039,7 @@
     "by": "searchviu",
     "date": "2026-12-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -7054,6 +7121,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [],
@@ -7132,6 +7200,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -7219,6 +7288,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": [
     "AT",
     "BE",
@@ -7347,6 +7417,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": [
     "AT",
     "DE",
@@ -7431,6 +7502,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -7525,6 +7597,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [],
@@ -7629,6 +7702,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -7716,6 +7790,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -7806,6 +7881,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -7892,6 +7968,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -7978,6 +8055,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -8052,6 +8130,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [],
@@ -8126,6 +8205,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [],
@@ -8219,6 +8299,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -8304,6 +8385,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": [
     "DE"
    ],
@@ -8383,6 +8465,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [],
@@ -8489,6 +8572,7 @@
     "by": "searchviu",
     "date": "2026-12-15"
    },
+   "announced": null,
    "countries": [
     "FR"
    ],
@@ -8573,6 +8657,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [],
@@ -8658,6 +8743,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -8736,6 +8822,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [],
@@ -8813,6 +8900,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [],
@@ -8920,6 +9008,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -8998,6 +9087,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -9085,6 +9175,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -9169,6 +9260,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [],
@@ -9255,6 +9347,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [],
@@ -9344,6 +9437,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -9428,6 +9522,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -9512,6 +9607,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -9600,6 +9696,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -9678,6 +9775,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -9772,6 +9870,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [],
@@ -9849,6 +9948,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [],
@@ -9961,6 +10061,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -10046,6 +10147,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -10123,6 +10225,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -10208,6 +10311,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": [
     "US"
    ],
@@ -10299,6 +10403,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -10401,6 +10506,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -10494,6 +10600,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -10581,6 +10688,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -10658,6 +10766,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -10738,6 +10847,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [],
@@ -10821,6 +10931,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -10903,6 +11014,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [],
@@ -10972,6 +11084,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [],
@@ -11052,6 +11165,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -11134,6 +11248,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [],
@@ -11207,6 +11322,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -11288,6 +11404,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [],
@@ -11374,6 +11491,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": [
     "AU",
     "CA",
@@ -11450,6 +11568,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -11523,6 +11642,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [],
@@ -11635,6 +11755,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -11757,6 +11878,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -11832,6 +11954,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [],
@@ -11916,6 +12039,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -12016,6 +12140,7 @@
     "by": "searchviu",
     "date": "2026-12-15"
    },
+   "announced": null,
    "countries": [
     "AU",
     "BR",
@@ -12112,6 +12237,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [],
@@ -12183,6 +12309,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -12260,6 +12387,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [],
@@ -12343,6 +12471,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -12446,6 +12575,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -12530,6 +12660,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [],
@@ -12612,6 +12743,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [],
@@ -12684,6 +12816,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [],
@@ -12761,6 +12894,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [],
@@ -12841,6 +12975,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -12932,6 +13067,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": [
     "US"
    ],
@@ -13057,6 +13193,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": [
     "US"
    ],
@@ -13140,6 +13277,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [],
@@ -13211,6 +13349,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [],
@@ -13304,6 +13443,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -13389,6 +13529,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -13475,6 +13616,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -13574,6 +13716,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": [
     "US"
    ],
@@ -13690,6 +13833,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -13766,6 +13910,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [],
@@ -13869,6 +14014,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -13954,6 +14100,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [],
@@ -14075,6 +14222,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -14160,6 +14308,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [],
@@ -14238,6 +14387,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -14322,6 +14472,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -14407,6 +14558,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [],
@@ -14489,6 +14641,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": [
     "US"
    ],
@@ -14568,6 +14721,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [],
@@ -14647,6 +14801,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [],
@@ -14729,6 +14884,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [],
@@ -14817,6 +14973,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": [
     "US"
    ],
@@ -14904,6 +15061,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [],
@@ -14989,6 +15147,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -15068,6 +15227,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -15153,6 +15313,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [],
@@ -15235,6 +15396,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [],
@@ -15315,6 +15477,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -15414,6 +15577,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -15509,6 +15673,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -15623,6 +15788,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -15706,6 +15872,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -15795,6 +15962,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [],
@@ -15872,6 +16040,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [],
@@ -15964,6 +16133,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": [
     "US"
    ],
@@ -16059,6 +16229,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": [
     "US"
    ],
@@ -16141,6 +16312,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [],
@@ -16233,6 +16405,7 @@
    "related": [
     "2026-12-16-google-sign-in-after-30-results"
    ],
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -16308,6 +16481,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -16430,6 +16604,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -16505,6 +16680,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [],
@@ -16584,6 +16760,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [],
@@ -16667,6 +16844,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": [
     "IN",
     "US"
@@ -16753,6 +16931,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -16857,6 +17036,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": [
     "FR"
    ],
@@ -16929,6 +17109,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [],
@@ -17010,6 +17191,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [],
@@ -17087,6 +17269,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -17171,6 +17354,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [],
@@ -17254,6 +17438,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [],
@@ -17330,6 +17515,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -17410,6 +17596,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [],
@@ -17498,6 +17685,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": [
     "GB"
    ],
@@ -17583,6 +17771,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [],
@@ -17653,6 +17842,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [],
@@ -17742,6 +17932,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -17817,6 +18008,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [],
@@ -17895,6 +18087,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [],
@@ -17964,6 +18157,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [],
@@ -18045,6 +18239,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [],
@@ -18150,6 +18345,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -18230,6 +18426,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": [
     "DE"
    ],
@@ -18305,6 +18502,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -18412,6 +18610,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": [
     "IN"
    ],
@@ -18506,6 +18705,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -18590,6 +18790,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -18673,6 +18874,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [],
@@ -18745,6 +18947,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -18855,6 +19058,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -18954,6 +19158,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -19042,6 +19247,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [],
@@ -19117,6 +19323,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [],
@@ -19188,6 +19395,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [],
@@ -19271,6 +19479,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [],
@@ -19367,6 +19576,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": [
     "US"
    ],
@@ -19455,6 +19665,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -19549,6 +19760,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -19623,6 +19835,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [],
@@ -19705,6 +19918,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [],
@@ -19788,6 +20002,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [],
@@ -19879,6 +20094,7 @@
     "2024-05-14-ai-overviews-launch-us",
     "2026-12-15-google-cloud-post-fewer-clicks"
    ],
+   "announced": null,
    "countries": [
     "US"
    ],
@@ -19969,6 +20185,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [],
@@ -20055,6 +20272,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": [
     "BR",
     "JP",
@@ -20147,6 +20365,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -20229,6 +20448,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -20332,6 +20552,7 @@
     "by": "searchviu",
     "date": "2026-12-15"
    },
+   "announced": null,
    "countries": [
     "AT",
     "BE",
@@ -20430,6 +20651,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": [
     "AT",
     "BE",
@@ -20547,6 +20769,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": [
     "US"
    ],
@@ -20619,6 +20842,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -20732,6 +20956,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -20813,6 +21038,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [],
@@ -20888,6 +21114,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": [
     "US"
    ],
@@ -20963,6 +21190,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [],
@@ -21051,6 +21279,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -21125,6 +21354,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [],
@@ -21196,6 +21426,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [],
@@ -21273,6 +21504,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [],
@@ -21350,6 +21582,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [],
@@ -21424,6 +21657,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [],
@@ -21501,6 +21735,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -21583,6 +21818,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [],
@@ -21659,6 +21895,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": [
     "IT"
    ],
@@ -21731,6 +21968,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -21833,6 +22071,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": [
     "DE",
     "ES",
@@ -21930,6 +22169,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -22021,6 +22261,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [],
@@ -22094,6 +22335,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [],
@@ -22177,6 +22419,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -22261,6 +22504,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -22341,6 +22585,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [],
@@ -22459,6 +22704,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -22546,6 +22792,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -22628,6 +22875,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [],
@@ -22705,6 +22953,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -22808,6 +23057,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -22929,6 +23179,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -23008,6 +23259,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [],
@@ -23084,6 +23336,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [],
@@ -23193,6 +23446,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -23269,6 +23523,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [],
@@ -23346,6 +23601,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -23439,6 +23695,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": [
     "US"
    ],
@@ -23512,6 +23769,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [],
@@ -23582,6 +23840,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [],
@@ -23666,6 +23925,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": [
     "US"
    ],
@@ -23755,6 +24015,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": [
     "DE",
     "FR"
@@ -23878,6 +24139,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -23962,6 +24224,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -24043,6 +24306,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [],
@@ -24120,6 +24384,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -24201,6 +24466,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -24275,6 +24541,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [],
@@ -24355,6 +24622,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -24450,6 +24718,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -24528,6 +24797,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [],
@@ -24630,6 +24900,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -24723,6 +24994,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -24844,6 +25116,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -24955,6 +25228,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -25033,6 +25307,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -25112,6 +25387,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -25188,6 +25464,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -25274,6 +25551,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [],
@@ -25354,6 +25632,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [],
@@ -25436,6 +25715,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [],
@@ -25513,6 +25793,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -25598,6 +25879,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [],
@@ -25686,6 +25968,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -25782,6 +26065,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -25865,6 +26149,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [],
@@ -25940,6 +26225,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -26051,6 +26337,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -26143,6 +26430,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -26217,6 +26505,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [],
@@ -26298,6 +26587,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [],
@@ -26373,6 +26663,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": [
     "DE"
    ],
@@ -26457,6 +26748,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [],
@@ -26560,6 +26852,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -26641,6 +26934,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [],
@@ -26710,6 +27004,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -26803,6 +27098,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -26886,6 +27182,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -26967,6 +27264,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -27043,6 +27341,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": [
     "AT",
     "BE",
@@ -27143,6 +27442,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": [
     "AT",
     "BE",
@@ -27267,6 +27567,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": [
     "US"
    ],
@@ -27352,6 +27653,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [],
@@ -27452,6 +27754,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": [
     "US"
    ],
@@ -27551,6 +27854,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -27642,6 +27946,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": [
     "AU",
     "CA",
@@ -27734,6 +28039,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -27811,6 +28117,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -27889,6 +28196,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -27969,6 +28277,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -28062,6 +28371,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [],
@@ -28135,6 +28445,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -28219,6 +28530,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -28300,6 +28612,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -28419,6 +28732,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -28549,6 +28863,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -28630,6 +28945,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -28707,6 +29023,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -28788,6 +29105,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [],
@@ -28858,6 +29176,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [],
@@ -28938,6 +29257,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -29020,6 +29340,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -29111,6 +29432,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [],
@@ -29254,6 +29576,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -29331,6 +29654,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -29441,6 +29765,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -29533,6 +29858,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -29622,6 +29948,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -29738,6 +30065,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": [
     "US"
    ],
@@ -29844,6 +30172,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -29923,6 +30252,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [],
@@ -30016,6 +30346,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -30106,6 +30437,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -30182,6 +30514,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -30255,6 +30588,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [],
@@ -30327,6 +30661,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -30407,6 +30742,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -30488,6 +30824,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [],
@@ -30613,6 +30950,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -30691,6 +31029,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": [
     "US"
    ],
@@ -30820,6 +31159,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -30917,6 +31257,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -31000,6 +31341,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -31096,6 +31438,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -31229,6 +31572,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -31336,6 +31680,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -31453,6 +31798,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -31565,6 +31911,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -31651,6 +31998,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [],
@@ -31727,6 +32075,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": [
     "US"
    ],
@@ -31803,6 +32152,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [],
@@ -31884,6 +32234,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [],
@@ -31967,6 +32318,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -32052,6 +32404,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [],
@@ -32179,6 +32532,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -32268,6 +32622,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -32346,6 +32701,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -32467,6 +32823,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -32556,6 +32913,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -32634,6 +32992,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [],
@@ -32731,6 +33090,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": [
     "AT",
     "BR",
@@ -32812,6 +33172,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": [
     "GB",
     "US"
@@ -32886,6 +33247,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -33014,6 +33376,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -33098,6 +33461,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -33174,6 +33538,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -33284,6 +33649,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -33360,6 +33726,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -33446,6 +33813,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [],
@@ -33524,6 +33892,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": [
     "US"
    ],
@@ -33619,6 +33988,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [],
@@ -33693,6 +34063,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -33770,6 +34141,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -33849,6 +34221,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -33953,6 +34326,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -34042,6 +34416,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -34132,6 +34507,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -34209,6 +34585,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -34285,6 +34662,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -34371,6 +34749,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -34499,6 +34878,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -34576,6 +34956,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -34662,6 +35043,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": [
     "IT"
    ],
@@ -34740,6 +35122,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -34819,6 +35202,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -34909,6 +35293,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": [
     "GB",
     "US"
@@ -35038,6 +35423,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -35122,6 +35508,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [],
@@ -35195,6 +35582,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [],
@@ -35269,6 +35657,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [],
@@ -35348,6 +35737,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -35467,6 +35857,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -35542,6 +35933,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -35646,6 +36038,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -35742,6 +36135,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -35825,6 +36219,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -35904,6 +36299,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -35991,6 +36387,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -36071,6 +36468,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -36174,6 +36572,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -36248,6 +36647,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -36329,6 +36729,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -36445,6 +36846,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -36527,6 +36929,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [],
@@ -36599,6 +37002,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -36717,6 +37121,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -36792,6 +37197,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [],
@@ -36865,6 +37271,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -36962,6 +37369,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -37038,6 +37446,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -37116,6 +37525,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -37212,6 +37622,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -37321,6 +37732,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -37405,6 +37817,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -37492,6 +37905,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -37569,6 +37983,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -37689,6 +38104,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -37811,6 +38227,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -37895,6 +38312,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -38023,6 +38441,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -38101,6 +38520,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -38176,6 +38596,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -38284,6 +38705,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -38362,6 +38784,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -38491,6 +38914,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -38568,6 +38992,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -38662,6 +39087,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -38743,6 +39169,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -38819,6 +39246,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -38935,6 +39363,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -39012,6 +39441,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -39091,6 +39521,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -39167,6 +39598,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -39276,6 +39708,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -39363,6 +39796,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -39439,6 +39873,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -39524,6 +39959,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -39600,6 +40036,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -39677,6 +40114,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -39756,6 +40194,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -39833,6 +40272,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -39910,6 +40350,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -39987,6 +40428,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -40063,6 +40505,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -40191,6 +40634,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -40291,6 +40735,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -40424,6 +40869,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -40502,6 +40948,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -40622,6 +41069,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -40699,6 +41147,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -40776,6 +41225,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -40858,6 +41308,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -40937,6 +41388,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -41014,6 +41466,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -41108,6 +41561,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -41192,6 +41646,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -41275,6 +41730,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -41376,6 +41832,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -41453,6 +41910,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -41559,6 +42017,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -41636,6 +42095,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -41747,6 +42207,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -41850,6 +42311,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -41924,6 +42386,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -42036,6 +42499,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -42138,6 +42602,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -42236,6 +42701,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -42312,6 +42778,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -42398,6 +42865,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -42471,6 +42939,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -42548,6 +43017,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -42624,6 +43094,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -42743,6 +43214,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -42819,6 +43291,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -42896,6 +43369,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -42972,6 +43446,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -43054,6 +43529,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -43134,6 +43610,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -43218,6 +43695,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -43294,6 +43772,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -43372,6 +43851,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -43447,6 +43927,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -43552,6 +44033,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": [
     "US"
    ],
@@ -43630,6 +44112,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -43705,6 +44188,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -43780,6 +44264,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -43863,6 +44348,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -43947,6 +44433,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -44050,6 +44537,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -44144,6 +44632,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -44225,6 +44714,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -44303,6 +44793,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -44389,6 +44880,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -44483,6 +44975,7 @@
    "related": [
     "2020-09-01-indexing-bugs"
    ],
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -44561,6 +45054,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -44638,6 +45132,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -44718,6 +45213,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -44799,6 +45295,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -44877,6 +45374,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -44985,6 +45483,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -45061,6 +45560,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -45137,6 +45637,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -45212,6 +45713,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -45311,6 +45813,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -45384,6 +45887,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -45461,6 +45965,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -45552,6 +46057,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -45642,6 +46148,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -45723,6 +46230,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -45801,6 +46309,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -45920,6 +46429,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -46018,6 +46528,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -46095,6 +46606,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -46171,6 +46683,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -46259,6 +46772,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -46338,6 +46852,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -46418,6 +46933,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -46500,6 +47016,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -46571,6 +47088,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -46665,6 +47183,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -46749,6 +47268,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -46828,6 +47348,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -46929,6 +47450,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -47005,6 +47527,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -47081,6 +47604,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -47203,6 +47727,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -47282,6 +47807,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -47360,6 +47886,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -47437,6 +47964,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -47522,6 +48050,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -47600,6 +48129,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -47676,6 +48206,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -47760,6 +48291,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -47837,6 +48369,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -47930,6 +48463,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -48027,6 +48561,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -48133,6 +48668,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": [
     "US"
    ],
@@ -48211,6 +48747,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -48319,6 +48856,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -48398,6 +48936,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -48498,6 +49037,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -48583,6 +49123,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -48653,6 +49194,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -48729,6 +49271,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -48796,6 +49339,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -48888,6 +49432,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -48965,6 +49510,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -49058,6 +49604,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -49160,6 +49707,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -49232,6 +49780,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -49312,6 +49861,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -49389,6 +49939,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -49481,6 +50032,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -49574,6 +50126,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -49649,6 +50202,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -49731,6 +50285,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -49836,6 +50391,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -49939,6 +50495,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -50024,6 +50581,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -50096,6 +50654,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -50183,6 +50742,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -50261,6 +50821,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -50338,6 +50899,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -50414,6 +50976,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -50503,6 +51066,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -50589,6 +51153,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -50688,6 +51253,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -50770,6 +51336,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -50858,6 +51425,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -50936,6 +51504,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -51034,6 +51603,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -51119,6 +51689,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -51201,6 +51772,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -51276,6 +51848,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -51356,6 +51929,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -51446,6 +52020,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -51526,6 +52101,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -51607,6 +52183,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -51697,6 +52274,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -51770,6 +52348,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -51853,6 +52432,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -51943,6 +52523,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -52013,6 +52594,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -52117,6 +52699,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -52198,6 +52781,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -52293,6 +52877,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -52363,6 +52948,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -52444,6 +53030,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": [
     "US"
    ],
@@ -52525,6 +53112,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -52617,6 +53205,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -52708,6 +53297,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -52797,6 +53387,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": [
     "GB"
    ],
@@ -52910,6 +53501,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -52993,6 +53585,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -53087,6 +53680,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -53159,6 +53753,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -53244,6 +53839,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -53327,6 +53923,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -53413,6 +54010,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -53503,6 +54101,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -53589,6 +54188,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -53675,6 +54275,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -53760,6 +54361,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -53873,6 +54475,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -53948,6 +54551,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -54040,6 +54644,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -54126,6 +54731,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -54224,6 +54830,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": null,
    "countries_excluded": [],
    "engines_indirect": [
@@ -54314,6 +54921,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -54392,6 +55000,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -54480,6 +55089,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -54552,6 +55162,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -54625,6 +55236,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -54706,6 +55318,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -54793,6 +55406,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -54881,6 +55495,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -54966,6 +55581,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -55051,6 +55667,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": null,
    "countries_excluded": [],
    "engines_indirect": [
@@ -55137,6 +55754,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -55221,6 +55839,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [],
@@ -55298,6 +55917,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -55388,6 +56008,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -55460,6 +56081,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -55550,6 +56172,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": [
     "AU",
     "CA",
@@ -55636,6 +56259,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -55722,6 +56346,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -55828,6 +56453,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -55917,6 +56543,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -55989,6 +56616,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -56074,6 +56702,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -56149,6 +56778,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -56243,6 +56873,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": [
     "US"
    ],
@@ -56327,6 +56958,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -56412,6 +57044,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": null,
    "countries_excluded": [],
    "engines_indirect": [
@@ -56502,6 +57135,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": null,
    "countries_excluded": [],
    "engines_indirect": [
@@ -56592,6 +57226,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": null,
    "countries_excluded": [],
    "engines_indirect": [
@@ -56664,6 +57299,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -56757,6 +57393,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -56853,6 +57490,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -56943,6 +57581,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -57016,6 +57655,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -57107,6 +57747,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": null,
    "countries_excluded": [],
    "engines_indirect": [
@@ -57188,6 +57829,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": null,
    "countries_excluded": [],
    "engines_indirect": [
@@ -57287,6 +57929,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -57377,6 +58020,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -57467,6 +58111,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -57539,6 +58184,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -57636,6 +58282,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -57732,6 +58379,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -57823,6 +58471,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -57910,6 +58559,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": null,
    "countries_excluded": [],
    "engines_indirect": [
@@ -57998,6 +58648,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": null,
    "countries_excluded": [],
    "engines_indirect": [
@@ -58083,6 +58734,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": null,
    "countries_excluded": [],
    "engines_indirect": [
@@ -58170,6 +58822,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": null,
    "countries_excluded": [],
    "engines_indirect": [
@@ -58265,6 +58918,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": null,
    "countries_excluded": [],
    "engines_indirect": [
@@ -58346,6 +59000,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -58443,6 +59098,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": null,
    "countries_excluded": [],
    "engines_indirect": [
@@ -58540,6 +59196,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": null,
    "countries_excluded": [],
    "engines_indirect": [
@@ -58634,6 +59291,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": null,
    "countries_excluded": [],
    "engines_indirect": [
@@ -58735,6 +59393,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": [
     "US"
    ],
@@ -58833,6 +59492,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": null,
    "countries_excluded": [],
    "engines_indirect": [
@@ -58928,6 +59588,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": null,
    "countries_excluded": [],
    "engines_indirect": [
@@ -59006,6 +59667,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": null,
    "countries_excluded": [],
    "engines_indirect": [
@@ -59101,6 +59763,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": null,
    "countries_excluded": [],
    "engines_indirect": [
@@ -59183,6 +59846,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": null,
    "countries_excluded": [],
    "engines_indirect": [
@@ -59278,6 +59942,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": null,
    "countries_excluded": [],
    "engines_indirect": [
@@ -59364,6 +60029,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": null,
    "countries_excluded": [],
    "engines_indirect": [
@@ -59459,6 +60125,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": null,
    "countries_excluded": [],
    "engines_indirect": [
@@ -59540,6 +60207,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": null,
    "countries_excluded": [],
    "engines_indirect": [
@@ -59635,6 +60303,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": null,
    "countries_excluded": [],
    "engines_indirect": [
@@ -59730,6 +60399,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": [
     "JP",
     "KR"
@@ -59821,6 +60491,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -59918,6 +60589,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": null,
    "countries_excluded": [],
    "engines_indirect": [
@@ -60013,6 +60685,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": null,
    "countries_excluded": [],
    "engines_indirect": [
@@ -60105,6 +60778,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": null,
    "countries_excluded": [],
    "engines_indirect": [
@@ -60187,6 +60861,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": [
     "US"
    ],
@@ -60262,6 +60937,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -60352,6 +61028,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": null,
    "countries_excluded": [],
    "engines_indirect": [
@@ -60446,6 +61123,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -60542,6 +61220,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": null,
    "countries_excluded": [],
    "engines_indirect": [
@@ -60629,6 +61308,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": null,
    "countries_excluded": [],
    "engines_indirect": [
@@ -60714,6 +61394,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": null,
    "countries_excluded": [],
    "engines_indirect": [
@@ -60786,6 +61467,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -60884,6 +61566,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": null,
    "countries_excluded": [],
    "engines_indirect": [
@@ -60970,6 +61653,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": null,
    "countries_excluded": [],
    "engines_indirect": [
@@ -61057,6 +61741,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": null,
    "countries_excluded": [],
    "engines_indirect": [
@@ -61136,6 +61821,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": null,
    "countries_excluded": [],
    "engines_indirect": [
@@ -61218,6 +61904,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -61305,6 +61992,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": null,
    "countries_excluded": [],
    "engines_indirect": [
@@ -61396,6 +62084,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": [
     "US"
    ],
@@ -61470,6 +62159,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -61560,6 +62250,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": null,
    "countries_excluded": [],
    "engines_indirect": [
@@ -61650,6 +62341,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": null,
    "countries_excluded": [],
    "engines_indirect": [
@@ -61731,6 +62423,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": null,
    "countries_excluded": [],
    "engines_indirect": [
@@ -61808,6 +62501,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": [
     "US"
    ],
@@ -61907,6 +62601,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": null,
    "countries_excluded": [],
    "engines_indirect": [
@@ -61994,6 +62689,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": null,
    "countries_excluded": [],
    "engines_indirect": [
@@ -62063,6 +62759,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": null,
    "countries_excluded": [],
    "engines_indirect": [
@@ -62138,6 +62835,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": null,
    "countries_excluded": [],
    "engines_indirect": [
@@ -62221,6 +62919,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -62312,6 +63011,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": null,
    "countries_excluded": [],
    "engines_indirect": [
@@ -62405,6 +63105,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": null,
    "countries_excluded": [],
    "engines_indirect": [
@@ -62478,6 +63179,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": null,
    "countries_excluded": [],
    "engines_indirect": [
@@ -62553,6 +63255,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": null,
    "countries_excluded": [],
    "engines_indirect": [
@@ -62644,6 +63347,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": null,
    "countries_excluded": [],
    "engines_indirect": [
@@ -62723,6 +63427,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -62807,6 +63512,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -62879,6 +63585,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -62966,6 +63673,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": null,
    "countries_excluded": [],
    "engines_indirect": [
@@ -63064,6 +63772,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": [
     "US"
    ],
@@ -63148,6 +63857,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": null,
    "countries_excluded": [],
    "engines_indirect": [
@@ -63220,6 +63930,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -63296,6 +64007,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": null,
    "countries_excluded": [],
    "engines_indirect": [
@@ -63368,6 +64080,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -63440,6 +64153,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": null,
    "countries_excluded": [],
    "engines_indirect": [
@@ -63517,6 +64231,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": null,
    "countries_excluded": [],
    "engines_indirect": [
@@ -63608,6 +64323,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -63687,6 +64403,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": null,
    "countries_excluded": [],
    "engines_indirect": [
@@ -63759,6 +64476,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -63847,6 +64565,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": null,
    "countries_excluded": [],
    "engines_indirect": [
@@ -63931,6 +64650,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": null,
    "countries_excluded": [],
    "engines_indirect": [
@@ -64025,6 +64745,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": null,
    "countries_excluded": [],
    "engines_indirect": [
@@ -64103,6 +64824,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": [
     "US"
    ],
@@ -64178,6 +64900,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": null,
    "countries_excluded": [],
    "engines_indirect": [
@@ -64250,6 +64973,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -64333,6 +65057,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -64408,6 +65133,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": null,
    "countries_excluded": [],
    "engines_indirect": [
@@ -64480,6 +65206,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -64568,6 +65295,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -64642,6 +65370,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -64717,6 +65446,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": null,
    "countries_excluded": [],
    "engines_indirect": [
@@ -64791,6 +65521,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": "global",
    "countries_excluded": [],
    "engines_indirect": [
@@ -64866,6 +65597,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": null,
    "countries_excluded": [],
    "engines_indirect": [
@@ -64938,6 +65670,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": null,
    "countries_excluded": [],
    "engines_indirect": [
@@ -65024,6 +65757,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": null,
    "countries_excluded": [],
    "engines_indirect": [
@@ -65102,6 +65836,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": null,
    "countries_excluded": [],
    "engines_indirect": [
@@ -65185,6 +65920,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": null,
    "countries_excluded": [],
    "engines_indirect": [
@@ -65269,6 +66005,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": null,
    "countries_excluded": [],
    "engines_indirect": [
@@ -65352,6 +66089,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": null,
    "countries_excluded": [],
    "engines_indirect": [
@@ -65440,6 +66178,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": null,
    "countries_excluded": [],
    "engines_indirect": [
@@ -65512,6 +66251,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": null,
    "countries_excluded": [],
    "engines_indirect": [
@@ -65600,6 +66340,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": null,
    "countries_excluded": [],
    "engines_indirect": [
@@ -65691,6 +66432,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": null,
    "countries_excluded": [],
    "engines_indirect": [
@@ -65775,6 +66517,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": null,
    "countries_excluded": [],
    "engines_indirect": [
@@ -65851,6 +66594,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": null,
    "countries_excluded": [],
    "engines_indirect": [
@@ -65928,6 +66672,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": null,
    "countries_excluded": [],
    "engines_indirect": [
@@ -66020,6 +66765,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": null,
    "countries_excluded": [],
    "engines_indirect": [
@@ -66115,6 +66861,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": null,
    "countries_excluded": [],
    "engines_indirect": [
@@ -66193,6 +66940,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": null,
    "countries_excluded": [],
    "engines_indirect": [
@@ -66286,6 +67034,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": [
     "US"
    ],
@@ -66376,6 +67125,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": null,
    "countries_excluded": [],
    "engines_indirect": [
@@ -66464,6 +67214,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": null,
    "countries_excluded": [],
    "engines_indirect": [
@@ -66539,6 +67290,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": null,
    "countries_excluded": [],
    "engines_indirect": [
@@ -66636,6 +67388,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": null,
    "countries_excluded": [],
    "engines_indirect": [
@@ -66720,6 +67473,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": null,
    "countries_excluded": [],
    "engines_indirect": [
@@ -66801,6 +67555,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": null,
    "countries_excluded": [],
    "engines_indirect": [
@@ -66882,6 +67637,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": null,
    "countries_excluded": [],
    "engines_indirect": [
@@ -66975,6 +67731,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": null,
    "countries_excluded": [],
    "engines_indirect": [
@@ -67051,6 +67808,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": null,
    "countries_excluded": [],
    "engines_indirect": [
@@ -67127,6 +67885,7 @@
     "by": "searchviu",
     "date": "2026-10-08"
    },
+   "announced": null,
    "countries": null,
    "countries_excluded": [],
    "engines_indirect": [

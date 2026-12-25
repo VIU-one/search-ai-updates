@@ -35,7 +35,7 @@ Every entry can be filtered by:
 - **vertical:** all sites, health, finance, e-commerce, affiliate, news publishers, local, …
 - **country:** `global` or country codes (`US`, `DE`, …) and the groups `EU`/`EEA`; the feeds add `countries` and `countries_excluded` with the groups expanded
 - **impact:** editorial estimate 0–5 with confidence, basis (rank trackers, AI visibility, referral traffic, …) and rationale
-- **dates:** start/end (UTC), duration, rollout status
+- **dates:** start/end (UTC), duration, rollout status. Changes that are announced but have not started have `start: null` and the day of the announcement in `announced`; `year`, `month` and the sort order then follow `announced`
 - **review status:** verified by maintainers or community submission
 
 ## Use it in AI assistants (MCP server)

@@ -19,6 +19,7 @@ The dataset is a source-backed timeline of updates, incidents and data issues in
 - `confirmation`: `official`, `confirmed_later` (the community saw it first), `unconfirmed`, `denied`.
 - `rollout_status`: `announced` (not started), `rolling_out`, `completed`, `unknown`. A rollout without a documented end counts as `completed` 90 days after `start`, and `end` stays empty.
 - `start`, `end`, `start_time`, `end_time`: UTC. `date_precision` says whether a date is exact (`day`) or only a `month` or `year`; `start` is then the first day of that month or year. Convert to the user's time zone before you compare with their data.
+- `announced`: the day a change was announced ahead of its start. While `rollout_status` is `announced`, `start` is `null`: nothing has started, so it cannot explain a change in the past.
 - `id`: `<date>-<slug>`. For an update that was announced ahead of its release, the id keeps the date of the announcement, and `start` is the release day.
 - `engines`: the engines directly affected. `engines_indirect`: engines that use the affected index or model, for example Bing changes reach DuckDuckGo and Ecosia.
 - `scope.surfaces`: where it applies (web search, Discover, AI Overviews, AI Mode, AI assistant answers, Search Console and others).

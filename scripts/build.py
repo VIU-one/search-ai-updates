@@ -27,7 +27,7 @@ REPO_URL = "https://github.com/VIU-one/search-ai-updates"
 
 TOP_KEYS = {
     "id", "kind", "engines", "confirmation", "name", "aka", "summary", "update_types", "systems",
-    "start", "end", "start_time", "end_time", "date_precision", "rollout_status", "scope",
+    "announced", "start", "end", "start_time", "end_time", "date_precision", "rollout_status", "scope",
     "impact", "sources", "status_incident", "status_updates", "related", "tags", "review", "meta",
 }
 REQUIRED = ["id", "kind", "engines", "confirmation", "name", "summary", "update_types", "start",
@@ -83,6 +83,11 @@ def is_date(v):
         return False
 
 
+def sort_day(entry):
+    """The day an entry is sorted by: its start, or the announcement while it has not started."""
+    return entry.get("start") or entry.get("announced")
+
+
 def validate(entry, path):
     errs = []
     e = lambda msg: errs.append(f"{path.relative_to(ROOT)}: {msg}")
@@ -102,16 +107,22 @@ def validate(entry, path):
         e(f"id '{entry['id']}' must look like YYYY-MM-DD-slug")
     if path.stem != entry["id"]:
         e(f"file name must equal id '{entry['id']}.json'")
-    if not is_date(entry["start"]):
-        e("start must be YYYY-MM-DD")
+    not_started = entry["rollout_status"] == "announced"
+    if "announced" in entry and not is_date(entry["announced"]):
+        e("announced must be YYYY-MM-DD")
+    elif not_started and "announced" not in entry:
+        e("rollout_status 'announced' requires the field announced (day of the announcement)")
+    elif not_started and (entry["start"] is not None or entry.get("start_time") or entry.get("end") or entry.get("end_time")):
+        e("rollout_status 'announced' means not started: start must be null, without start_time, end or end_time")
+    elif not not_started and not is_date(entry["start"]):
+        e("start must be YYYY-MM-DD (null only with rollout_status 'announced')")
+    elif entry["start"] and entry.get("announced", "") > entry["start"]:
+        e("announced is after start")
     else:
         id_day = entry["id"][:10]
-        # Preannounced updates keep the date of the preannouncement in their id; start is the release.
-        notices = entry.get("status_updates") or [{}]
-        preannounced = bool(entry.get("status_incident")) and id_day == str(notices[0].get("time", ""))[:10] \
-            and str(notices[0].get("text", "")).lower().startswith("preannounced") and entry["start"] > id_day
-        if id_day != entry["start"] and not preannounced:
-            e("id must start with the start date (preannounced updates: the date of the preannouncement)")
+        # Changes announced ahead of their start keep the date of the announcement in their id.
+        if id_day not in (entry["start"], entry.get("announced")):
+            e("id must start with the start date (announced ahead of the start: the date in announced)")
         y, m = id_day[:4], id_day[5:7]
         if path.parent.name != m or path.parent.parent.name != y:
             e(f"file must be in data/entries/{y}/{m}/")
@@ -294,7 +305,8 @@ def countries(scope):
 
 def enrich(entry):
     out = dict(entry)
-    start = dt.date.fromisoformat(entry["start"])
+    out.setdefault("announced", None)
+    start = dt.date.fromisoformat(sort_day(entry))
     end = dt.date.fromisoformat(entry["end"]) if entry.get("end") else None
     out["countries"], out["countries_excluded"] = countries(entry["scope"])
     out["engines_indirect"] = indirect_engines(entry["engines"])
@@ -341,7 +353,7 @@ def write_feed(directory, feed, rows, stamp):
     dump("timeline.json", {**header, "entries": [{
         "id": r["id"], "kind": r["kind"], "engines": r["engines"], "engines_indirect": r["engines_indirect"],
         "confirmation": r["confirmation"], "name": r["name"],
-        "types": r["update_types"], "start": r["start"], "end": r.get("end"),
+        "types": r["update_types"], "announced": r["announced"], "start": r["start"], "end": r.get("end"),
         "start_time": r.get("start_time"), "end_time": r.get("end_time"),
         "impact": r["impact"]["score"], "impact_basis": r["impact"]["basis"],
         "impact_see_entry": r["impact"].get("see_entry"), "verticals": r["scope"]["verticals"],
@@ -353,7 +365,7 @@ def write_feed(directory, feed, rows, stamp):
             "rollout_status", "update_types", "surfaces", "verticals", "languages", "regions", "regions_excluded",
             "impact_score",
             "impact_confidence", "impact_basis", "affected_verticals", "summary_en", "summary_de",
-            "primary_source", "source_count", "status_incident", "review_status", "updated", "impact_see_entry"]
+            "primary_source", "source_count", "status_incident", "review_status", "updated", "impact_see_entry", "announced"]
     join = lambda v: v if isinstance(v, str) else "|".join(v or [])
     with open(directory / "updates.csv", "w", newline="") as f:
         w = csv.writer(f)
@@ -362,19 +374,20 @@ def write_feed(directory, feed, rows, stamp):
             sc, imp, inc = r["scope"], r["impact"], r.get("status_incident")
             w.writerow([
                 r["id"], join(r["engines"]), join(r["engines_indirect"]), r["kind"], r["confirmation"], r["name"],
-                r["start"], r.get("end") or "", r["duration_days"] or "", r["rollout_status"],
+                r["start"] or "", r.get("end") or "", r["duration_days"] or "", r["rollout_status"],
                 join(r["update_types"]), join(sc["surfaces"]), join(sc["verticals"]),
                 join(sc.get("languages", "")), join(sc.get("regions", "")), join(sc.get("regions_excluded", [])),
                 "" if imp["score"] is None else imp["score"], imp["confidence"], imp["basis"],
                 join(imp.get("affected_verticals", [])), r["summary"]["en"], r["summary"]["de"],
                 r["primary_source"], len(r["sources"]), f"{inc['provider']}:{inc['id']}" if inc else "",
                 r["review"]["status"], r["updated"], imp.get("see_entry") or "",
+                r["announced"] or "",
             ])
 
 
 def write_dist(entries):
     published = [en for en in entries if not en["meta"].get("draft")]
-    published.sort(key=lambda en: (en["start"], en["id"]), reverse=True)
+    published.sort(key=lambda en: (sort_day(en), en["id"]), reverse=True)
     rows = [enrich(en) for en in published]
     stamp = max((en["meta"]["updated"] for en in published), default=None)
     DIST.mkdir(exist_ok=True)
