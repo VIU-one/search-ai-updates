@@ -6,7 +6,7 @@
  "license": "CC-BY-4.0",
  "license_url": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "Source: searchVIU Google Algorithm Updates – https://www.searchviu.com/en/google-algorithm-updates/ (CC BY 4.0)",
- "data_updated": "2026-12-25",
+ "data_updated": "2026-12-27",
  "taxonomy_version": 3,
  "count": 535,
  "entries": [
@@ -3103,8 +3103,8 @@
    "confirmation": "unconfirmed",
    "name": "Search Console counts bot clicks for some sites (since late October 2026)",
    "summary": {
-    "en": "Since about October 31, 2026 Search Console Performance reports have counted clicks for some sites that never show up in analytics, first noticed as sudden spikes in early November. Google did not comment. An analysis by the SEO tool Morningscore, reported in December, attributes them to bots that search Google and click results: on 28 affected pages Search Console showed 2,106 clicks while analytics recorded 95 visits.",
-    "de": "Seit etwa dem 31. Oktober 2026 zählen die Leistungsberichte der Search Console bei einigen Websites Klicks, die in der Webanalyse nie ankommen; zunächst fielen Anfang November plötzliche Klickspitzen auf. Google äußerte sich nicht. Eine im Dezember veröffentlichte Auswertung des SEO-Tools Morningscore führt das auf Bots zurück, die bei Google suchen und Ergebnisse anklicken: Auf 28 betroffenen Seiten wies die Search Console 2.106 Klicks aus, die Webanalyse 95 Besuche."
+    "en": "Since about October 31, 2026 Search Console Performance reports have counted clicks for some sites that never show up in analytics, first noticed as sudden spikes in early November. Google did not comment. An analysis by the SEO tool Morningscore, reported in December, attributes them to bots that search Google and click results: on 28 affected pages Search Console showed 2,106 clicks while analytics recorded 95 visits. In late December, SEO Südwest showed a similar pattern on one page of an online shop: 7 clicks from 37 impressions at an average position of 40.2.",
+    "de": "Seit etwa dem 31. Oktober 2026 zählen die Leistungsberichte der Search Console bei einigen Websites Klicks, die in der Webanalyse nie ankommen; zunächst fielen Anfang November plötzliche Klickspitzen auf. Google äußerte sich nicht. Eine im Dezember veröffentlichte Auswertung des SEO-Tools Morningscore führt das auf Bots zurück, die bei Google suchen und Ergebnisse anklicken: Auf 28 betroffenen Seiten wies die Search Console 2.106 Klicks aus, die Webanalyse 95 Besuche. Ende Dezember zeigte SEO Südwest ein ähnliches Muster bei einer Seite eines Onlineshops: 7 Klicks bei 37 Impressionen auf der durchschnittlichen Position 40,2."
    },
    "update_types": [
     "search_console"
@@ -3165,6 +3165,14 @@
      "type": "news",
      "published": "2026-12-13",
      "accessed": "2026-12-14"
+    },
+    {
+     "url": "https://www.seo-suedwest.de/11093-google-search-console-zeigt-unnatuerliche-klickrate-hinweis-auf-verunreinigte-daten.html",
+     "publisher": "SEO Südwest",
+     "title": "Google Search Console zeigt unnatürliche Klickrate: Hinweis auf verunreinigte Daten",
+     "type": "news",
+     "published": "2026-12-27",
+     "accessed": "2026-12-27"
     }
    ],
    "tags": [
@@ -3192,7 +3200,7 @@
    "duration_days": null,
    "primary_source": "https://www.seroundtable.com/google-performance-reports-spike-clicks-42448.html",
    "created": "2026-12-08",
-   "updated": "2026-12-14"
+   "updated": "2026-12-27"
   },
   {
    "id": "2026-10-30-ai-training-preference-signal",
