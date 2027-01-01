@@ -47,8 +47,8 @@
     "confidence": "low",
     "basis": "editorial",
     "notes": {
-     "en": "A clue to where ChatGPT gets its links, not a change in which sites it cites. The start is the day of the reports; the links increased during December. Visits from these links may be counted as Google AI traffic if analytics rely on the parameter alone.",
-     "de": "Ein Hinweis darauf, woher ChatGPT seine Links bezieht, keine Änderung daran, welche Websites zitiert werden. Als Start gilt der Tag der Berichte; zugenommen haben die Links im Laufe des Dezembers. Besuche über diese Links können als Google-KI-Traffic gezählt werden, wenn sich die Auswertung nur auf den Parameter stützt."
+     "en": "A clue to where ChatGPT gets its links, not a change in which sites it cites. The start is the day of the reports; the links increased during December. Konitzny points out that filtering by the parameter to measure Google AI traffic can therefore include ChatGPT visits.",
+     "de": "Ein Hinweis darauf, woher ChatGPT seine Links bezieht, keine Änderung daran, welche Websites zitiert werden. Als Start gilt der Tag der Berichte; zugenommen haben die Links im Laufe des Dezembers. Konitzny weist darauf hin, dass ein Filter auf den Parameter zur Messung von Google-KI-Traffic deshalb auch ChatGPT-Besuche enthalten kann."
     }
    },
    "sources": [
@@ -58,8 +58,24 @@
      "title": "ChatGPT Showing Google's AI Referrer URLs In Search Results",
      "type": "news",
      "published": "2026-12-31",
+     "accessed": "2027-01-01"
+    },
+    {
+     "url": "https://x.com/DavidKonitzny/status/2138254021563740374",
+     "publisher": "David Konitzny (X)",
+     "title": "David Konitzny on Google's AI tag in ChatGPT links",
+     "type": "community",
+     "published": "2026-12-30",
      "accessed": "2027-01-01",
-     "quote": "ChatGPT is copying links with Google's AI tag?"
+     "quote": "It's now in 3.8% of UK ChatGPT chats with sources, up from <0.1% a month ago."
+    },
+    {
+     "url": "https://x.com/glenngabe/status/2138277035734868240",
+     "publisher": "Glenn Gabe (X)",
+     "title": "Glenn Gabe on Google AI URLs in ChatGPT citations",
+     "type": "community",
+     "published": "2026-12-30",
+     "accessed": "2027-01-01"
     }
    ],
    "related": [
@@ -101,8 +117,8 @@
    "confirmation": "unconfirmed",
    "name": "Autocomplete in the AI Overviews and AI Mode input boxes",
    "summary": {
-    "en": "Since around December 25, 2026 Google has been showing autocomplete suggestions while users type in the follow-up box of AI Overviews and in the input box of AI Mode. Search Engine Roundtable could reproduce it and describes it as live; a test in AI Mode had been seen in June 2026. Google has not announced it, and the reports name no countries.",
-    "de": "Seit etwa dem 25. Dezember 2026 zeigt Google Autocomplete-Vorschläge, während Nutzer in das Feld für Anschlussfragen der AI Overviews oder in das Eingabefeld des AI Mode tippen. Search Engine Roundtable konnte das nachvollziehen und beschreibt die Funktion als live; im AI Mode war im Juni 2026 bereits ein Test gesehen worden. Google hat sie nicht angekündigt, und die Berichte nennen keine Länder."
+    "en": "Since around December 25, 2026 Google has been showing autocomplete suggestions while users type in the follow-up box of AI Overviews and in the input box of AI Mode. Search Engine Roundtable could reproduce it and describes it as live, while Search Engine Watch could not replicate it in a second browser on December 25 and assumed a limited test; a test in AI Mode had been seen in June 2026. Google has not announced it, and the reports name no countries.",
+    "de": "Seit etwa dem 25. Dezember 2026 zeigt Google Autocomplete-Vorschläge, während Nutzer in das Feld für Anschlussfragen der AI Overviews oder in das Eingabefeld des AI Mode tippen. Search Engine Roundtable konnte das nachvollziehen und beschreibt die Funktion als live, während Search Engine Watch sie am 25. Dezember in einem zweiten Browser nicht nachstellen konnte und von einem begrenzten Test ausging; im AI Mode war im Juni 2026 bereits ein Test gesehen worden. Google hat sie nicht angekündigt, und die Berichte nennen keine Länder."
    },
    "update_types": [
     "ai_search",
@@ -139,6 +155,22 @@
      "title": "Google Adds Autocomplete To AI Overviews & AI Mode",
      "type": "news",
      "published": "2026-12-28",
+     "accessed": "2027-01-01"
+    },
+    {
+     "url": "https://searchenginewatch.com/google-ai-mode-tests-auto-suggestions-as-users-type/",
+     "publisher": "Search Engine Watch",
+     "title": "Google AI Mode tests auto-suggestions as users type",
+     "type": "news",
+     "published": "2026-12-25",
+     "accessed": "2027-01-01"
+    },
+    {
+     "url": "https://x.com/lilyraynyc/status/2136636850957885910",
+     "publisher": "Lily Ray (X)",
+     "title": "Lily Ray on autocomplete in AI Overviews",
+     "type": "community",
+     "published": "2026-12-26",
      "accessed": "2027-01-01"
     }
    ],
@@ -2295,8 +2327,8 @@
      "travel"
     ],
     "notes": {
-     "en": "First rating after the rollout finished on December 18. Most trackers shown by Search Engine Roundtable spiked from December 10–11 and again over the following weekend (the separate volatility entry is rated here), and forum posts described sudden traffic drops; the spam update overlapped. Data for Germany (SEO Südwest, SISTRIX visibility index of 48 selected domains, December 1–18) shows clear winners and losers: price comparison sites gained most (billiger.de +25%), while LinkedIn (−23%), test portals and Reddit (−6.5%) lost, and part of the November 2026 core update losses was reversed. In the US, the SISTRIX visibility index shared by Lily Ray (December 1–21, covering the core and spam updates) shows Reddit down about 20%, Yelp up 55% and YouTube up 20%; part of this is recovery from the November update, and visibility was still moving on December 21. SISTRIX's analysis for Germany after the rollout (December 1 vs. 22) counts 618 losers and 382 winners among the 1,000 most visible domains: social networks lost broadly (X about a third, LinkedIn −20%, Reddit −12%), as did booking portals and private insurers, while YouTube (+13%), local directories and health authorities gained; the largest shifts came in the last rollout week and shortly after. On December 28 Search Engine Roundtable, citing Glenn Gabe, reported that LinkedIn kept losing visibility after the rollout, most of all its company pages. Confidence is medium: visibility data for Germany and the US point the same way, but since December 16 rank trackers cannot see positions beyond 30 for signed-out searches.",
-     "de": "Erste Bewertung nach Abschluss des Rollouts am 18. Dezember. Die meisten von Search Engine Roundtable gezeigten Tracker schlugen ab dem 10./11. Dezember und erneut am folgenden Wochenende aus (der eigene Eintrag zu dieser Volatilität wird hier bewertet); in Foren wurden plötzliche Traffic-Einbrüche beschrieben, und das Spam Update lief parallel. Die Daten für Deutschland (SEO Südwest, SISTRIX-Sichtbarkeitsindex von 48 ausgewählten Domains, 1.–18. Dezember) zeigen klare Gewinner und Verlierer: Preisvergleichsseiten gewannen am stärksten (billiger.de +25 %), LinkedIn (−23 %), Testportale und Reddit (−6,5 %) verloren, und ein Teil der Verluste aus dem November 2026 Core Update wurde zurückgedreht. In den USA zeigt der von Lily Ray geteilte SISTRIX-Sichtbarkeitsindex (1. bis 21. Dezember, Core- und Spam-Update zusammen) für Reddit rund −20 %, für Yelp +55 % und für YouTube +20 %; ein Teil davon ist Erholung vom November-Update, und am 21. Dezember bewegte sich die Sichtbarkeit noch. Die SISTRIX-Auswertung für Deutschland nach dem Rollout (1. gegen 22. Dezember) zählt unter den 1.000 sichtbarsten Domains 618 Verlierer und 382 Gewinner: Soziale Netzwerke verloren breit (X rund ein Drittel, LinkedIn −20 %, Reddit −12 %), ebenso Buchungsportale und private Versicherer, während YouTube (+13 %), lokale Verzeichnisse und Gesundheitsbehörden zulegten; die größten Verschiebungen kamen in der letzten Rollout-Woche und kurz danach. Am 28. Dezember berichtete Search Engine Roundtable unter Berufung auf Glenn Gabe, dass LinkedIn auch nach dem Rollout weiter an Sichtbarkeit verlor, am stärksten bei den Unternehmensseiten. Die Konfidenz ist mittel: Sichtbarkeitsdaten für Deutschland und die USA zeigen in dieselbe Richtung, doch seit dem 16. Dezember sehen Rank-Tracker bei abgemeldeten Suchen keine Positionen jenseits von Platz 30."
+     "en": "First rating after the rollout finished on December 18. Most trackers shown by Search Engine Roundtable spiked from December 10–11 and again over the following weekend (the separate volatility entry is rated here), and forum posts described sudden traffic drops; the spam update overlapped. Data for Germany (SEO Südwest, SISTRIX visibility index of 48 selected domains, December 1–18) shows clear winners and losers: price comparison sites gained most (billiger.de +25%), while LinkedIn (−23%), test portals and Reddit (−6.5%) lost, and part of the November 2026 core update losses was reversed. In the US, the SISTRIX visibility index shared by Lily Ray (December 1–21, covering the core and spam updates) shows Reddit down about 20%, Yelp up 55% and YouTube up 20%; part of this is recovery from the November update, and visibility was still moving on December 21. SISTRIX's analysis for Germany after the rollout (December 1 vs. 22) counts 618 losers and 382 winners among the 1,000 most visible domains: social networks lost broadly (X about a third, LinkedIn −20%, Reddit −12%), as did booking portals and private insurers, while YouTube (+13%), local directories and health authorities gained; the largest shifts came in the last rollout week and shortly after. On December 28 Glenn Gabe reported that LinkedIn kept losing visibility after the rollout, most of all its company pages, many of which also disappeared from AI Overviews. Confidence is medium: visibility data for Germany and the US point the same way, but since December 16 rank trackers cannot see positions beyond 30 for signed-out searches.",
+     "de": "Erste Bewertung nach Abschluss des Rollouts am 18. Dezember. Die meisten von Search Engine Roundtable gezeigten Tracker schlugen ab dem 10./11. Dezember und erneut am folgenden Wochenende aus (der eigene Eintrag zu dieser Volatilität wird hier bewertet); in Foren wurden plötzliche Traffic-Einbrüche beschrieben, und das Spam Update lief parallel. Die Daten für Deutschland (SEO Südwest, SISTRIX-Sichtbarkeitsindex von 48 ausgewählten Domains, 1.–18. Dezember) zeigen klare Gewinner und Verlierer: Preisvergleichsseiten gewannen am stärksten (billiger.de +25 %), LinkedIn (−23 %), Testportale und Reddit (−6,5 %) verloren, und ein Teil der Verluste aus dem November 2026 Core Update wurde zurückgedreht. In den USA zeigt der von Lily Ray geteilte SISTRIX-Sichtbarkeitsindex (1. bis 21. Dezember, Core- und Spam-Update zusammen) für Reddit rund −20 %, für Yelp +55 % und für YouTube +20 %; ein Teil davon ist Erholung vom November-Update, und am 21. Dezember bewegte sich die Sichtbarkeit noch. Die SISTRIX-Auswertung für Deutschland nach dem Rollout (1. gegen 22. Dezember) zählt unter den 1.000 sichtbarsten Domains 618 Verlierer und 382 Gewinner: Soziale Netzwerke verloren breit (X rund ein Drittel, LinkedIn −20 %, Reddit −12 %), ebenso Buchungsportale und private Versicherer, während YouTube (+13 %), lokale Verzeichnisse und Gesundheitsbehörden zulegten; die größten Verschiebungen kamen in der letzten Rollout-Woche und kurz danach. Am 28. Dezember berichtete Glenn Gabe, dass LinkedIn auch nach dem Rollout weiter an Sichtbarkeit verlor, am stärksten bei den Unternehmensseiten, von denen viele auch aus den AI Overviews verschwanden. Die Konfidenz ist mittel: Sichtbarkeitsdaten für Deutschland und die USA zeigen in dieselbe Richtung, doch seit dem 16. Dezember sehen Rank-Tracker bei abgemeldeten Suchen keine Positionen jenseits von Platz 30."
     }
    },
    "sources": [
@@ -2409,6 +2441,14 @@
      "published": "2026-12-28",
      "accessed": "2027-01-01",
      "quote": "When checking what dropped, it looks like the /company/ directory dropped heavily."
+    },
+    {
+     "url": "https://x.com/glenngabe/status/2137640894413344777",
+     "publisher": "Glenn Gabe (X)",
+     "title": "Glenn Gabe on LinkedIn's visibility after the core updates",
+     "type": "community",
+     "published": "2026-12-28",
+     "accessed": "2027-01-01"
     }
    ],
    "status_incident": {
@@ -12782,8 +12822,8 @@
    "confirmation": "unconfirmed",
    "name": "Individual sites lose all Google Images visibility",
    "summary": {
-    "en": "Several unrelated websites report that they lost almost all impressions in Google Images on February 24, 2026 and have not recovered, while their web search visibility stayed stable. The travel site FullTravel documented a drop from 53,869 image impressions to 21 within one day. The case became widely known in December 2026 through an investigation by Anna Bruno, which lists 11 affected sites. Google's John Mueller said he was not aware of such reports and advised looking at overall site quality; the cause is unknown.",
-    "de": "Mehrere voneinander unabhängige Websites berichten, dass sie am 24. Februar 2026 fast alle Impressionen in der Google Bildersuche verloren und seither nicht zurückgewonnen haben, während ihre Sichtbarkeit in der Websuche stabil blieb. Die Reiseseite FullTravel dokumentierte einen Rückgang von 53.869 auf 21 Bild-Impressionen innerhalb eines Tages. Breiter bekannt wurde der Fall im Dezember 2026 durch eine Recherche von Anna Bruno, die 11 betroffene Websites auflistet. John Mueller von Google erklärte, ihm seien solche Meldungen nicht bekannt, und riet, die Qualität der gesamten Website zu prüfen; die Ursache ist unbekannt."
+    "en": "Several unrelated websites report that they lost almost all impressions in Google Images on February 24, 2026 and have not recovered, while their web search visibility stayed stable. Search Console figures published by the owners show drops within one day at the Italian travel site FullTravel (53,869 to 21 impressions), the Slovak shop naj.sk (3,536 to 9) and the Bulgarian shop autoprofi.bg (6,891 to 11). Superprof lost four country sites the same day and a fifth on July 30, while ten others were unaffected. The case became widely known in December 2026 through an investigation by Anna Bruno, which lists 11 affected sites. Google's John Mueller said he was not aware of such reports and advised looking at overall site quality; the cause is unknown.",
+    "de": "Mehrere voneinander unabhängige Websites berichten, dass sie am 24. Februar 2026 fast alle Impressionen in der Google Bildersuche verloren und seither nicht zurückgewonnen haben, während ihre Sichtbarkeit in der Websuche stabil blieb. Von den Betreibern veröffentlichte Search-Console-Zahlen zeigen Einbrüche innerhalb eines Tages bei der italienischen Reiseseite FullTravel (53.869 auf 21 Impressionen), dem slowakischen Shop naj.sk (3.536 auf 9) und dem bulgarischen Shop autoprofi.bg (6.891 auf 11). Superprof verlor am selben Tag vier Länderseiten und am 30. Juli eine fünfte, zehn weitere blieben unberührt. Breiter bekannt wurde der Fall im Dezember 2026 durch eine Recherche von Anna Bruno, die 11 betroffene Websites auflistet. John Mueller von Google erklärte, ihm seien solche Meldungen nicht bekannt, und riet, die Qualität der gesamten Website zu prüfen; die Ursache ist unbekannt."
    },
    "update_types": [
     "images_video"
@@ -12804,11 +12844,11 @@
    },
    "impact": {
     "score": 1,
-    "confidence": "low",
+    "confidence": "medium",
     "basis": "editorial",
     "notes": {
-     "en": "Severe for the affected sites, but only a small number of cases is documented and it is unclear how widespread the problem is. Google logged a short serving issue at about the same time; a connection is not proven.",
-     "de": "Für die betroffenen Websites gravierend, dokumentiert sind aber nur wenige Fälle, und die Verbreitung ist unklar. Google meldete etwa zur selben Zeit eine kurze Störung bei der Auslieferung; ein Zusammenhang ist nicht belegt."
+     "en": "Severe for the affected sites, but only a small number of cases is documented. They agree on the date and pattern: no manual action, images still crawled, and a site: search in Google Images returns nothing. How widespread the problem is remains unclear. Google logged a short serving issue at about the same time; a connection is not proven.",
+     "de": "Für die betroffenen Websites gravierend, dokumentiert sind aber nur wenige Fälle. Sie stimmen bei Datum und Muster überein: keine manuelle Maßnahme, Bilder werden weiter gecrawlt, eine site:-Abfrage in der Bildersuche liefert nichts. Wie verbreitet das Problem ist, bleibt unklar. Google meldete etwa zur selben Zeit eine kurze Störung bei der Auslieferung; ein Zusammenhang ist nicht belegt."
     }
    },
    "sources": [
@@ -12828,6 +12868,30 @@
      "published": "2026-12-28",
      "accessed": "2027-01-01",
      "quote": "I'm not aware of users reporting that they're missing image results, but teams do monitor those metrics."
+    },
+    {
+     "url": "https://support.google.com/webmasters/thread/476829770/",
+     "publisher": "Google Search Central Community",
+     "title": "Whole site gone from Google Images since Feb 24, 2026 - images indexed (Lens) but never shown",
+     "type": "community",
+     "published": "2026-11-07",
+     "accessed": "2027-01-01"
+    },
+    {
+     "url": "https://support.google.com/webmasters/thread/478429523/",
+     "publisher": "Google Search Central Community",
+     "title": "Site-wide drop to zero in Google Images since 24 Feb 2026; web search unaffected",
+     "type": "community",
+     "published": "2026-11-20",
+     "accessed": "2027-01-01"
+    },
+    {
+     "url": "https://support.google.com/webmasters/thread/479776873/",
+     "publisher": "Google Search Central Community",
+     "title": "Google Images dropped to zero overnight on 4 of our domains",
+     "type": "community",
+     "published": "2026-12-01",
+     "accessed": "2027-01-01"
     }
    ],
    "related": [

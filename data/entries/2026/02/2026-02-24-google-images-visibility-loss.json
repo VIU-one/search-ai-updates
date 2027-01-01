@@ -7,8 +7,8 @@
   "confirmation": "unconfirmed",
   "name": "Individual sites lose all Google Images visibility",
   "summary": {
-    "en": "Several unrelated websites report that they lost almost all impressions in Google Images on February 24, 2026 and have not recovered, while their web search visibility stayed stable. The travel site FullTravel documented a drop from 53,869 image impressions to 21 within one day. The case became widely known in December 2026 through an investigation by Anna Bruno, which lists 11 affected sites. Google's John Mueller said he was not aware of such reports and advised looking at overall site quality; the cause is unknown.",
-    "de": "Mehrere voneinander unabhängige Websites berichten, dass sie am 24. Februar 2026 fast alle Impressionen in der Google Bildersuche verloren und seither nicht zurückgewonnen haben, während ihre Sichtbarkeit in der Websuche stabil blieb. Die Reiseseite FullTravel dokumentierte einen Rückgang von 53.869 auf 21 Bild-Impressionen innerhalb eines Tages. Breiter bekannt wurde der Fall im Dezember 2026 durch eine Recherche von Anna Bruno, die 11 betroffene Websites auflistet. John Mueller von Google erklärte, ihm seien solche Meldungen nicht bekannt, und riet, die Qualität der gesamten Website zu prüfen; die Ursache ist unbekannt."
+    "en": "Several unrelated websites report that they lost almost all impressions in Google Images on February 24, 2026 and have not recovered, while their web search visibility stayed stable. Search Console figures published by the owners show drops within one day at the Italian travel site FullTravel (53,869 to 21 impressions), the Slovak shop naj.sk (3,536 to 9) and the Bulgarian shop autoprofi.bg (6,891 to 11). Superprof lost four country sites the same day and a fifth on July 30, while ten others were unaffected. The case became widely known in December 2026 through an investigation by Anna Bruno, which lists 11 affected sites. Google's John Mueller said he was not aware of such reports and advised looking at overall site quality; the cause is unknown.",
+    "de": "Mehrere voneinander unabhängige Websites berichten, dass sie am 24. Februar 2026 fast alle Impressionen in der Google Bildersuche verloren und seither nicht zurückgewonnen haben, während ihre Sichtbarkeit in der Websuche stabil blieb. Von den Betreibern veröffentlichte Search-Console-Zahlen zeigen Einbrüche innerhalb eines Tages bei der italienischen Reiseseite FullTravel (53.869 auf 21 Impressionen), dem slowakischen Shop naj.sk (3.536 auf 9) und dem bulgarischen Shop autoprofi.bg (6.891 auf 11). Superprof verlor am selben Tag vier Länderseiten und am 30. Juli eine fünfte, zehn weitere blieben unberührt. Breiter bekannt wurde der Fall im Dezember 2026 durch eine Recherche von Anna Bruno, die 11 betroffene Websites auflistet. John Mueller von Google erklärte, ihm seien solche Meldungen nicht bekannt, und riet, die Qualität der gesamten Website zu prüfen; die Ursache ist unbekannt."
   },
   "update_types": [
     "images_video"
@@ -29,11 +29,11 @@
   },
   "impact": {
     "score": 1,
-    "confidence": "low",
+    "confidence": "medium",
     "basis": "editorial",
     "notes": {
-      "en": "Severe for the affected sites, but only a small number of cases is documented and it is unclear how widespread the problem is. Google logged a short serving issue at about the same time; a connection is not proven.",
-      "de": "Für die betroffenen Websites gravierend, dokumentiert sind aber nur wenige Fälle, und die Verbreitung ist unklar. Google meldete etwa zur selben Zeit eine kurze Störung bei der Auslieferung; ein Zusammenhang ist nicht belegt."
+      "en": "Severe for the affected sites, but only a small number of cases is documented. They agree on the date and pattern: no manual action, images still crawled, and a site: search in Google Images returns nothing. How widespread the problem is remains unclear. Google logged a short serving issue at about the same time; a connection is not proven.",
+      "de": "Für die betroffenen Websites gravierend, dokumentiert sind aber nur wenige Fälle. Sie stimmen bei Datum und Muster überein: keine manuelle Maßnahme, Bilder werden weiter gecrawlt, eine site:-Abfrage in der Bildersuche liefert nichts. Wie verbreitet das Problem ist, bleibt unklar. Google meldete etwa zur selben Zeit eine kurze Störung bei der Auslieferung; ein Zusammenhang ist nicht belegt."
     }
   },
   "sources": [
@@ -53,6 +53,30 @@
       "published": "2026-12-28",
       "accessed": "2027-01-01",
       "quote": "I'm not aware of users reporting that they're missing image results, but teams do monitor those metrics."
+    },
+    {
+      "url": "https://support.google.com/webmasters/thread/476829770/",
+      "publisher": "Google Search Central Community",
+      "title": "Whole site gone from Google Images since Feb 24, 2026 - images indexed (Lens) but never shown",
+      "type": "community",
+      "published": "2026-11-07",
+      "accessed": "2027-01-01"
+    },
+    {
+      "url": "https://support.google.com/webmasters/thread/478429523/",
+      "publisher": "Google Search Central Community",
+      "title": "Site-wide drop to zero in Google Images since 24 Feb 2026; web search unaffected",
+      "type": "community",
+      "published": "2026-11-20",
+      "accessed": "2027-01-01"
+    },
+    {
+      "url": "https://support.google.com/webmasters/thread/479776873/",
+      "publisher": "Google Search Central Community",
+      "title": "Google Images dropped to zero overnight on 4 of our domains",
+      "type": "community",
+      "published": "2026-12-01",
+      "accessed": "2027-01-01"
     }
   ],
   "related": [

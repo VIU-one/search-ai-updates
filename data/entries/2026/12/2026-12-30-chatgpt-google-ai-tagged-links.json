@@ -35,8 +35,8 @@
     "confidence": "low",
     "basis": "editorial",
     "notes": {
-      "en": "A clue to where ChatGPT gets its links, not a change in which sites it cites. The start is the day of the reports; the links increased during December. Visits from these links may be counted as Google AI traffic if analytics rely on the parameter alone.",
-      "de": "Ein Hinweis darauf, woher ChatGPT seine Links bezieht, keine Änderung daran, welche Websites zitiert werden. Als Start gilt der Tag der Berichte; zugenommen haben die Links im Laufe des Dezembers. Besuche über diese Links können als Google-KI-Traffic gezählt werden, wenn sich die Auswertung nur auf den Parameter stützt."
+      "en": "A clue to where ChatGPT gets its links, not a change in which sites it cites. The start is the day of the reports; the links increased during December. Konitzny points out that filtering by the parameter to measure Google AI traffic can therefore include ChatGPT visits.",
+      "de": "Ein Hinweis darauf, woher ChatGPT seine Links bezieht, keine Änderung daran, welche Websites zitiert werden. Als Start gilt der Tag der Berichte; zugenommen haben die Links im Laufe des Dezembers. Konitzny weist darauf hin, dass ein Filter auf den Parameter zur Messung von Google-KI-Traffic deshalb auch ChatGPT-Besuche enthalten kann."
     }
   },
   "sources": [
@@ -46,8 +46,24 @@
       "title": "ChatGPT Showing Google's AI Referrer URLs In Search Results",
       "type": "news",
       "published": "2026-12-31",
+      "accessed": "2027-01-01"
+    },
+    {
+      "url": "https://x.com/DavidKonitzny/status/2138254021563740374",
+      "publisher": "David Konitzny (X)",
+      "title": "David Konitzny on Google's AI tag in ChatGPT links",
+      "type": "community",
+      "published": "2026-12-30",
       "accessed": "2027-01-01",
-      "quote": "ChatGPT is copying links with Google's AI tag?"
+      "quote": "It's now in 3.8% of UK ChatGPT chats with sources, up from <0.1% a month ago."
+    },
+    {
+      "url": "https://x.com/glenngabe/status/2138277035734868240",
+      "publisher": "Glenn Gabe (X)",
+      "title": "Glenn Gabe on Google AI URLs in ChatGPT citations",
+      "type": "community",
+      "published": "2026-12-30",
+      "accessed": "2027-01-01"
     }
   ],
   "related": [

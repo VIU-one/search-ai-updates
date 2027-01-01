@@ -7,8 +7,8 @@
   "confirmation": "unconfirmed",
   "name": "Autocomplete in the AI Overviews and AI Mode input boxes",
   "summary": {
-    "en": "Since around December 25, 2026 Google has been showing autocomplete suggestions while users type in the follow-up box of AI Overviews and in the input box of AI Mode. Search Engine Roundtable could reproduce it and describes it as live; a test in AI Mode had been seen in June 2026. Google has not announced it, and the reports name no countries.",
-    "de": "Seit etwa dem 25. Dezember 2026 zeigt Google Autocomplete-Vorschläge, während Nutzer in das Feld für Anschlussfragen der AI Overviews oder in das Eingabefeld des AI Mode tippen. Search Engine Roundtable konnte das nachvollziehen und beschreibt die Funktion als live; im AI Mode war im Juni 2026 bereits ein Test gesehen worden. Google hat sie nicht angekündigt, und die Berichte nennen keine Länder."
+    "en": "Since around December 25, 2026 Google has been showing autocomplete suggestions while users type in the follow-up box of AI Overviews and in the input box of AI Mode. Search Engine Roundtable could reproduce it and describes it as live, while Search Engine Watch could not replicate it in a second browser on December 25 and assumed a limited test; a test in AI Mode had been seen in June 2026. Google has not announced it, and the reports name no countries.",
+    "de": "Seit etwa dem 25. Dezember 2026 zeigt Google Autocomplete-Vorschläge, während Nutzer in das Feld für Anschlussfragen der AI Overviews oder in das Eingabefeld des AI Mode tippen. Search Engine Roundtable konnte das nachvollziehen und beschreibt die Funktion als live, während Search Engine Watch sie am 25. Dezember in einem zweiten Browser nicht nachstellen konnte und von einem begrenzten Test ausging; im AI Mode war im Juni 2026 bereits ein Test gesehen worden. Google hat sie nicht angekündigt, und die Berichte nennen keine Länder."
   },
   "update_types": [
     "ai_search",
@@ -45,6 +45,22 @@
       "title": "Google Adds Autocomplete To AI Overviews & AI Mode",
       "type": "news",
       "published": "2026-12-28",
+      "accessed": "2027-01-01"
+    },
+    {
+      "url": "https://searchenginewatch.com/google-ai-mode-tests-auto-suggestions-as-users-type/",
+      "publisher": "Search Engine Watch",
+      "title": "Google AI Mode tests auto-suggestions as users type",
+      "type": "news",
+      "published": "2026-12-25",
+      "accessed": "2027-01-01"
+    },
+    {
+      "url": "https://x.com/lilyraynyc/status/2136636850957885910",
+      "publisher": "Lily Ray (X)",
+      "title": "Lily Ray on autocomplete in AI Overviews",
+      "type": "community",
+      "published": "2026-12-26",
       "accessed": "2027-01-01"
     }
   ],
