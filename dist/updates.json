@@ -8506,8 +8506,8 @@
    "confirmation": "official",
    "name": "Ecosia starts serving results from EUSP index in Germany",
    "summary": {
-    "en": "Ecosia began delivering search results from the EUSP index, built with Qwant, to users in Germany, its largest market. It plans to ramp up so that the majority of German queries are answered from the index by the end of 2026; in France, the majority of Ecosia traffic is now served by EUSP according to the company.",
-    "de": "Ecosia begann, Nutzern in Deutschland, seinem größten Markt, Suchergebnisse aus dem gemeinsam mit Qwant aufgebauten EUSP-Index auszuliefern. Bis Ende 2026 soll die Mehrheit der deutschen Anfragen aus dem Index beantwortet werden; in Frankreich wird laut Ecosia inzwischen der Großteil des Traffics über EUSP bedient."
+    "en": "Ecosia began delivering search results from the EUSP index, built with Qwant, to users in Germany, its largest market. It plans to ramp up so that the majority of German queries are answered from the index by the end of 2026; in France, the majority of Ecosia traffic is now served by EUSP according to the company. As of January 1, 2027 Ecosia's blog had not said whether the target for Germany was reached.",
+    "de": "Ecosia begann, Nutzern in Deutschland, seinem größten Markt, Suchergebnisse aus dem gemeinsam mit Qwant aufgebauten EUSP-Index auszuliefern. Bis Ende 2026 soll die Mehrheit der deutschen Anfragen aus dem Index beantwortet werden; in Frankreich wird laut Ecosia inzwischen der Großteil des Traffics über EUSP bedient. Ob das Ziel für Deutschland erreicht wurde, hatte Ecosia in seinem Blog bis zum 1. Januar 2027 nicht mitgeteilt."
    },
    "update_types": [
     "retrieval_source",
@@ -8516,7 +8516,7 @@
    "start": "2026-07-30",
    "end": null,
    "date_precision": "day",
-   "rollout_status": "rolling_out",
+   "rollout_status": "completed",
    "scope": {
     "surfaces": [
      "web_search"
@@ -8547,7 +8547,7 @@
      "title": "EUSP search results are now live in Germany",
      "type": "official",
      "published": "2026-07-30",
-     "accessed": "2026-10-08",
+     "accessed": "2027-01-01",
      "quote": "We'll continue to ramp up in Germany, and answer the majority of German queries by the end of the year."
     }
    ],
@@ -8579,7 +8579,7 @@
    "duration_days": null,
    "primary_source": "https://blog.ecosia.org/eusp-germany-rollout/",
    "created": "2026-10-08",
-   "updated": "2026-10-08"
+   "updated": "2027-01-01"
   },
   {
    "id": "2026-07-24-claude-opus-5",
