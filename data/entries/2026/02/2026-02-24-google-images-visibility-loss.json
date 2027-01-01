@@ -1,0 +1,73 @@
+{
+  "id": "2026-02-24-google-images-visibility-loss",
+  "kind": "observation",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "unconfirmed",
+  "name": "Individual sites lose all Google Images visibility",
+  "summary": {
+    "en": "Several unrelated websites report that they lost almost all impressions in Google Images on February 24, 2026 and have not recovered, while their web search visibility stayed stable. The travel site FullTravel documented a drop from 53,869 image impressions to 21 within one day. The case became widely known in December 2026 through an investigation by Anna Bruno, which lists 11 affected sites. Google's John Mueller said he was not aware of such reports and advised looking at overall site quality; the cause is unknown.",
+    "de": "Mehrere voneinander unabhängige Websites berichten, dass sie am 24. Februar 2026 fast alle Impressionen in der Google Bildersuche verloren und seither nicht zurückgewonnen haben, während ihre Sichtbarkeit in der Websuche stabil blieb. Die Reiseseite FullTravel dokumentierte einen Rückgang von 53.869 auf 21 Bild-Impressionen innerhalb eines Tages. Breiter bekannt wurde der Fall im Dezember 2026 durch eine Recherche von Anna Bruno, die 11 betroffene Websites auflistet. John Mueller von Google erklärte, ihm seien solche Meldungen nicht bekannt, und riet, die Qualität der gesamten Website zu prüfen; die Ursache ist unbekannt."
+  },
+  "update_types": [
+    "images_video"
+  ],
+  "start": "2026-02-24",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "unknown",
+  "scope": {
+    "surfaces": [
+      "images"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 1,
+    "confidence": "low",
+    "basis": "editorial",
+    "notes": {
+      "en": "Severe for the affected sites, but only a small number of cases is documented and it is unclear how widespread the problem is. Google logged a short serving issue at about the same time; a connection is not proven.",
+      "de": "Für die betroffenen Websites gravierend, dokumentiert sind aber nur wenige Fälle, und die Verbreitung ist unklar. Google meldete etwa zur selben Zeit eine kurze Störung bei der Auslieferung; ein Zusammenhang ist nicht belegt."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.fullpress.it/en/google-images-the-mystery-of-february-24-2026-an-international-investigation-into-the-missing-photos/",
+      "publisher": "FullPress",
+      "title": "Google Images: The Mystery of the Photos That Disappeared on February 24",
+      "type": "community",
+      "published": "2026-12-16",
+      "accessed": "2027-01-01"
+    },
+    {
+      "url": "https://www.seroundtable.com/google-image-traffic-drop-site-quality-42861.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "A Site Loses All Image Traffic, Google Says Focus On Overall Site Quality",
+      "type": "operator_rep",
+      "published": "2026-12-28",
+      "accessed": "2027-01-01",
+      "quote": "I'm not aware of users reporting that they're missing image results, but teams do monitor those metrics."
+    }
+  ],
+  "related": [
+    "2026-02-25-serving-issue"
+  ],
+  "tags": [
+    "google-images"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2027-01-01"
+  },
+  "meta": {
+    "created": "2027-01-01",
+    "updated": "2027-01-01"
+  }
+}

@@ -6,10 +6,81 @@
  "license": "CC-BY-4.0",
  "license_url": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "Source: searchVIU AI Updates – https://www.searchviu.com/en/ai-updates/ (CC BY 4.0)",
- "data_updated": "2026-12-27",
+ "data_updated": "2027-01-01",
  "taxonomy_version": 3,
- "count": 217,
+ "count": 219,
  "entries": [
+  {
+   "id": "2026-12-30-chatgpt-google-ai-tagged-links",
+   "kind": "observation",
+   "engines": [
+    "chatgpt"
+   ],
+   "engines_indirect": [],
+   "confirmation": "unconfirmed",
+   "name": "ChatGPT cites links carrying Google's UK AI parameter",
+   "types": [
+    "retrieval_source",
+    "citation_behavior"
+   ],
+   "announced": null,
+   "start": "2026-12-30",
+   "end": null,
+   "start_time": null,
+   "end_time": null,
+   "impact": 0,
+   "impact_basis": "editorial",
+   "impact_see_entry": null,
+   "verticals": [
+    "all"
+   ],
+   "surfaces": [
+    "ai_answers"
+   ],
+   "countries": [
+    "GB"
+   ],
+   "countries_excluded": [],
+   "review": "verified",
+   "url": "https://www.seroundtable.com/chatgpt-google-ai-url-42877.html"
+  },
+  {
+   "id": "2026-12-25-ai-overviews-ai-mode-autocomplete",
+   "kind": "observation",
+   "engines": [
+    "google"
+   ],
+   "engines_indirect": [
+    "ecosia",
+    "gemini",
+    "startpage"
+   ],
+   "confirmation": "unconfirmed",
+   "name": "Autocomplete in the AI Overviews and AI Mode input boxes",
+   "types": [
+    "ai_search",
+    "serp_features"
+   ],
+   "announced": null,
+   "start": "2026-12-25",
+   "end": null,
+   "start_time": null,
+   "end_time": null,
+   "impact": 0,
+   "impact_basis": "editorial",
+   "impact_see_entry": null,
+   "verticals": [
+    "all"
+   ],
+   "surfaces": [
+    "ai_overviews",
+    "ai_mode"
+   ],
+   "countries": "global",
+   "countries_excluded": [],
+   "review": "verified",
+   "url": "https://www.seroundtable.com/google-ai-overviews-and-ai-mode-autocomplete-42860.html"
+  },
   {
    "id": "2026-12-23-chatgpt-search-ranking-doc",
    "kind": "announcement",

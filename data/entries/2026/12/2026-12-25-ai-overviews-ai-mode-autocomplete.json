@@ -1,0 +1,68 @@
+{
+  "id": "2026-12-25-ai-overviews-ai-mode-autocomplete",
+  "kind": "observation",
+  "engines": [
+    "google"
+  ],
+  "confirmation": "unconfirmed",
+  "name": "Autocomplete in the AI Overviews and AI Mode input boxes",
+  "summary": {
+    "en": "Since around December 25, 2026 Google has been showing autocomplete suggestions while users type in the follow-up box of AI Overviews and in the input box of AI Mode. Search Engine Roundtable could reproduce it and describes it as live; a test in AI Mode had been seen in June 2026. Google has not announced it, and the reports name no countries.",
+    "de": "Seit etwa dem 25. Dezember 2026 zeigt Google Autocomplete-Vorschläge, während Nutzer in das Feld für Anschlussfragen der AI Overviews oder in das Eingabefeld des AI Mode tippen. Search Engine Roundtable konnte das nachvollziehen und beschreibt die Funktion als live; im AI Mode war im Juni 2026 bereits ein Test gesehen worden. Google hat sie nicht angekündigt, und die Berichte nennen keine Länder."
+  },
+  "update_types": [
+    "ai_search",
+    "serp_features"
+  ],
+  "start": "2026-12-25",
+  "end": null,
+  "date_precision": "day",
+  "rollout_status": "unknown",
+  "scope": {
+    "surfaces": [
+      "ai_overviews",
+      "ai_mode"
+    ],
+    "verticals": [
+      "all"
+    ],
+    "languages": "all",
+    "regions": "global"
+  },
+  "impact": {
+    "score": 0,
+    "confidence": "low",
+    "basis": "editorial",
+    "notes": {
+      "en": "Input aid that may steer how follow-up questions are worded; no effect on visibility or clicks has been reported. The region is set to global only because no restriction is known.",
+      "de": "Eingabehilfe, die beeinflussen kann, wie Anschlussfragen formuliert werden; Auswirkungen auf Sichtbarkeit oder Klicks sind nicht berichtet. Die Region steht nur deshalb auf global, weil keine Einschränkung bekannt ist."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.seroundtable.com/google-ai-overviews-and-ai-mode-autocomplete-42860.html",
+      "publisher": "Search Engine Roundtable",
+      "title": "Google Adds Autocomplete To AI Overviews & AI Mode",
+      "type": "news",
+      "published": "2026-12-28",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "related": [
+    "2026-11-30-ai-mode-multiple-choice-follow-ups"
+  ],
+  "tags": [
+    "ai-overviews",
+    "ai-mode",
+    "autocomplete"
+  ],
+  "review": {
+    "status": "verified",
+    "by": "searchviu",
+    "date": "2027-01-01"
+  },
+  "meta": {
+    "created": "2027-01-01",
+    "updated": "2027-01-01"
+  }
+}
